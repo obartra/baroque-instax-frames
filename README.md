@@ -1,169 +1,79 @@
 # Floral Instax Frames
 
 <p align="center">
-  <img src="assets/brand/project-icon.png" width="240" alt="Segmental Arch frame, rendered from its actual mesh with a simulated coastal photo">
-  <br><sub>Segmental Arch · actual frame mesh, simulated photo</sub>
+  <img src="quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/FRONT.png" width="360" alt="Current renewed Segmental Arch, actual mesh in intended gray and black materials">
+  <br><sub>Current Segmental Arch · actual mesh · digital preview</sub>
 </p>
 
-Eight floral frames for **whole, [uncut Instax Mini photos](https://www.instaxus.com/film/mini-white-film/)**. Print a front and
-matching back, slide in your photo, and display it on a magnetic surface.
-Each frame holds **[three Ø6 × 3 mm magnets](https://www.amazon.com/s?k=6x3mm+neodymium+disc+magnets)**.
+Eight floral frames for **whole, uncut Instax Mini photos**, with a separate matching back and three Ø6 × 3 mm magnets. These are modern Rococo-inspired designs.
 
-**[Explore the collection on the website →](https://obartra.github.io/baroque-instax-frames/)**
+[Explore the website](https://obartra.github.io/baroque-instax-frames/) · [Files and evidence](docs/CURRENT-CATALOG.md) · [Print review and assembly](docs/PRINTING.md)
 
-[Frames](#choose-a-frame) · [Assembly](#print-and-assemble) · [Photo fit](#how-the-whole-photo-fits) · [Print setup](#before-you-print) · [Source & license](#design-source-and-license)
+<a name="release-status"></a>
 
-![All eight current frames, rendered from their actual printable meshes at the same scale](renders/Eight-frames-current.png)
+## Experimental digital review — v0.4.0-rc.1
 
-[Download on MakerWorld](https://makerworld.com/en/models/3636176-rococo-instax-mini-magnetic-frames-8-designs) · [Download on Printables](https://www.printables.com/model/1920140-rococo-instax-mini-magnetic-frames-8-designs) · [Read the design story](https://github.com/obartra/notes/tree/master/baroqueInstaxFrames)
+**Eight renewed digital pairs; zero physically validated pairs.** This prerelease provides editable models for inspection and experimental use. Physical fit, snap force, insertion, bed adhesion, bridges and finish remain unvalidated. Digital review and file checks do not establish physical quality or formal prototype/publication gate approval.
 
-[Download all eight designs — 3MF, STL or complete pack](https://github.com/obartra/baroque-instax-frames/releases/latest)
+[Download all 16 editable front/back 3MF projects](https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-Editable-3MF.zip) · [Release notes](https://github.com/obartra/baroque-instax-frames/releases/tag/v0.4.0-rc.1)
 
-[Two-color P2S project pack — all eight frames](https://github.com/obartra/baroque-instax-frames/releases/download/v0.3.0/Floral-Instax-Frames-v0.3.0-Two-Color-P2S.zip):
-two plates per frame, with the mat in one filament slot and ornament/back in the other.
-Includes plate previews, illustrated instructions and checked slicing settings.
+Each design ZIP contains **two separate editable projects**, one front and its own matching back. Open each **as a project** in Bambu Studio. Supplied settings and any embedded toolpaths are machine-specific review material; select your printer and filament and reslice. This prerelease offers editable 3MF downloads; the older STL packs describe the prior generation.
 
-**v0.3.0 restores flowers overflowing onto the mat in six designs.** Existing
-matching backs still fit; only the affected fronts need reprinting to recover
-the detail. [Upgrade guide and before/after views](docs/UPGRADING-v0.3.0.md) ·
-[Changelog](CHANGELOG.md). Revised fronts passed digital checks; physical
-checks of this revision are pending.
+The [prior stable release v0.3.0](https://github.com/obartra/baroque-instax-frames/releases/tag/v0.3.0), [Printables listing](https://www.printables.com/model/1920140-rococo-instax-mini-magnetic-frames-8-designs) and [MakerWorld listing](https://makerworld.com/en/models/3636176-rococo-instax-mini-magnetic-frames-8-designs) are separate versions. Do not mix their backs or use their print profiles as qualification of these renewed pairs.
 
 <a name="choose-a-frame"></a>
 
-## 🖼️ Choose a frame
+## Choose a frame
 
-Each **3MF includes both matching parts on two plates**. Open it as a project
-in Bambu Studio to retain the assembly and material assignments.
+Click a preview to enlarge; use the view links for other angles. Views show the exact current mesh, rather than photographs of prints. Camera framing varies between designs, so compare the measured sizes below.
 
-For other slicers, download the **STL ZIP**: ornament, mat and matching back.
-Keep the mat and ornament aligned as one front, and choose your own print
-settings. [STL import and color-change guide](docs/PRINTING.md#using-the-stl-downloads).
-
-<details>
-<summary>Match the frame to your photo</summary>
-
-- **Details near the edges:** the three rectangular designs—Floral Corners, Botanical Garland and Acanthus Gallery—show about **93% of the image area**.
-- **A shaped opening with a smaller crop:** Canted Octagon, Segmental Arch and Cushion Cartouche show about **91%**. Keep important details away from the shaped corners.
-- **Centered subjects:** Portrait Oval and Landscape Oval show about **73%**, masking all four corners. Choose the orientation that matches your photo.
-
-These percentages describe the visible image area. The full film sheet stays uncut in every design.
-
-</details>
-
-Click a preview to enlarge; use the view links for other angles.
+<!-- current-frame-table:start -->
 
 | Preview | Design & files | More views |
 | --- | --- | --- |
-| [<img src="renders/current/canted-octagon-side-perspective-v2.png" width="200" alt="Canted Octagon angled view">](renders/current/canted-octagon-side-perspective-v2.png) | **Canted Octagon**<br>Landscape · 104.7 × 81.9 mm<br>**[Download 3MF](models/current/12-Rocaille-Canted-Octagon-Mat-Overflow-v2-Instax-Mini-3-Magnets.3mf)** · [STL ZIP](models/current/stl/canted-octagon-stl.zip) | [Front](renders/current/canted-octagon-front.png) · [Angled](renders/current/canted-octagon-side-perspective-v2.png)<br>[Back](renders/current/canted-octagon-back.png) · [Photo fit](renders/current/canted-octagon-rear-fit.png) |
-| [<img src="renders/current/segmental-arch-side-perspective-v2.png" width="200" alt="Segmental Arch angled view">](renders/current/segmental-arch-side-perspective-v2.png) | **Segmental Arch**<br>Portrait · 102.6 × 114.5 mm<br>**[Download 3MF](models/current/13-Rocaille-Segmental-Arch-Instax-Mini-3-Magnets.3mf)** · [STL ZIP](models/current/stl/segmental-arch-stl.zip) | [Front](renders/current/segmental-arch-front.png) · [Angled](renders/current/segmental-arch-side-perspective-v2.png)<br>[Back](renders/current/segmental-arch-back.png) · [Photo fit](renders/current/segmental-arch-rear-fit.png) |
-| [<img src="renders/current/cushion-cartouche-side-perspective-v2.png" width="200" alt="Cushion Cartouche angled view">](renders/current/cushion-cartouche-side-perspective-v2.png) | **Cushion Cartouche**<br>Landscape · 111.4 × 98.3 mm<br>**[Download 3MF](models/current/14-Rocaille-Cushion-Cartouche-Mat-Overflow-v2-Instax-Mini-3-Magnets.3mf)** · [STL ZIP](models/current/stl/cushion-cartouche-stl.zip) | [Front](renders/current/cushion-cartouche-front.png) · [Angled](renders/current/cushion-cartouche-side-perspective-v2.png)<br>[Back](renders/current/cushion-cartouche-back.png) · [Photo fit](renders/current/cushion-cartouche-rear-fit.png) |
-| [<img src="renders/current/floral-corners-side-perspective-v2.png" width="200" alt="Floral Corners angled view">](renders/current/floral-corners-side-perspective-v2.png) | **Floral Corners**<br>Landscape · 116.3 × 92.2 mm<br>**[Download 3MF](models/current/15-Rocaille-Floral-Corners-Mat-Overflow-v2-Instax-Mini-3-Magnets.3mf)** · [STL ZIP](models/current/stl/floral-corners-stl.zip) | [Front](renders/current/floral-corners-front.png) · [Angled](renders/current/floral-corners-side-perspective-v2.png)<br>[Back](renders/current/floral-corners-back.png) · [Photo fit](renders/current/floral-corners-rear-fit.png) |
-| [<img src="renders/current/botanical-garland-side-perspective-v2.png" width="200" alt="Botanical Garland angled view">](renders/current/botanical-garland-side-perspective-v2.png) | **Botanical Garland**<br>Landscape · 114.3 × 96.0 mm<br>**[Download 3MF](models/current/16-Botanical-Garland-Mat-Overflow-v4-Instax-Mini-3-Magnets.3mf)** · [STL ZIP](models/current/stl/botanical-garland-stl.zip) | [Front](renders/current/botanical-garland-front.png) · [Angled](renders/current/botanical-garland-side-perspective-v2.png)<br>[Back](renders/current/botanical-garland-back.png) · [Photo fit](renders/current/botanical-garland-rear-fit.png) |
-| [<img src="renders/current/acanthus-gallery-side-perspective-v2.png" width="200" alt="Acanthus Gallery angled view">](renders/current/acanthus-gallery-side-perspective-v2.png) | **Acanthus Gallery**<br>Landscape · 107.2 × 98.7 mm<br>**[Download 3MF](models/current/17-Rocaille-Acanthus-Gallery-Instax-Mini-3-Magnets.3mf)** · [STL ZIP](models/current/stl/acanthus-gallery-stl.zip) | [Front](renders/current/acanthus-gallery-front.png) · [Angled](renders/current/acanthus-gallery-side-perspective-v2.png)<br>[Back](renders/current/acanthus-gallery-back.png) · [Photo fit](renders/current/acanthus-gallery-rear-fit.png) |
-| [<img src="renders/current/portrait-oval-side-perspective-v2.png" width="200" alt="Portrait Oval angled view">](renders/current/portrait-oval-side-perspective-v2.png) | **Portrait Oval**<br>Portrait · 100.6 × 118.4 mm<br>**[Download 3MF](models/current/11-Period-Floral-Portrait-Oval-Mat-Overflow-v2-Instax-Mini-3-Magnets.3mf)** · [STL ZIP](models/current/stl/portrait-oval-stl.zip) | [Front](renders/current/portrait-oval-front.png) · [Angled](renders/current/portrait-oval-side-perspective-v2.png)<br>[Back](renders/current/portrait-oval-back.png) · [Photo fit](renders/current/portrait-oval-rear-fit.png) |
-| [<img src="renders/current/landscape-oval-side-perspective-v2.png" width="200" alt="Landscape Oval angled view">](renders/current/landscape-oval-side-perspective-v2.png) | **Landscape Oval**<br>Landscape · 117.0 × 91.4 mm<br>**[Download 3MF](models/current/18-Rocaille-Landscape-Oval-Mat-Overflow-v2-Instax-Mini-3-Magnets.3mf)** · [STL ZIP](models/current/stl/landscape-oval-stl.zip) | [Front](renders/current/landscape-oval-front.png) · [Angled](renders/current/landscape-oval-side-perspective-v2.png)<br>[Back](renders/current/landscape-oval-back.png) · [Photo fit](renders/current/landscape-oval-rear-fit.png) |
+| [<img src="quality/canted-corrected-taper-primary0-one-back-2026-12-01/intended-installed-pair/NEW-ASSEMBLED-LOW-LEFT.png" width="200" alt="Canted Octagon current actual-mesh oblique view">](quality/canted-corrected-taper-primary0-one-back-2026-12-01/intended-installed-pair/NEW-ASSEMBLED-LOW-LEFT.png) | **Canted Octagon**<br>Landscape · 121.7 × 107.2 mm · 14.8 mm installed depth<br>79.2% projected image<br>**[Download editable pair ZIP](https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-canted-octagon.zip)** | [Front](quality/canted-corrected-taper-primary0-one-back-2026-12-01/intended-installed-pair/NEW-ASSEMBLED-FRONT.png) · [Left oblique](quality/canted-corrected-taper-primary0-one-back-2026-12-01/intended-installed-pair/NEW-ASSEMBLED-LOW-LEFT.png)<br>[Right oblique](quality/canted-corrected-taper-primary0-one-back-2026-12-01/intended-installed-pair/NEW-ASSEMBLED-LOW-RIGHT.png) · [Bottom](quality/canted-corrected-taper-primary0-one-back-2026-12-01/intended-installed-pair/NEW-ASSEMBLED-LOW-BOTTOM.png) |
+| [<img src="quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/LOW-LEFT.png" width="200" alt="Segmental Arch current actual-mesh oblique view">](quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/LOW-LEFT.png) | **Segmental Arch**<br>Portrait · 125.0 × 125.1 mm · 17.2 mm installed depth<br>Actual visible image not measured; 85.8% aperture overlap only<br>**[Download editable pair ZIP](https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-segmental-arch.zip)** | [Front](quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/FRONT.png) · [Left oblique](quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/LOW-LEFT.png)<br>[Right oblique](quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/LOW-RIGHT.png) · [Bottom](quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/LOW-BOTTOM.png) |
+| [<img src="quality/cushion-r64-current-installed-pair-views-2026-11-28/views/LEFT20.png" width="200" alt="Cushion Cartouche current actual-mesh oblique view">](quality/cushion-r64-current-installed-pair-views-2026-11-28/views/LEFT20.png) | **Cushion Cartouche**<br>Landscape · 125.0 × 121.6 mm · 15.9 mm installed depth<br>68.9% projected image<br>**[Download editable pair ZIP](https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-cushion-cartouche.zip)** | [Front](quality/cushion-r64-current-installed-pair-views-2026-11-28/views/FRONT.png) · [Left oblique](quality/cushion-r64-current-installed-pair-views-2026-11-28/views/LEFT20.png)<br>[Right oblique](quality/cushion-r64-current-installed-pair-views-2026-11-28/views/RIGHT20.png) · [Bottom](quality/cushion-r64-current-installed-pair-views-2026-11-28/views/BOTTOM20.png) |
+| [<img src="studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/actual-views/INTENDED-LEFT20.png" width="200" alt="Floral Corners current actual-mesh oblique view">](studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/actual-views/INTENDED-LEFT20.png) | **Floral Corners**<br>Landscape · 148.0 × 123.7 mm · 13.5 mm installed depth<br>72.5% projected image<br>**[Download editable pair ZIP](https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-floral-corners.zip)** | [Front](studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/actual-views/INTENDED-FRONT.png) · [Left oblique](studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/actual-views/INTENDED-LEFT20.png)<br>[Right oblique](studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/actual-views/INTENDED-RIGHT20.png) · [Bottom](studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/actual-views/INTENDED-BOTTOM12.png) |
+| [<img src="quality/botanical-current5-independent-whole-sculpture-2026-12-01/LOWLEFT-INTENDED/output/LOWLEFT-INTENDED.png" width="200" alt="Botanical Garland current actual-mesh oblique view">](quality/botanical-current5-independent-whole-sculpture-2026-12-01/LOWLEFT-INTENDED/output/LOWLEFT-INTENDED.png) | **Botanical Garland**<br>Landscape · 117.5 × 104.8 mm · 16.3 mm installed depth<br>80.9% projected image<br>**[Download editable pair ZIP](https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-botanical-garland.zip)** | [Front](quality/botanical-coherent-wholeform-root-preflight-2026-12-01/actual-intended-black-views/FRONT/output/FRONT-PLUS-INTENDED-BLACK-STOCK.png) · [Left oblique](quality/botanical-current5-independent-whole-sculpture-2026-12-01/LOWLEFT-INTENDED/output/LOWLEFT-INTENDED.png)<br>[Right oblique](quality/botanical-current5-whole-material-completion-2026-12-01/LOWRIGHT/output/LOWRIGHT-ASSEMBLED-INTENDED-GRAY-BLACK.png) · [Bottom](quality/botanical-current5-whole-material-completion-2026-12-01/LOWBOTTOM/output/LOWBOTTOM-ASSEMBLED-INTENDED-GRAY-BLACK.png) |
+| [<img src="studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/LEFT20.png" width="200" alt="Acanthus Gallery current actual-mesh oblique view">](studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/LEFT20.png) | **Acanthus Gallery**<br>Landscape · 120.0 × 105.8 mm · 14.3 mm installed depth<br>69.5% projected image<br>**[Download editable pair ZIP](https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-acanthus-gallery.zip)** | [Front](studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/FRONT.png) · [Left oblique](studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/LEFT20.png)<br>[Right oblique](studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/RIGHT20.png) · [Bottom](studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/BOTTOM20.png) |
+| [<img src="quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/views/PHOTO-INSTALLED-LOW-LEFT/PHOTO-INSTALLED-LOW-LEFT.png" width="200" alt="Portrait Oval current actual-mesh oblique view">](quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/views/PHOTO-INSTALLED-LOW-LEFT/PHOTO-INSTALLED-LOW-LEFT.png) | **Portrait Oval**<br>Portrait · 121.1 × 142.0 mm · 16.0 mm installed depth<br>71.3% projected image<br>**[Download editable pair ZIP](https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-portrait-oval.zip)** | [Front](quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/views/PHOTO-INSTALLED-FRONT/PHOTO-INSTALLED-FRONT.png) · [Left oblique](quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/views/PHOTO-INSTALLED-LOW-LEFT/PHOTO-INSTALLED-LOW-LEFT.png)<br>[Right oblique](quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/views/PHOTO-INSTALLED-LOW-RIGHT/PHOTO-INSTALLED-LOW-RIGHT.png) · [Bottom](quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/views/PHOTO-INSTALLED-LOW-BOTTOM/PHOTO-INSTALLED-LOW-BOTTOM.png) |
+| [<img src="studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/one-batch-literal-body-r02-complete-vertex-hull/actual-whole-r01/whole-low-left.png" width="200" alt="Landscape Oval current actual-mesh oblique view">](studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/one-batch-literal-body-r02-complete-vertex-hull/actual-whole-r01/whole-low-left.png) | **Landscape Oval**<br>Landscape · 140.8 × 123.3 mm · 15.8 mm installed depth<br>70.2% projected image<br>**[Download editable pair ZIP](https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-landscape-oval.zip)** | [Front](studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/one-batch-literal-body-r02-complete-vertex-hull/INTENDED-HEIGHT-COLOR-INSTALLED-DISPLAY.png) · [Left oblique](studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/one-batch-literal-body-r02-complete-vertex-hull/actual-whole-r01/whole-low-left.png)<br>[Right oblique](studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/one-batch-literal-body-r02-complete-vertex-hull/actual-whole-r01/whole-low-right.png) · [Bottom](studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/source-to-current-cardinals-r01/whole-bottom.png) |
 
-Six fronts include restored sculpted flowers and ornaments overflowing onto
-the mat. All existing matching three-magnet backs remain compatible.
-Keep fronts and backs paired by design.
+<!-- current-frame-table:end -->
+
+Image percentages are saved digital projections for the named pair, not measured physical crop. Segmental Arch's aperture overlap excludes upper ornament occlusion and must not be read as actual visibility. Keep subjects away from the image edges, especially with shaped openings. The complete film sheet remains uncut.
 
 <a name="print-and-assemble"></a>
 
-## 🧩 Print and assemble
+## Experimental assembly
 
-You need filament, **[three Ø6 × 3 mm magnets](https://www.amazon.com/s?k=6x3mm+neodymium+disc+magnets)**, and suitable glue.
-Use one filament for the whole frame, or choose separate mat and frame colors.
-The back prints separately. The reinforced inner mat is **0.68 mm thick**—seven layers at the supplied settings.
+Use the front and back from the **same current design ZIP**. The intended sequence is to glue three Ø6 × 3 mm magnets into the back, allow the adhesive to cure, seat the original split snap pegs into the front's blind sockets, then load the uncut photo through the open channel. Inspect the dry fit without forcing thin ornament or the snaps. Physical assembly is pending validation.
 
-![Steps 1–2: print the matching front and back on two plates, then glue three magnets into the rear pockets and let cure.](docs/assembly/01-print-and-magnets-v3.png)
-
-![Steps 3–4: snap the empty frame together, glue joints if needed, then slide in the full photo, narrow border first.](docs/assembly/02-snap-and-load-v3.png)
-
-![Step 5: place on a magnet-attracting surface. The frame is shown at realistic relative size on the fridge; a separate enlarged detail shows it clearly.](docs/assembly/03-magnetic-display-v3.png)
-
-Landscape photos enter from the **left**; portrait photos enter from the
-**bottom**. The wide caption border trails behind. Keep the instant film whole.
-The joints only need to engage once and may be glued after seating; let adhesive
-cure before loading the photo. [Print settings and assembly details](docs/PRINTING.md)
-· [Editable diagrams](docs/assembly/README.md).
-
-**Printed one?** [Share a make on Printables](https://www.printables.com/model/1920140-rococo-instax-mini-magnetic-frames-8-designs/comments) · [Share on MakerWorld](https://makerworld.com/en/models/3636176-rococo-instax-mini-magnetic-frames-8-designs) · [Report a print or fit issue](https://github.com/obartra/baroque-instax-frames/issues/new?template=print-report.md)
+Inspect each current design’s open channel and registered film orientation; do not infer insertion direction from old diagrams. Keep adhesive out of the photo room and moving snap slots. [Full review and assembly notes](docs/PRINTING.md).
 
 <a name="how-the-whole-photo-fits"></a>
 
-## 📷 How the whole photo fits
+## Photo fit
 
-The whole **86 × 54 mm sheet** and back are concealed **when viewed from the
-front**; the carrier can be visible at shallow angles. The opening deliberately
-masks a little of the image; the ovals mask more.
-
-These **rear views** show the retaining supports, three magnets and full sheet.
-The dashed outline follows the uncut film beneath the retaining edges; arrows
-show how it slides in. Viewed from behind, landscape entry appears on the
-**right** (the left when seen from the front); portrait entry stays below.
-
-![Rear views of all eight frames, showing the full uncut sheet, retaining carrier, three magnets and photo insertion direction](renders/Eight-frames-rear-film-fit.png)
-
-These fit **Instax Mini**, rather than Polaroid Go, full-size Polaroid, Instax
-Square or Instax Wide. [Dimensions, crop percentages and checks](catalog/current.json).
+The working photo room is **86.3 × 54.3 × 1.2 mm** for an uncut **86 × 54 mm Instax Mini** sheet (rotated for portrait). The frame masks the white border in its reviewed digital configuration. The moulded rail and projecting ornament can overlap the image. Digital masking and clearances do not prove physical insertion or snap engagement.
 
 <a name="before-you-print"></a>
 
-## 🖨️ Before you print
+## Review before experimental printing
 
-| Check | Included setting / what you need |
-| --- | --- |
-| **Printer settings** | **3MF:** supplied Bambu P2S · 0.4 mm profile. **STL:** use your own printer, nozzle and filament profiles |
-| **Filament** | Up to two colors: one for the mat, one for the frame and back |
-| **Layer height** | Supplied 3MF: 0.20 mm first layer, then 0.08 mm |
-| **Reinforced mat** | 0.68 mm · seven layers with the supplied settings |
-| **Magnets** | Three discs per frame: **[6 mm diameter × 3 mm thick](https://www.amazon.com/s?k=6x3mm+neodymium+disc+magnets)** |
+The reviewed front process uses Bambu P2S / 0.4 mm, PLA, 0.20 mm first layer and 0.08 mm detail layers. Gray runs through the completed mat/base at Z = 0.36 mm, followed by one black transition at the next layer top Z = 0.44 mm. The separate back is black. **Do not reuse the older 0.68 mm / layer-8 color-change instruction.**
 
-**Open as a project** to keep the matching parts, plates and material assignments.
-Use profiles for your printer and filament before slicing. For a single-color
-front, assign the mat and ornament to the same filament.
+Supports, PETG, prime tower, raft and brim are off in the reviewed front process. Exact back settings differ; Canted Octagon, Portrait Oval and Segmental Arch backs use 0.10 mm layers. Inspect each project's actual settings and native preview rather than applying one generic profile. Native start/bridge and finish risks remain documented. Supports off and a successful slice do not prove a successful print.
 
-**Two-color STL front:** assign filaments to the aligned mat and ornament parts,
-or use a manual swap. With the supplied layer heights, finish **layer 7 at
-0.68 mm**, then change filament **before layer 8 at 0.76 mm**. Different layer
-heights need a different layer number; check the first ornament layer in the
-preview. [Color-change instructions](docs/PRINTING.md#changing-colors-with-stls).
-
-**Let the plate cool**, then flex it away from the frame. Avoid pulling on the
-inner mat or projecting flowers.
+[Exact per-design settings, estimates and scope](catalog/current.json) · [Printing notes](docs/PRINTING.md) · [Report a fit or print issue](https://github.com/obartra/baroque-instax-frames/issues/new?template=print-report.md)
 
 <a name="design-source-and-license"></a>
 
-## 🌿 Design, source and license
+## Design, source and license
 
-**French floral Rococo, made miniature.** New compositions informed by Louis XV
-frames, approximately **1735–1750**, adapted to supported printable relief and
-whole Instax Mini sheets. [Historical references & design notes](docs/CURRENT-CATALOG.md#historical-basis).
+New compositions informed by French floral Rococo frames, adapted to miniature scale, polymer, an Instax mat, magnets and modern manufacture. These are **modern period-inspired designs**, not authenticated antique reproductions. [Current evidence and historical basis](docs/CURRENT-CATALOG.md).
 
-**Make them yours:** use, modify, share, and sell your prints.
+Models, renders and documentation: [CC0-1.0](LICENSES/CC0-1.0.txt). Code: [MIT](LICENSES/MIT.txt). [License scope and third-party material](LICENSING.md). Use, modify, share and sell within that scope.
 
-| What | License |
-| --- | --- |
-| **Models, renders & documentation** | [CC0-1.0](LICENSES/CC0-1.0.txt) |
-| **Code** | [MIT](LICENSES/MIT.txt) |
-
-CC0 applies to the rights we can waive. [License scope & third-party materials](LICENSING.md).
-
-<details>
-<summary>🛠️ Explore the source and earlier releases</summary>
-
-- [Current CAD inputs](source/designs-current.json)
-- [Build and review notes](docs/CURRENT-CATALOG.md)
-- [Geometry and slicer records](validation/current/)
-- [Rebuild the frames](docs/CURRENT-CATALOG.md#rebuild)
-- [Creation and provenance record](PROVENANCE.txt)
-- [Project icon & simulated photo](assets/brand/README.md)
-
-The earlier six-frame release remains in the repository history and original
-model paths. The table above links to the current eight prototypes.
-
-</details>
-
-Catalog views use a drawn photo placeholder; the project icon uses an AI-simulated
-photo. Share your own print photos with a [permission record](photos/README.md).
+[Reusable any-style workflow](docs/FRAME-FACTORY-QUICKSTART.md) · [Creation and provenance](PROVENANCE.txt) · [Changelog](CHANGELOG.md)

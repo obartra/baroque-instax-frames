@@ -1,0 +1,106 @@
+{
+  "updated_utc": "2026-11-28T10:22:50.747366+00:00",
+  "goal_turn_classification": "PROGRESS",
+  "goal_status": "active",
+  "objective": "Finish8exactdigitalpairs +reusableANY-styletwo-stagefactory; no printing/publication.",
+  "digital_complete": [
+    "floral-cornersR44",
+    "landscape-ovalR46",
+    "acanthus-galleryR46"
+  ],
+  "digital_complete_count": 3,
+  "physical_complete_count": 0,
+  "authoritative_index": {
+    "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/COLLECTION.json",
+    "sha256": "1d3020a488db7e11ea44898f1d97ca6378ce43f9a71f3e7b20cbfca171d930ff"
+  },
+  "previous_checkpoint": {
+    "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/goal-checkpoint-before-r24-body-2026-11-28.json",
+    "sha256": "fbfa8065e6dad039ee2a519a380b962d9a68092b4eab020bbdfe3e003844931b"
+  },
+  "any_style_factory_current": {
+    "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/any-style-streamlining-r08/IMPLEMENTATION-AND-CHECKS-r08.json",
+    "sha256": "3a979c8a64b4802a8208af54e356bbb07cc510c2402ab1fe315a4423aa822514"
+  },
+  "factory_operating_card": {
+    "path": "/Users/os/repos/baroque-instax-frames/docs/FRAME-FACTORY-QUICKSTART.md",
+    "sha256": "bfa2eb6d01e13ef2449070ff71b3a79375dcf1d6418f1b2e0924f96668c507e6"
+  },
+  "any_style_pipeline_boundary": "2026-11-28 reaffirmed: researched/reviewed style concepts first, shared configuration-to-editable-pair manufacturing second. Reuse platform profiles/adapters and scripts, not Rococo motifs, old reviews or a budget for a new style. Current Instax-format qualification only; generic back and full raw-master replay remain open.",
+  "new_concrete_gains": [
+    "Botanical R24 explicit+.001mm retainedplan achieves complete savedP/oldB coverage without geometrywaiver; actual sourcebody built239.598s/6.074GB removes524.004427mm3 below2.09205 while preservingupperforms. Sixgenuinewholecameras+onefixedclose rendered; independenthistorical/designboundedPASS, not pair/native.",
+    "Actual cut-owned angle cohort narrows unqualifiedconstructorflags to4currentfaces below30,2downward; allrawrecords retained, noarea/anglewaiver.",
+    "Canted R42 onebodystopped128.216s/.890GB at internalMCcellcertificate beforeCSG; author fixing failure-capture/certificatecause, noautomaticretry.",
+    "Segmental R29 executablewholelowbackground+25returnprospect frozen, not released.",
+    "Sharedback editable exactreadback exists; independentdriverreviewcaughtmiddleargvmutation bypass. Minimalv2 correction/verification inprogress before anynative."
+  ],
+  "current_evidence": {
+    "botanical_body": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/botanical-garland/r24-explicit-retained-plan-margin-r01/one-source-body-r01/BODY-REPORT.json",
+      "sha256": "97f631fd6ea5616c5eafb20f1c5414618f57c9e96797973555544141dbf1f6be"
+    },
+    "botanical_views": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/botanical-garland/r24-explicit-retained-plan-margin-r01/actual-whole-comparison-views-r01/MANIFEST.json",
+      "sha256": "ba4c5a75f104e20b7c4c2ff093f94f5731998719dd25d05f0c782b4650103eb7"
+    },
+    "botanical_current_historical_design": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-r24-independent-historical-design-firstpass-2026-11-28/close-discriminator-r01/REVIEW.json",
+      "sha256": "156dd22d4bcd87a66f35a07c73cbc87ed07ba71cfb47d89efbec547762078ecf"
+    },
+    "botanical_actual_cut_angles": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/botanical-garland/r24-explicit-retained-plan-margin-r01/actual-cut-owned-angle-diagnostic-r01/REPORT.json",
+      "sha256": "1e1524a7789445dc2c91d975b780d8c57598807b43b5d66c4288bea67ffc0dc8"
+    },
+    "canted_failed_body_guard": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r42-whole-lower-source-return-readonly-preflight-r01/CANTED-R42-ONE-WHOLE-LOWER-BODY-RESOURCE-WATCH.json",
+      "sha256": "036393ee0ac9d2b1b162df2dd28767cd975b5a61636e8d4937808d6416732bb9"
+    },
+    "segmental_prospect": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/segmental-arch/r29-grouped-anatomical-basal-heel-feasibility-r01/GROUPED-EXECUTABLE-BODY-PROPOSAL-r01.json",
+      "sha256": "896c371eeaaf0d4466cb94986df243143eb25415dc3a062ccab5b94964c799a9"
+    },
+    "back_prepared": {
+      "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/configured-back-native-qualification-r01/AUTHOR-HANDOFF.json",
+      "sha256": "013389260f41beda2ca813f33b94f1ecc7f65e40ce51b5512c35f852059bb13d"
+    }
+  },
+  "active_owner_work": [
+    {
+      "owner": "acanthus_r37_independent_sculpture",
+      "task": "Canted R42 guard-failure diagnosis/failure-capture fix, then independent Botanical actual sculpture firstpass; no run."
+    },
+    {
+      "owner": "canted_r39_fresh_historical_evidence",
+      "task": "Minimal sharedback native driver v2 fullargv/path binding correction; no native."
+    },
+    {
+      "owner": "budget_guard_per_frame",
+      "task": "Independent sharedback driver v2 adversarial verification after currentREVISE; SegmentalR29 prospect frozen."
+    }
+  ],
+  "exact_live_or_latest_handles": {
+    "live_heavy_jobs": [],
+    "canted_body_session20606": "terminalfailure exit1",
+    "botanical_source_body_session8369": "terminalsuccess",
+    "botanical_whole_views_session12374": "terminalsuccess",
+    "botanical_closeview_session78972": "terminalsuccess"
+  },
+  "resource_policy": {
+    "max_heavy_jobs": 2,
+    "max_each_RSS_bytes": 8589934592,
+    "body_native_floor_bytes": 8589934592,
+    "lightweight_cap_bytes": 1073741824,
+    "lightweight_output_bytes": 104857600,
+    "Floral_back_once_cap_bytes": 4294967296
+  },
+  "no_new_meshy_credits": true,
+  "print_authorized": false,
+  "publication_authorized": false,
+  "next_steps": [
+    "Independent sharedback v2 drivercontrolPASS\u2192rootreleaseONE4GiBnative; firstpostnative discriminator exactwholetypedpatharrays vsR44reference, no new generic evaluator unless actualchangesrequireit.",
+    "Botanical independentwhole sculpture firstpass; ifappearanceholds, exactactual4cutownedfaceclassification and fittedpair withunchangedworkingprofiles, nofullconstructorreplay.",
+    "Canted diagnoseMCcell certificate and preserve allfailedintermediates before next boundedattempt; no silentcheckrelaxation.",
+    "Rootreview/releaseONE SegmentalR29body withwholeappearance/regressionchecks before native.",
+    "Finish remainingCushion/Portraitlowerarchitecture withoutper-tipposts/curtains; no print/publication."
+  ]
+}

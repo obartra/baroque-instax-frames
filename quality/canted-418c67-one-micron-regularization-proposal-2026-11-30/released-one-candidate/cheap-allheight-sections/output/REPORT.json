@@ -1,0 +1,303 @@
+{
+  "scope": "Savedactualfulltriangles numericalfloat64 plane intersections using exercised cut arithmetic; no CSG/no materialownership/globalvolumeproof, allline/point/coplanar contacts retained without epsilon.",
+  "inputs": [
+    {
+      "label": "SOURCE9b46",
+      "mesh": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-9964-uniform-8p55-process-aware-mat-body-2026-11-30/body-raw/ACTUAL-CANTED-TRUE-8p55-MAT-FRONT-UNQUALIFIED.npz",
+        "sha256": "9b460734a2186a7e20faf589017a3b9160d698ec496142d64a1a0f228e3fe549"
+      },
+      "color": "#229954"
+    },
+    {
+      "label": "PARENT418",
+      "mesh": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-25e495-minus-all3I-diagnostic-2026-11-30/body/RAW-DIAGNOSTIC-FRONT.npz",
+        "sha256": "418c67db63d2f70fcac3f97ee7859a0886448d93f8e150049b8ae40706fae2b1"
+      },
+      "color": "#D35400"
+    },
+    {
+      "label": "BCCBF1MICRON",
+      "mesh": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/body/RAW-ONE-MICRON-REGULARIZED-FRONT.npz",
+        "sha256": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307"
+      },
+      "color": "#1F618D"
+    },
+    {
+      "label": "MATCHINGBACK67f58a",
+      "mesh": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-b167-9915-one-stepped-lightseal-candidate-2026-11-30/back/actual/ACTUAL-BACK.npz",
+        "sha256": "67f58a1be834ea3280741e2fc3ad7326ec39333112d65f024439666807277ae6"
+      },
+      "color": "#555555"
+    }
+  ],
+  "frozen_planes": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-9b46-source-profile-underflower-rail-blend-2026-11-30/actual-current-comparative-sections/FROZEN-PLANES.json",
+    "sha256": "98973e8250c9af59f86c74382d7f9889f8718bf08e4b39b2fcbd54949f5b5f99"
+  },
+  "sections": [
+    {
+      "plane": {
+        "label": "LEFT-FLOWER-RAISED-COURSE-Y9",
+        "base_xy": [
+          -37.854792852712414,
+          9.0
+        ],
+        "direction_xy": [
+          -1.0,
+          0.0
+        ],
+        "display_s": [
+          -15,
+          25
+        ],
+        "display_z": [
+          -3,
+          12
+        ]
+      },
+      "raw": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/cheap-allheight-sections/output/LEFT-FLOWER-RAISED-COURSE-Y9-RAW-ALLHEIGHT.npz",
+        "sha256": "2871e3f850672a961c9bd9e6c94ced5c761da062e3eeb57332af78e480942081"
+      },
+      "image": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/cheap-allheight-sections/output/LEFT-FLOWER-RAISED-COURSE-Y9.png",
+        "sha256": "0d9d84eb88b48c77f8cb254289df22d0bd1f48659e3dc16dee1c6cf6cba920a8"
+      },
+      "counts": {
+        "SOURCE9b46": {
+          "segments": 2131,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        },
+        "PARENT418": {
+          "segments": 2444,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        },
+        "BCCBF1MICRON": {
+          "segments": 2092,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        },
+        "MATCHINGBACK67f58a": {
+          "segments": 370,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        }
+      }
+    },
+    {
+      "plane": {
+        "label": "RIGHT-FLOWER-RADIAL-MAT-RAIL",
+        "Q_edge": 0,
+        "base_xy": [
+          31.549890863110686,
+          23.957112651483925
+        ],
+        "direction_xy": [
+          0.6942790028820178,
+          0.7197059581225872
+        ],
+        "display_s": [
+          -15,
+          25
+        ],
+        "display_z": [
+          -3,
+          12
+        ]
+      },
+      "raw": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/cheap-allheight-sections/output/RIGHT-FLOWER-RADIAL-MAT-RAIL-RAW-ALLHEIGHT.npz",
+        "sha256": "46718386bff81d4ebc5172b419a5a83e0197267ec5f13207feebbd2c7bf40fcb"
+      },
+      "image": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/cheap-allheight-sections/output/RIGHT-FLOWER-RADIAL-MAT-RAIL.png",
+        "sha256": "95714a11bfd98ce93d0684207e7ef00a71c11d8f374a83c599c0294857f63a87"
+      },
+      "counts": {
+        "SOURCE9b46": {
+          "segments": 2491,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        },
+        "PARENT418": {
+          "segments": 2760,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        },
+        "BCCBF1MICRON": {
+          "segments": 2287,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        },
+        "MATCHINGBACK67f58a": {
+          "segments": 456,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        }
+      }
+    },
+    {
+      "plane": {
+        "label": "BOTTOM-FOREGROUND-STRIP-X20",
+        "base_xy": [
+          20.0,
+          -26.47
+        ],
+        "direction_xy": [
+          0.0,
+          -1.0
+        ],
+        "display_s": [
+          -12,
+          23
+        ],
+        "display_z": [
+          -3,
+          8
+        ]
+      },
+      "raw": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/cheap-allheight-sections/output/BOTTOM-FOREGROUND-STRIP-X20-RAW-ALLHEIGHT.npz",
+        "sha256": "fd28106480282926d9b157f226d66457aebf457f15f7867e1b07d011f8113cbf"
+      },
+      "image": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/cheap-allheight-sections/output/BOTTOM-FOREGROUND-STRIP-X20.png",
+        "sha256": "3d453202864131bbe81a8e5a41ce29f42bca216af4613c6c9fe88a72fb0d613f"
+      },
+      "counts": {
+        "SOURCE9b46": {
+          "segments": 1657,
+          "point_contacts": 1,
+          "coplanar_faces": 0
+        },
+        "PARENT418": {
+          "segments": 1941,
+          "point_contacts": 1,
+          "coplanar_faces": 0
+        },
+        "BCCBF1MICRON": {
+          "segments": 1420,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        },
+        "MATCHINGBACK67f58a": {
+          "segments": 404,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        }
+      }
+    },
+    {
+      "plane": {
+        "label": "LOWER-LEFT-FLOWER-RADIAL-MAT-RAIL",
+        "Q_edge": 4,
+        "base_xy": [
+          -31.863450881911124,
+          -20.489368841465698
+        ],
+        "direction_xy": [
+          -0.7065231024915739,
+          -0.707689978483291
+        ],
+        "display_s": [
+          -15,
+          25
+        ],
+        "display_z": [
+          -3,
+          12
+        ]
+      },
+      "raw": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/cheap-allheight-sections/output/LOWER-LEFT-FLOWER-RADIAL-MAT-RAIL-RAW-ALLHEIGHT.npz",
+        "sha256": "03770c486650136ea2276de544973e263fa8bc7d9067431fcc5222ddccc85671"
+      },
+      "image": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/cheap-allheight-sections/output/LOWER-LEFT-FLOWER-RADIAL-MAT-RAIL.png",
+        "sha256": "76321ea5ee022bf511b93e6a0eb5f0813e7dbeaf57c15a5df187d4ca158767e7"
+      },
+      "counts": {
+        "SOURCE9b46": {
+          "segments": 2410,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        },
+        "PARENT418": {
+          "segments": 2798,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        },
+        "BCCBF1MICRON": {
+          "segments": 2138,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        },
+        "MATCHINGBACK67f58a": {
+          "segments": 481,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        }
+      }
+    },
+    {
+      "plane": {
+        "label": "BOTTOM-RIGHT-RAIL-LANDING",
+        "Q_edge": 6,
+        "base_xy": [
+          32.404049234071806,
+          -20.54936495927229
+        ],
+        "direction_xy": [
+          0.7066498030643578,
+          -0.707563464170603
+        ],
+        "display_s": [
+          -15,
+          25
+        ],
+        "display_z": [
+          -3,
+          12
+        ]
+      },
+      "raw": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/cheap-allheight-sections/output/BOTTOM-RIGHT-RAIL-LANDING-RAW-ALLHEIGHT.npz",
+        "sha256": "43b8bf8b06c7625656bb5c27bbe30529376b58fe3d8769744a4b3b509cecbc45"
+      },
+      "image": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/cheap-allheight-sections/output/BOTTOM-RIGHT-RAIL-LANDING.png",
+        "sha256": "bffd1b2d888dfd71f87b0a343a778c8aec97b8a44fb1768e6ee5df0677ecb71f"
+      },
+      "counts": {
+        "SOURCE9b46": {
+          "segments": 1077,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        },
+        "PARENT418": {
+          "segments": 1196,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        },
+        "BCCBF1MICRON": {
+          "segments": 1012,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        },
+        "MATCHINGBACK67f58a": {
+          "segments": 257,
+          "point_contacts": 0,
+          "coplanar_faces": 0
+        }
+      }
+    }
+  ],
+  "no_geometry_replay": true,
+  "seconds": 1.4189208750030957
+}

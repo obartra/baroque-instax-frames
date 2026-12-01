@@ -1,0 +1,527 @@
+{
+  "design_id": "segmental-arch",
+  "revision": "63533-423c-99c5-current-rebuilt-pair-r01",
+  "claim": "period_inspired",
+  "status": "AUTHOR_FROZEN_CURRENT_FULL_ASSEMBLY_CONFIGURATION_NOT_APPROVAL",
+  "front_assembly": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/FRONT-ASSEMBLY.json",
+    "sha256": "0ade7733989b3d7016b75c3f1bcfc2a52740b970fdcb41568c1aff8a7ede7313"
+  },
+  "positive_front_volumes": [
+    {
+      "id": "front0",
+      "name": "CURRENT-63533-UNCHANGED",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-d14d-6468-unified-positive-basal-plan-2026-11-30/qualification-a091/circumscribed-coherent-return-preflight/one-body-CONTINUATION-RAW-UNAPPROVED/ACTUAL-SEGMENTAL-CIRCUMSCRIBED-RETURN-UNQUALIFIED.npz",
+        "sha256": "63533b747b22e315611c1834e7085114e9375f96bb2ac136ebbec87231e5e86f"
+      },
+      "role": "positive_normal_volume",
+      "source_to_installed_4x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_resource_to_native_4x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          128.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          128.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          6.81499386
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "native_selector": {
+        "component_index": 0,
+        "resource_member": "3D/Objects/object_1.model",
+        "object_id": 1,
+        "assembly_object_id": 4,
+        "metadata_part_id": 1
+      },
+      "source_vertices": 937000,
+      "source_faces": 1874160
+    },
+    {
+      "id": "front1",
+      "name": "EXISTINGBANK-OWN-ACANTHUS-RETURN",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental63533-grouped-ownform-receiver-plan-2026-11-30/one-existingbank-stock-maquette/raw/ACTUAL-EXISTINGBANK-OWN-ACANTHUS-STOCK-MAQUETTE-UNQUALIFIED.npz",
+        "sha256": "423c3a70dbad4a3994e665aa2d5ce9bce16f67af50a28e7f6264bdad1337a860"
+      },
+      "role": "positive_normal_volume",
+      "source_to_installed_4x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_resource_to_native_4x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          174.9377499
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          179.0789967
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.70435253
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "native_selector": {
+        "component_index": 1,
+        "resource_member": "3D/Objects/object_1.model",
+        "object_id": 2,
+        "assembly_object_id": 4,
+        "metadata_part_id": 2
+      },
+      "source_vertices": 12508,
+      "source_faces": 25008
+    },
+    {
+      "id": "front2",
+      "name": "EARLIERBANK-WHOLE1098-ORIGINAL-CDT-CORRIDOR",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental63533-grouped-ownform-receiver-plan-2026-11-30/two-normal-positive-return-trial/one-actual1098-saved-field-stock/input-plumbing-correction/output/ACTUAL-1098-ORIGINAL-CDT-SAVED-FIELD-CORRIDOR-UNQUALIFIED.npz",
+        "sha256": "99c51464789a48a7123745ce7e11ffbf2bbc216d27711374ece20e5d272cbfd7"
+      },
+      "role": "positive_normal_volume",
+      "source_to_installed_4x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_resource_to_native_4x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          177.8766899
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          172.4305534
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          2.62000006
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "native_selector": {
+        "component_index": 2,
+        "resource_member": "3D/Objects/object_1.model",
+        "object_id": 3,
+        "assembly_object_id": 4,
+        "metadata_part_id": 3
+      },
+      "source_vertices": 435,
+      "source_faces": 866
+    }
+  ],
+  "positive_front_volume_count": 3,
+  "front_geometry_semantics": "Three source positive normal volumes in one native assembly; no Boolean union asserted. Primary63533 alone is not the whole front.",
+  "back": {
+    "assembled_source": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/segmental-arch/r27-even-mat-ray-derived-inset-r01/one-actual-current-pair-r01/Matching-Back-Assembled-UNAPPROVED.npz",
+      "sha256": "6468227a48b750a4b75956a0a43c590e71a24dc65d662b13c351a84ea64a9180"
+    },
+    "assembled_to_installed_4x4": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "print_and_native_pose_contract": {
+      "assembled_source_already_canonical": true,
+      "assembled_to_print_translation": [
+        0,
+        0,
+        3.6
+      ],
+      "print_to_native_4x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          128.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          128.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_resource_to_native_4x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          128.547447
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          130.618719
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "native_Gcode_to_assembled_installed_translation": [
+        -128,
+        -128,
+        -3.6
+      ],
+      "at_minus_0p15_back_dock_pose_translation": [
+        -128,
+        -128,
+        -3.75
+      ],
+      "no_additional_rotation": true
+    },
+    "printpose": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-matching-back-reconstruction-2026-12-01/editable/EXACT-BACK-PRINT-POSE-SERIALIZATION.npz",
+      "sha256": "af46fa17040f2a4b2437767b7fcf2b368a69644bd96ac54e92cfa8b35d8324de"
+    }
+  },
+  "photo_contract": {
+    "working_room_mm": [
+      54.3,
+      86.3,
+      1.2
+    ],
+    "canonical_room_mm": [
+      86.3,
+      54.3,
+      1.2
+    ],
+    "image_mm": [
+      46,
+      62
+    ],
+    "uncut_film_mm": [
+      54,
+      86
+    ],
+    "front_socket_sites_xy_mm": [
+      [
+        0,
+        46.5
+      ],
+      [
+        -37,
+        -35
+      ],
+      [
+        37,
+        -35
+      ]
+    ],
+    "connector": "Full original8mm split snap pegs and rear-entry blind sockets with closed face roofs; no T/keyhole replacement.",
+    "nominal_dimensions_are_contract_not_physical_fit": true
+  },
+  "current_layout_measurements": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/CURRENT-LAYOUT-MEASUREMENTS.json",
+    "sha256": "6f33500546c778587d6796823c4c8b92ec358acf8d5da3abb0942a76de0b8a4b"
+  },
+  "current_dimensions_mm": {
+    "front_bounds_mm": [
+      [
+        -62.50000000000001,
+        -62.52947010689474,
+        0.0
+      ],
+      [
+        62.5,
+        62.52947010689475,
+        13.62998734965041
+      ]
+    ],
+    "front": [
+      125.0,
+      125.0589402137895,
+      13.62998734965041
+    ],
+    "back_bounds_mm": [
+      [
+        -41.024899837342424,
+        -45.06256107616214,
+        -3.6
+      ],
+      [
+        42.119792954702305,
+        50.3,
+        4.4
+      ]
+    ],
+    "back": [
+      83.14469279204474,
+      95.36256107616214,
+      8.0
+    ],
+    "installed_bounds_mm": [
+      [
+        -62.50000000000001,
+        -62.52947010689474,
+        -3.6
+      ],
+      [
+        62.5,
+        62.52947010689475,
+        13.62998734965041
+      ]
+    ],
+    "installed": [
+      125.0,
+      125.0589402137895,
+      17.22998734965041
+    ],
+    "aperture_area_mm2": 2446.5534194992015,
+    "image_region_mm": [
+      46,
+      62
+    ],
+    "fraction_scope": "Actual aperture∩registered nominal46×62 image rectangle, not actual visible image after upper ornament or rail occlusion.",
+    "smallest_proven_feasible": false,
+    "back_main_skin_mm": 2.4,
+    "back_full_peg_height_mm": 8.0,
+    "dimensions_basis": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/PREVIEW-BINDINGS.json",
+      "sha256": "62251e472388025c224a593178d8b87dade24ca038be601cf6c2625c13732a0c"
+    },
+    "nominal_aperture_image_overlap_fraction": 0.8578378048734935,
+    "nominal_image_area_excluded_by_aperture_fraction": 0.14216219512650652,
+    "actual_visible_image_fraction": null,
+    "image_overlap_evidence": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/r02-owner-and-image-label-correction/LAYOUT-OWNER-AND-IMAGE-CORRECTION.json",
+      "sha256": "0c6dcf5b1c19959f229648231103bf0b14e2034d1927bb209c6d74f3c63bfe97"
+    }
+  },
+  "nominal_normal_mat_status": "FORMAL EVIDENCE QUESTION: true architectural nominal edge/guide and prior tolerance are not established by theGrayfloor test; no actual uneven-mat geometry defect is demonstrated.",
+  "front_effective_process_readback": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/ACTUAL-ARCHIVE-PROCESS-AND-EMBEDDED-READBACK.json",
+    "sha256": "ad7aa9c3a81f01c9a3e2fe25de5ec282fd6d39be11f4aa7d23ca7d96e0ced383",
+    "bytes": 58882
+  },
+  "back_effective_settings": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-matching-back-reconstruction-2026-12-01/frozen-metadata/project_settings.config",
+    "sha256": "e8cd115ecaf9c73a19fd7098c28f34ffd26f468be28fd0828e81f884aebc9d9c",
+    "bytes": 54871
+  },
+  "back_effective_process_readback": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-matching-back-reconstruction-2026-12-01/native-source-readback/REPORT.json",
+    "sha256": "958b921e1d2f9439ed0faed297e6953c73ecf5a76be1aaccd531c80d1ebe5c6b",
+    "bytes": 119291
+  },
+  "current_front_editable": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/editable-corrected/Segmental-Arch-Exact-N3-Editable-CORRECTED-UNAPPROVED.3mf",
+    "sha256": "4117053338ff5b262f0c7e8374b5138001e672d02192b7c2ded1c8d5d70ff094",
+    "bytes": 35032166
+  },
+  "current_front_native": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/native-corrected/Segmental-Arch-Exact-N3-Sliced-CORRECTED-UNAPPROVED.3mf",
+    "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+    "bytes": 38270454
+  },
+  "current_back_editable": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-matching-back-reconstruction-2026-12-01/editable/Segmental-6468-Matching-Back-Editable-RECONSTRUCTED-UNAPPROVED.3mf",
+    "sha256": "7d830db322e363225ccea3161b69ee54ac7ada865ccdd4a1127782c995d01884"
+  },
+  "current_back_native": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-matching-back-reconstruction-2026-12-01/native/Segmental-6468-Matching-Back-Sliced-RECONSTRUCTED-UNAPPROVED.3mf",
+    "sha256": "1413e0e7b4d376bfb5a407a4bad8e0abce9afbea6eb43f53bb5137d369ee71fc"
+  },
+  "front_Gcode_to_installed_translation_mm": [
+    -128,
+    -128,
+    0
+  ],
+  "back_Gcode_to_installed_translation_mm": [
+    -128,
+    -128,
+    -3.6
+  ],
+  "native_mode": "Real engine slicing of reconstructed editable archives, not GUI Slice-button export.",
+  "material_plan": {
+    "front": "Graytool0 from bed throughTOP.36; one Blacktool1 transition atTOP.44 through13.64",
+    "back": "BlackPLA tool0 only",
+    "supports": false,
+    "PETG": false,
+    "tower": false,
+    "raft": false,
+    "brim": false,
+    "front_layer_mm": 0.08,
+    "first_layer_mm": 0.2,
+    "back_layer_mm": 0.1,
+    "actual_process_dictionary_is_authoritative": true
+  },
+  "neutral_preview_bindings": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/PREVIEW-BINDINGS.json",
+    "sha256": "62251e472388025c224a593178d8b87dade24ca038be601cf6c2625c13732a0c"
+  },
+  "intended_material_preview_bindings": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/PREVIEW-BINDINGS.json",
+    "sha256": "e336c2697ad6b019622397c5bbe706b3434020ebe93adc37503cc335d3bc1566"
+  },
+  "sections": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/r02-owner-and-image-label-correction/CRITICAL-SECTIONS.json",
+    "sha256": "51b1d4f0900fe1c3ef6f1cee3bdd4d5a7585fc2a6ec736924ea4aab6e14a4d8a"
+  },
+  "critical_native_paths": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/CRITICAL-NATIVE-PATHS.json",
+    "sha256": "32902da3a057734953d53793269aafdc8bc36eee53defb2e62eccd753465bb3d"
+  },
+  "authorization": {
+    "print": false,
+    "publication": false,
+    "physical_acceptance": false
+  },
+  "layout_owner_and_image_correction": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/r02-owner-and-image-label-correction/LAYOUT-OWNER-AND-IMAGE-CORRECTION.json",
+    "sha256": "0c6dcf5b1c19959f229648231103bf0b14e2034d1927bb209c6d74f3c63bfe97"
+  }
+}

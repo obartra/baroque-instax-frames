@@ -1,0 +1,59 @@
+{
+  "status": "NEW_DIAGNOSTIC_ADAPTER_REQUIRES_INDEPENDENT_ADVERSARIAL_CODE_REVIEW",
+  "question": "Review source/native binding, explicit rigid transform, closed-source ray intervals, finite-query interpretation and literal prior/earlier/future contacts. Try stale/mismatched arrays or invocation, absent or relocated targets, invalid transform, source-onset-between-mid-and-top and boundary ambiguity. No implicit approval or geometry repair.",
+  "new_helper": {
+    "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_source_probe.py",
+    "sha256": "da0cac518c7691d7c5e364cdee871f281474ab5ded093beb1a6ef704315668bf"
+  },
+  "new_tests": {
+    "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_native_source_probe.py",
+    "sha256": "d9599dd8915b9aed5db99ba2dea9493389f77519d6ef2a5b87989ad45f5c0e96"
+  },
+  "unchanged_import": {
+    "path": "/Users/os/repos/baroque-instax-frames/source/frame_factory.py",
+    "sha256": "ddec679297d475a29b48de9db82e05939f834039e62d04c632f6f4c6feb7d783"
+  },
+  "tests": {
+    "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/UNIT-CHECK-R06.json",
+    "sha256": "d89da5c62f809522bcf0c1abd06fd964b6ab9337656467ff9b533fbbd14dc6ff"
+  },
+  "docs": {
+    "path": "/Users/os/repos/baroque-instax-frames/docs/FRAME-FACTORY-ADAPTERS.md",
+    "sha256": "5033a1e3ec1fd37e6648d952a9e24aa9b7b9ad3fb3b5006a625975c0eab7c749"
+  },
+  "version_matched_primary_source": {
+    "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/native-layer-plane-evidence-r01/EVIDENCE.json",
+    "sha256": "9175a1f31379dbb2bb986476f5f013b52b8f4df9bb24bdd91fd205ba049c0838"
+  },
+  "actual_cases": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r04-compact-standard/factory-native-r09-low-outer-footing-r01/source-probe-r01/CONFIG.json",
+      "sha256": "9905998a054bc23bc25a0f391cb5aa424c5cf3700a36f5c98fac0803c3866bc2"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r04-compact-standard/factory-native-r09-low-outer-footing-r01/source-probe-r01/OBSERVATIONS.json",
+      "sha256": "79a37720abb1101762c79613d9b592566cb5d33800979fa7e61ae6094e53a814"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r04-compact-standard/factory-native-r09-low-outer-footing-r01/source-probe-midplanes-r02/CONFIG.json",
+      "sha256": "ab427e9c3d9216771356c05e29faef581e198a4220a994dc1f4841a7234f76cb"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r04-compact-standard/factory-native-r09-low-outer-footing-r01/source-probe-midplanes-r02/OBSERVATIONS.json",
+      "sha256": "bbf78d41fe3f83b368f15b6e25fcbf3ee47152212f42cd72a5fd84da45b3f6a4"
+    }
+  ],
+  "independent_causal_clarification": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/structural-native-specialist-2026-11-25/layer-midplane-causal-clarification-r01/CAUSAL-CLARIFICATION.json",
+    "sha256": "c6a80d0b41c83576f56f4fabd725506967bdc29c83b6e46ccc68ebdca04ad11b"
+  },
+  "scope_limits": [
+    "Finite sampled centerlines, not full source/body contour classification.",
+    "Explicit source query heights are configuration; actual midpoint and object offset must be independently established.",
+    "Prior height band uses extrusion-height diagnostic only, not logical-layer geometric slice definition.",
+    "Nominal earlier contacts do not establish rooted support; future contacts cannot anchor.",
+    "Current line ranges do not track missing or relocated anatomy, separate mapping mandatory.",
+    "No manufacturing, aesthetic, frame, physical or print approval."
+  ],
+  "print_authorized": false
+}

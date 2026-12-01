@@ -1,0 +1,124 @@
+{
+  "design_id": "segmental-arch",
+  "revision": "63533-423c-99c5-current-rebuilt-pair-r01",
+  "claim": "period_inspired",
+  "reviewer": "segmental_final_appearance_and_mat",
+  "independent_of_maker": true,
+  "exact_packet": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/r02-owner-and-image-label-correction/FACTORY-HANDOFF-DRAFT.json",
+    "sha256": "dd5fbc9932b0c40534267c8a5efb8d3e8e57b8a59c41857692e1235111612e38"
+  },
+  "whole_first_response": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-independent-appearance-mat-2026-12-01/WHOLE-FIRST-RESPONSE.json",
+    "sha256": "7b2c1ed3a8086e07a191a1710a9249901192c73d38b0f28484a188f1b629f599"
+  },
+  "binding_audit": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-independent-appearance-mat-2026-12-01/BINDING-AUDIT.json",
+    "sha256": "7cb4c711df895618c6083666d5ef8f3db263e0de632faf661863e878a2e7ba6f"
+  },
+  "print_authorized": false,
+  "publication_authorized": false,
+  "physical_acceptance": false,
+  "criterion": "bounded_size_selection",
+  "decision": "PASS",
+  "blockers": [],
+  "subjects": {
+    "source": "63533b747b22e315611c1834e7085114e9375f96bb2ac136ebbec87231e5e86f",
+    "config": "68dcafa98364cffe55d4e5179719455db31e4739a0a24064774848dc623cf21a",
+    "front_mesh": "0ade7733989b3d7016b75c3f1bcfc2a52740b970fdcb41568c1aff8a7ede7313",
+    "back_mesh": "6468227a48b750a4b75956a0a43c590e71a24dc65d662b13c351a84ea64a9180"
+  },
+  "scope": "Current125mm frame as an explicit bounded composition selection, not universal minimum feasible size or all manufacturing qualification.",
+  "dimensions_mm": {
+    "front_bounds_mm": [
+      [
+        -62.50000000000001,
+        -62.52947010689474,
+        0.0
+      ],
+      [
+        62.5,
+        62.52947010689475,
+        13.62998734965041
+      ]
+    ],
+    "front": [
+      125.0,
+      125.0589402137895,
+      13.62998734965041
+    ],
+    "back_bounds_mm": [
+      [
+        -41.024899837342424,
+        -45.06256107616214,
+        -3.6
+      ],
+      [
+        42.119792954702305,
+        50.3,
+        4.4
+      ]
+    ],
+    "back": [
+      83.14469279204474,
+      95.36256107616214,
+      8.0
+    ],
+    "installed_bounds_mm": [
+      [
+        -62.50000000000001,
+        -62.52947010689474,
+        -3.6
+      ],
+      [
+        62.5,
+        62.52947010689475,
+        13.62998734965041
+      ]
+    ],
+    "installed": [
+      125.0,
+      125.0589402137895,
+      17.22998734965041
+    ],
+    "aperture_area_mm2": 2446.5534194992015,
+    "image_region_mm": [
+      46,
+      62
+    ],
+    "fraction_scope": "Actual aperture\u2229registered nominal46\u00d762 image rectangle, not actual visible image after upper ornament or rail occlusion.",
+    "smallest_proven_feasible": false,
+    "back_main_skin_mm": 2.4,
+    "back_full_peg_height_mm": 8.0,
+    "dimensions_basis": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/PREVIEW-BINDINGS.json",
+      "sha256": "62251e472388025c224a593178d8b87dade24ca038be601cf6c2625c13732a0c"
+    },
+    "nominal_aperture_image_overlap_fraction": 0.8578378048734935,
+    "nominal_image_area_excluded_by_aperture_fraction": 0.14216219512650652,
+    "actual_visible_image_fraction": null,
+    "image_overlap_evidence": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/r02-owner-and-image-label-correction/LAYOUT-OWNER-AND-IMAGE-CORRECTION.json",
+      "sha256": "0c6dcf5b1c19959f229648231103bf0b14e2034d1927bb209c6d74f3c63bfe97"
+    }
+  },
+  "observations": [
+    {
+      "observation": "Current front125.0\u00d7125.0589402137895mm; frontdepth13.62998734965041mm and installeddepth17.22998734965041mm. Back main skin2.4mm is distinct from full8mm peg envelope.",
+      "reason": "A concrete current scale/depth is disclosed and exact source/config/back subjects are bound. The user permits a larger125mm assembly to preserve photograph composition."
+    },
+    {
+      "observation": "Current registered aperture\u222946\u00d762 image area2446.5534194992033mm\u00b2 /2852mm\u00b2=85.78378048734935%.",
+      "reason": "This aperture metric is above the approximate70% image goal; it is not asserted as final visible fraction after upper sculpture/rail occlusion. Whole front shows a visually clear opening, but actual visible-image fraction remains unclaimed."
+    }
+  ],
+  "strongest_counterexample": "A smaller assembly might be feasible; this review claims no exhaustive size cohort or global smallest solution. Manufacturing and real viewing/film behavior remain separately assessed.",
+  "least_certain_region": "Actual photo visibility including upper occlusion and real installed viewing conditions; not represented by nominal aperture ratio.",
+  "not_claimed": [
+    "smallest universal feasible assembly",
+    "physical fit",
+    "print feasibility",
+    "native mask opacity",
+    "actual visible image fraction"
+  ]
+}

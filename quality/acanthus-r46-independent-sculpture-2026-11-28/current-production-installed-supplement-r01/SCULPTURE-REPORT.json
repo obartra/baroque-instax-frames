@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "design_id": "acanthus-gallery",
+  "revision": "r46-three-low-continuous-returns-r01",
+  "decision": "PASS",
+  "blockers": [],
+  "reviewer_role": "Independent sculpture/composition and source-transfer appearance reviewer",
+  "scope": "Exact current digital production frontfaaf86b3 with original back3c57e99e installed at sourceZ\u2212.04. Bounded actual sculpture/source appearance review; not canonical-union equivalence, manufacturing, historical authentication, physical finish, user release, print or publication approval.",
+  "time_utc": "2026-11-28T01:48:23.040764+00:00",
+  "draft": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/digital-handoff-draft-r01/FACTORY-HANDOFF-DRAFT.json",
+    "sha256": "9d6422a55dc6e27f3f9396131c08c211dd083af0df7fbcb8a6851aac9ccd6b12"
+  },
+  "configuration": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/digital-handoff-draft-r01/EXACT-PAIR-CONFIG.json",
+    "sha256": "4a29ccdcd121c4df5fc1407730f99271cf06a301fa7c2f9343e4a3ae8c30e00f"
+  },
+  "supplemental_first_response": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-r46-independent-sculpture-2026-11-28/current-production-installed-supplement-r01/SUPPLEMENT-FIRST-RESPONSE.json",
+    "sha256": "a753e8ad4fa611a04fcb26a518701a82cf93ca274f9a824d46ff5e1d02c0fbfe"
+  },
+  "prior_frozen_review": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-r46-independent-sculpture-2026-11-28/REVIEW.json",
+    "sha256": "9276d348f32800bcc1a8a67f6826b7c48d2fb925c05d090dac93fa5ff9864ea6"
+  },
+  "prior_whole_first_freeze": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-r46-independent-sculpture-2026-11-28/WHOLE-FIRST-FREEZE.json",
+    "sha256": "6cc09c08168a461161a774afb6e3519c2b98dc7726dad3315af0b1ff2cfb9c82"
+  },
+  "qualification": {
+    "status": "AVAILABLE: prior frozen same-role5/5 bounded source-assisted transfer sensitivity",
+    "frozen_answers": {
+      "path": "quality/acanthus-r37-independent-sculpture-2026-11-27/CONTROLS-INDEPENDENT-FREEZE.json",
+      "sha256": "c31b46dff254cc8df54131ced992804f46a90b3bf71e5795b5ae860c8ec7052a"
+    },
+    "root_score": {
+      "path": "quality/acanthus-r37-independent-sculpture-2026-11-27/ROOT-BOUNDED-CALIBRATION-SCORE.json",
+      "sha256": "4bbf831c6b605526e687f0e40879366d262254552a9733f8c5b49805f222d7b5"
+    },
+    "limits": "Upper-form/rail/negative-space source-transfer sensitivity only; no historical taxonomy, physical/native manufacturing or universal all-category qualification. No controls retaken."
+  },
+  "independence": {
+    "prior_exposure": "I reviewed the earlier canonicalR46 and relevantR37/R45. This supplement openly reviews actualproduction/installed difference and is not blind.",
+    "maker_context": "Exact draft/config, installed and actualproduction producer manifests, disclosed local retirements/C06 cap discrepancy read. No peer sculpture verdict consulted.",
+    "author_exclusion": "I authored CantedR32, a different design. I did not author or change Acanthus geometry, native paths, configuration, images or shared index.",
+    "controls": "Existing frozen same-role5/5 bounded source-assisted upper-form/rail/negative-space transfer sensitivity reused; no retake or expansion to manufacturing/history."
+  },
+  "source_image_contracts": {
+    "exact_draft": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/digital-handoff-draft-r01/FACTORY-HANDOFF-DRAFT.json",
+      "sha256": "9d6422a55dc6e27f3f9396131c08c211dd083af0df7fbcb8a6851aac9ccd6b12"
+    },
+    "exact_config": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/digital-handoff-draft-r01/EXACT-PAIR-CONFIG.json",
+      "sha256": "4a29ccdcd121c4df5fc1407730f99271cf06a301fa7c2f9343e4a3ae8c30e00f"
+    },
+    "R37_frozen_source_image_contract": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/one-approved-connected-reverse-r01/matched-actual-views/NEUTRAL-VIEWS-ONLY-PACKET.json",
+      "sha256": "4240d3ae79111aa0c6134537dfdbc0318b9125d705ed1a595a6cd5c2bc2c0fba"
+    },
+    "R46_frozen_whole_image_contract": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/one-actual-bed-spine-batch-r01/matched-actual-views/NEUTRAL-VIEWS-ONLY-PACKET.json",
+      "sha256": "3b812e27b3988bf7e3de3852126a202454cf129a2399d64764cbe2f1f76b4f9f"
+    },
+    "R46_frozen_complete_lower_image_contract": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/one-actual-bed-spine-batch-r01/complete-lower-branches-fit-supplement/NEUTRAL-VIEWS-ONLY-PACKET.json",
+      "sha256": "1a856fa07186fedb32d459b47cc3670a68e25f173aa50dfdf739c4603d8f2134"
+    },
+    "actual_production_comparison_manifest": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/actual-production-canonical-comparison-views-r01/MANIFEST.json",
+      "sha256": "f0b515bc1455f7a9d8b783f3593100441f53093eb4277d13cf4b9a6d9c8dfb2d"
+    },
+    "current_installed_manifest": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/MANIFEST.json",
+      "sha256": "bad31b8c1744301f2432b7119239e151c9632b3461656002c262cec2030ecc4c"
+    }
+  },
+  "actual_images_inspected": {
+    "installed": [
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/FRONT.png",
+        "sha256": "a887de456e5b74cc78d1105d673561e3c83b44c7c8334e73605e617803a02043"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/LEFT20.png",
+        "sha256": "03b0b365dd7c44f6ebc3b51512dd8be8b0fd39e266256601924a30696e9de3c7"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/RIGHT20.png",
+        "sha256": "1d6898881ab59cb57ddfacf7786b28faba949af1002e5649967d04c1b3666cd5"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/BOTTOM20.png",
+        "sha256": "172e3f80df4578f310c0b5dfe2d42422136e178c7b2b83f1d31ec901961e48d5"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/SIDE0.png",
+        "sha256": "ba6fea3cebfebf57c4d9f4dcd321a4aec868cd6e786a915097780d26e1b80afb"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/REVERSE.png",
+        "sha256": "805c42ec0d49cfdc38209114f19a57009e1940c212a23ffb26a29357ed7ea767"
+      }
+    ],
+    "production_comparison": [
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/actual-production-canonical-comparison-views-r01/WHOLE-FRONT.png",
+        "sha256": "cd9a4e3b863a1456f088b7a8fc59c6ec05074d9c890a6b0fbc4200f8c853885c"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/actual-production-canonical-comparison-views-r01/WHOLE-LEFT-LOW20.png",
+        "sha256": "984e9ef46e9f9e5d54769d815dad78b7be55a7b640a02c9d31201b3776e844b2"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/actual-production-canonical-comparison-views-r01/WHOLE-RIGHT-LOW20.png",
+        "sha256": "3bd51e55caa988c053a4f64a09e062fd06d4c2871a7b7a60952101d1a2f68ed4"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/actual-production-canonical-comparison-views-r01/WHOLE-BOTTOM-LOW20.png",
+        "sha256": "df8c845c5db32f4b40e8d14a42f7cc6bb4e42bf9327c4e98a4b713f5cebf791f"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/actual-production-canonical-comparison-views-r01/WHOLE-UNDERSIDE20.png",
+        "sha256": "0cd93d9e7c2eefc8ac92687a3eb023b4b63915131c06c43ca138b7004e1f3bbc"
+      }
+    ],
+    "R37_source": [
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/one-approved-connected-reverse-r01/matched-actual-views/WHOLE-FRONT.png",
+        "sha256": "31c626846cb00c29ef9635621fd91b4c700e5d8df6f92a4fa355294158c721f6"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/one-approved-connected-reverse-r01/matched-actual-views/WHOLE-LEFT25.png",
+        "sha256": "22712f82539d331d07bb74246b8b9a95cadb69f4f6b984b782aa2b93e465a021"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/one-approved-connected-reverse-r01/matched-actual-views/WHOLE-RIGHT25.png",
+        "sha256": "e83b49ba6e3798ab023bd973d11801a9c71a520668dcaeb8a6c5ea6969ae36cf"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/one-approved-connected-reverse-r01/matched-actual-views/WHOLE-BOTTOM15.png",
+        "sha256": "ba93fc174794151857cf376e4d457931d5df951c588775445b4f8c71a8367817"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/one-approved-connected-reverse-r01/matched-actual-views/BLADE-FRONT.png",
+        "sha256": "07306a600380a0fde3f6e37e1ffd252f23b8600a572671cd484e9d3358eb6bf5"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/one-approved-connected-reverse-r01/matched-actual-views/BLADE-UNDERSIDE25.png",
+        "sha256": "a4669b8807c9d6736b18301b5591fc7846896e7ab1c0dcd3914fc347983a25d5"
+      }
+    ],
+    "R46_complete_lower": [
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/one-actual-bed-spine-batch-r01/complete-lower-branches-fit-supplement/ALL-THREE-COMPLETE-LOWER-RETURNS-FRONT.png",
+        "sha256": "d39cca7ec39f035cf8d9075064813a7b7c853a8d2be2489b4964ea6d9aa246e9"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/one-actual-bed-spine-batch-r01/complete-lower-branches-fit-supplement/ALL-THREE-COMPLETE-LOWER-RETURNS-OUTWARD-LOW20.png",
+        "sha256": "6357ef19d51a9a5d96ec406ce7dfbf44e22caea022dfadb5597043a04e7a9a53"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/one-actual-bed-spine-batch-r01/complete-lower-branches-fit-supplement/ALL-THREE-COMPLETE-LOWER-RETURNS-FRONT-ONLY-LIT-REVERSE25.png",
+        "sha256": "03a8e119ef18acb614208a08419ec944d31bf58d87d7402c44f4b94680787547"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/one-actual-bed-spine-batch-r01/complete-lower-branches-fit-supplement/COMPLETE-BRANCHES-ALLHEIGHT-SECTIONS.png",
+        "sha256": "abf0705cfe6df5dc621b06310a2b929666580688a13f4ae8336325f7429bae78"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "region": "whole_composition_rail_mat",
+      "decision": "PASS",
+      "finding": "Production and installed front remain a recognizable rectangular moulded rail with outward acanthus and diagonal flowers. The sight-edge courses are continuous on all four sides; the gray mat lies inside them. No exterior plaque, added bottom shelf or interrupted course is visible.",
+      "evidence": [
+        "installed FRONT/LEFT20/RIGHT20/BOTTOM20",
+        "production comparison WHOLE-FRONT/WHOLE-LEFT-LOW20/WHOLE-RIGHT-LOW20",
+        "R37 source WHOLE-FRONT thirdcolumn"
+      ]
+    },
+    {
+      "region": "upper_flowers_and_acanthus",
+      "decision": "PASS",
+      "finding": "Both flower bowls retain distinct centres, cupped petals, folded/turned lips and volumetric relief in opposed lows. Upper/side acanthus retain raised spines, grooves, overlap hierarchy and complete curling tips; no concrete buried cup, cropped leaf or flat substitute is identified.",
+      "evidence": [
+        "installed FRONT/LEFT20/RIGHT20",
+        "R37 source WHOLE-LEFT25/WHOLE-RIGHT25 thirdcolumns",
+        "production comparison WHOLE-FRONT and opposed lows"
+      ]
+    },
+    {
+      "region": "complete_lower_forms_and_local_roots",
+      "decision": "PASS",
+      "finding": "The lower sweep keeps its differentiated lobes and complete rolled ends. The central W/triangular web sits behind/below the running lip and subdivides a local underside opening. It is conspicuous modern construction but remains connected to local inner stock; it neither substitutes for the upper blade nor runs as a curtain along the complete outer silhouette. The positive-side local route stays under its inner root.",
+      "evidence": [
+        "installed BOTTOM20/SIDE0",
+        "all three complete lower FRONT/OUTWARD-LOW20/FRONT-ONLY-LIT-REVERSE25",
+        "complete lower all-height sections",
+        "production comparison WHOLE-BOTTOM-LOW20/WHOLE-UNDERSIDE20"
+      ]
+    },
+    {
+      "region": "outside_bays_neighbors",
+      "decision": "PASS",
+      "finding": "Exterior top/side scroll bays and lower curled-tip separations remain open in the installed front and opposed lows. Neighboring folds/returns remain distinct. The permitted local web reduces some underside opening; this is not an all-voids-unchanged claim.",
+      "evidence": [
+        "installed FRONT/LEFT20/RIGHT20/BOTTOM20",
+        "R37 source WHOLE-FRONT/BLADE-FRONT thirdcolumns",
+        "complete lower FRONT and litreverse"
+      ]
+    },
+    {
+      "region": "installed_back_and_material_appearance",
+      "decision": "PASS",
+      "finding": "At the specified back sourceZ\u2212.04, SIDE0 shows a separate low rear holder inside the ornamental extent. REVERSE shows a rectangular functional back rather than a new exterior apron; FRONT and both neutral lows show no upper ornament buried by it. Intended black carving/gray mat remain legible. Thin Gray seams and the low holder remain visible at low angles.",
+      "evidence": [
+        "all six installed neutral+intended sheets",
+        "installed literal297439ff and installedback3f98e76e as bound by manifest"
+      ]
+    },
+    {
+      "region": "adapted_R37_source_to_actual_production_transfer",
+      "decision": "PASS",
+      "finding": "The adapted R37 sculpturalmaster67b1d and actual productionfaaf86b3 preserve recognizable upper carving, moulding, complete lower returned tips and exterior bays in the specified source/whole/detail comparisons. Intentional local basal-stock retirement and later confined underside roots are accepted changes; full source or canonical3Didentity is not asserted. The disclosed C06 lower engineering-fin cap difference remains a geometric/manufacturing limit, not an identified loss of upper curled anatomy in these actual views.",
+      "evidence": [
+        "R37 frozen source views listed in report",
+        "frozen R46 whole+complete lower evidence",
+        "all5 canonical/actualproduction comparison views",
+        "all6 installed actual views"
+      ]
+    }
+  ],
+  "strongest_counterexample": "Central lower W/triangular web at roughly X\u22124..3/Y\u221248..\u221244, visible in installed BOTTOM20 andSIDE0 and complete lower litreverse. It looks engineered and subdivides the local underside opening. It is accepted only as a confined connected modern underside below the retained runninglip/rolledends, not invisible/historical anatomy. Ordinary low rear holder stock remains visible.",
+  "limits": [
+    "No exact source/canonical/material-part3Didentity, full terminal-cap containment or all-void preservation is inferred from similar images.",
+    "C06 lower added-fin actual materialcap discrepancy and intentional local basal-stock retirement remain explicitly disclosed. This visual PASS does not certify that engineeringfin fullcap/bridge/strength/native ancestry.",
+    "Current installed images show nominal pose at back sourceZ\u2212.04; no all-pose fit/masking/adhesion, socket/peg operation, toolpath, heat or physical testing was performed by this role.",
+    "Black/Gray digital render is an intended material illustration; virtual film/blue image is an installation illustration, not physical finish or film-mask proof.",
+    "Prior canonical PASS has not been automatically transferred; actual production and installed images were separately inspected. Strongest local web cost and visible rearholder retained."
+  ],
+  "recommendation": "No sculpture/source-appearance revision requested for this exact production/installed digital scope. Preserve upper carving, complete curled outlines, continuous mouldedrail, exterior bays and bounded localroot extent in any further change.",
+  "print_authorized": false,
+  "publication_authorized": false,
+  "criterion": "sculpture",
+  "subjects": {
+    "source": "67b1d12052ecc667a30f0be9160325c1ef3d6a813630e18dc07b8988594bd9a2",
+    "config": "4a29ccdcd121c4df5fc1407730f99271cf06a301fa7c2f9343e4a3ae8c30e00f",
+    "front_mesh": "faaf86b3c94c6b5c8903dafc86fe35bfd655216deb78afd30661c3c3e7785cbf",
+    "back_mesh": "3c57e99eeb30d4a544a40ff331248928fd5f5a44e8092c9e68e909e6c6ce13de",
+    "front_material": "a887de456e5b74cc78d1105d673561e3c83b44c7c8334e73605e617803a02043",
+    "oblique_left": "03b0b365dd7c44f6ebc3b51512dd8be8b0fd39e266256601924a30696e9de3c7",
+    "oblique_right": "1d6898881ab59cb57ddfacf7786b28faba949af1002e5649967d04c1b3666cd5",
+    "bottom_edges": "172e3f80df4578f310c0b5dfe2d42422136e178c7b2b83f1d31ec901961e48d5",
+    "installed": "a887de456e5b74cc78d1105d673561e3c83b44c7c8334e73605e617803a02043",
+    "critical_sections": "e1adc6ab0f56558dd0208f677b15fde27e561ca04fb4f05b4fd5c933b01d9757"
+  },
+  "producer": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-r46-independent-sculpture-2026-11-28/current-production-installed-supplement-r01/write_collector_records.py",
+    "sha256": "cb96632fb1bb2f1ab14dc73d7bda899ef5fe153ede14384b156d612d5a76680b"
+  }
+}

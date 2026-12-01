@@ -1,0 +1,64 @@
+{
+  "source_summary": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current-whole-photo-projective-area-2026-12-01/SUMMARY.json",
+    "sha256": "cfa732a0ace0e9c31f08fb7d251a14e67cb719a20177a7975e76f59f03e6a0cf"
+  },
+  "complete_raw": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current-whole-photo-projective-area-2026-12-01/RAW-ALL-FACE-SELECTIONS-AND-REPORT.json.gz",
+    "sha256": "335ed1c75c227f7652d4dc17dc2d7c6dc95643c7e062543b1bcff325b3d05db4"
+  },
+  "front_bounds_mm": [
+    [
+      -58.752098052978525,
+      -51.25468844920397,
+      0.0
+    ],
+    [
+      58.707279612527905,
+      53.50468844920397,
+      12.714587500437624
+    ]
+  ],
+  "back_bounds_mm": [
+    [
+      -47.6,
+      -39.7303032221,
+      -3.6
+    ],
+    [
+      51.949724319161355,
+      43.3402153272,
+      4.4
+    ]
+  ],
+  "installed_bounds_mm": [
+    [
+      -58.752098052978525,
+      -51.25468844920397,
+      -3.6
+    ],
+    [
+      58.707279612527905,
+      53.50468844920397,
+      12.714587500437624
+    ]
+  ],
+  "dimensions_mm": {
+    "front": [
+      117.45937766550642,
+      104.75937689840794,
+      12.714587500437624
+    ],
+    "back": [
+      99.54972431916136,
+      83.0705185493,
+      8.0
+    ],
+    "installed": [
+      117.45937766550642,
+      104.75937689840794,
+      16.314587500437625
+    ]
+  },
+  "basis": "Arithmeticunionsofsavedfull_source_boundsforall5front+b55parts; no sourcearraysornewgeometryquery."
+}

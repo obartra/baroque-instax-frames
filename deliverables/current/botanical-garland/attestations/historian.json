@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "kind": "current independent historian attestation",
+  "design_id": "botanical-garland",
+  "revision": "current-five-front-b55-back-digital-r01",
+  "claim": "period_inspired",
+  "criterion": "historian",
+  "role": "historian",
+  "reviewer": "botanical_current_historian",
+  "decision": "PASS",
+  "blockers": [],
+  "subjects": {
+    "source": "5edb3e46b96c7abd72005929a2bbbdc0fb603a55364142ae5e4ae30b2a2056cc",
+    "config": "9766a046c4f3c1afdac9d91a4c3df18d2b84b780b82af200bfb6cbbdbc4e9e6b",
+    "front_mesh": "5edb3e46b96c7abd72005929a2bbbdc0fb603a55364142ae5e4ae30b2a2056cc",
+    "back_mesh": "b55e493c02e1f634c75ad3d8013e24a01dddb1fb910b3b01ade5ba59dba7f728",
+    "front_material": "cc523f6cfec81a965ef6b2329bbe368d8a1c1ecd8b87537818af1bc6ee47d80b",
+    "oblique_left": "b09519cab9773590c7fb7f001c0e4bac1fed70567e2a83d6525938cb713909ed",
+    "oblique_right": "706121219a3d770f1c78a0fa59e7067a444a08caa9c42f65906015e576376cd0",
+    "bottom_edges": "709424c8a497dd13f9cb86a993d3334a1050a55664503791f7e4623c3abb5f09",
+    "installed": "ba05806c34d5241583aafa233f960fdb33cfb040cc7ee7425befa9f4b4249116",
+    "critical_sections": "2cd22d097f5215fcced2bc9c6ca294c7059c2cf49f1dc8b24e250dddf75c0535"
+  },
+  "evidence": {
+    "frozen_current_review": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-independent-historian-2026-12-01/FROZEN-CURRENT-REVIEW.json",
+      "sha256": "805f19d5b110860ecdce8acc37440b5cf19c280ca0c451de7c8ed22bb52bf1c1"
+    },
+    "fresh_control_eligibility_and_config_binding": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-independent-historian-2026-12-01/BINDING-AND-ELIGIBILITY-ADDENDUM.json",
+      "sha256": "fe6d22be470d3f22cd824a391b0e9244e13a688e6ffe9086bf889b57f1d81f60"
+    },
+    "whole_first": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-independent-historian-2026-12-01/WHOLE-FIRST-FROZEN.json",
+      "sha256": "e6970603da2ff5e78df7ce0ab9c09c3a54661ec7c87d51b7a0bbdcdabaf735a1"
+    }
+  },
+  "scope": "Exact current five front parts plus unchangedb55back. Digital whole historical-style coherence for modernFrenchrocaille-inspired Instaxadaptation only; not identified antique reproduction or authenticateddate. Package currentconfig has same6sourcehashes as frozenreview; requiredsubjecthashes bound without importing engineering findings.",
+  "reasoning": [
+    "Frozen805f19d review independently assessed wholearchitecture before peers; actual inspectedMet460701,461722 and461360cataloguep379 provide distinct identifiedperiod comparisons.",
+    "Continuousrail/outwardleafscrolls/floralhierarchy remain plausible inspiredcomposition. Enlargeddiagonalflowers, broadregularmat, polymer/back/localroots are disclosedmodernadaptations.",
+    "Current package intendedfront re-inspected unchanged. Bound newinstalled/critical metadata are identity/context references only, not additional historian certification of sectionmechanics."
+  ],
+  "strongest_reason_to_reject": "The large diagonal flower pair and broad regular mat can read as a contemporary floral frame with rocaille ornament rather than a historically specific French object. That is a real limit: reject any upgraded reproduction/authentication claim. For the actual inspired claim, the continuous rail, outward curls, differentiated foliage, centres and integrated overlaps are sufficient; no single shell motif is carrying the verdict.",
+  "least_certain_region": "Central scalloped crest literal shell anatomy and dark local underside attachments below the lower-right group. Sources do not authenticate those concealed constructions.",
+  "limitations": [
+    "Identified-object reproduction or antique/date authentication",
+    "Exact period shell anatomy or botanical species",
+    "Historical hidden underside/undercuts",
+    "Exact-concept-to-mesh sculpture preservation",
+    "Manufacturing readiness, hardware fit, supports-off viability, photo masking, native paths, physical print fidelity",
+    "User acceptance, print authorization or publication authorization"
+  ],
+  "print_authorized": false,
+  "publication_authorized": false,
+  "user_acceptance": false,
+  "physical_acceptance": false,
+  "utc": "2026-12-01T11:41:02.157320+00:00"
+}

@@ -1,0 +1,402 @@
+{
+  "schema_version": 1,
+  "snapshot_count": 10,
+  "total_literal_bytes": 586063,
+  "model_geometry_not_extracted_or_duplicated": true,
+  "snapshots": [
+    {
+      "design_id": "acanthus-gallery",
+      "side": "front",
+      "original_execution_input": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/native-one-trial-r01/Process-Trial-Editable-UNAPPROVED.3mf",
+        "sha256": "52fa0e1dfcfc5d80f129740ad7e8f2d8feae0c1adee55626816ed8c7a02d45db",
+        "bytes": 22849680
+      },
+      "model_payload_retained_in_master_and_native_not_copied": true,
+      "literal_non_model_members": [
+        {
+          "member": "Metadata/model_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/acanthus-gallery/front/Metadata/model_settings.config",
+          "sha256": "c61d06d2b969b3d18a9a33265df7bf7ed453e7c0f41c530e92781cc906397367",
+          "bytes": 1443
+        },
+        {
+          "member": "Metadata/project_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/acanthus-gallery/front/Metadata/project_settings.config",
+          "sha256": "cdeb5ec9cecec81b02b0d8ee26ee93bdabcc9c44c31f8671388a41700adf6923",
+          "bytes": 57621
+        },
+        {
+          "member": "[Content_Types].xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/acanthus-gallery/front/[Content_Types].xml",
+          "sha256": "4cecde2fa30a4860526249cac0b1ef34198c3e8948ba05e5c77a1a00a2caa693",
+          "bytes": 279
+        },
+        {
+          "member": "_rels/.rels",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/acanthus-gallery/front/_rels/.rels",
+          "sha256": "2bb31d16916b41f51f2d1d73302e301dca0f007c8eaf1c64e0a63e3021f01512",
+          "bytes": 221
+        }
+      ],
+      "total_literal_bytes": 59564
+    },
+    {
+      "design_id": "acanthus-gallery",
+      "side": "back",
+      "original_execution_input": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/native/Candidate-Editable-UNAPPROVED.3mf",
+        "sha256": "f8717754f7ad5f648075a09ec65abafc83e165761c7c18cf8d103377a89cbfc0",
+        "bytes": 763500
+      },
+      "model_payload_retained_in_master_and_native_not_copied": true,
+      "literal_non_model_members": [
+        {
+          "member": "Metadata/model_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/acanthus-gallery/back/Metadata/model_settings.config",
+          "sha256": "576f4516710c619a2e02869f29780f8dccd91cf241b7b81c85be904542a2e5b8",
+          "bytes": 1071
+        },
+        {
+          "member": "Metadata/project_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/acanthus-gallery/back/Metadata/project_settings.config",
+          "sha256": "a27e6a33992c1d65ac2c38fdfd8eb2627b939c371f2f94e8fd70fc1db45ccbf2",
+          "bytes": 54871
+        },
+        {
+          "member": "[Content_Types].xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/acanthus-gallery/back/[Content_Types].xml",
+          "sha256": "4cecde2fa30a4860526249cac0b1ef34198c3e8948ba05e5c77a1a00a2caa693",
+          "bytes": 279
+        },
+        {
+          "member": "_rels/.rels",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/acanthus-gallery/back/_rels/.rels",
+          "sha256": "2bb31d16916b41f51f2d1d73302e301dca0f007c8eaf1c64e0a63e3021f01512",
+          "bytes": 221
+        }
+      ],
+      "total_literal_bytes": 56442
+    },
+    {
+      "design_id": "landscape-oval",
+      "side": "front",
+      "original_execution_input": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/native-preparation-r01/Single-Body-Height-Editable-UNAPPROVED.3mf",
+        "sha256": "c83cb83656cce65b4dfb40120bea6eab8de1b0d0c98f088963f452dc389d2a07",
+        "bytes": 32690437
+      },
+      "model_payload_retained_in_master_and_native_not_copied": true,
+      "literal_non_model_members": [
+        {
+          "member": "Metadata/model_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/front/Metadata/model_settings.config",
+          "sha256": "e7a8dd151925eca4bb0655c3405045e9ad785744908c0c95a65e01a932db3b18",
+          "bytes": 1144
+        },
+        {
+          "member": "Metadata/project_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/front/Metadata/project_settings.config",
+          "sha256": "c6d682d34747b6e7b09e60575b651b1cc3b7348e4759dda07338d3e44675e712",
+          "bytes": 57621
+        },
+        {
+          "member": "[Content_Types].xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/front/[Content_Types].xml",
+          "sha256": "4cecde2fa30a4860526249cac0b1ef34198c3e8948ba05e5c77a1a00a2caa693",
+          "bytes": 279
+        },
+        {
+          "member": "_rels/.rels",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/front/_rels/.rels",
+          "sha256": "2bb31d16916b41f51f2d1d73302e301dca0f007c8eaf1c64e0a63e3021f01512",
+          "bytes": 221
+        },
+        {
+          "member": "Metadata/custom_gcode_per_layer.xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/front/Metadata/custom_gcode_per_layer.xml",
+          "sha256": "506b66247974b8150b4b4f4557cab6ac51786d8da8e26f8c4fdb3d5db19c9f29",
+          "bytes": 241
+        }
+      ],
+      "total_literal_bytes": 59506
+    },
+    {
+      "design_id": "landscape-oval",
+      "side": "back",
+      "original_execution_input": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r33-full-spring-preserved-continuous-room-cut-r01/one-complete-spring-preserved-cut-r01/Landscape-R33-Back-Editable-UNAPPROVED.3mf",
+        "sha256": "f18c038f316267f82036f15c7cd9238eebe8ffec75e8a1d9590cc25e0f53ec79",
+        "bytes": 957728
+      },
+      "model_payload_retained_in_master_and_native_not_copied": true,
+      "literal_non_model_members": [
+        {
+          "member": "Metadata/model_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/back/Metadata/model_settings.config",
+          "sha256": "db25d79b6588a3dd47b2e887fe9993094ecb5cd06ad2170cbc6d08bff2224c1d",
+          "bytes": 1042
+        },
+        {
+          "member": "Metadata/project_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/back/Metadata/project_settings.config",
+          "sha256": "a27e6a33992c1d65ac2c38fdfd8eb2627b939c371f2f94e8fd70fc1db45ccbf2",
+          "bytes": 54871
+        },
+        {
+          "member": "[Content_Types].xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/back/[Content_Types].xml",
+          "sha256": "4cecde2fa30a4860526249cac0b1ef34198c3e8948ba05e5c77a1a00a2caa693",
+          "bytes": 279
+        },
+        {
+          "member": "_rels/.rels",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/back/_rels/.rels",
+          "sha256": "2bb31d16916b41f51f2d1d73302e301dca0f007c8eaf1c64e0a63e3021f01512",
+          "bytes": 221
+        }
+      ],
+      "total_literal_bytes": 56413
+    },
+    {
+      "design_id": "floral-corners",
+      "side": "front",
+      "original_execution_input": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/Process-Trial-Editable-UNAPPROVED.3mf",
+        "sha256": "4ee165cb54ed359e184d3d9417fabe4d8bea65368b15dc33d153006a12af11c4",
+        "bytes": 27131277
+      },
+      "model_payload_retained_in_master_and_native_not_copied": true,
+      "literal_non_model_members": [
+        {
+          "member": "Metadata/model_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/floral-corners/front/Metadata/model_settings.config",
+          "sha256": "69d26dbab948e3a391c8b7b978a1cfd3e28676021b51bf097d26b167c1e96f19",
+          "bytes": 1371
+        },
+        {
+          "member": "Metadata/project_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/floral-corners/front/Metadata/project_settings.config",
+          "sha256": "554bfd95bed5eb295496a31fe36a6cdd369dfb39692d9ad5a65bfc2c5aba5baa",
+          "bytes": 57666
+        },
+        {
+          "member": "[Content_Types].xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/floral-corners/front/[Content_Types].xml",
+          "sha256": "4cecde2fa30a4860526249cac0b1ef34198c3e8948ba05e5c77a1a00a2caa693",
+          "bytes": 279
+        },
+        {
+          "member": "_rels/.rels",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/floral-corners/front/_rels/.rels",
+          "sha256": "2bb31d16916b41f51f2d1d73302e301dca0f007c8eaf1c64e0a63e3021f01512",
+          "bytes": 221
+        },
+        {
+          "member": "Metadata/layer_config_ranges.xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/floral-corners/front/Metadata/layer_config_ranges.xml",
+          "sha256": "ab64448a6574af724af5401e8c783daa77a93ef0f225beda13880a1976677afe",
+          "bytes": 421
+        }
+      ],
+      "total_literal_bytes": 59958
+    },
+    {
+      "design_id": "floral-corners",
+      "side": "back",
+      "original_execution_input": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r40-cap-aware-matching-pair-r01/solid-source-underlay-r01/back-factory/native/Process-Trial-Editable-UNAPPROVED.3mf",
+        "sha256": "ea7e9c844481755f294606d34fc7d97ea653f2800072ecbe1aeb35a1c829590b",
+        "bytes": 805083
+      },
+      "model_payload_retained_in_master_and_native_not_copied": true,
+      "literal_non_model_members": [
+        {
+          "member": "Metadata/model_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/floral-corners/back/Metadata/model_settings.config",
+          "sha256": "e844d4b3d48014ea47caef630a52d75bfcaccb472bec9c12021487a2300a62db",
+          "bytes": 965
+        },
+        {
+          "member": "Metadata/project_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/floral-corners/back/Metadata/project_settings.config",
+          "sha256": "a27e6a33992c1d65ac2c38fdfd8eb2627b939c371f2f94e8fd70fc1db45ccbf2",
+          "bytes": 54871
+        },
+        {
+          "member": "[Content_Types].xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/floral-corners/back/[Content_Types].xml",
+          "sha256": "4cecde2fa30a4860526249cac0b1ef34198c3e8948ba05e5c77a1a00a2caa693",
+          "bytes": 279
+        },
+        {
+          "member": "_rels/.rels",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/floral-corners/back/_rels/.rels",
+          "sha256": "2bb31d16916b41f51f2d1d73302e301dca0f007c8eaf1c64e0a63e3021f01512",
+          "bytes": 221
+        }
+      ],
+      "total_literal_bytes": 56336
+    },
+    {
+      "design_id": "segmental-arch",
+      "side": "front",
+      "original_execution_input": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/editable-corrected/Segmental-Arch-Exact-N3-Editable-CORRECTED-UNAPPROVED.3mf",
+        "sha256": "4117053338ff5b262f0c7e8374b5138001e672d02192b7c2ded1c8d5d70ff094",
+        "bytes": 35032166
+      },
+      "model_payload_retained_in_master_and_native_not_copied": true,
+      "literal_non_model_members": [
+        {
+          "member": "Metadata/model_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/front/Metadata/model_settings.config",
+          "sha256": "087dbbfa9517852ba7270d8d21d6536250b48af0e4f1029ffcaf419ffd8ba686",
+          "bytes": 2205
+        },
+        {
+          "member": "Metadata/project_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/front/Metadata/project_settings.config",
+          "sha256": "84e16dbdcdef5dc1e7a56a17237ccaab1dd2ee4ebd573bcb4d8018a3364116a1",
+          "bytes": 62766
+        },
+        {
+          "member": "[Content_Types].xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/front/[Content_Types].xml",
+          "sha256": "4cecde2fa30a4860526249cac0b1ef34198c3e8948ba05e5c77a1a00a2caa693",
+          "bytes": 279
+        },
+        {
+          "member": "_rels/.rels",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/front/_rels/.rels",
+          "sha256": "2bb31d16916b41f51f2d1d73302e301dca0f007c8eaf1c64e0a63e3021f01512",
+          "bytes": 221
+        },
+        {
+          "member": "Metadata/custom_gcode_per_layer.xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/front/Metadata/custom_gcode_per_layer.xml",
+          "sha256": "506b66247974b8150b4b4f4557cab6ac51786d8da8e26f8c4fdb3d5db19c9f29",
+          "bytes": 241
+        }
+      ],
+      "total_literal_bytes": 65712
+    },
+    {
+      "design_id": "segmental-arch",
+      "side": "back",
+      "original_execution_input": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-matching-back-reconstruction-2026-12-01/editable/Segmental-6468-Matching-Back-Editable-RECONSTRUCTED-UNAPPROVED.3mf",
+        "sha256": "7d830db322e363225ccea3161b69ee54ac7ada865ccdd4a1127782c995d01884",
+        "bytes": 406038
+      },
+      "model_payload_retained_in_master_and_native_not_copied": true,
+      "literal_non_model_members": [
+        {
+          "member": "Metadata/project_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/back/Metadata/project_settings.config",
+          "sha256": "e8cd115ecaf9c73a19fd7098c28f34ffd26f468be28fd0828e81f884aebc9d9c",
+          "bytes": 54871
+        },
+        {
+          "member": "Metadata/model_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/back/Metadata/model_settings.config",
+          "sha256": "7ca6a2f313b78d2701eab62072563c50647ef6c60fd206e4da3371d5c9431013",
+          "bytes": 918
+        },
+        {
+          "member": "[Content_Types].xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/back/[Content_Types].xml",
+          "sha256": "4cecde2fa30a4860526249cac0b1ef34198c3e8948ba05e5c77a1a00a2caa693",
+          "bytes": 279
+        },
+        {
+          "member": "_rels/.rels",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/back/_rels/.rels",
+          "sha256": "2bb31d16916b41f51f2d1d73302e301dca0f007c8eaf1c64e0a63e3021f01512",
+          "bytes": 221
+        }
+      ],
+      "total_literal_bytes": 56289
+    },
+    {
+      "design_id": "cushion-cartouche",
+      "side": "front",
+      "original_execution_input": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/native/Process-Trial-Editable-UNAPPROVED.3mf",
+        "sha256": "41bd342d20cc7e28196f80817d36eb3671a0fea3bb9a24245b65f53c3200f011",
+        "bytes": 39654971
+      },
+      "model_payload_retained_in_master_and_native_not_copied": true,
+      "literal_non_model_members": [
+        {
+          "member": "Metadata/model_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/cushion-cartouche/front/Metadata/model_settings.config",
+          "sha256": "1fbfc3c9b6014ec8044d2372cafb30be089283f2b3384453c8092662abd9541b",
+          "bytes": 1092
+        },
+        {
+          "member": "Metadata/project_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/cushion-cartouche/front/Metadata/project_settings.config",
+          "sha256": "2fdc4f62e8359b2564a4c3000510975aa423d80767817636719b80d88b3862bf",
+          "bytes": 57666
+        },
+        {
+          "member": "[Content_Types].xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/cushion-cartouche/front/[Content_Types].xml",
+          "sha256": "4cecde2fa30a4860526249cac0b1ef34198c3e8948ba05e5c77a1a00a2caa693",
+          "bytes": 279
+        },
+        {
+          "member": "_rels/.rels",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/cushion-cartouche/front/_rels/.rels",
+          "sha256": "2bb31d16916b41f51f2d1d73302e301dca0f007c8eaf1c64e0a63e3021f01512",
+          "bytes": 221
+        },
+        {
+          "member": "Metadata/custom_gcode_per_layer.xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/cushion-cartouche/front/Metadata/custom_gcode_per_layer.xml",
+          "sha256": "1cb64ebaf86792fea2f71529aa374ea667780eadad3aca1fac46359fcbf36f87",
+          "bytes": 245
+        }
+      ],
+      "total_literal_bytes": 59503
+    },
+    {
+      "design_id": "cushion-cartouche",
+      "side": "back",
+      "original_execution_input": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/Process-Trial-Editable-UNAPPROVED.3mf",
+        "sha256": "edcf88f1997f5b2e6b9319d84872f3a15533c3104ab31c53fd5a44860f72ca70",
+        "bytes": 800255
+      },
+      "model_payload_retained_in_master_and_native_not_copied": true,
+      "literal_non_model_members": [
+        {
+          "member": "Metadata/model_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/cushion-cartouche/back/Metadata/model_settings.config",
+          "sha256": "c497dc26cf0a14b6c5c477345f15066278b44449f9b38a27b60127bc2040a811",
+          "bytes": 969
+        },
+        {
+          "member": "Metadata/project_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/cushion-cartouche/back/Metadata/project_settings.config",
+          "sha256": "a27e6a33992c1d65ac2c38fdfd8eb2627b939c371f2f94e8fd70fc1db45ccbf2",
+          "bytes": 54871
+        },
+        {
+          "member": "[Content_Types].xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/cushion-cartouche/back/[Content_Types].xml",
+          "sha256": "4cecde2fa30a4860526249cac0b1ef34198c3e8948ba05e5c77a1a00a2caa693",
+          "bytes": 279
+        },
+        {
+          "member": "_rels/.rels",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/cushion-cartouche/back/_rels/.rels",
+          "sha256": "2bb31d16916b41f51f2d1d73302e301dca0f007c8eaf1c64e0a63e3021f01512",
+          "bytes": 221
+        }
+      ],
+      "total_literal_bytes": 56340
+    }
+  ]
+}

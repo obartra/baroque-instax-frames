@@ -1,0 +1,146 @@
+{
+  "design_id": "segmental-arch",
+  "revision": "63533-423c-99c5-current-rebuilt-pair-r01",
+  "front_assembly": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/FRONT-ASSEMBLY.json",
+    "sha256": "0ade7733989b3d7016b75c3f1bcfc2a52740b970fdcb41568c1aff8a7ede7313"
+  },
+  "front_canonical_paths": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/canonical-parse/ACTUAL-PATHS.npz",
+    "sha256": "180a095bf86d151e66ed1753fe57e58cb12315eb186f1f8bf0637a853336395d",
+    "bytes": 18668279
+  },
+  "back_canonical_paths": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-matching-back-reconstruction-2026-12-01/canonical-parse/ACTUAL-PATHS.npz",
+    "sha256": "9811dc0b8d23a216fbd174f93ede99a1f5a673c6f7652e7d619747b506dd8397",
+    "bytes": 637838
+  },
+  "front_parse_audit": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/canonical-parse/PARSE-AUDIT.json",
+    "sha256": "4d0f8edafb7fcd957b5ffb67c83be282f140a4bd367ac600b7ce78357acd7643",
+    "bytes": 4713
+  },
+  "back_parse_audit": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-matching-back-reconstruction-2026-12-01/canonical-parse/PARSE-AUDIT.json",
+    "sha256": "87305c9a316d43af90fe17a621c27ffb02cd6d9261af1a9008067ddbbf581992",
+    "bytes": 4282
+  },
+  "front_gcode": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/native-corrected/Segmental-Arch-Exact-N3-Sliced-CORRECTED-UNAPPROVED.3mf",
+    "zip_member": "Metadata/plate_1.gcode",
+    "container_sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+    "sha256": "9e2d74a2d1dc96b3c3df99cd06e376ba1410b30e515d8f86d3e606e1cd230198"
+  },
+  "back_gcode": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-matching-back-reconstruction-2026-12-01/native/Segmental-6468-Matching-Back-Sliced-RECONSTRUCTED-UNAPPROVED.3mf",
+    "zip_member": "Metadata/plate_1.gcode",
+    "container_sha256": "1413e0e7b4d376bfb5a407a4bad8e0abce9afbea6eb43f53bb5137d369ee71fc",
+    "sha256": "470ea4a470cd5a57a7277ed904b54ef0d4e6e3b4fa109963fa725b8b40a161a1"
+  },
+  "current_independent_manufacturing_review": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/INDEPENDENT-CURRENT-PAIR-MANUFACTURING-REVIEW.json",
+    "sha256": "78dffe945845a475e7d98d11954941686b433721c51958f92a3368bd1af57e56"
+  },
+  "current_measurement_bindings": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/CURRENT-ARCHIVE-PROCESS-READBACK.json",
+      "sha256": "0928f63a3e067e15a5affeb2488df10738cdc447c72c2bc9f66f1452285e4779"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/CURRENT-PAIR-HEIGHT.json",
+      "sha256": "47c43e49e2eae0002b8cf5cb6723757e779d383882dbf56b085c82483a9cb9ca"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/CURRENT-HARDWARE-AND-BACK-SEAMS.json",
+      "sha256": "c6f40890277ab3b266eaa415a0e4443ad0000c6c123d59b8bbb40f6e14ca0f7c"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/CURRENT-CAVITIES-AND-MAGNETS.json",
+      "sha256": "79ed77c4a55efb8a176089022fd146ee9a066e1aa59d269e8f3f5bbdf8de7918"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/front-CURRENT-CHRONOLOGY.json.gz",
+      "sha256": "97d4e4a59c74c411f2f7899ef98a35c20445bf08377d3cc17c4c0963e923a03d"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/back-CURRENT-CHRONOLOGY.json",
+      "sha256": "5096258008381cdf67ba4187d24afa6e6164a8493bfb277bd25bb9f2fa5aa2aa"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/CURRENT-EIGHT-BRIDGE-ROOT-CHAINS.json",
+      "sha256": "406655ff547969aca166e237ec5e3ec40c72835edd9ac01c172dd43ff2625938"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/CURRENT-NEW-PARENT-7308-INTERVALS.json",
+      "sha256": "af7a00fbfd3744d6c9d1a0ccad95439b11e31230f9b54fee8987a13355e6e463"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/RETAINED-CAPTURE-COMPRESSION.json",
+      "sha256": "4c75c5f30409cb5603ab0cf7626301c27a350f153c40214854cb7295c1f12931"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/mask/VIEW-0-REPORT.json",
+      "sha256": "8ba1f7b433380d70389c9775d62d84623cc99d5070e3b571f0be49b312a95028"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/mask/VIEW-1-REPORT.json",
+      "sha256": "286ba305340eb4d6f21d131c3f5b6b070a7c964d81c33fe5f399e3c00251db74"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/mask/VIEW-2-REPORT.json",
+      "sha256": "8b2bb17141d4a26331b55fc738d2687795b446249566e0ecc01ade56043a421f"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/mask-forward/VIEW-2-REPORT.json",
+      "sha256": "1e2b79592728b6b717af13f5ad2fb5818ff002d8145000b5c550029ffa879eac"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/mask/VIEW-3-REPORT.json",
+      "sha256": "cb1973879300fc6440e11657bac5d9fd266c307240a87d0897cc2552f35c5c32"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/mask/VIEW-4-REPORT.json",
+      "sha256": "02763be76f95aec5d841c0a7827f23cf8d325aee565e371d409a6aa50b12fb37"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/mask/VIEW-5-REPORT.json",
+      "sha256": "4d09663a16e8611c5352a2e19aadc1e38909575f03b1f2d08c397ad9d2539322"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/mask/VIEW-6-REPORT.json",
+      "sha256": "c2ab423658d069ebe3a31b452cb48f0626f3fd16b1eb83a024338d467bb80802"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/mask-forward/VIEW-6-REPORT.json",
+      "sha256": "e205d30f7923a9b3ab74444ea41bacc9029076b35c6cf5303ac69e33ce2581f2"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/mask/VIEW-7-REPORT.json",
+      "sha256": "247ce8306ff3152e5c7c398dbf3383162bf45cd20c5d17ccf4aa03de00b015b6"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/mask/VIEW-8-REPORT.json",
+      "sha256": "1b898d7cc58887eee9ee93d447797151a85a7daba611747061172cf7f8593707"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/mask/VIEW-9-REPORT.json",
+      "sha256": "15acf5fe0d32686a2f8910a70d35592af77b6648fc9fd957f1094e94e65bb382"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/mask-forward/VIEW-9-REPORT.json",
+      "sha256": "376e3600f1944e1dc5e9cf9d1159ace705b1e77c6890ebca98b6b9f895e249b0"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/mask-pose-upper/REPORT.json",
+      "sha256": "a024de6788bf84c3239fe5ab82c0eacb458a496f710c3355679e77a892c44dae"
+    }
+  ],
+  "retained_risks": [
+    "29 one-course lower ornament arrivals remain explicit first-arrival risks; later merge is not a rooted first deposition. No global apron/fill or upper flattening is justified by these flags.",
+    "Seven intended terminal upper caps retain unrooted nominal starts; one/two-course shrinking finish behavior and unchanged exact source anatomy bound the digital risk. No physical crest adhesion is claimed.",
+    "Five bridges retain a missing literal endpoint disk, despite actual ordered rooted lateral contact of their complete first/last commands. Remaining noncontact intervals stay in raw chronology.",
+    "New parent7308 retains1.6415mm nominal unsupported leading/internal centerline against frozen prior/pre-parent ink. It is explicitly retained as an upper native shell-start finish risk, not hidden by the net reduction in flags.",
+    "Native bead envelopes and finite orthographic masking remain numerical commanded-geometry evidence, not calibrated physical opacity/adhesion or all-angle coverage."
+  ],
+  "scope": "Current rebuilt engine archives and current paths. Historical command identity or prior old-path verdicts are not transferred."
+}

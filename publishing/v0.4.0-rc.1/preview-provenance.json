@@ -1,0 +1,46 @@
+{
+  "scope": "Contact sheet of exact current CAD renders, layout and labels only, no geometry retouching; not physical proof",
+  "inputs": [
+    {
+      "design": "canted-octagon",
+      "path": "quality/canted-corrected-taper-primary0-one-back-2026-12-01/intended-installed-pair/NEW-ASSEMBLED-FRONT.png",
+      "sha256": "69157fd5e722a1cb124a04cc12d66d8ab5c964b11fea82597df435ea10bdec97"
+    },
+    {
+      "design": "segmental-arch",
+      "path": "quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/FRONT.png",
+      "sha256": "caf91c09a76b9af7aca78341101e31c5b94bbd0a05eed62d33c985e6e3e89b58"
+    },
+    {
+      "design": "cushion-cartouche",
+      "path": "quality/cushion-r64-current-installed-pair-views-2026-11-28/views/FRONT.png",
+      "sha256": "919bffaf83935fb27ff3bdfa43aabf155017104866305bfd2d7b407915858ba5"
+    },
+    {
+      "design": "floral-corners",
+      "path": "studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/actual-views/INTENDED-FRONT.png",
+      "sha256": "610b27eac6771890b70b9d3ac218b0f2acc462e9165392b20e668fe0cbd50bd8"
+    },
+    {
+      "design": "botanical-garland",
+      "path": "quality/botanical-coherent-wholeform-root-preflight-2026-12-01/actual-intended-black-views/FRONT/output/FRONT-PLUS-INTENDED-BLACK-STOCK.png",
+      "sha256": "cc523f6cfec81a965ef6b2329bbe368d8a1c1ecd8b87537818af1bc6ee47d80b"
+    },
+    {
+      "design": "acanthus-gallery",
+      "path": "studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/FRONT.png",
+      "sha256": "a887de456e5b74cc78d1105d673561e3c83b44c7c8334e73605e617803a02043"
+    },
+    {
+      "design": "portrait-oval",
+      "path": "quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/views/PHOTO-INSTALLED-FRONT/PHOTO-INSTALLED-FRONT.png",
+      "sha256": "a80f0594f1784a867462edc427df38626fd592bf57fe938325a52eedc4301327"
+    },
+    {
+      "design": "landscape-oval",
+      "path": "studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/one-batch-literal-body-r02-complete-vertex-hull/INTENDED-HEIGHT-COLOR-INSTALLED-DISPLAY.png",
+      "sha256": "266e57ba72a2a367c279f13b5dd43c867108c06a2c708dab327730cb7ec42a30"
+    }
+  ],
+  "output_sha256": "ae54095de02dbe0b28eeb72174c9f5b34af137784dd60d6a0a0c519a92f5edc2"
+}

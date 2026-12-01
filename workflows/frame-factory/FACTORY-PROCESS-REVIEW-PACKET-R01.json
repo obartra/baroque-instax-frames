@@ -1,0 +1,43 @@
+{
+  "scope": "Independentadversarialprocess/code review only; notframe approval. Two-stageconceptpromptrecording thenregisteredlocalgeometry/slice/auditadapters. Actualall8conversioninprogress. No printorMeshy executioninrunner.",
+  "files": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_factory.py",
+      "sha256": "ebecd40a92f718c5912459f89539087442b5481da8d827d224b340adb9a87553"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_layout.py",
+      "sha256": "7b1a0d357ee83347e4cc00c584611f7be4a32c03c7d310e8a1d68f3767ceec6e"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_factory.py",
+      "sha256": "775b40b8aa0aaafaf56502e8b7733eb3131da6437f3efe15c4df879c0f940109"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_layout.py",
+      "sha256": "f030eae7d919be82542017b0c50d8f8f6f41188fe9ee63c28b9ec33042ca61f1"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/docs/FRAME-FACTORY.md",
+      "sha256": "ac870fc2a2dc45bc72c10b7040cb9c4e88e3d4c1d991b02316b9be12dcf8375d"
+    }
+  ],
+  "verification": {
+    "factory_cache_contract_regressions": 5,
+    "layout_guard_regressions": 4,
+    "status": "PASSED_CURRENTCODE"
+  },
+  "known_boundaries": [
+    "Thisisrecipeorchestration/shared2Dguardsnotuniversal3Dgeneration",
+    "Independentjudgment/formalgatecurrentapprovalstillrequired",
+    "Declaredlocalcode/input/package dependenciesmustbecomplete",
+    "Existingper-frameauthoradaptersbeingnormalizednotall8finished"
+  ],
+  "review_questions": [
+    "Canfailure,staleoutputs,changedgeometry/helpers/settingsordependenciesbe mistakenforcachedsuccess?",
+    "Canmissingpair/masking/evenmat/nativechecksoropaqueauthorclaimsbe mistakenforqualityapproval?",
+    "Doesprotocolpreservewholecarvingandlegiblerimthroughsource/body/native/physical ratherthanlocalbug-onlyacceptance?",
+    "Whichfurthergenericdeterministicworkshouldbeextractedfromauthoradaptersandwhatgenuinelyrequiresreview?",
+    "IsfuturestyleworkflowusablewithoutuserwritingCAD andareunimplementedstepslabelledhonestly?"
+  ]
+}

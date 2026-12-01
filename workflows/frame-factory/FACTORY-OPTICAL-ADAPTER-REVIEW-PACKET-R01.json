@@ -1,0 +1,66 @@
+{
+  "created_at": "2026-11-26T04:17:56.883502+00:00",
+  "scope": "New optical recipe registration and hardened helper; unchanged coreR04 approval remains scoped to its immutable packet. Not an eight-frame release or physical approval.",
+  "files": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_factory_optical_recipe.py",
+      "sha256": "d8a611ab83c344c87ef5449459886bb433811522ce8743205028df2f4be7d9da"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_factory_optical_recipe.py",
+      "sha256": "43ebcccf4ddec8c2606615e2aaacdc4670c76b55f4dc54bab1d1c6c580024cd7"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_film_screen.py",
+      "sha256": "2d4a915f90e9a8305768ca2d37001232a1522c730e039736cf0f280c272f7019"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_film_screen.py",
+      "sha256": "822995bdbec0501faa19b0858760c69e2d1df437eac5e07cb8bd436f1eca6f80"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_factory.py",
+      "sha256": "3b7cdc71a98ed9dda8d7e35c153150720ddc3874f94f15219093659e828a43c6"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/critic_mesh_renderer.py",
+      "sha256": "3a194f41eca4dfa6c9ee3c49173e6939ce62863697db2e436bf409cd7753d842"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/render_utils.py",
+      "sha256": "a35cc6cad965304777d0e7ce6819eaa206909bd5ceb74cbf6fad62ea2cc747cf"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/paths.py",
+      "sha256": "4e86e1bba07439e88820bd6c123014411728178245191f570d9f2f5aa4c33857"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/docs/FRAME-FACTORY-ADAPTERS.md",
+      "sha256": "350ad6e0c96de483c1a576352522bf94b9ed8ab2334b09ef1f55b89e35fb4501"
+    }
+  ],
+  "executed_validation": {
+    "command": [
+      "/Users/os/Library/Caches/Codex/frame-renewal-env/bin/python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "source",
+      "-p",
+      "test_frame_factory_optical_recipe.py",
+      "-v"
+    ],
+    "tests": 1,
+    "result": "PASS",
+    "actual_cases": "Real closed3Dmask passes and caches; exposedfilm retainsnonzeroFAILEDreport and blocksreuse; editedinputhashrejects; existingdirectorypreserved"
+  },
+  "real_current_integration": "studies/frame-renewal/segmental-arch/r07-lowest-rear-ground/factory-optical-r01/recipe.json",
+  "real_current_integration_state": "RUNNING_NOT_YET_RESULT",
+  "known_limits": [
+    "Explicit dependencies declared by operator, not dynamic import discovery",
+    "Masking helper does not validate mechanical pose collision or actual stock",
+    "Scripted digital passes do not approve sculpture, native geometry, history or printing"
+  ],
+  "print_authorized": false
+}

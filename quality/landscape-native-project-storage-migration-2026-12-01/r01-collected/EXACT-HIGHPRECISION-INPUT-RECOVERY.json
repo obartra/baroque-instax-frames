@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "status": "BOTH_FULL_INPUT_MODELS_EXACTLY_RECOVERABLE_FROM_RETAINED_MASTERS_AND_LITERAL_METADATA",
+  "design_id": "landscape-oval",
+  "scope": "Read-only exactarray/pose storageproof. No sourceconstruction, native run, geometry or fit approval.",
+  "rows": [
+    {
+      "side": "front",
+      "retained_highprecision_master": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/one-batch-literal-body-r02-complete-vertex-hull/Landscape-R46-Front-Two-Continuous-Underside-Returns-Literal-UNAPPROVED.npz",
+        "sha256": "aa166f89556a931c66a2db84b59db3f1abd450152f1ddb9389225225585fbb4d",
+        "bytes": 19965670
+      },
+      "master_vertices": 816743,
+      "master_faces": 1631462,
+      "source_vertex_dtype": "float64",
+      "source_face_dtype": "int64",
+      "source_to_input_resource_translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "input_archive": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/native-preparation-r01/Single-Body-Height-Editable-UNAPPROVED.3mf",
+        "sha256": "c83cb83656cce65b4dfb40120bea6eab8de1b0d0c98f088963f452dc389d2a07",
+        "bytes": 32690437
+      },
+      "all_ordered_vertex_rows_exact": true,
+      "all_ordered_face_rows_and_indices_exact": true,
+      "vertex_mismatch_count": 0,
+      "face_mismatch_count": 0,
+      "maximum_coordinate_delta_mm": 0.0,
+      "resource_objects": [
+        {
+          "attributes": {
+            "id": "1",
+            "type": "model"
+          },
+          "vertices": 816743,
+          "faces": 1631462
+        },
+        {
+          "attributes": {
+            "id": "3",
+            "type": "model"
+          },
+          "vertices": 0,
+          "faces": 0
+        }
+      ],
+      "components": [
+        {
+          "objectid": "1"
+        }
+      ],
+      "build_items": [
+        {
+          "objectid": "3",
+          "transform": "1 0 0 0 1 0 0 0 1 128 128 0",
+          "printable": "1"
+        }
+      ],
+      "root_metadata": [
+        {
+          "attributes": {
+            "name": "Application"
+          },
+          "text": "BambuStudio-02.09.02.62"
+        }
+      ],
+      "normal_part_metadata": "<config><plate><metadata key=\"plater_id\" value=\"1\" /><metadata key=\"plater_name\" value=\"Landscape R46 two finite root returns Gray then Black UNAPPROVED\" /><model_instance><metadata key=\"object_id\" value=\"3\" /><metadata key=\"instance_id\" value=\"0\" /><metadata key=\"identify_id\" value=\"103\" /></model_instance></plate><object id=\"3\"><metadata key=\"name\" value=\"Landscape R46 two finite root returns Gray then Black UNAPPROVED\" /><metadata key=\"extruder\" value=\"1\" /><part id=\"1\" subtype=\"normal_part\"><metadata key=\"name\" value=\"Landscape R46 two finite root returns Gray then Black UNAPPROVED\" /><metadata key=\"extruder\" value=\"1\" /><metadata key=\"source_file\" value=\"/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/one-batch-literal-body-r02-complete-vertex-hull/Landscape-R46-Front-Two-Continuous-Underside-Returns-Literal-UNAPPROVED.npz\" /><mesh_stat face_count=\"1631462\" edges_fixed=\"0\" degenerate_facets=\"0\" facets_removed=\"0\" facets_reversed=\"0\" backwards_edges=\"0\" /></part><metadata face_count=\"1631462\" /></object></config>",
+      "literal_input_metadata_preserved": [
+        {
+          "member": "Metadata/model_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/front/Metadata/model_settings.config",
+          "sha256": "e7a8dd151925eca4bb0655c3405045e9ad785744908c0c95a65e01a932db3b18",
+          "bytes": 1144
+        },
+        {
+          "member": "Metadata/project_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/front/Metadata/project_settings.config",
+          "sha256": "c6d682d34747b6e7b09e60575b651b1cc3b7348e4759dda07338d3e44675e712",
+          "bytes": 57621
+        },
+        {
+          "member": "[Content_Types].xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/front/[Content_Types].xml",
+          "sha256": "4cecde2fa30a4860526249cac0b1ef34198c3e8948ba05e5c77a1a00a2caa693",
+          "bytes": 279
+        },
+        {
+          "member": "_rels/.rels",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/front/_rels/.rels",
+          "sha256": "2bb31d16916b41f51f2d1d73302e301dca0f007c8eaf1c64e0a63e3021f01512",
+          "bytes": 221
+        },
+        {
+          "member": "Metadata/custom_gcode_per_layer.xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/front/Metadata/custom_gcode_per_layer.xml",
+          "sha256": "506b66247974b8150b4b4f4557cab6ac51786d8da8e26f8c4fdb3d5db19c9f29",
+          "bytes": 241
+        }
+      ],
+      "recovery": "17g serialization of retained fullprecision arrays; backresource applies literal+3.6Z, then exactsavedidentitycomponent and+128XYbuild. Fullfaceindices unchanged; original settings/event/modelmetadata/root application retained independently. ByteidenticalNPZ/ZIP notclaimed."
+    },
+    {
+      "side": "back",
+      "retained_highprecision_master": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r33-full-spring-preserved-continuous-room-cut-r01/one-complete-spring-preserved-cut-r01/Matching-Back-Room-Allowance-UNAPPROVED.npz",
+        "sha256": "4c5980752c459875b773539a80a411feb370d6cec978fa07dcbc2461745c56d8",
+        "bytes": 659459
+      },
+      "master_vertices": 39333,
+      "master_faces": 78698,
+      "source_vertex_dtype": "float64",
+      "source_face_dtype": "int64",
+      "source_to_input_resource_translation_mm": [
+        0.0,
+        0.0,
+        3.6
+      ],
+      "input_archive": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r33-full-spring-preserved-continuous-room-cut-r01/one-complete-spring-preserved-cut-r01/Landscape-R33-Back-Editable-UNAPPROVED.3mf",
+        "sha256": "f18c038f316267f82036f15c7cd9238eebe8ffec75e8a1d9590cc25e0f53ec79",
+        "bytes": 957728
+      },
+      "all_ordered_vertex_rows_exact": true,
+      "all_ordered_face_rows_and_indices_exact": true,
+      "vertex_mismatch_count": 0,
+      "face_mismatch_count": 0,
+      "maximum_coordinate_delta_mm": 0.0,
+      "resource_objects": [
+        {
+          "attributes": {
+            "id": "1",
+            "type": "model"
+          },
+          "vertices": 39333,
+          "faces": 78698
+        },
+        {
+          "attributes": {
+            "id": "3",
+            "type": "model"
+          },
+          "vertices": 0,
+          "faces": 0
+        }
+      ],
+      "components": [
+        {
+          "objectid": "1"
+        }
+      ],
+      "build_items": [
+        {
+          "objectid": "3",
+          "transform": "1 0 0 0 1 0 0 0 1 128 128 0",
+          "printable": "1"
+        }
+      ],
+      "root_metadata": [
+        {
+          "attributes": {
+            "name": "Application"
+          },
+          "text": "BambuStudio-02.09.02.62"
+        }
+      ],
+      "normal_part_metadata": "<config><plate><metadata key=\"plater_id\" value=\"1\" /><metadata key=\"plater_name\" value=\"Landscape R33 Back Room Allowance UNAPPROVED\" /><model_instance><metadata key=\"object_id\" value=\"3\" /><metadata key=\"instance_id\" value=\"0\" /><metadata key=\"identify_id\" value=\"103\" /></model_instance></plate><object id=\"3\"><metadata key=\"name\" value=\"Landscape R33 Back Room Allowance UNAPPROVED\" /><metadata key=\"extruder\" value=\"1\" /><part id=\"1\" subtype=\"normal_part\"><metadata key=\"name\" value=\"Landscape R33 Back Room Allowance UNAPPROVED\" /><metadata key=\"extruder\" value=\"1\" /><metadata key=\"source_file\" value=\"/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r33-full-spring-preserved-continuous-room-cut-r01/one-complete-spring-preserved-cut-r01/Matching-Back-Room-Allowance-UNAPPROVED.npz\" /><mesh_stat face_count=\"78698\" edges_fixed=\"0\" degenerate_facets=\"0\" facets_removed=\"0\" facets_reversed=\"0\" backwards_edges=\"0\" /></part><metadata face_count=\"78698\" /></object></config>",
+      "literal_input_metadata_preserved": [
+        {
+          "member": "Metadata/model_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/back/Metadata/model_settings.config",
+          "sha256": "db25d79b6588a3dd47b2e887fe9993094ecb5cd06ad2170cbc6d08bff2224c1d",
+          "bytes": 1042
+        },
+        {
+          "member": "Metadata/project_settings.config",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/back/Metadata/project_settings.config",
+          "sha256": "a27e6a33992c1d65ac2c38fdfd8eb2627b939c371f2f94e8fd70fc1db45ccbf2",
+          "bytes": 54871
+        },
+        {
+          "member": "[Content_Types].xml",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/back/[Content_Types].xml",
+          "sha256": "4cecde2fa30a4860526249cac0b1ef34198c3e8948ba05e5c77a1a00a2caa693",
+          "bytes": 279
+        },
+        {
+          "member": "_rels/.rels",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/landscape-oval/back/_rels/.rels",
+          "sha256": "2bb31d16916b41f51f2d1d73302e301dca0f007c8eaf1c64e0a63e3021f01512",
+          "bytes": 221
+        }
+      ],
+      "recovery": "17g serialization of retained fullprecision arrays; backresource applies literal+3.6Z, then exactsavedidentitycomponent and+128XYbuild. Fullfaceindices unchanged; original settings/event/modelmetadata/root application retained independently. ByteidenticalNPZ/ZIP notclaimed."
+    }
+  ],
+  "elapsed_seconds": 5.5437339170021005,
+  "no_input_geometry_or_native_changes": true,
+  "no_soleprecise_geometry_lost": true
+}

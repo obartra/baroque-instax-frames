@@ -4,6 +4,7 @@
 
 Uses the standard library. Does not rerun CAD or slicing or start a print.
 """
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -20,7 +21,7 @@ def require(ok,message):
     if not ok:raise ValueError(message)
 
 
-def main():
+def verify_legacy_catalog():
     catalog=json.loads((ROOT/'catalog/current.json').read_text())
     designs=json.loads((ROOT/'source/designs-current.json').read_text())
     require(len(catalog['frames'])==len(designs)==8,'Expected eight current frames')
@@ -91,6 +92,61 @@ def main():
             require((doc.parent/target.split('#',1)[0]).exists(),str(doc.relative_to(ROOT))+': missing '+target)
     print('PASS current source paths, five illustrated steps, context scale and documentation links')
     print('Digital identity checks only; no physical test or print start.')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--local-artifacts', action='store_true', help='Also verify 16 local editable aliases against exact saved hashes')
+    args = parser.parse_args()
+    catalog = json.loads((ROOT/'catalog/current.json').read_text())
+    if catalog.get('schema_version') != 2:
+        return verify_legacy_catalog()
+    require(catalog['release']=='v0.4.0-rc.1' and catalog['status']=='EXPERIMENTAL DIGITAL REVIEW', 'Experimental release identity missing')
+    require(catalog['physically_validated_pairs']==0 and not catalog['physical_quality_validated'] and not catalog['formal_publish_gate_granted'], 'Unsubstantiated physical or formal approval claim')
+    frames = catalog['frames']
+    require(len(frames)==8 and len({f['slug'] for f in frames})==8, 'Expected eight distinct renewed pairs')
+    expected_base = 'https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-'
+    for frame in frames:
+        name = frame['name']
+        require(frame['id']==frame['slug'] and frame['revision'], name+': current identity missing')
+        require(frame['download_url']==expected_base+frame['slug']+'.zip', name+': stale download')
+        require(set(frame['editable_projects'])=={'front','back'}, name+': matching project pair missing')
+        for role, record in frame['editable_projects'].items():
+            require(re.fullmatch(r'[0-9a-f]{64}',record['sha256']), name+': invalid project digest')
+            require(record['path']=='deliverables/current/'+frame['slug']+'/'+role.capitalize()+'-Editable.3mf', name+': invalid local alias')
+            if args.local_artifacts:
+                with (ROOT/record['path']).open('rb') as stream:
+                    digest = hashlib.sha256()
+                    for block in iter(lambda:stream.read(1024*1024),b''):digest.update(block)
+                require(digest.hexdigest()==record['sha256'],name+': current editable project identity mismatch')
+        require(set(frame['views'])=={'front','angle','right','bottom'}, name+': actual current view coverage missing')
+        handoff_path = ROOT/frame['handoff']['path']
+        if handoff_path.is_file():
+            handoff_bytes = handoff_path.read_bytes()
+            require(hashlib.sha256(handoff_bytes).hexdigest()==frame['handoff']['sha256'],name+': stale handoff identity')
+            handoff = json.loads(handoff_bytes)
+            require(handoff['design_id']==frame['id'] and handoff['revision']==frame['revision'],name+': handoff subject differs')
+            for view, artifact in {'front':'front_material','angle':'oblique_left','right':'oblique_right','bottom':'bottom_edges'}.items():
+                require(handoff['artifacts'][artifact]['sha256']==frame['view_sha256'][view],name+': view not bound to current handoff')
+        for view,path in frame['views'].items():
+            require(not Path(path).is_absolute() and '..' not in Path(path).parts, name+': nonportable view path')
+            data=(ROOT/path).read_bytes()
+            require(data[:8]==b'\x89PNG\r\n\x1a\n',name+': invalid view '+view)
+            require(hashlib.sha256(data).hexdigest()==frame['view_sha256'][view],name+': view identity differs from exact handoff')
+        require(all(v>0 for v in frame['dimensions_mm']) and frame['depth_mm']>0,name+': missing dimensions')
+        require(frame['front_minutes']>0 and frame['back_minutes']>0,name+': missing estimates')
+        if frame['slug']=='segmental-arch':
+            require(frame['image_visible_percent'] is None and 85<frame['nominal_aperture_image_overlap_percent']<86, 'Aperture overlap mislabelled as actual visibility')
+        else:require(0<frame['image_visible_percent']<100,name+': invalid projected visibility')
+        print('PASS',name,'current digital metadata and exact view identity')
+    for doc in [ROOT/'README.md',ROOT/'docs/CURRENT-CATALOG.md',ROOT/'docs/PRINTING.md',ROOT/'website/README.md']:
+        contents=doc.read_text()
+        targets=re.findall(r'!?\[[^\]]*\]\(([^)]+)\)',contents)+re.findall(r'<img[^>]+src="([^\"]+)"',contents)
+        for target in targets:
+            if '://' in target or target.startswith('#'):continue
+            require((doc.parent/target.split('#',1)[0]).exists(),str(doc.relative_to(ROOT))+': missing '+target)
+    print('PASS renewed documentation links and experimental release scope'+('; 16 local editable hashes' if args.local_artifacts else ''))
+    print('Digital identity checks only; formal quality checker remains separate. No physical validation or print start.')
 
 
 if __name__=='__main__':main()

@@ -1,0 +1,287 @@
+{
+  "design_id": "segmental-arch",
+  "revision": "63533-423c-99c5-current-rebuilt-pair-r01",
+  "front_assembly": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/FRONT-ASSEMBLY.json",
+    "sha256": "0ade7733989b3d7016b75c3f1bcfc2a52740b970fdcb41568c1aff8a7ede7313"
+  },
+  "actual_front_section_planes": 12,
+  "section_groups": [
+    {
+      "report": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/REPORT.json",
+        "sha256": "3acd1aafe7edb92049b4eaced602a1663834c0fd516969a69cfb2310bce9e580"
+      },
+      "config": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/SECTIONS-CONFIG.json",
+        "sha256": "441964091f1393118e58cdcd9b000de78c3cae67a2f3de7d42bf323e57ae7584"
+      },
+      "raw": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/ACTUAL-FINITE-SECTIONS.npz",
+        "sha256": "6f0887bd5c45dee1dfda36109401706a61c300e671c08ee9dbdf0a9b661e51d9"
+      },
+      "planes": [
+        {
+          "axis": 0,
+          "level_mm": -36,
+          "image": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-0.png",
+            "sha256": "b29d837c22a579250c425a3a46ef80f6b8698b229045541b6d16f06deadb5ded"
+          },
+          "bounds_horizontal_z_mm": [
+            [
+              -80,
+              -1
+            ],
+            [
+              80,
+              15
+            ]
+          ],
+          "horizontal_axis": 1
+        },
+        {
+          "axis": 0,
+          "level_mm": -32,
+          "image": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-1.png",
+            "sha256": "d8466afbf3b73707e1146633e6da307f07f904229700d1fb33e7aaa84fd593c6"
+          },
+          "bounds_horizontal_z_mm": [
+            [
+              -80,
+              -1
+            ],
+            [
+              80,
+              15
+            ]
+          ],
+          "horizontal_axis": 1
+        },
+        {
+          "axis": 0,
+          "level_mm": 32,
+          "image": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-2.png",
+            "sha256": "022e4a326623aac213b95e4457a7cb582c6064d3d8b6dacc1e977f92b81085a9"
+          },
+          "bounds_horizontal_z_mm": [
+            [
+              -80,
+              -1
+            ],
+            [
+              80,
+              15
+            ]
+          ],
+          "horizontal_axis": 1
+        },
+        {
+          "axis": 0,
+          "level_mm": 36,
+          "image": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-3.png",
+            "sha256": "9cef331fb50415f7132890fbc62ab4daae3c4db5f0a85ddd0a1cf035cde842ef"
+          },
+          "bounds_horizontal_z_mm": [
+            [
+              -80,
+              -1
+            ],
+            [
+              80,
+              15
+            ]
+          ],
+          "horizontal_axis": 1
+        },
+        {
+          "axis": 1,
+          "level_mm": 28,
+          "image": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-4.png",
+            "sha256": "e53613abf9376ce537977c59aeb081a3890a4f8a46c813c99f3d572b02c6465f"
+          },
+          "bounds_horizontal_z_mm": [
+            [
+              -80,
+              -1
+            ],
+            [
+              80,
+              15
+            ]
+          ],
+          "horizontal_axis": 0
+        },
+        {
+          "axis": 1,
+          "level_mm": 32,
+          "image": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-5.png",
+            "sha256": "dcaddb781514e1aa12fc6bb7ab23b6d029553c5f068fa888408cf0bc70c68c0c"
+          },
+          "bounds_horizontal_z_mm": [
+            [
+              -80,
+              -1
+            ],
+            [
+              80,
+              15
+            ]
+          ],
+          "horizontal_axis": 0
+        },
+        {
+          "axis": 1,
+          "level_mm": 36,
+          "image": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-6.png",
+            "sha256": "f7a6d3f9e8eb5771de98a7c4852aaa537befffd99d1ec82d8f0dec674244fa22"
+          },
+          "bounds_horizontal_z_mm": [
+            [
+              -80,
+              -1
+            ],
+            [
+              80,
+              15
+            ]
+          ],
+          "horizontal_axis": 0
+        },
+        {
+          "axis": 1,
+          "level_mm": 40,
+          "image": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-7.png",
+            "sha256": "bf4be2357c68387284a4beff02f1dac16bffc4aa380dd3c9579a3da280a465f2"
+          },
+          "bounds_horizontal_z_mm": [
+            [
+              -80,
+              -1
+            ],
+            [
+              80,
+              15
+            ]
+          ],
+          "horizontal_axis": 0
+        },
+        {
+          "axis": 0,
+          "level_mm": -12,
+          "image": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-8.png",
+            "sha256": "e97f752912acba5180805ab69a8633d7f66189b1c886d7ac6fcfc75715c8829e"
+          },
+          "bounds_horizontal_z_mm": [
+            [
+              -80,
+              -1
+            ],
+            [
+              80,
+              15
+            ]
+          ],
+          "horizontal_axis": 1
+        }
+      ],
+      "semantics": "FINITE_ACTUAL_TRIANGLE_LINEWORK_NOT_SOLID_UNION_OR_UNIVERSAL_CONTINUITY"
+    },
+    {
+      "report": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/stock-crossing-sections/REPORT.json",
+        "sha256": "f9214db3f0a063f4ff77e707d9385137fb06bc4117598dfb1b6a188d54bdaadf"
+      },
+      "config": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/STOCK-CROSSING-SECTIONS-CONFIG.json",
+        "sha256": "8fca3ea8f68205d40f0ebbcd7fd1e39d4100341eeec423482ba25d314afadba2"
+      },
+      "raw": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/stock-crossing-sections/ACTUAL-FINITE-SECTIONS.npz",
+        "sha256": "b930a84aa3472321869b56316469fbdbe87795a6cdc2088080d858ef6cab3643"
+      },
+      "planes": [
+        {
+          "axis": 0,
+          "level_mm": 49,
+          "image": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/stock-crossing-sections/PLANE-0.png",
+            "sha256": "d9e92938879dca820c6a1d23acad1cf92c8cf623de3d91db6ffe7ce5d7911668"
+          },
+          "bounds_horizontal_z_mm": [
+            [
+              -80,
+              -1
+            ],
+            [
+              80,
+              15
+            ]
+          ],
+          "horizontal_axis": 1
+        },
+        {
+          "axis": 1,
+          "level_mm": 44.5,
+          "image": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/stock-crossing-sections/PLANE-1.png",
+            "sha256": "35e71b66300bcb117324d5b6c685d11c0a6f0ba80297576eede3dde283409e30"
+          },
+          "bounds_horizontal_z_mm": [
+            [
+              -80,
+              -1
+            ],
+            [
+              80,
+              15
+            ]
+          ],
+          "horizontal_axis": 0
+        },
+        {
+          "axis": 1,
+          "level_mm": 50,
+          "image": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/stock-crossing-sections/PLANE-2.png",
+            "sha256": "f7efbb1d10cd8459b7bfeba2f75a271022083b5df1812351fe23e3b6f6be55bd"
+          },
+          "bounds_horizontal_z_mm": [
+            [
+              -80,
+              -1
+            ],
+            [
+              80,
+              15
+            ]
+          ],
+          "horizontal_axis": 0
+        }
+      ],
+      "semantics": "FINITE_ACTUAL_TRIANGLE_LINEWORK_NOT_SOLID_UNION_OR_UNIVERSAL_CONTINUITY"
+    }
+  ],
+  "layout_actual_contours": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/CURRENT-MAT-ACTUAL-CONTOURS.json",
+    "sha256": "6c42210c660b4511aeb73df5424e8e7e98c754894f5b066dc3e6ff4b63b468d5"
+  },
+  "layout_measurements": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/CURRENT-LAYOUT-MEASUREMENTS.json",
+    "sha256": "6f33500546c778587d6796823c4c8b92ec358acf8d5da3abb0942a76de0b8a4b"
+  },
+  "scope": "All twelve actual front linework planes; no universal solid union or claimed back cross-sections. Matching back functional section evidence is in critical native paths.",
+  "layout_owner_and_image_correction": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/r02-owner-and-image-label-correction/LAYOUT-OWNER-AND-IMAGE-CORRECTION.json",
+    "sha256": "0c6dcf5b1c19959f229648231103bf0b14e2034d1927bb209c6d74f3c63bfe97"
+  },
+  "layout_measurement_scope": "EarlierGrayfloor exterior is not the nominal mat edge; its inward buffer mismatch is not a geometry defect. Read correction before using earlier measures."
+}

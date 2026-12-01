@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "design_id": "landscape-oval",
+  "revision": "r46-two-continuing-form-underside-returns-r01",
+  "criterion": "even_mat",
+  "decision": "PASS",
+  "blockers": [],
+  "reviewer": "Independent manufacturing reviewer /root/landscape_r36_current_whole_sculpture; not current geometry/native author",
+  "subjects": {
+    "config": "da98b437b6a440ad79b4bd3efea762a741282b9ecadb8311255d258ac3511ff6",
+    "front_mesh": "aa166f89556a931c66a2db84b59db3f1abd450152f1ddb9389225225585fbb4d",
+    "front_material": "266e57ba72a2a367c279f13b5dd43c867108c06a2c708dab327730cb7ec42a30",
+    "critical_sections": "e13cde8d3ace8178bf99012e9e7fdfdc77a0a5de31ed86a0a3e440aef4138cd8"
+  },
+  "scope": "PASS for constant nominal normal-offset oval construction supplied by actual composite low mat/rail, separate from ornamental occlusion and physical printed boundaries.",
+  "findings": [
+    "Exact nominal aperture reconstructs from quiet.buffer(−9.115754576285482 mm) to symmetric difference 2.7764e−15 mm² / Hausdorff 7.1056e−15 mm. Polygonal bbox cardinal gaps are 9.11577344/9.11577344/9.11576128/9.11576128 mm; nominal equality means the normal offset, not exact cardinal bbox equality.",
+    "The intentional photo aperture is excluded from required mat. Mat-WKT-alone deficit 9.3793 mm² is supplied by the actual low carved rail. Independent current positive-constituent lowmat Z.2 plus rail Z1.16 sections leave only 1.1356e−7 mm² numerical residue, entirely within a measured 1e−7 mm boundary probe. No exact Boolean-empty assertion, picture-aperture fill, or arbitrary added stock is used.",
+    "Current height process finishes Gray at TOP .36 and starts Black at .44. Actual intended-material whole views were inspected; ornamental overlap remains distinct from the nominal oval definition."
+  ],
+  "limits": [
+    "This is the nominal composite design basis. It does not certify constant visible clearance beneath each carved petal, exact all-height material-boundary equality, or physical mat color/edge tolerances."
+  ],
+  "evidence": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-r46-independent-current-native-manufacturing-2026-11-27/REVIEW.json",
+      "sha256": "2d016f6495bb5e842d14108efb649fc2c80cef81921ef1bbf704531fb375a0f5"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-r46-independent-current-native-manufacturing-2026-11-27/FIRST-RESPONSE.md",
+      "sha256": "96dd3cf3321cdef4ac604d0599e2bf69ec9b7a7d2085dcb269923589f22d5931"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-r46-independent-current-native-manufacturing-2026-11-27/INPUTS-AND-EVIDENCE.json",
+      "sha256": "5654b54a95d3189af4e5d70aa94290b958a8fdd04311504333d36e5dcbab78ed"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-r46-independent-current-native-manufacturing-2026-11-27/factory-attestations-r02/EXACT-INVENTORY-VERIFICATION.json",
+      "sha256": "064ae9e4256530258dd8723dbc57669f72c08c4e2b28a2fb018a522ccdb4fada"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-r46-independent-current-native-manufacturing-2026-11-27/CURRENT-COMPOSITE-NOMINAL-MAT.json",
+      "sha256": "4d73c14a901ffdd6b58a18793ba60e0682bef6b214dbf86822e2b292cd7b466d"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-r46-independent-current-native-manufacturing-2026-11-27/NOMINAL-MAT-OFFSET-RECONSTRUCTION.json",
+      "sha256": "7c0fcb356c9119b5f19f0e641777ae764904e97561a15813df942a4719b20026"
+    }
+  ],
+  "native_warning_exact": "It seems object Landscape R46 two finite root returns Gray then Black UNAPPROVED has floating regions. Please re-orient the object or enable support generation.",
+  "remaining_whole_no_prior_components": 3,
+  "remaining_start_flags": 246,
+  "authorization": {
+    "physical_print_approved": false,
+    "print_authorized": false,
+    "publication_authorized": false
+  }
+}

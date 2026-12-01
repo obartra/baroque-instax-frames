@@ -1,0 +1,143 @@
+{
+  "updated_utc": "2026-11-28T10:47:04.206429+00:00",
+  "goal_turn_classification": "PROGRESS",
+  "goal_status": "active",
+  "objective": "Finish8exactdigitalpairs +reusableANY-styletwo-stagefactory; no printing/publication.",
+  "digital_complete": [
+    "floral-cornersR44",
+    "landscape-ovalR46",
+    "acanthus-galleryR46"
+  ],
+  "digital_complete_count": 3,
+  "physical_complete_count": 0,
+  "authoritative_index": {
+    "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/COLLECTION.json",
+    "sha256": "95b7218d7eb29a95d23ee6bbcd78d0c5309ac85ec0d283ee73d7fc0528633568"
+  },
+  "previous_checkpoint": {
+    "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/goal-checkpoint-before-r42-body-2026-11-28.json",
+    "sha256": "abf684884352672b60badfccd46c692dbb71703039ab6c84be40a625bd20521f"
+  },
+  "any_style_factory_current": {
+    "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/any-style-streamlining-r08/IMPLEMENTATION-AND-CHECKS-r08.json",
+    "sha256": "3a979c8a64b4802a8208af54e356bbb07cc510c2402ab1fe315a4423aa822514"
+  },
+  "factory_operating_card": {
+    "path": "/Users/os/repos/baroque-instax-frames/docs/FRAME-FACTORY-QUICKSTART.md",
+    "sha256": "35f3d2fa2f1be98bf53ae36b1ccbe2a6c2f17fe4a88f213da85c581a404b84e1"
+  },
+  "any_style_pipeline_boundary": "2026-11-28 reaffirmed: researched/reviewed style concepts first, shared configuration-to-editable-pair manufacturing second. Reuse platform profiles/adapters and scripts, not Rococo motifs, old reviews or a budget for a new style. Current Instax-format qualification only; generic back and full raw-master replay remain open.",
+  "new_concrete_gains": [
+    "Canted R42 methodcorrectedbody terminal151.238s/2.846GB. Fixed incompleteMCcellattribution withstrictpositive/unchanged.8mmbound andsavedfullfield/allfacefailures. Actual20frontonly/installedgenuineviews built35.736s/3.104GB. Both currentindependentrolesREVISE lowerwhole-outlineuprights; no native. Differentwholelowerguard/domaincause nowactive.",
+    "SegmentalR29 actualwholepair terminal25.612s/3.36GB, onepositivefrontcomponent; matchingbackbyteunchanged. Complete12lowgroundcomponents/21holes/25returns retained. Twofullcapguardsfail; exactwhole+camera-facinglows reviewed. FrontsculpturescopedPASS; historian/designREVISErightshoulder/loweruprights; no native. Do notcap-patch/reslice beforewholeformfix.",
+    "BotanicalR24 source-only historical/designscopedPASS superseded forpromotionbyseparatecurrent sculptureREVISE(d1ff76ef\u2026) sleevesunderleaf/bowl/bud. RetiredblindwholeH0/Ppreservationasfinishmethod, nofittedpairprogressonrejectedbody.",
+    "Sharedconfiguredback driver fullargv/pathbindingbugfixed, independentlymocktested. Oneactualnative terminal1.708s/601MB; strictparse andsinglenormalreadback. ExactfullpathidentityFAIL81505vs81504, broad84coursechangesretainedevenwithoutordinalIDs. TwocollapsedfaceslocatedouterURrigidland, notactivepegstock; unresolvednotwaived.",
+    "Sharedconfiguredback actual98course81505command whole-native screen: zero no-priorbeadcomponents/zerostartflags, all3magnetborebridges anchoredbothends\u22645.8418mm. Fullfunctionalclearance/profile/sourceomissionstillneedcurrentqualification; no genericback/pairapproval.",
+    "ReusableANYstylecardnowrequirescamera-facingprimaryshapeviews, saveexpensiveintermediatesbeforeassertions, andseparateintendeduppercarvingfrombadAIrawlowerwallstock.",
+    "Whole saved Cantedrun audit identifiesactualcontrollingbadwallconstraints: completeflankfaces extendabove arbitrary4.24ceiling andoldfoldguards directlyholdthousandsofwallfaces, notusefulrootguards. Botanicaloldcore/cutterheightcauseidentified. Newauthorsimplement fullheightsemanticupperskin-selectionproducers; noanothermargin/ownershipproofloop."
+  ],
+  "current_evidence": {
+    "canted_body": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r42-whole-lower-source-return-readonly-preflight-r01/one-fixed-whole-lower-prospect-r02-certificate/ACTUAL-SOURCE-ONLY-PROSPECT-MANIFEST.json",
+      "sha256": "2f926afe1602643c4326272451a4e17602a8f2945424c8ab2a1a0598ad92c802"
+    },
+    "canted_views": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r42-whole-lower-source-return-readonly-preflight-r01/matched-current-views-r02-terminal-body/MANIFEST.json",
+      "sha256": "11a04e5d4fb514c35ba6dbb2e59ea645eccf14f0b2e44dd252c75a68b3e501fd"
+    },
+    "canted_current_historical": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-r42-current-independent-historical-design-firstpass-2026-11-28/REVIEW.json",
+      "sha256": "a18c71cc5b1df196c733c00e60dcc34b28ddaed1a2d90cf045f9085fedfbd55c"
+    },
+    "canted_current_sculpture": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-r42-independent-current-sculpture-2026-11-28/CURRENT-CRITERIA.json",
+      "sha256": "da9259e5d0e839e91e4d25e1dcad3c8ae17b6149c602cd51527f280a3fafc89c"
+    },
+    "segmental_body": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/segmental-arch/r29-grouped-anatomical-basal-heel-feasibility-r01/one-actual-grouped-source-pair-r01/AUTHOR-ACTUAL-PAIR-HANDOFF.json",
+      "sha256": "e4f32d5147b83e6d6f800a55753cf9ab6c5ab60abeb33c6e5ff46fdca18c4447"
+    },
+    "segmental_current_historical": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-r29-independent-historical-design-firstpass-2026-11-28/REVIEW.json",
+      "sha256": "9145691a8b322de2a467c867d5b4f125986ccbb2d7580053e706e19ae74b05ed"
+    },
+    "segmental_current_sculpture": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-r29-independent-current-appearance-2026-11-28/CURRENT-SCULPTURE-FINDING.json",
+      "sha256": "bb371c3ca1dcc5fad51d18cfe54cf49dfed075c71548f0a4ad9bdbc4f94eb981"
+    },
+    "botanical_current_sculpture": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-r24-independent-current-sculpture-2026-11-28/CURRENT-CRITERIA.json",
+      "sha256": "d1ff76ef158c11148667b2615b80c218eaf51f0fb33fe11da3fc2de1697a18b7"
+    },
+    "back_native": {
+      "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/configured-back-native-qualification-r01/NATIVE-EXECUTION.json",
+      "sha256": "0c409ef5382efef4eaed643d16b559d4316cf621e8521a33d0cc62256a463885"
+    },
+    "back_post_native": {
+      "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/configured-back-native-qualification-r01/POST-NATIVE-TERMINAL-AUTHOR-HANDOFF-r01.json",
+      "sha256": "fdf972dfd694982d30779f76632b042cdff496228f70446040c470b454def606"
+    },
+    "back_whole_native": {
+      "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/configured-back-native-qualification-r01/ACTUAL-WHOLE-NATIVE-SCREEN-AND-PARENTS-TERMINAL-r01.json",
+      "sha256": "bcf55bdb28e47a561df77bd28d3db238ea200a50ce47a825cd461b56e8f160be"
+    },
+    "canted_whole_cause": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r42-whole-lower-source-return-readonly-preflight-r01/saved-wall-cause-readback-r01/COMPLETE-SAVED-WALL-CAUSE-READBACK.json",
+      "sha256": "169300ac314a11575b5ad2eb0e7e93419e6e9569953ee0ba1a32bdf62d552ade"
+    },
+    "botanical_R25_readonly_guard_audit": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/botanical-garland/r25-designed-whole-lower-joins-prospect-r01/AUTHOR-AUDIT-AND-HANDOFF.json",
+      "sha256": "ffa30464f355cd60deb011ba2276e377d1117d81463c5c6666fd633715a17c57"
+    },
+    "sharedback_query_method": {
+      "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/configured-back-native-qualification-r01/DRAFT-MINIMAL-FUNCTIONAL-COURSE-QUERY-METHOD-r01.json",
+      "sha256": "cb71df90c1005c602d73a8d416f75b44828c389cbf74375564ad048438290b08"
+    }
+  },
+  "active_owner_work": [
+    {
+      "owner": "acanthus_r37_independent_sculpture",
+      "task": "Canted R43 executablefullheight lowerreform: retireglobalceiling/wholesaleoldfoldmasks, preserveactualuppers/returnedlips/moulding/mechanics/usefulroots. No bodyuntilrootreview."
+    },
+    {
+      "owner": "canted_r39_fresh_historical_evidence",
+      "task": "Botanical R25 executable source-only sharedfield/certificate adaptation fromfrozendesignedupperguard/rail/4heels; no bodyuntilrootreview."
+    },
+    {
+      "owner": "budget_guard_per_frame",
+      "task": "Implementreadonly whole35feature/full3Dcourse-slab native measurementadapter+adversecontrols; no liveevaluator/nativeuntilrootcodereview."
+    }
+  ],
+  "exact_live_or_latest_handles": {
+    "live_heavy_jobs": [],
+    "canted_body_session50870": "terminalsuccess0",
+    "canted_views_session22913": "terminalsuccess0",
+    "segmental_body_session17133": "terminalsuccess0",
+    "segmental_views_session5837": "terminalsuccess0",
+    "segmental_relight_session13398": "terminalsuccess0",
+    "back_native_session63810": "terminalsuccess0",
+    "back_parse_readback_session32054": "terminalsuccess0",
+    "back_delta_session69616": "terminalsuccess0",
+    "back_ordinalfree_delta_session88648": "terminalsuccess0",
+    "back_whole_native_session32530": "terminalsuccess0"
+  },
+  "resource_policy": {
+    "max_heavy_jobs": 2,
+    "max_each_RSS_bytes": 8589934592,
+    "body_native_floor_bytes": 8589934592,
+    "lightweight_cap_bytes": 1073741824,
+    "lightweight_output_bytes": 104857600,
+    "Floral_back_once_cap_bytes": 4294967296
+  },
+  "no_new_meshy_credits": true,
+  "print_authorized": false,
+  "publication_authorized": false,
+  "next_steps": [
+    "Review/releaseONE exact CantedR43 fullheightbody onceexecutableplanfrozen; no blanket4.24/allfoldguards. Judgeactualgenuinebodybeforeanynative.",
+    "Review/releaseONE exact BotanicalR25 fullheight source-onlybody onceadaptationfrozen; keepupperforms/rail andlocalsharedheels; nooldwholeH0/P/corecolumns.",
+    "Reviewnewsharedbackmeasurementadaptercode/adversecontrols/frozeninputs thenONE boundedactualfull-slab/whole-featuremeasurement. Independentengineeringdispositionneeded; genericconstructor/portraittailfixture stillopen.",
+    "SegmentalR29wholelowerdesignveto mustresolvebeforetwocapguardpatch/native. Preserve useful newlowgroundandallrawfailures.",
+    "Cushion/Portraitstillheld; applyvalidatedlowerselectionmethod, notnewsourceblindcurtains/per-tipposts.",
+    "8digitalpairs+genericfactoryremainobjective;3digital/0physical current, no print/pub."
+  ]
+}

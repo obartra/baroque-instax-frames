@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "status": "ALL_REQUIRED_CURRENT_MASTERS_NATIVE_MODELS_SETTINGS_GCODE_LITERAL_METADATA_VERIFIED",
+  "current_highprecision_masters": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-d14d-6468-unified-positive-basal-plan-2026-11-30/qualification-a091/circumscribed-coherent-return-preflight/one-body-CONTINUATION-RAW-UNAPPROVED/ACTUAL-SEGMENTAL-CIRCUMSCRIBED-RETURN-UNQUALIFIED.npz",
+      "sha256": "63533b747b22e315611c1834e7085114e9375f96bb2ac136ebbec87231e5e86f",
+      "bytes": 25270329,
+      "vertices": 937000,
+      "faces": 1874160,
+      "vertex_dtype": "float64",
+      "face_dtype": "uint64",
+      "role": "positive_normal_volume",
+      "installed_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental63533-grouped-ownform-receiver-plan-2026-11-30/one-existingbank-stock-maquette/raw/ACTUAL-EXISTINGBANK-OWN-ACANTHUS-STOCK-MAQUETTE-UNQUALIFIED.npz",
+      "sha256": "423c3a70dbad4a3994e665aa2d5ce9bce16f67af50a28e7f6264bdad1337a860",
+      "bytes": 224897,
+      "vertices": 12508,
+      "faces": 25008,
+      "vertex_dtype": "float64",
+      "face_dtype": "int64",
+      "role": "positive_normal_volume",
+      "installed_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental63533-grouped-ownform-receiver-plan-2026-11-30/two-normal-positive-return-trial/one-actual1098-saved-field-stock/input-plumbing-correction/output/ACTUAL-1098-ORIGINAL-CDT-SAVED-FIELD-CORRIDOR-UNQUALIFIED.npz",
+      "sha256": "99c51464789a48a7123745ce7e11ffbf2bbc216d27711374ece20e5d272cbfd7",
+      "bytes": 10482,
+      "vertices": 435,
+      "faces": 866,
+      "vertex_dtype": "float64",
+      "face_dtype": "int64",
+      "role": "positive_normal_volume",
+      "installed_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/segmental-arch/r27-even-mat-ray-derived-inset-r01/one-actual-current-pair-r01/Matching-Back-Assembled-UNAPPROVED.npz",
+      "sha256": "6468227a48b750a4b75956a0a43c590e71a24dc65d662b13c351a84ea64a9180",
+      "bytes": 257231,
+      "vertices": 15959,
+      "faces": 31950,
+      "vertex_dtype": "float64",
+      "face_dtype": "int64",
+      "role": "highprecision_matching_back"
+    }
+  ],
+  "exact_native_projects": [
+    {
+      "side": "front",
+      "archive": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/native-corrected/Segmental-Arch-Exact-N3-Sliced-CORRECTED-UNAPPROVED.3mf",
+        "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+        "bytes": 38270454
+      },
+      "normal_part_count": 3,
+      "settings_count": 643,
+      "all_crc_valid": true,
+      "embedded_gcode_sha256": "9e2d74a2d1dc96b3c3df99cd06e376ba1410b30e515d8f86d3e606e1cd230198",
+      "actual_full_model_object_counts": [
+        {
+          "member": "3D/Objects/object_1.model",
+          "id": "1",
+          "vertices": 937000,
+          "triangles": 1874160
+        },
+        {
+          "member": "3D/Objects/object_1.model",
+          "id": "2",
+          "vertices": 12508,
+          "triangles": 25008
+        },
+        {
+          "member": "3D/Objects/object_1.model",
+          "id": "3",
+          "vertices": 435,
+          "triangles": 866
+        }
+      ],
+      "poses_and_metadata_retained": true,
+      "height_events_semantically_unchanged": true
+    },
+    {
+      "side": "back",
+      "archive": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-matching-back-reconstruction-2026-12-01/native/Segmental-6468-Matching-Back-Sliced-RECONSTRUCTED-UNAPPROVED.3mf",
+        "sha256": "1413e0e7b4d376bfb5a407a4bad8e0abce9afbea6eb43f53bb5137d369ee71fc",
+        "bytes": 908928
+      },
+      "normal_part_count": 1,
+      "settings_count": 643,
+      "all_crc_valid": true,
+      "embedded_gcode_sha256": "470ea4a470cd5a57a7277ed904b54ef0d4e6e3b4fa109963fa725b8b40a161a1",
+      "actual_full_model_object_counts": [
+        {
+          "member": "3D/Objects/object_1.model",
+          "id": "1",
+          "vertices": 15959,
+          "triangles": 31950
+        }
+      ],
+      "poses_and_metadata_retained": true,
+      "height_events_semantically_unchanged": true
+    }
+  ],
+  "authorized_staging_inputs_only": [
+    {
+      "side": "front",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/editable-corrected/Segmental-Arch-Exact-N3-Editable-CORRECTED-UNAPPROVED.3mf",
+      "sha256": "4117053338ff5b262f0c7e8374b5138001e672d02192b7c2ded1c8d5d70ff094",
+      "bytes": 35032166,
+      "allocated_bytes": 35196928,
+      "nlink": 1,
+      "retained_literal_members": [
+        {
+          "original_member": "Metadata/model_settings.config",
+          "retained_file": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/front/Metadata/model_settings.config",
+            "sha256": "087dbbfa9517852ba7270d8d21d6536250b48af0e4f1029ffcaf419ffd8ba686",
+            "bytes": 2205
+          }
+        },
+        {
+          "original_member": "Metadata/project_settings.config",
+          "retained_file": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/front/Metadata/project_settings.config",
+            "sha256": "84e16dbdcdef5dc1e7a56a17237ccaab1dd2ee4ebd573bcb4d8018a3364116a1",
+            "bytes": 62766
+          }
+        },
+        {
+          "original_member": "[Content_Types].xml",
+          "retained_file": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/front/[Content_Types].xml",
+            "sha256": "4cecde2fa30a4860526249cac0b1ef34198c3e8948ba05e5c77a1a00a2caa693",
+            "bytes": 279
+          }
+        },
+        {
+          "original_member": "_rels/.rels",
+          "retained_file": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/front/_rels/.rels",
+            "sha256": "2bb31d16916b41f51f2d1d73302e301dca0f007c8eaf1c64e0a63e3021f01512",
+            "bytes": 221
+          }
+        },
+        {
+          "original_member": "Metadata/custom_gcode_per_layer.xml",
+          "retained_file": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/front/Metadata/custom_gcode_per_layer.xml",
+            "sha256": "506b66247974b8150b4b4f4557cab6ac51786d8da8e26f8c4fdb3d5db19c9f29",
+            "bytes": 241
+          }
+        }
+      ],
+      "recovery_geometry_master_refs": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-d14d-6468-unified-positive-basal-plan-2026-11-30/qualification-a091/circumscribed-coherent-return-preflight/one-body-CONTINUATION-RAW-UNAPPROVED/ACTUAL-SEGMENTAL-CIRCUMSCRIBED-RETURN-UNQUALIFIED.npz",
+          "sha256": "63533b747b22e315611c1834e7085114e9375f96bb2ac136ebbec87231e5e86f",
+          "bytes": 25270329,
+          "vertices": 937000,
+          "faces": 1874160,
+          "vertex_dtype": "float64",
+          "face_dtype": "uint64",
+          "role": "positive_normal_volume",
+          "installed_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/segmental63533-grouped-ownform-receiver-plan-2026-11-30/one-existingbank-stock-maquette/raw/ACTUAL-EXISTINGBANK-OWN-ACANTHUS-STOCK-MAQUETTE-UNQUALIFIED.npz",
+          "sha256": "423c3a70dbad4a3994e665aa2d5ce9bce16f67af50a28e7f6264bdad1337a860",
+          "bytes": 224897,
+          "vertices": 12508,
+          "faces": 25008,
+          "vertex_dtype": "float64",
+          "face_dtype": "int64",
+          "role": "positive_normal_volume",
+          "installed_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/segmental63533-grouped-ownform-receiver-plan-2026-11-30/two-normal-positive-return-trial/one-actual1098-saved-field-stock/input-plumbing-correction/output/ACTUAL-1098-ORIGINAL-CDT-SAVED-FIELD-CORRIDOR-UNQUALIFIED.npz",
+          "sha256": "99c51464789a48a7123745ce7e11ffbf2bbc216d27711374ece20e5d272cbfd7",
+          "bytes": 10482,
+          "vertices": 435,
+          "faces": 866,
+          "vertex_dtype": "float64",
+          "face_dtype": "int64",
+          "role": "positive_normal_volume",
+          "installed_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "side": "back",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-matching-back-reconstruction-2026-12-01/editable/Segmental-6468-Matching-Back-Editable-RECONSTRUCTED-UNAPPROVED.3mf",
+      "sha256": "7d830db322e363225ccea3161b69ee54ac7ada865ccdd4a1127782c995d01884",
+      "bytes": 406038,
+      "allocated_bytes": 409600,
+      "nlink": 1,
+      "retained_literal_members": [
+        {
+          "original_member": "Metadata/project_settings.config",
+          "retained_file": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/back/Metadata/project_settings.config",
+            "sha256": "e8cd115ecaf9c73a19fd7098c28f34ffd26f468be28fd0828e81f884aebc9d9c",
+            "bytes": 54871
+          }
+        },
+        {
+          "original_member": "Metadata/model_settings.config",
+          "retained_file": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/back/Metadata/model_settings.config",
+            "sha256": "7ca6a2f313b78d2701eab62072563c50647ef6c60fd206e4da3371d5c9431013",
+            "bytes": 918
+          }
+        },
+        {
+          "original_member": "[Content_Types].xml",
+          "retained_file": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/back/[Content_Types].xml",
+            "sha256": "4cecde2fa30a4860526249cac0b1ef34198c3e8948ba05e5c77a1a00a2caa693",
+            "bytes": 279
+          }
+        },
+        {
+          "original_member": "_rels/.rels",
+          "retained_file": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/retained-input-metadata/segmental-arch/back/_rels/.rels",
+            "sha256": "2bb31d16916b41f51f2d1d73302e301dca0f007c8eaf1c64e0a63e3021f01512",
+            "bytes": 221
+          }
+        }
+      ],
+      "recovery_geometry_master_refs": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/segmental-arch/r27-even-mat-ray-derived-inset-r01/one-actual-current-pair-r01/Matching-Back-Assembled-UNAPPROVED.npz",
+          "sha256": "6468227a48b750a4b75956a0a43c590e71a24dc65d662b13c351a84ea64a9180",
+          "bytes": 257231,
+          "vertices": 15959,
+          "faces": 31950,
+          "vertex_dtype": "float64",
+          "face_dtype": "int64",
+          "role": "highprecision_matching_back"
+        }
+      ]
+    }
+  ],
+  "input_logical_bytes": 35438204,
+  "input_allocated_bytes": 35606528,
+  "literal_original_settings_count": 637,
+  "current_native_settings_count": 643,
+  "input_skeleton_and_application": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/INPUT-MODEL-SKELETONS-NO-GEOMETRY.json",
+    "sha256": "525636a0c105b1e67395fd92eeff6194e8537f056bb570fcd39f5f4b0ac6f22e",
+    "bytes": 16481
+  },
+  "historical_source_execution_proofs_untouched": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/editable-corrected/STRICT-EDITABLE-RECONSTRUCTION.json",
+      "sha256": "9522d5f0fb3685c7d5ca3b83b803dbcc858e9724a1e62f1b34426a31b75c81a5",
+      "bytes": 7116
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/native-source-readback/REPORT.json",
+      "sha256": "3d2bacb48fd067b4bd4dcaebc19ef904d533c235b1de4d70ef7ab5742645b3eb",
+      "bytes": 596373
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/ACTUAL-ARCHIVE-PROCESS-AND-EMBEDDED-READBACK.json",
+      "sha256": "ad7aa9c3a81f01c9a3e2fe25de5ec282fd6d39be11f4aa7d23ca7d96e0ced383",
+      "bytes": 58882
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/FROZEN-CORRECTED-RECONSTRUCTION-PLAN.json",
+      "sha256": "c1652ecde87f0e7b5d06fe6741b9544e889bcf5f67a89547d7806316af7f8deb",
+      "bytes": 14011
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/prepare_exact_corrected.py",
+      "sha256": "51875b5052720e801848f299a0ed45365a6d150ceefd1cb16ca6524445e7ff57",
+      "bytes": 5593
+    }
+  ],
+  "original_source_archive_index": {
+    "path": "/Users/os/repos/baroque-instax-frames/archive/INDEX.json",
+    "sha256": "b780357a97db87e7ae42ad15b85bf256c3adfcaf982aa8f69795b5065bedcff8",
+    "bytes": 1049
+  },
+  "owner_bundle": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/native-as-project-role-addenda-r01/BUNDLE.json",
+    "sha256": "361bd2f06aeba304abd35fe98e687b5e56dbead4f31bae901a1b0f6028a55fef",
+    "bytes": 2158
+  },
+  "owner_addenda": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/native-as-project-role-addenda-r01/GROUND-AND-NATIVE-PATHS.json",
+      "sha256": "70ad928c3b23a7bdbce40ec34d6f4263a1229f6e59bb35565f6ecb9d12e4559c",
+      "bytes": 9214
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/native-as-project-role-addenda-r01/COLOR-AND-HEAT.json",
+      "sha256": "02fa38604ab42254a5af769c842f43a8dc45d542b57d057b67331a3aa3145c7d",
+      "bytes": 8759
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/native-as-project-role-addenda-r01/MANUFACTURING.json",
+      "sha256": "d4daff97fc06651c7ce10161c7cb55cbe93824f03ad8c2af46d2b4afce8e68cd",
+      "bytes": 9810
+    }
+  ],
+  "floral_input_retained": true,
+  "no_geometry_native_or_review_report_changes": true,
+  "no_byteidentical_zip_replay_claim": true
+}

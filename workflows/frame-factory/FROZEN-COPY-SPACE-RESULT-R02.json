@@ -1,0 +1,816 @@
+{
+  "status": "BYTE_IDENTICAL_FROZEN_REVIEW_COPIES_CONSOLIDATED_WITH_ISOLATED_APFS_CLONES",
+  "scope": "Only exactduplicate frozen-inputs; originals,currentartifacts,controls,allpathsandhashes retained. Different inodes, future writes isolated; no hardlinks.",
+  "prior_clone_isolation_evidence": "workflows/frame-factory/FROZEN-COPY-SPACE-RESULT-R01.json",
+  "files": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole13-architecture-contacts-2026-11-23/frozen-inputs/FLR-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FLR-exact.npz",
+      "sha256": "f402dacf1785e18668eeb4d1cc8b48cdb5102087c94f865ea69e9f4b6a02b07a",
+      "bytes": 19056856,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-FLR-middle-whole-grains-r15-2026-11-23/frozen-inputs/R14-body-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FLR-exact.npz",
+      "sha256": "f402dacf1785e18668eeb4d1cc8b48cdb5102087c94f865ea69e9f4b6a02b07a",
+      "bytes": 19056856,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole16-implementation-contacts-2026-11-23/frozen-inputs/FLR-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FLR-exact.npz",
+      "sha256": "f402dacf1785e18668eeb4d1cc8b48cdb5102087c94f865ea69e9f4b6a02b07a",
+      "bytes": 19056856,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-FLR15-whole-2026-11-23/frozen-inputs/body.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FLR-exact.npz",
+      "sha256": "f402dacf1785e18668eeb4d1cc8b48cdb5102087c94f865ea69e9f4b6a02b07a",
+      "bytes": 19056856,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole11-architecture-contacts-2026-11-23/frozen-inputs/FLR-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FLR-exact.npz",
+      "sha256": "f402dacf1785e18668eeb4d1cc8b48cdb5102087c94f865ea69e9f4b6a02b07a",
+      "bytes": 19056856,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole15-architecture-contacts-2026-11-23/frozen-inputs/FLR-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FLR-exact.npz",
+      "sha256": "f402dacf1785e18668eeb4d1cc8b48cdb5102087c94f865ea69e9f4b6a02b07a",
+      "bytes": 19056856,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole12-architecture-contacts-2026-11-23/frozen-inputs/FLR-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FLR-exact.npz",
+      "sha256": "f402dacf1785e18668eeb4d1cc8b48cdb5102087c94f865ea69e9f4b6a02b07a",
+      "bytes": 19056856,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-FUT-finer-upper-family-h10-2026-11-23/frozen-inputs/cross-organ/FLR-R16/FLR-body-r16-unchanged-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FLR-exact.npz",
+      "sha256": "f402dacf1785e18668eeb4d1cc8b48cdb5102087c94f865ea69e9f4b6a02b07a",
+      "bytes": 19056856,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/manufacturing-FLR-upper-whole-grains-r16-2026-11-23/frozen-inputs/FLR-body-r16-unchanged-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FLR-exact.npz",
+      "sha256": "f402dacf1785e18668eeb4d1cc8b48cdb5102087c94f865ea69e9f4b6a02b07a",
+      "bytes": 19056856,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/sculpture-FUT-finer-upper-family-h10-2026-11-23/frozen-inputs/body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-FUT-upper-receptacle-h9-2026-11-23/frozen-inputs/H7/body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/sculptural-target-botanical-2026-11-22/FUT-h7-whole-2026-11-23/frozen-inputs/body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-FUT-upper-hierarchy-a6-2026-11-23/frozen-inputs/BODY7-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/sculptural-target-botanical-2026-11-22/FUT-a5-body7-2026-11-23/frozen-inputs/frozen-build/body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/sculptural-target-botanical-2026-11-22/FUT-h5-whole-2026-11-23/frozen-inputs/author-packet/body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-FUT-root-embedding-body8-2026-11-23/frozen-inputs/botanical-FUT-combined-whole-v7-2026-11-23--body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-FUT-H6-BODY7-2026-11-23/frozen-inputs/body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole13-architecture-contacts-2026-11-23/frozen-inputs/FUT-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/manufacturing-FUT-whole-gathering-h7-2026-11-23/frozen-inputs/body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole16-implementation-contacts-2026-11-23/frozen-inputs/FUT-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole11-architecture-contacts-2026-11-23/frozen-inputs/FUT-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-FUT-complete-grains-a5-2026-11-23/frozen-inputs/BODY7-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole15-architecture-contacts-2026-11-23/frozen-inputs/FUT-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/manufacturing-FUT-root-embedding-body8-2026-11-23/frozen-inputs/BODY7-native.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole12-architecture-contacts-2026-11-23/frozen-inputs/FUT-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-FUT-finer-upper-family-h10-2026-11-23/frozen-inputs/H7/body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-FUT-upper-groups-h8-2026-11-23/frozen-inputs/H7/body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/FUT-exact.npz",
+      "sha256": "82909786973f2396a1d96c63931cf546ef3d91844b26bd742d7f694006d0fb18",
+      "bytes": 12316609,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-LM-whole-source-faces-a4-2026-11-23/frozen-inputs/LM3-whole-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/LM-exact.npz",
+      "sha256": "6d5fb5ba68193bd84117062b81d22303c68bb9dae8ea7b1458f3e16cda18a105",
+      "bytes": 8972162,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/sculptural-target-botanical-2026-11-22/LM3-whole-2026-11-23/frozen-inputs/author-packet/LM3-whole-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/LM-exact.npz",
+      "sha256": "6d5fb5ba68193bd84117062b81d22303c68bb9dae8ea7b1458f3e16cda18a105",
+      "bytes": 8972162,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole13-architecture-contacts-2026-11-23/frozen-inputs/LM-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/LM-exact.npz",
+      "sha256": "6d5fb5ba68193bd84117062b81d22303c68bb9dae8ea7b1458f3e16cda18a105",
+      "bytes": 8972162,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole16-implementation-contacts-2026-11-23/frozen-inputs/LM-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/LM-exact.npz",
+      "sha256": "6d5fb5ba68193bd84117062b81d22303c68bb9dae8ea7b1458f3e16cda18a105",
+      "bytes": 8972162,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole11-architecture-contacts-2026-11-23/frozen-inputs/LM-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/LM-exact.npz",
+      "sha256": "6d5fb5ba68193bd84117062b81d22303c68bb9dae8ea7b1458f3e16cda18a105",
+      "bytes": 8972162,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole15-architecture-contacts-2026-11-23/frozen-inputs/LM-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/LM-exact.npz",
+      "sha256": "6d5fb5ba68193bd84117062b81d22303c68bb9dae8ea7b1458f3e16cda18a105",
+      "bytes": 8972162,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole12-architecture-contacts-2026-11-23/frozen-inputs/LM-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/LM-exact.npz",
+      "sha256": "6d5fb5ba68193bd84117062b81d22303c68bb9dae8ea7b1458f3e16cda18a105",
+      "bytes": 8972162,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-CL-shared-branched-mother-r23-2026-11-23/frozen-inputs/03-body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/CL-exact.npz",
+      "sha256": "0690b9d6b7100e46d61442e55ce901ec1c70c3cb8f4f2f4622c68610585614a4",
+      "bytes": 18646540,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-CL-compatible-branched-leaf-r26-2026-11-23/frozen-inputs/native19.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/CL-exact.npz",
+      "sha256": "0690b9d6b7100e46d61442e55ce901ec1c70c3cb8f4f2f4622c68610585614a4",
+      "bytes": 18646540,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-CL19-whole-2026-11-23/frozen-inputs/body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/CL-exact.npz",
+      "sha256": "0690b9d6b7100e46d61442e55ce901ec1c70c3cb8f4f2f4622c68610585614a4",
+      "bytes": 18646540,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-CL-directed-leaf-patches-r24-2026-11-23/frozen-inputs/03-body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/CL-exact.npz",
+      "sha256": "0690b9d6b7100e46d61442e55ce901ec1c70c3cb8f4f2f4622c68610585614a4",
+      "bytes": 18646540,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-CL-compatible-gray-returns-r28-2026-11-23/frozen-inputs/native19.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/CL-exact.npz",
+      "sha256": "0690b9d6b7100e46d61442e55ce901ec1c70c3cb8f4f2f4622c68610585614a4",
+      "bytes": 18646540,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole13-architecture-contacts-2026-11-23/frozen-inputs/CL-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/CL-exact.npz",
+      "sha256": "0690b9d6b7100e46d61442e55ce901ec1c70c3cb8f4f2f4622c68610585614a4",
+      "bytes": 18646540,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole16-implementation-contacts-2026-11-23/frozen-inputs/CL-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/CL-exact.npz",
+      "sha256": "0690b9d6b7100e46d61442e55ce901ec1c70c3cb8f4f2f4622c68610585614a4",
+      "bytes": 18646540,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-CL-shared-sectional-leaf-r25-2026-11-23/frozen-inputs/native19.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/CL-exact.npz",
+      "sha256": "0690b9d6b7100e46d61442e55ce901ec1c70c3cb8f4f2f4622c68610585614a4",
+      "bytes": 18646540,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole11-architecture-contacts-2026-11-23/frozen-inputs/CL-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/CL-exact.npz",
+      "sha256": "0690b9d6b7100e46d61442e55ce901ec1c70c3cb8f4f2f4622c68610585614a4",
+      "bytes": 18646540,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-CL-whole-folded-faces-r22-2026-11-23/frozen-inputs/03-body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/CL-exact.npz",
+      "sha256": "0690b9d6b7100e46d61442e55ce901ec1c70c3cb8f4f2f4622c68610585614a4",
+      "bytes": 18646540,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-CL-preserved-source-faces-r27-2026-11-23/frozen-inputs/native19.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/CL-exact.npz",
+      "sha256": "0690b9d6b7100e46d61442e55ce901ec1c70c3cb8f4f2f4622c68610585614a4",
+      "bytes": 18646540,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole15-architecture-contacts-2026-11-23/frozen-inputs/CL-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/CL-exact.npz",
+      "sha256": "0690b9d6b7100e46d61442e55ce901ec1c70c3cb8f4f2f4622c68610585614a4",
+      "bytes": 18646540,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole12-architecture-contacts-2026-11-23/frozen-inputs/CL-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/CL-exact.npz",
+      "sha256": "0690b9d6b7100e46d61442e55ce901ec1c70c3cb8f4f2f4622c68610585614a4",
+      "bytes": 18646540,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole13-architecture-contacts-2026-11-23/frozen-inputs/LU-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/LU-exact.npz",
+      "sha256": "b55683c444b203effc2255d7b8ee011490bc738fc0376876637006d23fefbe67",
+      "bytes": 10533288,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole16-implementation-contacts-2026-11-23/frozen-inputs/LU-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/LU-exact.npz",
+      "sha256": "b55683c444b203effc2255d7b8ee011490bc738fc0376876637006d23fefbe67",
+      "bytes": 10533288,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole11-architecture-contacts-2026-11-23/frozen-inputs/LU-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/LU-exact.npz",
+      "sha256": "b55683c444b203effc2255d7b8ee011490bc738fc0376876637006d23fefbe67",
+      "bytes": 10533288,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole15-architecture-contacts-2026-11-23/frozen-inputs/LU-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/LU-exact.npz",
+      "sha256": "b55683c444b203effc2255d7b8ee011490bc738fc0376876637006d23fefbe67",
+      "bytes": 10533288,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-whole12-architecture-contacts-2026-11-23/frozen-inputs/LU-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-whole14-architecture-contacts-2026-11-23/frozen-inputs/whole14/LU-exact.npz",
+      "sha256": "b55683c444b203effc2255d7b8ee011490bc738fc0376876637006d23fefbe67",
+      "bytes": 10533288,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-r09-rim-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/botanical-garland/r09-inner-rim-foundation/pair-r01/Upper-Source-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/botanical-r09-rim-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/botanical-garland/r08-even-mat/pair-r01/Upper-Source-Posed.npz",
+      "sha256": "2497932e23222975837991c63122dcd6e8ac484c2262f08046b6f16f44e54f23",
+      "bytes": 21827597,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-r09-rim-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/botanical-garland/r09-inner-rim-foundation/pair-r02/Upper-Source-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/botanical-r09-rim-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/botanical-garland/r08-even-mat/pair-r01/Upper-Source-Posed.npz",
+      "sha256": "2497932e23222975837991c63122dcd6e8ac484c2262f08046b6f16f44e54f23",
+      "bytes": 21827597,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-r07-lift-sculpture-2026-11-26/frozen-inputs/009-Upper-Source-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/botanical-r09-rim-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/botanical-garland/r08-even-mat/pair-r01/Upper-Source-Posed.npz",
+      "sha256": "2497932e23222975837991c63122dcd6e8ac484c2262f08046b6f16f44e54f23",
+      "bytes": 21827597,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-r08-mat-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/botanical-garland/r08-even-mat/pair-r01/Upper-Source-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/botanical-r09-rim-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/botanical-garland/r08-even-mat/pair-r01/Upper-Source-Posed.npz",
+      "sha256": "2497932e23222975837991c63122dcd6e8ac484c2262f08046b6f16f44e54f23",
+      "bytes": 21827597,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-r08-mat-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/botanical-garland/r07-lower-housing/lift-pair-r01/Upper-Source-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/botanical-r09-rim-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/botanical-garland/r08-even-mat/pair-r01/Upper-Source-Posed.npz",
+      "sha256": "2497932e23222975837991c63122dcd6e8ac484c2262f08046b6f16f44e54f23",
+      "bytes": 21827597,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-r08-mat-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/botanical-garland/r08-even-mat/pair-r01/Front-Legacy-Blind-Sockets.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/botanical-r09-rim-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/botanical-garland/r08-even-mat/pair-r01/Front-Legacy-Blind-Sockets.npz",
+      "sha256": "5e2843f64bb4b6db19e5e3f13708467b35f33969149de34c15dccdabcf99850b",
+      "bytes": 21896621,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-affected-sculpture-2026-11-25/canted-octagon/frozen-inputs/PRIOR-FROZEN-Front-Black.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/canted-octagon/frozen-inputs/19-Front-Black.npz",
+      "sha256": "29c4b51411a6e31856c35828358ab1913808f6450c25c986634e206dda376dc7",
+      "bytes": 18056169,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/canted-octagon/frozen-inputs/33-Upper-Master-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/canted-octagon/frozen-inputs/20-Upper-Master-Posed.npz",
+      "sha256": "b779708e442b64af640382cad1baca9a82d6c172b70b627e059d71540774f3ac",
+      "bytes": 18497355,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-truevoid-bedding-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r05-architectural-body/coherent-underframe-r01/Upper-Master-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/canted-octagon/frozen-inputs/20-Upper-Master-Posed.npz",
+      "sha256": "b779708e442b64af640382cad1baca9a82d6c172b70b627e059d71540774f3ac",
+      "bytes": 18497355,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-truevoid-bedding-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r06-mask-native/truevoid-bedding-r01/pair/Upper-Master-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/canted-octagon/frozen-inputs/20-Upper-Master-Posed.npz",
+      "sha256": "b779708e442b64af640382cad1baca9a82d6c172b70b627e059d71540774f3ac",
+      "bytes": 18497355,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-truevoid-bedding-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r06-mask-native/truevoid-bedding-r01/pair/Upper-Source-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/canted-octagon/frozen-inputs/20-Upper-Master-Posed.npz",
+      "sha256": "b779708e442b64af640382cad1baca9a82d6c172b70b627e059d71540774f3ac",
+      "bytes": 18497355,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-affected-sculpture-2026-11-25/canted-octagon/frozen-inputs/004-Upper-Master-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/canted-octagon/frozen-inputs/20-Upper-Master-Posed.npz",
+      "sha256": "b779708e442b64af640382cad1baca9a82d6c172b70b627e059d71540774f3ac",
+      "bytes": 18497355,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-neck-underlay-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r06-mask-native/neck-underlay-r01/pair-bounded-r02/Upper-Master-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/canted-octagon/frozen-inputs/20-Upper-Master-Posed.npz",
+      "sha256": "b779708e442b64af640382cad1baca9a82d6c172b70b627e059d71540774f3ac",
+      "bytes": 18497355,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-neck-underlay-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r06-mask-native/even-mat6-r01/Upper-Master-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/canted-octagon/frozen-inputs/20-Upper-Master-Posed.npz",
+      "sha256": "b779708e442b64af640382cad1baca9a82d6c172b70b627e059d71540774f3ac",
+      "bytes": 18497355,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-r04-sculpture-2026-11-25/canted-octagon/frozen-inputs/07-Upper-Master-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/canted-octagon/frozen-inputs/20-Upper-Master-Posed.npz",
+      "sha256": "b779708e442b64af640382cad1baca9a82d6c172b70b627e059d71540774f3ac",
+      "bytes": 18497355,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-tangent-blend-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r06-mask-native/even-mat6-r01/Upper-Master-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/canted-octagon/frozen-inputs/20-Upper-Master-Posed.npz",
+      "sha256": "b779708e442b64af640382cad1baca9a82d6c172b70b627e059d71540774f3ac",
+      "bytes": 18497355,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-tangent-blend-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r06-mask-native/neck-tangent-blend-r01/pair/Upper-Master-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/canted-octagon/frozen-inputs/20-Upper-Master-Posed.npz",
+      "sha256": "b779708e442b64af640382cad1baca9a82d6c172b70b627e059d71540774f3ac",
+      "bytes": 18497355,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/canted-octagon/frozen-inputs/34-Front-Legacy-Blind-Sockets.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/canted-octagon/frozen-inputs/10-Front-Legacy-Blind-Sockets.npz",
+      "sha256": "b2f536f79188fd88ed90507004ba32d7dd4fe87f47884b9cdda2d8a1ee7f8b15",
+      "bytes": 18051970,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-affected-sculpture-2026-11-25/canted-octagon/frozen-inputs/015-Front-Legacy-Blind-Sockets.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/canted-octagon/frozen-inputs/10-Front-Legacy-Blind-Sockets.npz",
+      "sha256": "b2f536f79188fd88ed90507004ba32d7dd4fe87f47884b9cdda2d8a1ee7f8b15",
+      "bytes": 18051970,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-source-restored-sculpture-2026-11-25/botanical-garland/frozen-inputs/022-PRIOR-006-Front-Black.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-final-triad-sculpture-2026-11-25/botanical-garland/frozen-inputs/006-Front-Black.npz",
+      "sha256": "9ecb5564c5fdf65e0c8e963ea6c6b6de7e87513adf31c9f6737f1b6940801567",
+      "bytes": 19981051,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-r09-rim-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/botanical-garland/r01/raw/Botanical-Garland-r03-RAW.stl",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-final-triad-sculpture-2026-11-25/botanical-garland/frozen-inputs/000-Botanical-Garland-r03-RAW.stl",
+      "sha256": "20cc5951d77e44619b9248c6aa93a2b90ab779f03a0813ed6383738f1e3c930b",
+      "bytes": 71816384,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-r08-mat-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/botanical-garland/r01/raw/Botanical-Garland-r03-RAW.stl",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-final-triad-sculpture-2026-11-25/botanical-garland/frozen-inputs/000-Botanical-Garland-r03-RAW.stl",
+      "sha256": "20cc5951d77e44619b9248c6aa93a2b90ab779f03a0813ed6383738f1e3c930b",
+      "bytes": 71816384,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-source-restored-sculpture-2026-11-25/botanical-garland/frozen-inputs/044-Front-Legacy-Blind-Sockets.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-final-triad-sculpture-2026-11-25/botanical-garland/frozen-inputs/004-Front-Legacy-Blind-Sockets.npz",
+      "sha256": "ea8b508532fe10dac3903760d1d79f87126e40a6f47d051c9f18d457de501c56",
+      "bytes": 19976794,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-source-restored-sculpture-2026-11-25/botanical-garland/frozen-inputs/020-PRIOR-004-Front-Legacy-Blind-Sockets.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-final-triad-sculpture-2026-11-25/botanical-garland/frozen-inputs/004-Front-Legacy-Blind-Sockets.npz",
+      "sha256": "ea8b508532fe10dac3903760d1d79f87126e40a6f47d051c9f18d457de501c56",
+      "bytes": 19976794,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r08-source-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/cushion-cartouche/r01/raw/Cushion-Cartouche-r04-RAW.stl",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-final-triad-sculpture-2026-11-25/cushion-cartouche/frozen-inputs/000-Cushion-Cartouche-r04-RAW.stl",
+      "sha256": "b1d5d990406e413da0d940f3f97ba99f760023dde74d481b6a8cc8176c06ae48",
+      "bytes": 77269484,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-truevoid-bedding-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r06-mask-native/neck-tangent-blend-r01/pair/Adapted-Source.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/canted-truevoid-bedding-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r06-mask-native/truevoid-bedding-r01/pair/Adapted-Source.npz",
+      "sha256": "3814c55ea2496a3a1778575bde422d80625a10f7581c672c3448f0f0fd332191",
+      "bytes": 19177120,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-tangent-blend-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r06-mask-native/neck-tangent-blend-r01/pair/Adapted-Source.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/canted-truevoid-bedding-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r06-mask-native/truevoid-bedding-r01/pair/Adapted-Source.npz",
+      "sha256": "3814c55ea2496a3a1778575bde422d80625a10f7581c672c3448f0f0fd332191",
+      "bytes": 19177120,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-r09-footing-sculpture-2026-11-26/frozen-inputs/001-Source.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/landscape-oval/frozen-inputs/01-Source.npz",
+      "sha256": "0fb6cfb56bd7c6c79135e622a728d401428cdb23895a16b670eb9b6d51c613e2",
+      "bytes": 31047378,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-tangent-blend-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r06-mask-native/neck-tangent-blend-r01/pair/Front-Legacy-Blind-Sockets.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/canted-truevoid-bedding-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r06-mask-native/neck-tangent-blend-r01/pair/Front-Legacy-Blind-Sockets.npz",
+      "sha256": "888056a6ededc4eed26dc48d387c780cd7859909b35e6847e1e5ec4f0af62274",
+      "bytes": 18732455,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-r07-lift-sculpture-2026-11-26/frozen-inputs/013-Front-Legacy-Blind-Sockets.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/botanical-r09-rim-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/botanical-garland/r07-lower-housing/lift-pair-r01/Front-Legacy-Blind-Sockets.npz",
+      "sha256": "fc57ad4417118a8e55c51985dcb28780612b8cda286f1234ad63495140898192",
+      "bytes": 21888832,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-r08-mat-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/botanical-garland/r07-lower-housing/lift-pair-r01/Front-Legacy-Blind-Sockets.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/botanical-r09-rim-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/botanical-garland/r07-lower-housing/lift-pair-r01/Front-Legacy-Blind-Sockets.npz",
+      "sha256": "fc57ad4417118a8e55c51985dcb28780612b8cda286f1234ad63495140898192",
+      "bytes": 21888832,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-LM-receiving-whole-a1-2026-11-23/frozen-inputs/LU35-body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-LM-whole-source-faces-a4-2026-11-23/frozen-inputs/LU35-body-exact-solid.npz",
+      "sha256": "41d058dbc5aa7115328a3e3649c98efa8841e7d1c876b47545b5323529f5a5d3",
+      "bytes": 10534319,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-LM-unequal-whole-fans-a5-2026-11-23/frozen-inputs/LU35-body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-LM-whole-source-faces-a4-2026-11-23/frozen-inputs/LU35-body-exact-solid.npz",
+      "sha256": "41d058dbc5aa7115328a3e3649c98efa8841e7d1c876b47545b5323529f5a5d3",
+      "bytes": 10534319,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-LM1-whole-2026-11-23/frozen-inputs/frozen-inputs--LU35-body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-LM-whole-source-faces-a4-2026-11-23/frozen-inputs/LU35-body-exact-solid.npz",
+      "sha256": "41d058dbc5aa7115328a3e3649c98efa8841e7d1c876b47545b5323529f5a5d3",
+      "bytes": 10534319,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/sculptural-target-botanical-2026-11-22/LU-whole-v35-2026-11-23/frozen-inputs/07--body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-LM-whole-source-faces-a4-2026-11-23/frozen-inputs/LU35-body-exact-solid.npz",
+      "sha256": "41d058dbc5aa7115328a3e3649c98efa8841e7d1c876b47545b5323529f5a5d3",
+      "bytes": 10534319,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/sculptural-target-botanical-2026-11-22/LM2-whole-2026-11-23/frozen-inputs/frozen-inputs/LU35-body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-LM-whole-source-faces-a4-2026-11-23/frozen-inputs/LU35-body-exact-solid.npz",
+      "sha256": "41d058dbc5aa7115328a3e3649c98efa8841e7d1c876b47545b5323529f5a5d3",
+      "bytes": 10534319,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/sculptural-target-botanical-2026-11-22/LM3-whole-2026-11-23/frozen-inputs/author-packet/frozen-inputs/LU35-body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-LM-whole-source-faces-a4-2026-11-23/frozen-inputs/LU35-body-exact-solid.npz",
+      "sha256": "41d058dbc5aa7115328a3e3649c98efa8841e7d1c876b47545b5323529f5a5d3",
+      "bytes": 10534319,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-LM-complete-C-sections-a2b-2026-11-23/frozen-inputs/LU35-body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-LM-whole-source-faces-a4-2026-11-23/frozen-inputs/LU35-body-exact-solid.npz",
+      "sha256": "41d058dbc5aa7115328a3e3649c98efa8841e7d1c876b47545b5323529f5a5d3",
+      "bytes": 10534319,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-LM-divided-whole-tissue-a6-2026-11-23/frozen-inputs/LU35-body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-LM-whole-source-faces-a4-2026-11-23/frozen-inputs/LU35-body-exact-solid.npz",
+      "sha256": "41d058dbc5aa7115328a3e3649c98efa8841e7d1c876b47545b5323529f5a5d3",
+      "bytes": 10534319,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-LM-complete-faces-a3-2026-11-23/frozen-inputs/LU35-body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-LM-whole-source-faces-a4-2026-11-23/frozen-inputs/LU35-body-exact-solid.npz",
+      "sha256": "41d058dbc5aa7115328a3e3649c98efa8841e7d1c876b47545b5323529f5a5d3",
+      "bytes": 10534319,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/sculptural-target-botanical-2026-11-22/FUT-h7-whole-2026-11-23/frozen-inputs/FUT-centre-h7.stl",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-FUT-upper-receptacle-h9-2026-11-23/frozen-inputs/H7/FUT-centre-h7.stl",
+      "sha256": "e7d647b8d3ee9de20eafa0be1e471823c936c10104ae029537c8a5790b6a9a43",
+      "bytes": 14981884,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/manufacturing-FUT-whole-gathering-h7-2026-11-23/frozen-inputs/FUT-centre-h7.stl",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-FUT-upper-receptacle-h9-2026-11-23/frozen-inputs/H7/FUT-centre-h7.stl",
+      "sha256": "e7d647b8d3ee9de20eafa0be1e471823c936c10104ae029537c8a5790b6a9a43",
+      "bytes": 14981884,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-FUT-finer-upper-family-h10-2026-11-23/frozen-inputs/H7/FUT-centre-h7.stl",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-FUT-upper-receptacle-h9-2026-11-23/frozen-inputs/H7/FUT-centre-h7.stl",
+      "sha256": "e7d647b8d3ee9de20eafa0be1e471823c936c10104ae029537c8a5790b6a9a43",
+      "bytes": 14981884,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-FUT-upper-groups-h8-2026-11-23/frozen-inputs/H7/FUT-centre-h7.stl",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-FUT-upper-receptacle-h9-2026-11-23/frozen-inputs/H7/FUT-centre-h7.stl",
+      "sha256": "e7d647b8d3ee9de20eafa0be1e471823c936c10104ae029537c8a5790b6a9a43",
+      "bytes": 14981884,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/floral-corners/frozen-inputs/33-Upper-Master-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/floral-corners/frozen-inputs/20-Upper-Master-Posed.npz",
+      "sha256": "26a02253e1a414033fbe7f12cee045508b6fb7f96fd790de6824e94aa1f8d11a",
+      "bytes": 17061024,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-local-root-sculpture-2026-11-26/floral-corners/frozen-inputs/001-Upper-Master-Posed.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/floral-corners/frozen-inputs/20-Upper-Master-Posed.npz",
+      "sha256": "26a02253e1a414033fbe7f12cee045508b6fb7f96fd790de6824e94aa1f8d11a",
+      "bytes": 17061024,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/floral-corners/frozen-inputs/34-Front-Legacy-Blind-Sockets.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/floral-corners/frozen-inputs/10-Front-Legacy-Blind-Sockets.npz",
+      "sha256": "40cce96f221a27007f4769eac605f2b875cc8fa0e8cf8056d6b38ff84e7a1e58",
+      "bytes": 16458854,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-local-root-sculpture-2026-11-26/floral-corners/frozen-inputs/004-Front-Legacy-Blind-Sockets.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/floral-corners/frozen-inputs/10-Front-Legacy-Blind-Sockets.npz",
+      "sha256": "40cce96f221a27007f4769eac605f2b875cc8fa0e8cf8056d6b38ff84e7a1e58",
+      "bytes": 16458854,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-FUT-root-embedding-body8-2026-11-23/frozen-inputs/botanical-FUT-full-gray-return-v5-2026-11-23--body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/sculptural-target-botanical-2026-11-22/FUT-whole-body-v5-2026-11-23/frozen-inputs/03--body-exact-solid.npz",
+      "sha256": "dfc74cb7414063c6fb3a152426c173ea4eb887503aa98abe797a2ad0f9df710e",
+      "bytes": 12271954,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/manufacturing-FUT-root-embedding-body8-2026-11-23/frozen-inputs/BODY5-native.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/sculptural-target-botanical-2026-11-22/FUT-whole-body-v5-2026-11-23/frozen-inputs/03--body-exact-solid.npz",
+      "sha256": "dfc74cb7414063c6fb3a152426c173ea4eb887503aa98abe797a2ad0f9df710e",
+      "bytes": 12271954,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-neck-underlay-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r06-mask-native/even-mat6-r01/Front-Legacy-Blind-Sockets.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-affected-sculpture-2026-11-25/canted-octagon/frozen-inputs/001-Front-Legacy-Blind-Sockets.npz",
+      "sha256": "a8df8ae944a6e2738286acbb7802fd0926625c179094f8eb1ac07013d8ef6311",
+      "bytes": 18051391,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-tangent-blend-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r06-mask-native/even-mat6-r01/Front-Legacy-Blind-Sockets.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-affected-sculpture-2026-11-25/canted-octagon/frozen-inputs/001-Front-Legacy-Blind-Sockets.npz",
+      "sha256": "a8df8ae944a6e2738286acbb7802fd0926625c179094f8eb1ac07013d8ef6311",
+      "bytes": 18051391,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-ground-mask-sculpture-2026-11-25/acanthus-gallery/frozen-inputs/001-Source.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-affected-sculpture-2026-11-25/acanthus-gallery/frozen-inputs/001-Source.npz",
+      "sha256": "d0ddbdb84cb5e965d9373d2abb0998234f89d939153000aed5d3888c593f5bd3",
+      "bytes": 17293004,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-r04-sculpture-2026-11-25/acanthus-gallery/frozen-inputs/Source.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-affected-sculpture-2026-11-25/acanthus-gallery/frozen-inputs/001-Source.npz",
+      "sha256": "d0ddbdb84cb5e965d9373d2abb0998234f89d939153000aed5d3888c593f5bd3",
+      "bytes": 17293004,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-ground-mask-sculpture-2026-11-25/acanthus-gallery/frozen-inputs/021-Front-Legacy-Blind-Sockets.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/collection-affected-sculpture-2026-11-25/acanthus-gallery/frozen-inputs/016-Front-Legacy-Blind-Sockets.npz",
+      "sha256": "296a452a68cd95cea190caf84978bc886b14f92c25161d6ed59cc7eab096e9a5",
+      "bytes": 16733833,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-FLR-broad-interlocking-bodies-a12-2026-11-23/frozen-inputs/00-FLR-body-centre-basin-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-FLR-whole-root-r13-2026-11-23/frozen-inputs/A12-body-exact.npz",
+      "sha256": "a7940e542acab43f6ba14a580a07a4244918454163c2b4dfe5b612acc23cf583",
+      "bytes": 18774405,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-tangent-blend-sculpture-2026-11-26/frozen-inputs/quality/canted-neck-underlay-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r06-mask-native/neck-underlay-r01/pair-bounded-r02/Front-Legacy-Blind-Sockets.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/canted-neck-underlay-sculpture-2026-11-26/frozen-inputs/studies/frame-renewal/canted-octagon/r06-mask-native/neck-underlay-r01/pair-bounded-r02/Front-Legacy-Blind-Sockets.npz",
+      "sha256": "5541d7fad3dd2f1740fd7b77b4764cc8be0c4a963f759e515eced1281fb57e70",
+      "bytes": 18057266,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/manufacturing-FUT-root-embedding-body8-2026-11-23/frozen-inputs/BODY6-native.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-FUT-root-embedding-body8-2026-11-23/frozen-inputs/botanical-FUT-medium-left-pose-v6-2026-11-23--body-exact-solid.npz",
+      "sha256": "09ab0f1213ee2cab5921fd069fef51aae068b231f5f065745217d579843a574f",
+      "bytes": 12316178,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/historical-LU31-2026-11-23/frozen-inputs/06-body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/historical-LU32-2026-11-23/frozen-inputs/06-body-exact-solid.npz",
+      "sha256": "de08c10cf2dd2efb091c8279121c7200f21b7dc8d5ca28c84977078b68c44f54",
+      "bytes": 10481275,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-FLR-broad-interlocking-bodies-a12-2026-11-23/frozen-inputs/04-body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-FLR-source-grain-a7-2026-11-23/frozen-inputs/botanical-FLR-whole-carving-v3-2026-11-23--body-exact-solid.npz",
+      "sha256": "cc4a946e6b14034b7338a8a8982b6aa79409d6fdf1c8e9a5c25b96aff073b765",
+      "bytes": 18792128,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-FLR-rooted-gathering-a10-2026-11-23/frozen-inputs/botanical-FLR-whole-carving-v3-2026-11-23--body-exact-solid.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/author-FLR-source-grain-a7-2026-11-23/frozen-inputs/botanical-FLR-whole-carving-v3-2026-11-23--body-exact-solid.npz",
+      "sha256": "cc4a946e6b14034b7338a8a8982b6aa79409d6fdf1c8e9a5c25b96aff073b765",
+      "bytes": 18792128,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/author-FUT-interlocking-head-h11-2026-11-23/frozen-inputs/BODY8-parent-exact.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/manufacturing-FUT-root-embedding-body8-2026-11-23/frozen-inputs/BODY8-native.npz",
+      "sha256": "58bb49e47139e974ff4283b21ba0531d1b7229f4aea1209a76c138f29f57f757",
+      "bytes": 12317603,
+      "separate_inode": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-r08-collar-sculpture-2026-11-26/frozen-inputs/003-Front-Legacy-Blind-Sockets.npz",
+      "source": "/Users/os/repos/baroque-instax-frames/quality/landscape-r09-footing-sculpture-2026-11-26/frozen-inputs/002-Front-Legacy-Blind-Sockets.npz",
+      "sha256": "a09a23b2072712e29f5faa29d34eca1ee3b977e073bb6c06640eeb73cc4f4d19",
+      "bytes": 31134855,
+      "separate_inode": true
+    }
+  ],
+  "logical_duplicate_bytes_consolidated": 2008412685,
+  "observed_free_change_bytes": 815161344,
+  "filesystem_change_not_exclusive_measurement": true,
+  "created_at": "2026-11-26T07:22:57.358820+00:00"
+}

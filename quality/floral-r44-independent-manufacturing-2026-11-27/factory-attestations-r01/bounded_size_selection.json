@@ -1,0 +1,57 @@
+{
+  "design_id": "floral-corners",
+  "revision": "r44-local-roots-combined-r01",
+  "decision": "PASS",
+  "blockers": [],
+  "reviewer": {
+    "owner": "/root/r34_manufacturing_intake",
+    "role": "independent manufacturing reviewer",
+    "authored_R44_geometry": false,
+    "exposure": "Prior R34\u2013R44 source/native diagnostic context and root status messages; exact subjects independently checked. Not described as blind or as the maker."
+  },
+  "scope": "Bounded current digital engineering/manufacturing for a controlled prototype; not dispatch, physical qualification, publication or another role approval.",
+  "installed_verification": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/floral-r44-independent-manufacturing-2026-11-27/factory-attestations-r01/SUBJECT-AND-INSTALLED-VERIFICATION.json",
+    "sha256": "ea4e3d5be3c5239f25bfe7a77576f587ce87b4f5dca70956526394ec5f54e3e0"
+  },
+  "reviewer_disposition": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/floral-r44-independent-manufacturing-2026-11-27/DISPOSITION-R03.json",
+    "sha256": "da2e8771ec3154755b7f6b843d370d84736c4314ab15be9f30e2497ac41a59a6"
+  },
+  "physical_risks_retained": [
+    "Six internal unsupported-start contexts retained with complete commanded-parent/source/older-stock evidence.",
+    "First-layer entry toe/numerical wall witnesses are disclosed, not an exact all-volume-profile claim.",
+    "Native bead nominal shape, physical bridging/adhesion and material dimensional spread uncalibrated.",
+    "Independent whole native appearance/historical/formal review cannot be substituted by manufacturing intake."
+  ],
+  "print_authorized": false,
+  "publication_authorized": false,
+  "criterion": "bounded_size_selection",
+  "subjects": {
+    "source": "577029c7e3b2c30bd504e2fe80f3bb3394a5bc614e954e63a36d94d2c2106b44",
+    "config": "7c94714e9c6b22598176cd6ed600d0500a9297fabc126d37b292a5c8f6a2552d",
+    "front_mesh": "c648966083754188806077435b46e41d3dc0184f86cad8cd69258be806dfcbdd",
+    "back_mesh": "7bb0eed3f3f2979c63d993a1b821fcfb95ffda913b6c6d2e21b880d04240ad33"
+  },
+  "observations": [
+    "I reviewed the declared same-source {143,148}mm cohort under fixed room, quiet-center and unchanged-outline method.143 misses19.141073mm\u00b2 of necessary room-guard source coverage;18.870361mm\u00b2 is outside filled exterior source contours, not merely decorative holes.",
+    "148 is the sole completed/tested candidate in this declared cohort with current fit/native evidence. It preserves72.54494% nominal image area.",
+    "148 strict Boolean is_empty remainsFalse for12 retained seams. Raw positive triangles cover every representative/centroid/vertex probe; maximum perpendicular vertex distance to longest chord4.76647e-15mm. I classify representation seams without deleting polygons or using an area cutoff."
+  ],
+  "strongest_counterargument": "Only143 and148 were screened; smaller redesigned rails, intermediate sizes and global image maximization are untested. The source-footprint condition is specific to the current unchanged-outline construction.",
+  "acceptance_reasoning": "The draft explicitly says smallest_proven_feasible:false. I approve the bounded cohort selection and finite optical aperture sufficiency, not a global or interpolated minimum-size theorem.",
+  "evidence": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/floral-r44-independent-manufacturing-2026-11-27/BOUNDED-SIZE-FOLLOWUP-R02.json",
+      "sha256": "99f86c031e8f06c33a54494880a4adf1caecff9dd5d0f64530d569f776f58c98"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/floral-r44-independent-manufacturing-2026-11-27/SIZE148-RESIDUAL-RAW-TRIANGLE-PROBES.json",
+      "sha256": "8068519a53bb1b14b9877ee24603776a32d2253719eaef25de96455fb4e1ea70"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/floral-r40-manufacturing-intake-2026-11-26/bounded-size-selection-r01/INDEPENDENT-ENVELOPE-REVIEW.json",
+      "sha256": "d146a6e8a5978089190cff5f185ff990ce97ebc122c8c22d3bc54b8271110f4e"
+    }
+  ]
+}

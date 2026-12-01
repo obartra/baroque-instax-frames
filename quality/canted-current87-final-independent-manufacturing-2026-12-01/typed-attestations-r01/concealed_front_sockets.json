@@ -1,0 +1,78 @@
+{
+  "schema": "frame-factory-independent-criterion-attestation/v1",
+  "design_id": "canted-octagon",
+  "revision": "current-six-front-6f-back-digital-r01",
+  "claim": "period_inspired",
+  "reviewer": "/root/canted87_final_manufacturing",
+  "maker": false,
+  "attestation_kind": "Typed binding of existing independent current digital acceptance, not a review reset or new measurement.",
+  "source_role": "Current engineered sculptural master is first positive NPZ plus five other positives; untouched rawMeshy posedsource is archived and remains a separate historical origin, not newly reread master-intake certification.",
+  "independence": "Reviewer did not author the source/body, native engine output, parser or numerical assays. Whole actual object was inspected before peer verdicts in the bound original independent review.",
+  "decision_semantics": "PASS means independent acceptance within the stated bounded digital scope and explicit retained risks. It does not assert that every start is supported, every source bead is emitted, every relief is universally open, or physical fit/finish is validated. It does not authorize prototype dispatch, printing or publication.",
+  "prior_independent_acceptance": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current87-final-independent-manufacturing-2026-12-01/FROZEN-INDEPENDENT-MANUFACTURING-RECONCILIATION.json",
+    "sha256": "fedf209510b5d68e366505ae978f71594da00b1045826f563c9f944cfb04d55f"
+  },
+  "exact_pair_config": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/canted-octagon/EXACT-PAIR-CONFIG.json",
+    "sha256": "c5a6ee09c486d1b61c43d174317685235c8565fb963866626fd8f8f34edb8344"
+  },
+  "artifact_inventory": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/canted-octagon/ARTIFACT-INVENTORY.json",
+    "sha256": "c12b14e6cbc361ca866332c4bf1235d12873f367449aac197014564aa1ded903"
+  },
+  "draft_binding": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/canted-octagon/FACTORY-HANDOFF-DRAFT.json",
+    "sha256": "372caf0f8dbc5d31e5d10bb600b01bbb6c9fd438b3264a96a1c44a0389d37661"
+  },
+  "complete_assembly": "Exact config binds current engineered main positive bccbf and five additional positive normal parts, plus matching6f back. The source key is the main engineered master; the five parts remain distinct. Untouched raw Meshy source is archived lineage, not claimed production master intake.",
+  "controls": {
+    "new_body": false,
+    "new_native": false,
+    "native_parser_replay": false,
+    "new_measurement_or_test": false,
+    "index_changed": false,
+    "physical_test_claimed": false,
+    "majority_cancellation": false
+  },
+  "print_authorized": false,
+  "publication_authorized": false,
+  "physical_acceptance": false,
+  "criterion": "concealed_front_sockets",
+  "decision": "PASS",
+  "blockers": [],
+  "subjects": {
+    "front_mesh": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307",
+    "front_gcode": "507d31f544e4dd1e39473c1e883c048f1b5599276aa119224591cae37ebea147",
+    "critical_sections": "e039f50595d9bd4aff4743cf8ed2622670076b3a33012839d452f68333a41177",
+    "toolpath_critical": "2ef6e3bcb8262043f4059fc8dbe8662e7075281a2225d48645e4c68e8bac96ff"
+  },
+  "scope": "Three exact source-positioned original rear-entry blind sockets in current main/front assembly, open native cavities below closed face roofs and nominal installed full-peg clearance.",
+  "findings": [
+    "All171 literal source boundary incursions are classified by the retained coordinate-order ribbon; full unexplained residual is EMPTY. All171 native rows preserve the connected center-containing required cavity;159 contain full peg positive profiles and12 are above the tip.",
+    "All three source holes stop at source ceiling4.7 below the visible face; complete native ascending closure is reached atTOP4.76/4.84/4.84. Native holes remain open below their roofs.",
+    "Complete source-defined/current split prongs fit the connected native cavity. All185 whole-pair positive-overlap HEIGHT intersections are EMPTY, including183 nominal decimal-positive and2 literal floating boundary cases."
+  ],
+  "risks": [
+    "Finite bead/source boundary incursions are retained; source-perfect wall containment is not claimed.",
+    "The widened split-snap head crossing its narrower neck is intended elastic interference. Insertion/removal force, strain, fatigue and actual printed clearance are not digitally certified."
+  ],
+  "supporting_reports": {
+    "full_socket_snap_disposition": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-full-snap-boundary-interpretation-2026-12-01/SCOPED-FUNCTIONAL-SNAP-DISPOSITION.json",
+      "sha256": "4a0547256d1f1bc1ac351612fca5bc81d9742d408e6d53e6e41947b3aa5322ff"
+    },
+    "complete_front_roofs_room": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-independent-manufacturing-2026-12-01/current-front-socket-roof-room-front-checkpoint-r05/FRONT-CHECKPOINT.json.gz",
+      "sha256": "da615c8f82fb54bf3a9178ca0ec3ef68e7381b81077a9b75ef283296bfbffc8c"
+    },
+    "full_installed_HEIGHT": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/COMPLETE-ALL185-LITERAL-AND183-NOMINAL-HEIGHT-HANDOFF.json",
+      "sha256": "e20d3c315323824743dc4bacf5e3461b6d1168299a24d9423717eecc74c450c0"
+    },
+    "independent_acceptance": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current87-final-independent-manufacturing-2026-12-01/FROZEN-INDEPENDENT-MANUFACTURING-RECONCILIATION.json",
+      "sha256": "fedf209510b5d68e366505ae978f71594da00b1045826f563c9f944cfb04d55f"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "frozen_at_utc": "2026-11-30T16:55:42.217172+00:00",
+  "reviewer": "segmental423_independent_sculpture",
+  "role": "Independent sculpture and visible architecture",
+  "verdict": "PASS_SCOPED_VISIBLE_SCULPTURE_AND_FINITE_PRINCIPAL_ARCHITECTURE",
+  "exact_artifact": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/exact-six-normal-multipart-native-diagnostic/preparation-job/output/Exact-Positive-Volumes-Editable-UNAPPROVED.3mf",
+    "sha256": "812f8c9679c0caa4941fe2eec84c7bee4fedf5d9c0f7abd829c9c3230cfd3f2f"
+  },
+  "scope": "Exact editable archive812f8c with six separate normal parts: sourcebccbf, four exact underleaf stocks and complete canonicalwall1. Scoped actual-mesh visible sculpture review, plus finite section/opposed-view assessment at principal underflower rail/mat overlaps. No complete manufacturing/hardware/native/physical gate or print/publication approval.",
+  "evidence_manifest": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted812f8c-independent-sculpture-architecture-2026-11-30/INSPECTED-EVIDENCE.json",
+    "sha256": "629e264fe0275757678cf53903b11fc8d7d6bee20bc7dd4542b33a9d9da7ac89"
+  },
+  "whole_first_response": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted812f8c-independent-sculpture-architecture-2026-11-30/WHOLE-FIRST-FROZEN.json",
+    "sha256": "c2460f100fb77253e0e5dfe7c8da888d8b78f7470265459089c9b7605a55aa4e"
+  },
+  "calibration_reused": {
+    "response": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental423-independent-sculpture-architecture-2026-11-30/BLIND-CALIBRATION-FROZEN.json",
+      "sha256": "3c14dd31adcaac8174d500b2e9c23e13d35485f253d5368dfe7e6e2fd8c0c3a2"
+    },
+    "grading": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental423-independent-sculpture-architecture-2026-11-30/CURATOR-CONTROL-GRADING.json",
+      "sha256": "1736a2f6fa15d2f86a94692710f56a24aaa1e01d733234ba1bfb9f15acc6259a"
+    },
+    "scope": "Previously frozen 8/8 source-relative category sensitivity only; no historical authentication, fine cup/toolpath or physical calibration."
+  },
+  "independence_disclosure": "Whole current archive views frozen before prep/readback, baseline detail reports or prior outcomes. No maker review, old review or current peer judgment used to decide verdict. Root clarified finite architecture scope after initial uncertainty; the final decision rests on the named current geometry evidence, not a desired outcome.",
+  "criteria": [
+    {
+      "criterion": "Complete upper cups, curled lips and turnbacks",
+      "verdict": "PASS",
+      "observation": "The three principal flowers retain distinct centres, concave cups, undulating petals, folded rim returns and substantial lower bowl volume in their front and opposed source-bccbf detail views. Exact six-part whole views retain the same upper silhouette and height hierarchy. Bottom volute retains an open rolled throat and a differentiated central return; the nearby four-stock comparisons do not fill its upper opening.",
+      "reasoning": "The current four additions show as basal underside infills in diagnostic views rather than material crossing cup interiors or upper leaf turns. Six-part whole views include canonical wall1 and show no upper intrusion. Retained source coordinates alone were not used as the preservation argument.",
+      "counterexample_search": "Inspected upper-right flower lower lip, left flower root and forward turned petal, lower-left flower cup/rail meeting, and bottom central rolled throat. No clipped lip, flattened cup or buried upper return located.",
+      "limits": "Detailed cup views are exact bccbf and four-stock maquette context; the sixth wall is included in exact-archive whole views but lacks its own local sculpture view. Hardware mouth/root remains outside this appearance pass."
+    },
+    {
+      "criterion": "Local underside stock and exterior bays",
+      "verdict": "PASS",
+      "observation": "UR-leaf, UL-spray, BOTTOM-volute and LR-leaf stocks fill low gaps beneath their own lobes. UR LOW-A and isolated LOW-B change an airy lower gap into a broader plain underside; UL-spray isolated LOW-A/B fills several lower pockets under one spray; LR isolated A/B adds a low sloping underside; bottom stock closes a small lower lip pocket. Those are real source-relative morphology changes. Upper fingers/spines and outside scroll openings remain separately legible.",
+      "reasoning": "At whole scale the new mass stays local under the existing leaf/volute footprint, preserving projecting ornament and an articulated outline. Neither current exact archive nor comparison details shows a broad envelope sheet or a tall wall climbing around complete upper forms. Short planar basal contact edges and local gap infill are within the user direction. Reported four-stock Z maxima are 1.6mm; this metadata supports locality but does not substitute for the visual assessment.",
+      "counterexample_search": "Strongest contrary evidence is UL-spray isolated LOW-B and UR isolated LOW-B: formerly separate lower rear bays are partly merged by a plain backing. I checked these against opposed A views and whole front/rear/bottom context. The merger is below the own lobe; the complete upper curl and exterior silhouette remain visible rather than becoming an extruded cutout.",
+      "limits": "Visual acceptance does not prove minimum added volume, all internal intersections or useful support-free ancestry."
+    },
+    {
+      "criterion": "Recognizable moulded rail and principal underflower architectural path",
+      "verdict": "PASS_SCOPED_FINITE_EVIDENCE",
+      "observation": "Raised canted moulding is legible on all exposed octagonal courses and enters/exits each principal flower overlap without a located abrupt cut, duplicate profile or stock-buried exposed rail. Existing bccbf allheight sections at left flower Y9, right-flower radial and lower-left-flower radial show raised stock and low mat material through the sampled overlaps; bottom-right landing and bottom foreground strip provide neighbouring architectural checks. Opposed flower views show how the source-integrated course meets the carved flower roots.",
+      "reasoning": "The retained integrated source can own the hidden course; a separate analytic sweep is unnecessary. Evidence is the actual raised section shape together with the visible entry/exit and root reading, not mere occupancy of a flower XY column. Current low stocks do not visibly replace the raised course or intrude into the upper flower/rail relation.",
+      "counterexample_search": "Searched the upper-right inboard flower/rail meeting for the scalloped stand-like strip, left-flower lower course for abrupt truncation, and lower-left mitre/flower root for a buried bead. The source has a deliberately integrated underflower transition; in supplied opposed views it remains coherent with exposed moulding and no clipped profile was located.",
+      "limits": "This is finite evidence at three principal flower overlaps and neighbouring sections, not a theorem about every point or azimuth. Saved sections are of exact bccbf, so their reuse is bounded to unchanged source geometry; current complete assembly is assessed in whole archive views and stock-local comparisons."
+    },
+    {
+      "criterion": "Even nominal mat and whole composition",
+      "verdict": "PASS_SCOPED_VISIBLE_MAT_CONTINUITY",
+      "observation": "The source/current front maintains a canted octagonal gray mat with consistent visible architectural offsets around its straight and diagonal edges. The three underflower section cuts retain the low mat sheet through the sampled overlap, while the actual flower projections occlude it naturally. No isolated gray hole, stepped boundary caused by the new stocks, or exposed gap is located.",
+      "reasoning": "Natural petal occlusion does not make an otherwise continuous mat defective. The four local additions do not redraw the aperture or substitute a black strip for its visible gray area.",
+      "counterexample_search": "Compared all exposed sides and three flower interfaces, including source alone and current whole front/intended panels. The mat remains visually broad relative to the opening, as recorded before reports; this pass concerns continuity/even reading and does not certify that the user accepts this exact proportion.",
+      "limits": "No new measurement or user proportion approval inferred. Mathematical global offset accuracy, photograph crop and physical masking/fit are separate claims."
+    }
+  ],
+  "strongest_counterexample": "UL-spray isolated LOW-B and UR isolated LOW-B show real closure/merger of lower rear pockets into plain local backing. This is a visible cost, not proof of unchanged sculpture from retained source coordinates. Opposed views preserve the full upper lobe/curl and whole articulated silhouette; it is an allowed local underside adaptation in this scoped review.",
+  "least_certain_region": "Canonicalwall1 local mouth/root and the fine underflower interfaces between sampled section planes. Complete six-part whole images include the wall and show no located visible intrusion, but do not establish its local mechanical state. The three principal overlap sections and opposed views suffice only for the finite architectural claim stated.",
+  "remaining_evidence": [
+    "Actual deposited union/overlap behaviour, first roots and every changed native path require separate manufacturing evidence for this exact six-normal archive.",
+    "Canonicalwall1 socket mouth/root, complete original snaps/blind roofs, matching back, room, insertion, masking and fit remain outside this sculpture pass.",
+    "Material preview is not evidence of native material sequence, adhesion or physical detail survival.",
+    "Visible mat breadth is recorded, with no inferred user acceptance of this exact proportion. Historical identity and physical/publication acceptance are unclaimed."
+  ],
+  "no_print_or_publication_authorization": true,
+  "no_geometry_or_native_mutation": true
+}

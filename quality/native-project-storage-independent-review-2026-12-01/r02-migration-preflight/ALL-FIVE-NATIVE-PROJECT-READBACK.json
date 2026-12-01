@@ -1,0 +1,2671 @@
+{
+  "schema_version": 1,
+  "scope": "Read-only content preflight, not owner attestations",
+  "scans": [
+    {
+      "design_id": "acanthus-gallery",
+      "handoff": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/digital-handoff-r02-current-collector/FACTORY-HANDOFF-EMBEDDED-OUTPUTS.json",
+        "sha256": "b1cd1a83c089aa24a5c35a215911d26aebb8ac3b829e7a450dcb3ce869ee36f5",
+        "bytes": 20506
+      },
+      "native_projects": {
+        "front": {
+          "archive": {
+            "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/native-one-trial-r01/Process-Trial-Sliced-UNAPPROVED.3mf",
+            "sha256": "b8f41f85761e1ffd025a1501d2f3a06dee0a089744b669858ea928cd21794b00",
+            "bytes": 25139659
+          },
+          "unchanged_preexisting_native_sha256": "b8f41f85761e1ffd025a1501d2f3a06dee0a089744b669858ea928cd21794b00",
+          "full_model_objects": [
+            {
+              "member": "3D/Objects/object_1.model",
+              "id": "1",
+              "vertices": 90614,
+              "triangles": 181076
+            },
+            {
+              "member": "3D/Objects/object_1.model",
+              "id": "2",
+              "vertices": 490522,
+              "triangles": 981128
+            }
+          ],
+          "normal_part_count": 2,
+          "normal_part_metadata": [
+            {
+              "object_id": "3",
+              "object_metadata": {
+                "name": "Acanthus-R37-Current-Front UNAPPROVED LOCAL DIAGNOSTIC",
+                "extruder": "1",
+                "null": null
+              },
+              "parts": [
+                {
+                  "attributes": {
+                    "id": "1",
+                    "subtype": "normal_part",
+                    "uuid": "6884182a-a6c0-48e5-9440-5d6db0300818"
+                  },
+                  "metadata": {
+                    "name": "Front-Gray.npz",
+                    "matrix": "1 0 0 -0.0018138885498046875 0 1 0 -0.064134597778320312 0 0 1 0.18000000715255737 0 0 0 1",
+                    "source_file": "Front-Gray.npz",
+                    "source_object_id": "-1",
+                    "source_volume_id": "-1",
+                    "source_offset_x": "-0.0018138885498046875",
+                    "source_offset_y": "-0.064134597778320312",
+                    "source_offset_z": "0.18000000715255737",
+                    "extruder": "1"
+                  }
+                },
+                {
+                  "attributes": {
+                    "id": "2",
+                    "subtype": "normal_part",
+                    "uuid": "2a5fb0e7-4134-4daf-8667-3727feac3d0b"
+                  },
+                  "metadata": {
+                    "name": "Front-Black.npz",
+                    "matrix": "1 0 0 0 0 1 0 0 0 0 1 5.4912144541740417 0 0 0 1",
+                    "source_file": "Front-Black.npz",
+                    "source_object_id": "-1",
+                    "source_volume_id": "-1",
+                    "source_offset_x": "0",
+                    "source_offset_y": "0",
+                    "source_offset_z": "5.4912144541740417",
+                    "extruder": "2"
+                  }
+                }
+              ]
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "3",
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00000003-b1ec-4553-aec9-835e5b724bb4",
+              "transform": "1 0 0 0 1 0 0 0 1 128 128 0",
+              "printable": "1"
+            }
+          ],
+          "component_resources": [
+            {
+              "object_id": "3",
+              "components": [
+                {
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+                  "objectid": "1",
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010000-b206-40ff-9872-83e8017abed1",
+                  "transform": "1 0 0 0 1 0 0 0 1 -0.00181388855 -0.0641345978 0.180000007"
+                },
+                {
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+                  "objectid": "2",
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010001-b206-40ff-9872-83e8017abed1",
+                  "transform": "1 0 0 0 1 0 0 0 1 0 0 5.49121445"
+                }
+              ]
+            }
+          ],
+          "application_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "value": "BambuStudio-02.09.02.62"
+            },
+            {
+              "attributes": {
+                "name": "BambuStudio:3mfVersion"
+              },
+              "value": "1"
+            },
+            {
+              "attributes": {
+                "name": "Copyright"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "CreationDate"
+              },
+              "value": "2026-11-28"
+            },
+            {
+              "attributes": {
+                "name": "Description"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Designer"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerUserId"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "License"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ModificationDate"
+              },
+              "value": "2026-11-28"
+            },
+            {
+              "attributes": {
+                "name": "Origin"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileDescription"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileTitle"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Title"
+              },
+              "value": null
+            }
+          ],
+          "plate_and_instance_metadata": [
+            "<plate>\n    <metadata key=\"plater_id\" value=\"1\" />\n    <metadata key=\"plater_name\" value=\"Acanthus-R37-Current-Front UNAPPROVED LOCAL DIAGNOSTIC\" />\n    <metadata key=\"locked\" value=\"false\" />\n    <metadata key=\"filament_map_mode\" value=\"Auto For Flush\" />\n    <metadata key=\"filament_maps\" value=\"1 1\" />\n    <metadata key=\"filament_volume_maps\" value=\"0 0\" />\n    <metadata key=\"gcode_file\" value=\"Metadata/plate_1.gcode\" />\n    <metadata key=\"thumbnail_file\" value=\"Metadata/plate_1.png\" />\n    <metadata key=\"thumbnail_no_light_file\" value=\"Metadata/plate_no_light_1.png\" />\n    <metadata key=\"top_file\" value=\"Metadata/top_1.png\" />\n    <metadata key=\"pick_file\" value=\"Metadata/pick_1.png\" />\n    <model_instance>\n      <metadata key=\"object_id\" value=\"3\" />\n      <metadata key=\"instance_id\" value=\"0\" />\n      <metadata key=\"identify_id\" value=\"103\" />\n    </model_instance>\n  </plate>\n  "
+          ],
+          "settings_member": {
+            "zip_member": "Metadata/project_settings.config",
+            "sha256": "c156dad13babaa7bb73bdbb43e02149d6b2ca7a3e33d6df528f87f79da847cec",
+            "key_count": 643
+          },
+          "model_metadata_member": {
+            "zip_member": "Metadata/model_settings.config",
+            "sha256": "06c7698114eadb9650e70994456fcd134346cc5c77da6b097d26ec640cda6a45"
+          },
+          "input_settings_count": 637,
+          "actual_engine_settings_delta": {
+            "inherits_group": [
+              null,
+              [
+                "",
+                "",
+                "",
+                ""
+              ]
+            ],
+            "cross_part_color_penetration": [
+              null,
+              "1"
+            ],
+            "seam_embedded_headroom": [
+              null,
+              "0"
+            ],
+            "effect_plate_temp": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "effect_plate_temp_initial_layer": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "filament_dev_chamber_drying_time": [
+              [
+                "12.0",
+                "12.0"
+              ],
+              [
+                "12",
+                "12"
+              ]
+            ],
+            "version": [
+              "02.09.01.70",
+              "02.09.02.62"
+            ],
+            "filament_map_2": [
+              null,
+              [
+                "1"
+              ]
+            ]
+          },
+          "events_native": null,
+          "events_input": null,
+          "event_semantics_equal": true,
+          "gcode": {
+            "zip_member": "Metadata/plate_1.gcode",
+            "sha256": "3abe9d6a4437ffce55216f65f924571b440e04efe0f3e501166461fd613deeaa",
+            "matches_current_exact_bound_member": true
+          },
+          "recognized_project_members_present": true,
+          "normal_geometry_and_settings_not_modified": true
+        },
+        "back": {
+          "archive": {
+            "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/native/Candidate-Sliced-UNAPPROVED.3mf",
+            "sha256": "aa92839cb47d47291b5ff8c11ca47e578f31723d416b57ee652d1702de663a7a",
+            "bytes": 1623675
+          },
+          "unchanged_preexisting_native_sha256": "aa92839cb47d47291b5ff8c11ca47e578f31723d416b57ee652d1702de663a7a",
+          "full_model_objects": [
+            {
+              "member": "3D/Objects/object_1.model",
+              "id": "1",
+              "vertices": 36547,
+              "triangles": 73130
+            }
+          ],
+          "normal_part_count": 1,
+          "normal_part_metadata": [
+            {
+              "object_id": "2",
+              "object_metadata": {
+                "name": "Acanthus R46 Current Matching Back \u2014 UNAPPROVED OFFLINE DIAGNOSTIC",
+                "extruder": "1",
+                "null": null
+              },
+              "parts": [
+                {
+                  "attributes": {
+                    "id": "1",
+                    "subtype": "normal_part",
+                    "uuid": "0f999f33-463e-4066-9781-f0f07ad045cb"
+                  },
+                  "metadata": {
+                    "name": "Matching-Back-Legacy-Snaps.npz",
+                    "matrix": "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1",
+                    "source_file": "Matching-Back-PrintPose.npz",
+                    "source_object_id": "-1",
+                    "source_volume_id": "-1",
+                    "source_offset_x": "-1.5",
+                    "source_offset_y": "-3.467987060546875",
+                    "source_offset_z": "4"
+                  }
+                }
+              ]
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "2",
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00000002-b1ec-4553-aec9-835e5b724bb4",
+              "transform": "1 0 0 0 1 0 0 0 1 126.5 124.532013 4",
+              "printable": "1"
+            }
+          ],
+          "component_resources": [
+            {
+              "object_id": "2",
+              "components": [
+                {
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+                  "objectid": "1",
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010000-b206-40ff-9872-83e8017abed1",
+                  "transform": "1 0 0 0 1 0 0 0 1 0 0 0"
+                }
+              ]
+            }
+          ],
+          "application_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "value": "BambuStudio-02.09.02.62"
+            },
+            {
+              "attributes": {
+                "name": "BambuStudio:3mfVersion"
+              },
+              "value": "1"
+            },
+            {
+              "attributes": {
+                "name": "Copyright"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "CreationDate"
+              },
+              "value": "2026-11-28"
+            },
+            {
+              "attributes": {
+                "name": "Description"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Designer"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerUserId"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "License"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ModificationDate"
+              },
+              "value": "2026-11-28"
+            },
+            {
+              "attributes": {
+                "name": "Origin"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileDescription"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileTitle"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Title"
+              },
+              "value": null
+            }
+          ],
+          "plate_and_instance_metadata": [
+            "<plate>\n    <metadata key=\"plater_id\" value=\"1\" />\n    <metadata key=\"plater_name\" value=\"Acanthus R46 Current Matching Back \u2014 UNAPPROVED OFFLINE DIAGNOSTIC\" />\n    <metadata key=\"locked\" value=\"false\" />\n    <metadata key=\"filament_map_mode\" value=\"Auto For Flush\" />\n    <metadata key=\"filament_maps\" value=\"1\" />\n    <metadata key=\"filament_volume_maps\" value=\"0\" />\n    <metadata key=\"gcode_file\" value=\"Metadata/plate_1.gcode\" />\n    <metadata key=\"thumbnail_file\" value=\"Metadata/plate_1.png\" />\n    <metadata key=\"thumbnail_no_light_file\" value=\"Metadata/plate_no_light_1.png\" />\n    <metadata key=\"top_file\" value=\"Metadata/top_1.png\" />\n    <metadata key=\"pick_file\" value=\"Metadata/pick_1.png\" />\n    <model_instance>\n      <metadata key=\"object_id\" value=\"2\" />\n      <metadata key=\"instance_id\" value=\"0\" />\n      <metadata key=\"identify_id\" value=\"103\" />\n    </model_instance>\n  </plate>\n  "
+          ],
+          "settings_member": {
+            "zip_member": "Metadata/project_settings.config",
+            "sha256": "91dc21d592a6a18937c7c6a1720a8352ded23561cc8abe21781a1f4738d928c6",
+            "key_count": 643
+          },
+          "model_metadata_member": {
+            "zip_member": "Metadata/model_settings.config",
+            "sha256": "30bd26376d39ff1c495faa18877ac0837a94b98f7a05d5ae31d806e94f51e8eb"
+          },
+          "input_settings_count": 637,
+          "actual_engine_settings_delta": {
+            "inherits_group": [
+              null,
+              [
+                "",
+                "",
+                ""
+              ]
+            ],
+            "cross_part_color_penetration": [
+              null,
+              "1"
+            ],
+            "seam_embedded_headroom": [
+              null,
+              "0"
+            ],
+            "effect_plate_temp": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "effect_plate_temp_initial_layer": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "filament_dev_chamber_drying_time": [
+              [
+                "12.0"
+              ],
+              [
+                "12"
+              ]
+            ],
+            "version": [
+              "02.09.01.70",
+              "02.09.02.62"
+            ],
+            "filament_map_2": [
+              null,
+              [
+                "1"
+              ]
+            ]
+          },
+          "events_native": null,
+          "events_input": null,
+          "event_semantics_equal": true,
+          "gcode": {
+            "zip_member": "Metadata/plate_1.gcode",
+            "sha256": "97a17728020ea928c2a19f42d7f308295cb4535eb997e219532ea7c5aa8b1797",
+            "matches_current_exact_bound_member": true
+          },
+          "recognized_project_members_present": true,
+          "normal_geometry_and_settings_not_modified": true
+        }
+      },
+      "current_highprecision_mesh_bindings": [
+        {
+          "role": "front_mesh",
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/Production-Gray-Black-Literal-All-Faces.npz",
+          "sha256": "faaf86b3c94c6b5c8903dafc86fe35bfd655216deb78afd30661c3c3e7785cbf",
+          "bytes": 16976723
+        },
+        {
+          "role": "back_mesh",
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/one-matched-pair-r01/carrier-remnant-retirement-r01/Matching-Back-Assembled.npz",
+          "sha256": "3c57e99eeb30d4a544a40ff331248928fd5f5a44e8092c9e68e909e6c6ce13de",
+          "bytes": 517792
+        }
+      ],
+      "scope": "Own archive model/pose/metadata/settings/event/member readback, not fresh source-fidelity/manufacturing quality decision."
+    },
+    {
+      "design_id": "landscape-oval",
+      "handoff": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/digital-handoff-r01/FACTORY-HANDOFF-EMBEDDED-OUTPUTS.json",
+        "sha256": "f6221274e4ee47b426849e1d005c71b16d9d9e25b1d91bda90777759b12099eb",
+        "bytes": 22044
+      },
+      "native_projects": {
+        "front": {
+          "archive": {
+            "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/native-preparation-r01/Single-Body-Height-Sliced-UNAPPROVED.3mf",
+            "sha256": "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360",
+            "bytes": 37889805
+          },
+          "unchanged_preexisting_native_sha256": "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360",
+          "full_model_objects": [
+            {
+              "member": "3D/Objects/object_1.model",
+              "id": "1",
+              "vertices": 816743,
+              "triangles": 1631462
+            }
+          ],
+          "normal_part_count": 1,
+          "normal_part_metadata": [
+            {
+              "object_id": "2",
+              "object_metadata": {
+                "name": "Landscape R46 two finite root returns Gray then Black UNAPPROVED",
+                "extruder": "1",
+                "null": null
+              },
+              "parts": [
+                {
+                  "attributes": {
+                    "id": "1",
+                    "subtype": "normal_part",
+                    "uuid": "64525d63-31ec-4344-ae17-434f5bcbb5be"
+                  },
+                  "metadata": {
+                    "name": "Landscape R46 two finite root returns Gray then Black UNAPPROVED",
+                    "matrix": "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1",
+                    "source_file": "Landscape-R46-Front-Two-Continuous-Underside-Returns-Literal-UNAPPROVED.npz",
+                    "source_object_id": "-1",
+                    "source_volume_id": "-1",
+                    "source_offset_x": "0.87366104125976562",
+                    "source_offset_y": "0.98182487487792969",
+                    "source_offset_z": "6.076568603515625"
+                  }
+                }
+              ]
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "2",
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00000002-b1ec-4553-aec9-835e5b724bb4",
+              "transform": "1 0 0 0 1 0 0 0 1 128.873661 128.981825 6.0765686",
+              "printable": "1"
+            }
+          ],
+          "component_resources": [
+            {
+              "object_id": "2",
+              "components": [
+                {
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+                  "objectid": "1",
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010000-b206-40ff-9872-83e8017abed1",
+                  "transform": "1 0 0 0 1 0 0 0 1 0 0 0"
+                }
+              ]
+            }
+          ],
+          "application_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "value": "BambuStudio-02.09.02.62"
+            },
+            {
+              "attributes": {
+                "name": "BambuStudio:3mfVersion"
+              },
+              "value": "1"
+            },
+            {
+              "attributes": {
+                "name": "Copyright"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "CreationDate"
+              },
+              "value": "2026-11-27"
+            },
+            {
+              "attributes": {
+                "name": "Description"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Designer"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerUserId"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "License"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ModificationDate"
+              },
+              "value": "2026-11-27"
+            },
+            {
+              "attributes": {
+                "name": "Origin"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileDescription"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileTitle"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Title"
+              },
+              "value": null
+            }
+          ],
+          "plate_and_instance_metadata": [
+            "<plate>\n    <metadata key=\"plater_id\" value=\"1\" />\n    <metadata key=\"plater_name\" value=\"Landscape R46 two finite root returns Gray then Black UNAPPROVED\" />\n    <metadata key=\"locked\" value=\"false\" />\n    <metadata key=\"filament_map_mode\" value=\"Auto For Flush\" />\n    <metadata key=\"filament_maps\" value=\"1 1\" />\n    <metadata key=\"filament_volume_maps\" value=\"0 0\" />\n    <metadata key=\"gcode_file\" value=\"Metadata/plate_1.gcode\" />\n    <metadata key=\"thumbnail_file\" value=\"Metadata/plate_1.png\" />\n    <metadata key=\"thumbnail_no_light_file\" value=\"Metadata/plate_no_light_1.png\" />\n    <metadata key=\"top_file\" value=\"Metadata/top_1.png\" />\n    <metadata key=\"pick_file\" value=\"Metadata/pick_1.png\" />\n    <model_instance>\n      <metadata key=\"object_id\" value=\"2\" />\n      <metadata key=\"instance_id\" value=\"0\" />\n      <metadata key=\"identify_id\" value=\"103\" />\n    </model_instance>\n  </plate>\n  "
+          ],
+          "settings_member": {
+            "zip_member": "Metadata/project_settings.config",
+            "sha256": "595d6fcc3aa3e8a4e61048f96ac31a1d592e6d574dde2c551bfde50c8323b89d",
+            "key_count": 643
+          },
+          "model_metadata_member": {
+            "zip_member": "Metadata/model_settings.config",
+            "sha256": "7c4111ecfab118e58f5ef649d104169ab7acbbc06ea3b6fa8bb081babef024cc"
+          },
+          "input_settings_count": 637,
+          "actual_engine_settings_delta": {
+            "inherits_group": [
+              null,
+              [
+                "",
+                "",
+                "",
+                ""
+              ]
+            ],
+            "cross_part_color_penetration": [
+              null,
+              "1"
+            ],
+            "seam_embedded_headroom": [
+              null,
+              "0"
+            ],
+            "effect_plate_temp": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "effect_plate_temp_initial_layer": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "filament_dev_chamber_drying_time": [
+              [
+                "12.0",
+                "12.0"
+              ],
+              [
+                "12",
+                "12"
+              ]
+            ],
+            "version": [
+              "02.09.01.70",
+              "02.09.02.62"
+            ],
+            "filament_map_2": [
+              null,
+              [
+                "1"
+              ]
+            ]
+          },
+          "events_native": {
+            "layers": [
+              {
+                "top_z": "0.44",
+                "type": "2",
+                "extruder": "2",
+                "color": "#181818",
+                "extra": "",
+                "gcode": "tool_change"
+              }
+            ],
+            "modes": [
+              {
+                "value": "MultiAsSingle"
+              }
+            ]
+          },
+          "events_input": {
+            "layers": [
+              {
+                "top_z": "0.44",
+                "type": "2",
+                "extruder": "2",
+                "color": "#181818",
+                "extra": "",
+                "gcode": "tool_change"
+              }
+            ],
+            "modes": [
+              {
+                "value": "MultiAsSingle"
+              }
+            ]
+          },
+          "event_semantics_equal": true,
+          "gcode": {
+            "zip_member": "Metadata/plate_1.gcode",
+            "sha256": "bf69d418a8fed085538461372a19f801a69f7b45e8667a917aa04cafa30b6a93",
+            "matches_current_exact_bound_member": true
+          },
+          "recognized_project_members_present": true,
+          "normal_geometry_and_settings_not_modified": true
+        },
+        "back": {
+          "archive": {
+            "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r33-full-spring-preserved-continuous-room-cut-r01/native-r01/Landscape-R33-Back-Sliced-UNAPPROVED.3mf",
+            "sha256": "8444cbc6742c23c61e47bd23f32aedcca21ef0e3e541f08b8909a816f150a6cc",
+            "bytes": 1815284
+          },
+          "unchanged_preexisting_native_sha256": "8444cbc6742c23c61e47bd23f32aedcca21ef0e3e541f08b8909a816f150a6cc",
+          "full_model_objects": [
+            {
+              "member": "3D/Objects/object_1.model",
+              "id": "1",
+              "vertices": 39333,
+              "triangles": 78698
+            }
+          ],
+          "normal_part_count": 1,
+          "normal_part_metadata": [
+            {
+              "object_id": "2",
+              "object_metadata": {
+                "name": "Landscape R33 Back Room Allowance UNAPPROVED",
+                "extruder": "1",
+                "null": null
+              },
+              "parts": [
+                {
+                  "attributes": {
+                    "id": "1",
+                    "subtype": "normal_part",
+                    "uuid": "5e4bde41-69af-43f4-9a8b-40b32c550d8a"
+                  },
+                  "metadata": {
+                    "name": "Landscape R33 Back Room Allowance UNAPPROVED",
+                    "matrix": "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1",
+                    "source_file": "Matching-Back-Room-Allowance-UNAPPROVED.npz",
+                    "source_object_id": "-1",
+                    "source_volume_id": "-1",
+                    "source_offset_x": "0.40732192993164062",
+                    "source_offset_y": "-1",
+                    "source_offset_z": "4"
+                  }
+                }
+              ]
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "2",
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00000002-b1ec-4553-aec9-835e5b724bb4",
+              "transform": "1 0 0 0 1 0 0 0 1 128.407322 127 4",
+              "printable": "1"
+            }
+          ],
+          "component_resources": [
+            {
+              "object_id": "2",
+              "components": [
+                {
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+                  "objectid": "1",
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010000-b206-40ff-9872-83e8017abed1",
+                  "transform": "1 0 0 0 1 0 0 0 1 0 0 0"
+                }
+              ]
+            }
+          ],
+          "application_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "value": "BambuStudio-02.09.02.62"
+            },
+            {
+              "attributes": {
+                "name": "BambuStudio:3mfVersion"
+              },
+              "value": "1"
+            },
+            {
+              "attributes": {
+                "name": "Copyright"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "CreationDate"
+              },
+              "value": "2026-11-27"
+            },
+            {
+              "attributes": {
+                "name": "Description"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Designer"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerUserId"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "License"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ModificationDate"
+              },
+              "value": "2026-11-27"
+            },
+            {
+              "attributes": {
+                "name": "Origin"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileDescription"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileTitle"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Title"
+              },
+              "value": null
+            }
+          ],
+          "plate_and_instance_metadata": [
+            "<plate>\n    <metadata key=\"plater_id\" value=\"1\" />\n    <metadata key=\"plater_name\" value=\"Landscape R33 Back Room Allowance UNAPPROVED\" />\n    <metadata key=\"locked\" value=\"false\" />\n    <metadata key=\"filament_map_mode\" value=\"Auto For Flush\" />\n    <metadata key=\"filament_maps\" value=\"1\" />\n    <metadata key=\"filament_volume_maps\" value=\"0\" />\n    <metadata key=\"gcode_file\" value=\"Metadata/plate_1.gcode\" />\n    <metadata key=\"thumbnail_file\" value=\"Metadata/plate_1.png\" />\n    <metadata key=\"thumbnail_no_light_file\" value=\"Metadata/plate_no_light_1.png\" />\n    <metadata key=\"top_file\" value=\"Metadata/top_1.png\" />\n    <metadata key=\"pick_file\" value=\"Metadata/pick_1.png\" />\n    <model_instance>\n      <metadata key=\"object_id\" value=\"2\" />\n      <metadata key=\"instance_id\" value=\"0\" />\n      <metadata key=\"identify_id\" value=\"103\" />\n    </model_instance>\n  </plate>\n  "
+          ],
+          "settings_member": {
+            "zip_member": "Metadata/project_settings.config",
+            "sha256": "91dc21d592a6a18937c7c6a1720a8352ded23561cc8abe21781a1f4738d928c6",
+            "key_count": 643
+          },
+          "model_metadata_member": {
+            "zip_member": "Metadata/model_settings.config",
+            "sha256": "d95543165c9cad3fc44e0fa264bdf77e5387e9001026d680e8acecb3c2c9526a"
+          },
+          "input_settings_count": 637,
+          "actual_engine_settings_delta": {
+            "inherits_group": [
+              null,
+              [
+                "",
+                "",
+                ""
+              ]
+            ],
+            "cross_part_color_penetration": [
+              null,
+              "1"
+            ],
+            "seam_embedded_headroom": [
+              null,
+              "0"
+            ],
+            "effect_plate_temp": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "effect_plate_temp_initial_layer": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "filament_dev_chamber_drying_time": [
+              [
+                "12.0"
+              ],
+              [
+                "12"
+              ]
+            ],
+            "version": [
+              "02.09.01.70",
+              "02.09.02.62"
+            ],
+            "filament_map_2": [
+              null,
+              [
+                "1"
+              ]
+            ]
+          },
+          "events_native": null,
+          "events_input": null,
+          "event_semantics_equal": true,
+          "gcode": {
+            "zip_member": "Metadata/plate_1.gcode",
+            "sha256": "a0e015abe5ebfb7f9869d5d08096140c39f566143d77883d287b2725a5994055",
+            "matches_current_exact_bound_member": true
+          },
+          "recognized_project_members_present": true,
+          "normal_geometry_and_settings_not_modified": true
+        }
+      },
+      "current_highprecision_mesh_bindings": [
+        {
+          "role": "front_mesh",
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/one-batch-literal-body-r02-complete-vertex-hull/Landscape-R46-Front-Two-Continuous-Underside-Returns-Literal-UNAPPROVED.npz",
+          "sha256": "aa166f89556a931c66a2db84b59db3f1abd450152f1ddb9389225225585fbb4d",
+          "bytes": 19965670
+        },
+        {
+          "role": "back_mesh",
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r33-full-spring-preserved-continuous-room-cut-r01/one-complete-spring-preserved-cut-r01/Matching-Back-Room-Allowance-UNAPPROVED.npz",
+          "sha256": "4c5980752c459875b773539a80a411feb370d6cec978fa07dcbc2461745c56d8",
+          "bytes": 659459
+        }
+      ],
+      "scope": "Own archive model/pose/metadata/settings/event/member readback, not fresh source-fidelity/manufacturing quality decision."
+    },
+    {
+      "design_id": "floral-corners",
+      "handoff": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/digital-handoff-r01/FACTORY-HANDOFF-EMBEDDED-OUTPUTS.json",
+        "sha256": "50925fca0fbe5b5cc8827c78ae4e4f1bac5807e9dc63fa3d8d847ab4d271f24f",
+        "bytes": 16565
+      },
+      "native_projects": {
+        "front": {
+          "archive": {
+            "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/Process-Trial-Sliced-UNAPPROVED.3mf",
+            "sha256": "7269bb8d64caab6a99482b8e199778eee66282b49b0f5b62db2d68a98940d6ef",
+            "bytes": 33777580
+          },
+          "unchanged_preexisting_native_sha256": "7269bb8d64caab6a99482b8e199778eee66282b49b0f5b62db2d68a98940d6ef",
+          "full_model_objects": [
+            {
+              "member": "3D/Objects/object_1.model",
+              "id": "1",
+              "vertices": 102308,
+              "triangles": 200180
+            },
+            {
+              "member": "3D/Objects/object_1.model",
+              "id": "2",
+              "vertices": 572825,
+              "triangles": 1142246
+            }
+          ],
+          "normal_part_count": 2,
+          "normal_part_metadata": [
+            {
+              "object_id": "3",
+              "object_metadata": {
+                "name": "Floral-Corners-R40-Front UNAPPROVED LOCAL DIAGNOSTIC",
+                "extruder": "1",
+                "null": null
+              },
+              "parts": [
+                {
+                  "attributes": {
+                    "id": "1",
+                    "subtype": "normal_part",
+                    "uuid": "38ad5645-efc5-485d-88b9-e00525b3d128"
+                  },
+                  "metadata": {
+                    "name": "Front-Gray.npz",
+                    "matrix": "1 0 0 0.51897811889648438 0 1 0 0.56159782409667969 0 0 1 0.18000450730323792 0 0 0 1",
+                    "source_file": "Front-Gray.npz",
+                    "source_object_id": "-1",
+                    "source_volume_id": "-1",
+                    "source_offset_x": "0.51897811889648438",
+                    "source_offset_y": "0.56159782409667969",
+                    "source_offset_z": "0.18000450730323792",
+                    "extruder": "1"
+                  }
+                },
+                {
+                  "attributes": {
+                    "id": "2",
+                    "subtype": "normal_part",
+                    "uuid": "fd6e3a8d-63ff-468f-8bec-e895120f484f"
+                  },
+                  "metadata": {
+                    "name": "Front-Black.npz",
+                    "matrix": "1 0 0 0.4502410888671875 0 1 0 0.45667457580566406 0 0 1 5.1337856352329254 0 0 0 1",
+                    "source_file": "Front-Black.npz",
+                    "source_object_id": "-1",
+                    "source_volume_id": "-1",
+                    "source_offset_x": "0.4502410888671875",
+                    "source_offset_y": "0.45667457580566406",
+                    "source_offset_z": "5.1337856352329254",
+                    "extruder": "2"
+                  }
+                }
+              ]
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "3",
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00000003-b1ec-4553-aec9-835e5b724bb4",
+              "transform": "1 0 0 0 1 0 0 0 1 128 128 0",
+              "printable": "1"
+            }
+          ],
+          "component_resources": [
+            {
+              "object_id": "3",
+              "components": [
+                {
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+                  "objectid": "1",
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010000-b206-40ff-9872-83e8017abed1",
+                  "transform": "1 0 0 0 1 0 0 0 1 0.518978119 0.561597824 0.180004507"
+                },
+                {
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+                  "objectid": "2",
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010001-b206-40ff-9872-83e8017abed1",
+                  "transform": "1 0 0 0 1 0 0 0 1 0.450241089 0.456674576 5.13378564"
+                }
+              ]
+            }
+          ],
+          "application_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "value": "BambuStudio-02.09.02.62"
+            },
+            {
+              "attributes": {
+                "name": "BambuStudio:3mfVersion"
+              },
+              "value": "1"
+            },
+            {
+              "attributes": {
+                "name": "Copyright"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "CreationDate"
+              },
+              "value": "2026-11-27"
+            },
+            {
+              "attributes": {
+                "name": "Description"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Designer"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerUserId"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "License"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ModificationDate"
+              },
+              "value": "2026-11-27"
+            },
+            {
+              "attributes": {
+                "name": "Origin"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileDescription"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileTitle"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Title"
+              },
+              "value": null
+            }
+          ],
+          "plate_and_instance_metadata": [
+            "<plate>\n    <metadata key=\"plater_id\" value=\"1\" />\n    <metadata key=\"plater_name\" value=\"Floral-Corners-R40-Front UNAPPROVED LOCAL DIAGNOSTIC\" />\n    <metadata key=\"locked\" value=\"false\" />\n    <metadata key=\"filament_map_mode\" value=\"Auto For Flush\" />\n    <metadata key=\"filament_maps\" value=\"1 1\" />\n    <metadata key=\"filament_volume_maps\" value=\"0 0\" />\n    <metadata key=\"gcode_file\" value=\"Metadata/plate_1.gcode\" />\n    <metadata key=\"thumbnail_file\" value=\"Metadata/plate_1.png\" />\n    <metadata key=\"thumbnail_no_light_file\" value=\"Metadata/plate_no_light_1.png\" />\n    <metadata key=\"top_file\" value=\"Metadata/top_1.png\" />\n    <metadata key=\"pick_file\" value=\"Metadata/pick_1.png\" />\n    <model_instance>\n      <metadata key=\"object_id\" value=\"3\" />\n      <metadata key=\"instance_id\" value=\"0\" />\n      <metadata key=\"identify_id\" value=\"103\" />\n    </model_instance>\n  </plate>\n  "
+          ],
+          "settings_member": {
+            "zip_member": "Metadata/project_settings.config",
+            "sha256": "2e8b44f352da14c2981c7416d0be17fdf7947cb3adfae65b14dfc405b31df6fb",
+            "key_count": 643
+          },
+          "model_metadata_member": {
+            "zip_member": "Metadata/model_settings.config",
+            "sha256": "4aa6c61828d1e0be5732e1aaf581c6184c2ab49dd04ff6426f69f7582cc2df83"
+          },
+          "input_settings_count": 637,
+          "actual_engine_settings_delta": {
+            "inherits_group": [
+              null,
+              [
+                "",
+                "",
+                "",
+                ""
+              ]
+            ],
+            "cross_part_color_penetration": [
+              null,
+              "1"
+            ],
+            "seam_embedded_headroom": [
+              null,
+              "0"
+            ],
+            "effect_plate_temp": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "effect_plate_temp_initial_layer": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "filament_dev_chamber_drying_time": [
+              [
+                "12.0",
+                "12.0"
+              ],
+              [
+                "12",
+                "12"
+              ]
+            ],
+            "version": [
+              "02.09.01.70",
+              "02.09.02.62"
+            ],
+            "filament_map_2": [
+              null,
+              [
+                "1"
+              ]
+            ]
+          },
+          "events_native": null,
+          "events_input": null,
+          "event_semantics_equal": true,
+          "gcode": {
+            "zip_member": "Metadata/plate_1.gcode",
+            "sha256": "5eceeb754283a6e4098eb30764fedc02f3e2b66fcb89f9f1b0a058788e228e38",
+            "matches_current_exact_bound_member": true
+          },
+          "recognized_project_members_present": true,
+          "normal_geometry_and_settings_not_modified": true
+        },
+        "back": {
+          "archive": {
+            "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r40-cap-aware-matching-pair-r01/solid-source-underlay-r01/back-factory/native/Process-Trial-Sliced-UNAPPROVED.3mf",
+            "sha256": "b1aa27e0015b5875faa171bf71b6af88d7190aa31fd352721aab64bf1b94f38c",
+            "bytes": 1609215
+          },
+          "unchanged_preexisting_native_sha256": "b1aa27e0015b5875faa171bf71b6af88d7190aa31fd352721aab64bf1b94f38c",
+          "full_model_objects": [
+            {
+              "member": "3D/Objects/object_1.model",
+              "id": "1",
+              "vertices": 36766,
+              "triangles": 73564
+            }
+          ],
+          "normal_part_count": 1,
+          "normal_part_metadata": [
+            {
+              "object_id": "2",
+              "object_metadata": {
+                "name": "Floral-Corners-R40-Back UNAPPROVED LOCAL DIAGNOSTIC",
+                "extruder": "1",
+                "null": null
+              },
+              "parts": [
+                {
+                  "attributes": {
+                    "id": "1",
+                    "subtype": "normal_part",
+                    "uuid": "61d41f6a-6529-474d-8565-fbc0326fcd78"
+                  },
+                  "metadata": {
+                    "name": "Matching-Back-Legacy-Snaps.npz",
+                    "matrix": "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1",
+                    "source_file": "Matching-Back-Legacy-Snaps.npz",
+                    "source_object_id": "-1",
+                    "source_volume_id": "-1",
+                    "source_offset_x": "4.0146064758300781",
+                    "source_offset_y": "1.5733375549316406",
+                    "source_offset_z": "4"
+                  }
+                }
+              ]
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "2",
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00000002-b1ec-4553-aec9-835e5b724bb4",
+              "transform": "1 0 0 0 1 0 0 0 1 132.014606 129.573338 4",
+              "printable": "1"
+            }
+          ],
+          "component_resources": [
+            {
+              "object_id": "2",
+              "components": [
+                {
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+                  "objectid": "1",
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010000-b206-40ff-9872-83e8017abed1",
+                  "transform": "1 0 0 0 1 0 0 0 1 0 0 0"
+                }
+              ]
+            }
+          ],
+          "application_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "value": "BambuStudio-02.09.02.62"
+            },
+            {
+              "attributes": {
+                "name": "BambuStudio:3mfVersion"
+              },
+              "value": "1"
+            },
+            {
+              "attributes": {
+                "name": "Copyright"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "CreationDate"
+              },
+              "value": "2026-11-26"
+            },
+            {
+              "attributes": {
+                "name": "Description"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Designer"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerUserId"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "License"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ModificationDate"
+              },
+              "value": "2026-11-26"
+            },
+            {
+              "attributes": {
+                "name": "Origin"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileDescription"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileTitle"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Title"
+              },
+              "value": null
+            }
+          ],
+          "plate_and_instance_metadata": [
+            "<plate>\n    <metadata key=\"plater_id\" value=\"1\" />\n    <metadata key=\"plater_name\" value=\"Floral-Corners-R40-Back UNAPPROVED LOCAL DIAGNOSTIC\" />\n    <metadata key=\"locked\" value=\"false\" />\n    <metadata key=\"filament_map_mode\" value=\"Auto For Flush\" />\n    <metadata key=\"filament_maps\" value=\"1\" />\n    <metadata key=\"filament_volume_maps\" value=\"0\" />\n    <metadata key=\"gcode_file\" value=\"Metadata/plate_1.gcode\" />\n    <metadata key=\"thumbnail_file\" value=\"Metadata/plate_1.png\" />\n    <metadata key=\"thumbnail_no_light_file\" value=\"Metadata/plate_no_light_1.png\" />\n    <metadata key=\"top_file\" value=\"Metadata/top_1.png\" />\n    <metadata key=\"pick_file\" value=\"Metadata/pick_1.png\" />\n    <model_instance>\n      <metadata key=\"object_id\" value=\"2\" />\n      <metadata key=\"instance_id\" value=\"0\" />\n      <metadata key=\"identify_id\" value=\"103\" />\n    </model_instance>\n  </plate>\n  "
+          ],
+          "settings_member": {
+            "zip_member": "Metadata/project_settings.config",
+            "sha256": "91dc21d592a6a18937c7c6a1720a8352ded23561cc8abe21781a1f4738d928c6",
+            "key_count": 643
+          },
+          "model_metadata_member": {
+            "zip_member": "Metadata/model_settings.config",
+            "sha256": "380518de8cd507b9bf63296cd11174798e3a92502b2b137151d94d124be3a4b9"
+          },
+          "input_settings_count": 637,
+          "actual_engine_settings_delta": {
+            "inherits_group": [
+              null,
+              [
+                "",
+                "",
+                ""
+              ]
+            ],
+            "cross_part_color_penetration": [
+              null,
+              "1"
+            ],
+            "seam_embedded_headroom": [
+              null,
+              "0"
+            ],
+            "effect_plate_temp": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "effect_plate_temp_initial_layer": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "filament_dev_chamber_drying_time": [
+              [
+                "12.0"
+              ],
+              [
+                "12"
+              ]
+            ],
+            "version": [
+              "02.09.01.70",
+              "02.09.02.62"
+            ],
+            "filament_map_2": [
+              null,
+              [
+                "1"
+              ]
+            ]
+          },
+          "events_native": null,
+          "events_input": null,
+          "event_semantics_equal": true,
+          "gcode": {
+            "zip_member": "Metadata/plate_1.gcode",
+            "sha256": "c8079a055efced9288354fb6edd8d5b366e8248db8d1111ff3a532d0b540462f",
+            "matches_current_exact_bound_member": true
+          },
+          "recognized_project_members_present": true,
+          "normal_geometry_and_settings_not_modified": true
+        }
+      },
+      "current_highprecision_mesh_bindings": [
+        {
+          "role": "front_mesh",
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/pair/Front.npz",
+          "sha256": "c648966083754188806077435b46e41d3dc0184f86cad8cd69258be806dfcbdd",
+          "bytes": 18875565
+        },
+        {
+          "role": "back_mesh",
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/pair/Matching-Back.npz",
+          "sha256": "7bb0eed3f3f2979c63d993a1b821fcfb95ffda913b6c6d2e21b880d04240ad33",
+          "bytes": 538226
+        }
+      ],
+      "scope": "Own archive model/pose/metadata/settings/event/member readback, not fresh source-fidelity/manufacturing quality decision."
+    },
+    {
+      "design_id": "segmental-arch",
+      "handoff": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/r03-collected-current-digital-evidence/FACTORY-HANDOFF.json",
+        "sha256": "4f6ff4bc39c0fd1f49eeb774ea220982f3ace273c54b47160cb4c794cdc8b671",
+        "bytes": 23075
+      },
+      "native_projects": {
+        "front": {
+          "archive": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/native-corrected/Segmental-Arch-Exact-N3-Sliced-CORRECTED-UNAPPROVED.3mf",
+            "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+            "bytes": 38270454
+          },
+          "unchanged_preexisting_native_sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+          "full_model_objects": [
+            {
+              "member": "3D/Objects/object_1.model",
+              "id": "1",
+              "vertices": 937000,
+              "triangles": 1874160
+            },
+            {
+              "member": "3D/Objects/object_1.model",
+              "id": "2",
+              "vertices": 12508,
+              "triangles": 25008
+            },
+            {
+              "member": "3D/Objects/object_1.model",
+              "id": "3",
+              "vertices": 435,
+              "triangles": 866
+            }
+          ],
+          "normal_part_count": 3,
+          "normal_part_metadata": [
+            {
+              "object_id": "4",
+              "object_metadata": {
+                "name": "Segmental63533 +423 +99c514 earlierbank1098 corridor UNAPPROVED",
+                "extruder": "1",
+                "null": null
+              },
+              "parts": [
+                {
+                  "attributes": {
+                    "id": "1",
+                    "subtype": "normal_part",
+                    "uuid": "dfba0bb1-6f90-4c6b-a70d-857699f64d28"
+                  },
+                  "metadata": {
+                    "name": "CURRENT-63533-UNCHANGED",
+                    "matrix": "1 0 0 0 0 1 0 0 0 0 1 6.8149938583374023 0 0 0 1",
+                    "source_file": "ACTUAL-SEGMENTAL-CIRCUMSCRIBED-RETURN-UNQUALIFIED.npz",
+                    "source_object_id": "-1",
+                    "source_volume_id": "-1",
+                    "source_offset_x": "0",
+                    "source_offset_y": "0",
+                    "source_offset_z": "6.8149938583374023",
+                    "extruder": "1"
+                  }
+                },
+                {
+                  "attributes": {
+                    "id": "2",
+                    "subtype": "normal_part",
+                    "uuid": "fe90b06c-dc6b-4cb6-b927-4044197a884f"
+                  },
+                  "metadata": {
+                    "name": "EXISTINGBANK-OWN-ACANTHUS-RETURN",
+                    "matrix": "1 0 0 46.937749862670898 0 1 0 51.078996658325195 0 0 1 1.7043525343760848 0 0 0 1",
+                    "source_file": "ACTUAL-EXISTINGBANK-OWN-ACANTHUS-STOCK-MAQUETTE-UNQUALIFIED.npz",
+                    "source_object_id": "-1",
+                    "source_volume_id": "-1",
+                    "source_offset_x": "46.937749862670898",
+                    "source_offset_y": "51.078996658325195",
+                    "source_offset_z": "1.7043525343760848",
+                    "extruder": "1"
+                  }
+                },
+                {
+                  "attributes": {
+                    "id": "3",
+                    "subtype": "normal_part",
+                    "uuid": "17ea2457-b45c-42a0-b6d0-0f2ffd84f718"
+                  },
+                  "metadata": {
+                    "name": "EARLIERBANK-WHOLE1098-ORIGINAL-CDT-CORRIDOR",
+                    "matrix": "1 0 0 49.876689910888672 0 1 0 44.430553436279297 0 0 1 2.6200000643730164 0 0 0 1",
+                    "source_file": "ACTUAL-1098-ORIGINAL-CDT-SAVED-FIELD-CORRIDOR-UNQUALIFIED.npz",
+                    "source_object_id": "-1",
+                    "source_volume_id": "-1",
+                    "source_offset_x": "49.876689910888672",
+                    "source_offset_y": "44.430553436279297",
+                    "source_offset_z": "2.6200000643730164",
+                    "extruder": "1"
+                  }
+                }
+              ]
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "4",
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00000004-b1ec-4553-aec9-835e5b724bb4",
+              "transform": "1 0 0 0 1 0 0 0 1 128 128 0",
+              "printable": "1"
+            }
+          ],
+          "component_resources": [
+            {
+              "object_id": "4",
+              "components": [
+                {
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+                  "objectid": "1",
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010000-b206-40ff-9872-83e8017abed1",
+                  "transform": "1 0 0 0 1 0 0 0 1 0 0 6.81499386"
+                },
+                {
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+                  "objectid": "2",
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010001-b206-40ff-9872-83e8017abed1",
+                  "transform": "1 0 0 0 1 0 0 0 1 46.9377499 51.0789967 1.70435253"
+                },
+                {
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+                  "objectid": "3",
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010002-b206-40ff-9872-83e8017abed1",
+                  "transform": "1 0 0 0 1 0 0 0 1 49.8766899 44.4305534 2.62000006"
+                }
+              ]
+            }
+          ],
+          "application_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "value": "BambuStudio-02.09.02.62"
+            },
+            {
+              "attributes": {
+                "name": "BambuStudio:3mfVersion"
+              },
+              "value": "1"
+            },
+            {
+              "attributes": {
+                "name": "Copyright"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "CreationDate"
+              },
+              "value": "2026-12-01"
+            },
+            {
+              "attributes": {
+                "name": "Description"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Designer"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerUserId"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "License"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ModificationDate"
+              },
+              "value": "2026-12-01"
+            },
+            {
+              "attributes": {
+                "name": "Origin"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileDescription"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileTitle"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Title"
+              },
+              "value": null
+            }
+          ],
+          "plate_and_instance_metadata": [
+            "<plate>\n    <metadata key=\"plater_id\" value=\"1\" />\n    <metadata key=\"plater_name\" value=\"Segmental63533 +423 +99c514 earlierbank1098 corridor UNAPPROVED\" />\n    <metadata key=\"locked\" value=\"false\" />\n    <metadata key=\"filament_map_mode\" value=\"Auto For Flush\" />\n    <metadata key=\"filament_maps\" value=\"1 1\" />\n    <metadata key=\"filament_volume_maps\" value=\"0 0\" />\n    <metadata key=\"gcode_file\" value=\"Metadata/plate_1.gcode\" />\n    <metadata key=\"thumbnail_file\" value=\"Metadata/plate_1.png\" />\n    <metadata key=\"thumbnail_no_light_file\" value=\"Metadata/plate_no_light_1.png\" />\n    <metadata key=\"top_file\" value=\"Metadata/top_1.png\" />\n    <metadata key=\"pick_file\" value=\"Metadata/pick_1.png\" />\n    <model_instance>\n      <metadata key=\"object_id\" value=\"4\" />\n      <metadata key=\"instance_id\" value=\"0\" />\n      <metadata key=\"identify_id\" value=\"103\" />\n    </model_instance>\n  </plate>\n  "
+          ],
+          "settings_member": {
+            "zip_member": "Metadata/project_settings.config",
+            "sha256": "01010b5d2dde46b13b7f46408438aaed1af3e0c85905c6aa0f431b661accf23b",
+            "key_count": 643
+          },
+          "model_metadata_member": {
+            "zip_member": "Metadata/model_settings.config",
+            "sha256": "d4ae81a48ee47e9cc98be0e95ee3ce1f009a619174fac7dfff166863ad98dce5"
+          },
+          "input_settings_count": 637,
+          "actual_engine_settings_delta": {
+            "inherits_group": [
+              null,
+              [
+                "",
+                "",
+                "",
+                ""
+              ]
+            ],
+            "cross_part_color_penetration": [
+              null,
+              "1"
+            ],
+            "seam_embedded_headroom": [
+              null,
+              "0"
+            ],
+            "effect_plate_temp": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "effect_plate_temp_initial_layer": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "filament_dev_chamber_drying_time": [
+              [
+                "12.0",
+                "12.0"
+              ],
+              [
+                "12",
+                "12"
+              ]
+            ],
+            "version": [
+              "02.09.01.70",
+              "02.09.02.62"
+            ],
+            "filament_map_2": [
+              null,
+              [
+                "1"
+              ]
+            ]
+          },
+          "events_native": {
+            "layers": [
+              {
+                "top_z": "0.44",
+                "type": "2",
+                "extruder": "2",
+                "color": "#181818",
+                "extra": "",
+                "gcode": "tool_change"
+              }
+            ],
+            "modes": [
+              {
+                "value": "MultiAsSingle"
+              }
+            ]
+          },
+          "events_input": {
+            "layers": [
+              {
+                "top_z": "0.44",
+                "type": "2",
+                "extruder": "2",
+                "color": "#181818",
+                "extra": "",
+                "gcode": "tool_change"
+              }
+            ],
+            "modes": [
+              {
+                "value": "MultiAsSingle"
+              }
+            ]
+          },
+          "event_semantics_equal": true,
+          "gcode": {
+            "zip_member": "Metadata/plate_1.gcode",
+            "sha256": "9e2d74a2d1dc96b3c3df99cd06e376ba1410b30e515d8f86d3e606e1cd230198",
+            "matches_current_exact_bound_member": true
+          },
+          "recognized_project_members_present": true,
+          "normal_geometry_and_settings_not_modified": true
+        },
+        "back": {
+          "archive": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-matching-back-reconstruction-2026-12-01/native/Segmental-6468-Matching-Back-Sliced-RECONSTRUCTED-UNAPPROVED.3mf",
+            "sha256": "1413e0e7b4d376bfb5a407a4bad8e0abce9afbea6eb43f53bb5137d369ee71fc",
+            "bytes": 908928
+          },
+          "unchanged_preexisting_native_sha256": "1413e0e7b4d376bfb5a407a4bad8e0abce9afbea6eb43f53bb5137d369ee71fc",
+          "full_model_objects": [
+            {
+              "member": "3D/Objects/object_1.model",
+              "id": "1",
+              "vertices": 15959,
+              "triangles": 31950
+            }
+          ],
+          "normal_part_count": 1,
+          "normal_part_metadata": [
+            {
+              "object_id": "2",
+              "object_metadata": {
+                "name": "Segmental exact6468 fulloriginal matchingback UNAPPROVED",
+                "extruder": "1",
+                "null": null
+              },
+              "parts": [
+                {
+                  "attributes": {
+                    "id": "1",
+                    "subtype": "normal_part",
+                    "uuid": "374af4c3-1f65-404c-801a-5fd689cf20de"
+                  },
+                  "metadata": {
+                    "name": "Segmental R27 exact full matching back print pose",
+                    "matrix": "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1",
+                    "source_file": "EXACT-BACK-PRINT-POSE-SERIALIZATION.npz",
+                    "source_object_id": "-1",
+                    "source_volume_id": "-1",
+                    "source_offset_x": "0.54744720458984375",
+                    "source_offset_y": "2.6187191009521484",
+                    "source_offset_z": "4"
+                  }
+                }
+              ]
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "2",
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00000002-b1ec-4553-aec9-835e5b724bb4",
+              "transform": "1 0 0 0 1 0 0 0 1 128.547447 130.618719 4",
+              "printable": "1"
+            }
+          ],
+          "component_resources": [
+            {
+              "object_id": "2",
+              "components": [
+                {
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+                  "objectid": "1",
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010000-b206-40ff-9872-83e8017abed1",
+                  "transform": "1 0 0 0 1 0 0 0 1 0 0 0"
+                }
+              ]
+            }
+          ],
+          "application_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "value": "BambuStudio-02.09.02.62"
+            },
+            {
+              "attributes": {
+                "name": "BambuStudio:3mfVersion"
+              },
+              "value": "1"
+            },
+            {
+              "attributes": {
+                "name": "Copyright"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "CreationDate"
+              },
+              "value": "2026-12-01"
+            },
+            {
+              "attributes": {
+                "name": "Description"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Designer"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerUserId"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "License"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ModificationDate"
+              },
+              "value": "2026-12-01"
+            },
+            {
+              "attributes": {
+                "name": "Origin"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileDescription"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileTitle"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Title"
+              },
+              "value": null
+            }
+          ],
+          "plate_and_instance_metadata": [
+            "<plate>\n    <metadata key=\"plater_id\" value=\"1\" />\n    <metadata key=\"plater_name\" value=\"Segmental exact6468 fulloriginal matchingback UNAPPROVED\" />\n    <metadata key=\"locked\" value=\"false\" />\n    <metadata key=\"filament_map_mode\" value=\"Auto For Flush\" />\n    <metadata key=\"filament_maps\" value=\"1\" />\n    <metadata key=\"filament_volume_maps\" value=\"0\" />\n    <metadata key=\"gcode_file\" value=\"Metadata/plate_1.gcode\" />\n    <metadata key=\"thumbnail_file\" value=\"Metadata/plate_1.png\" />\n    <metadata key=\"thumbnail_no_light_file\" value=\"Metadata/plate_no_light_1.png\" />\n    <metadata key=\"top_file\" value=\"Metadata/top_1.png\" />\n    <metadata key=\"pick_file\" value=\"Metadata/pick_1.png\" />\n    <model_instance>\n      <metadata key=\"object_id\" value=\"2\" />\n      <metadata key=\"instance_id\" value=\"0\" />\n      <metadata key=\"identify_id\" value=\"103\" />\n    </model_instance>\n  </plate>\n  "
+          ],
+          "settings_member": {
+            "zip_member": "Metadata/project_settings.config",
+            "sha256": "fe7aaca63c7b0d8be7b0bede7684fd91eaaf39e6995c6c82f23cd40fcc55a3e4",
+            "key_count": 643
+          },
+          "model_metadata_member": {
+            "zip_member": "Metadata/model_settings.config",
+            "sha256": "78b358f89792a6392f3a72819f715f47d900aaef087675434e3d945fee461b3c"
+          },
+          "input_settings_count": 637,
+          "actual_engine_settings_delta": {
+            "inherits_group": [
+              null,
+              [
+                "",
+                "",
+                ""
+              ]
+            ],
+            "cross_part_color_penetration": [
+              null,
+              "1"
+            ],
+            "layer_height": [
+              "0.10",
+              "0.1"
+            ],
+            "seam_embedded_headroom": [
+              null,
+              "0"
+            ],
+            "effect_plate_temp": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "effect_plate_temp_initial_layer": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "filament_dev_chamber_drying_time": [
+              [
+                "12.0"
+              ],
+              [
+                "12"
+              ]
+            ],
+            "version": [
+              "02.09.01.70",
+              "02.09.02.62"
+            ],
+            "filament_map_2": [
+              null,
+              [
+                "1"
+              ]
+            ]
+          },
+          "events_native": null,
+          "events_input": null,
+          "event_semantics_equal": true,
+          "gcode": {
+            "zip_member": "Metadata/plate_1.gcode",
+            "sha256": "470ea4a470cd5a57a7277ed904b54ef0d4e6e3b4fa109963fa725b8b40a161a1",
+            "matches_current_exact_bound_member": true
+          },
+          "recognized_project_members_present": true,
+          "normal_geometry_and_settings_not_modified": true
+        }
+      },
+      "current_highprecision_mesh_bindings": [
+        {
+          "role": "front_mesh",
+          "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/FRONT-ASSEMBLY.json",
+          "sha256": "0ade7733989b3d7016b75c3f1bcfc2a52740b970fdcb41568c1aff8a7ede7313",
+          "bytes": 5017
+        },
+        {
+          "role": "back_mesh",
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/segmental-arch/r27-even-mat-ray-derived-inset-r01/one-actual-current-pair-r01/Matching-Back-Assembled-UNAPPROVED.npz",
+          "sha256": "6468227a48b750a4b75956a0a43c590e71a24dc65d662b13c351a84ea64a9180",
+          "bytes": 257231
+        }
+      ],
+      "scope": "Own archive model/pose/metadata/settings/event/member readback, not fresh source-fidelity/manufacturing quality decision."
+    },
+    {
+      "design_id": "cushion-cartouche",
+      "handoff": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-r01-current-collector/FACTORY-HANDOFF-EMBEDDED-OUTPUTS.json",
+        "sha256": "435469ffb5ccc8b211fa93970954846889bdbc5aa2ecf0e3556df9d4d0dab842",
+        "bytes": 20424
+      },
+      "native_projects": {
+        "front": {
+          "archive": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/native/Process-Trial-Sliced-UNAPPROVED.3mf",
+            "sha256": "7d57264f793e06aa76461909717edc2eb624cdf956243354455f80eb83d7c17a",
+            "bytes": 44956593
+          },
+          "unchanged_preexisting_native_sha256": "7d57264f793e06aa76461909717edc2eb624cdf956243354455f80eb83d7c17a",
+          "full_model_objects": [
+            {
+              "member": "3D/Objects/object_1.model",
+              "id": "1",
+              "vertices": 1048157,
+              "triangles": 2096730
+            }
+          ],
+          "normal_part_count": 1,
+          "normal_part_metadata": [
+            {
+              "object_id": "2",
+              "object_metadata": {
+                "name": "Cushion R64 short native-owned foot Gray through mat then Black UNAPPROVED",
+                "extruder": "1",
+                "null": null
+              },
+              "parts": [
+                {
+                  "attributes": {
+                    "id": "1",
+                    "subtype": "normal_part",
+                    "uuid": "5d63b08d-7e50-42ad-9b63-325bcb111f2c"
+                  },
+                  "metadata": {
+                    "name": "Cushion R64 short native-owned foot Gray through mat then Black UNAPPROVED",
+                    "matrix": "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1",
+                    "source_file": "Full-Front-R64-UNAPPROVED.npz",
+                    "source_object_id": "-1",
+                    "source_volume_id": "-1",
+                    "source_offset_x": "0.020160675048828125",
+                    "source_offset_y": "2.0450916290283203",
+                    "source_offset_z": "6.1395077705383301"
+                  }
+                }
+              ]
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "2",
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00000002-b1ec-4553-aec9-835e5b724bb4",
+              "transform": "1 0 0 0 1 0 0 0 1 128.020161 130.045092 6.13950777",
+              "printable": "1"
+            }
+          ],
+          "component_resources": [
+            {
+              "object_id": "2",
+              "components": [
+                {
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+                  "objectid": "1",
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010000-b206-40ff-9872-83e8017abed1",
+                  "transform": "1 0 0 0 1 0 0 0 1 0 0 0"
+                }
+              ]
+            }
+          ],
+          "application_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "value": "BambuStudio-02.09.02.62"
+            },
+            {
+              "attributes": {
+                "name": "BambuStudio:3mfVersion"
+              },
+              "value": "1"
+            },
+            {
+              "attributes": {
+                "name": "Copyright"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "CreationDate"
+              },
+              "value": "2026-11-28"
+            },
+            {
+              "attributes": {
+                "name": "Description"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Designer"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerUserId"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "License"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ModificationDate"
+              },
+              "value": "2026-11-28"
+            },
+            {
+              "attributes": {
+                "name": "Origin"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileDescription"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileTitle"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Title"
+              },
+              "value": null
+            }
+          ],
+          "plate_and_instance_metadata": [
+            "<plate>\n    <metadata key=\"plater_id\" value=\"1\" />\n    <metadata key=\"plater_name\" value=\"Cushion R64 short native-owned foot Gray through mat then Black UNAPPROVED\" />\n    <metadata key=\"locked\" value=\"false\" />\n    <metadata key=\"filament_map_mode\" value=\"Auto For Flush\" />\n    <metadata key=\"filament_maps\" value=\"1 1\" />\n    <metadata key=\"filament_volume_maps\" value=\"0 0\" />\n    <metadata key=\"gcode_file\" value=\"Metadata/plate_1.gcode\" />\n    <metadata key=\"thumbnail_file\" value=\"Metadata/plate_1.png\" />\n    <metadata key=\"thumbnail_no_light_file\" value=\"Metadata/plate_no_light_1.png\" />\n    <metadata key=\"top_file\" value=\"Metadata/top_1.png\" />\n    <metadata key=\"pick_file\" value=\"Metadata/pick_1.png\" />\n    <model_instance>\n      <metadata key=\"object_id\" value=\"2\" />\n      <metadata key=\"instance_id\" value=\"0\" />\n      <metadata key=\"identify_id\" value=\"103\" />\n    </model_instance>\n  </plate>\n  "
+          ],
+          "settings_member": {
+            "zip_member": "Metadata/project_settings.config",
+            "sha256": "da98c3e256f448d0a9344717af4fbb554e8ec1acc141aece983fdcb9865d896f",
+            "key_count": 643
+          },
+          "model_metadata_member": {
+            "zip_member": "Metadata/model_settings.config",
+            "sha256": "74f23bcbbe1f89c59f84ba8d1b8190133359c03e8ccdfb134e01c3972fc65bca"
+          },
+          "input_settings_count": 637,
+          "actual_engine_settings_delta": {
+            "inherits_group": [
+              null,
+              [
+                "",
+                "",
+                "",
+                ""
+              ]
+            ],
+            "cross_part_color_penetration": [
+              null,
+              "1"
+            ],
+            "seam_embedded_headroom": [
+              null,
+              "0"
+            ],
+            "effect_plate_temp": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "effect_plate_temp_initial_layer": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "filament_dev_chamber_drying_time": [
+              [
+                "12.0",
+                "12.0"
+              ],
+              [
+                "12",
+                "12"
+              ]
+            ],
+            "version": [
+              "02.09.01.70",
+              "02.09.02.62"
+            ],
+            "filament_map_2": [
+              null,
+              [
+                "1"
+              ]
+            ]
+          },
+          "events_native": {
+            "layers": [
+              {
+                "top_z": "0.44",
+                "type": "2",
+                "extruder": "2",
+                "color": "#181818",
+                "extra": "",
+                "gcode": "tool_change"
+              }
+            ],
+            "modes": [
+              {
+                "value": "MultiAsSingle"
+              }
+            ]
+          },
+          "events_input": {
+            "layers": [
+              {
+                "top_z": "0.44",
+                "type": "2",
+                "extruder": "2",
+                "color": "#181818",
+                "extra": "",
+                "gcode": "tool_change"
+              }
+            ],
+            "modes": [
+              {
+                "value": "MultiAsSingle"
+              }
+            ]
+          },
+          "event_semantics_equal": true,
+          "gcode": {
+            "zip_member": "Metadata/plate_1.gcode",
+            "sha256": "a03d50401bfb792b48a4adbf60726dfc86f61753850013c8e4c678a34194544d",
+            "matches_current_exact_bound_member": true
+          },
+          "recognized_project_members_present": true,
+          "normal_geometry_and_settings_not_modified": true
+        },
+        "back": {
+          "archive": {
+            "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/Process-Trial-Sliced-UNAPPROVED.3mf",
+            "sha256": "b57705ceb7379295152e17448e2ca2f82a844aeff4dd92ca352a9bbba72ca3fd",
+            "bytes": 1622709
+          },
+          "unchanged_preexisting_native_sha256": "b57705ceb7379295152e17448e2ca2f82a844aeff4dd92ca352a9bbba72ca3fd",
+          "full_model_objects": [
+            {
+              "member": "3D/Objects/object_1.model",
+              "id": "1",
+              "vertices": 39488,
+              "triangles": 79012
+            }
+          ],
+          "normal_part_count": 1,
+          "normal_part_metadata": [
+            {
+              "object_id": "2",
+              "object_metadata": {
+                "name": "Cushion-R21-Back UNAPPROVED LOCAL DIAGNOSTIC",
+                "extruder": "1",
+                "null": null
+              },
+              "parts": [
+                {
+                  "attributes": {
+                    "id": "1",
+                    "subtype": "normal_part",
+                    "uuid": "16cc76b2-68db-4984-8947-95f1211a8e43"
+                  },
+                  "metadata": {
+                    "name": "Matching-Back-Legacy-Snaps.npz",
+                    "matrix": "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1",
+                    "source_file": "Matching-Back-Legacy-Snaps.npz",
+                    "source_object_id": "-1",
+                    "source_volume_id": "-1",
+                    "source_offset_x": "-2",
+                    "source_offset_y": "3.5749988555908203",
+                    "source_offset_z": "4"
+                  }
+                }
+              ]
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "2",
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00000002-b1ec-4553-aec9-835e5b724bb4",
+              "transform": "1 0 0 0 1 0 0 0 1 126 131.574999 4",
+              "printable": "1"
+            }
+          ],
+          "component_resources": [
+            {
+              "object_id": "2",
+              "components": [
+                {
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+                  "objectid": "1",
+                  "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010000-b206-40ff-9872-83e8017abed1",
+                  "transform": "1 0 0 0 1 0 0 0 1 0 0 0"
+                }
+              ]
+            }
+          ],
+          "application_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "value": "BambuStudio-02.09.02.62"
+            },
+            {
+              "attributes": {
+                "name": "BambuStudio:3mfVersion"
+              },
+              "value": "1"
+            },
+            {
+              "attributes": {
+                "name": "Copyright"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "CreationDate"
+              },
+              "value": "2026-11-27"
+            },
+            {
+              "attributes": {
+                "name": "Description"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Designer"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "DesignerUserId"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "License"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ModificationDate"
+              },
+              "value": "2026-11-27"
+            },
+            {
+              "attributes": {
+                "name": "Origin"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileCover"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileDescription"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "ProfileTitle"
+              },
+              "value": null
+            },
+            {
+              "attributes": {
+                "name": "Title"
+              },
+              "value": null
+            }
+          ],
+          "plate_and_instance_metadata": [
+            "<plate>\n    <metadata key=\"plater_id\" value=\"1\" />\n    <metadata key=\"plater_name\" value=\"Cushion-R21-Back UNAPPROVED LOCAL DIAGNOSTIC\" />\n    <metadata key=\"locked\" value=\"false\" />\n    <metadata key=\"filament_map_mode\" value=\"Auto For Flush\" />\n    <metadata key=\"filament_maps\" value=\"1\" />\n    <metadata key=\"filament_volume_maps\" value=\"0\" />\n    <metadata key=\"gcode_file\" value=\"Metadata/plate_1.gcode\" />\n    <metadata key=\"thumbnail_file\" value=\"Metadata/plate_1.png\" />\n    <metadata key=\"thumbnail_no_light_file\" value=\"Metadata/plate_no_light_1.png\" />\n    <metadata key=\"top_file\" value=\"Metadata/top_1.png\" />\n    <metadata key=\"pick_file\" value=\"Metadata/pick_1.png\" />\n    <model_instance>\n      <metadata key=\"object_id\" value=\"2\" />\n      <metadata key=\"instance_id\" value=\"0\" />\n      <metadata key=\"identify_id\" value=\"103\" />\n    </model_instance>\n  </plate>\n  "
+          ],
+          "settings_member": {
+            "zip_member": "Metadata/project_settings.config",
+            "sha256": "91dc21d592a6a18937c7c6a1720a8352ded23561cc8abe21781a1f4738d928c6",
+            "key_count": 643
+          },
+          "model_metadata_member": {
+            "zip_member": "Metadata/model_settings.config",
+            "sha256": "bb5cd990407a354a1c99bf38b1829f165715943b1d815d458d9428a324558713"
+          },
+          "input_settings_count": 637,
+          "actual_engine_settings_delta": {
+            "inherits_group": [
+              null,
+              [
+                "",
+                "",
+                ""
+              ]
+            ],
+            "cross_part_color_penetration": [
+              null,
+              "1"
+            ],
+            "seam_embedded_headroom": [
+              null,
+              "0"
+            ],
+            "effect_plate_temp": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "effect_plate_temp_initial_layer": [
+              null,
+              [
+                "45"
+              ]
+            ],
+            "filament_dev_chamber_drying_time": [
+              [
+                "12.0"
+              ],
+              [
+                "12"
+              ]
+            ],
+            "version": [
+              "02.09.01.70",
+              "02.09.02.62"
+            ],
+            "filament_map_2": [
+              null,
+              [
+                "1"
+              ]
+            ]
+          },
+          "events_native": null,
+          "events_input": null,
+          "event_semantics_equal": true,
+          "gcode": {
+            "zip_member": "Metadata/plate_1.gcode",
+            "sha256": "9b8dba3ac6addfb262f9893f2c02f034791a6e8f156ed39786e19884d0b18d76",
+            "matches_current_exact_bound_member": true
+          },
+          "recognized_project_members_present": true,
+          "normal_geometry_and_settings_not_modified": true
+        }
+      },
+      "current_highprecision_mesh_bindings": [
+        {
+          "role": "front_mesh",
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/Full-Front-R64-UNAPPROVED.npz",
+          "sha256": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57",
+          "bytes": 29070852
+        },
+        {
+          "role": "back_mesh",
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Matching-Back-Original-Snaps-UNAPPROVED.npz",
+          "sha256": "1b0a9c52677442bfa5b886d6f2aa0ff20a86c029e123b563f261fe59d34c53e5",
+          "bytes": 545696
+        }
+      ],
+      "scope": "Own archive model/pose/metadata/settings/event/member readback, not fresh source-fidelity/manufacturing quality decision."
+    }
+  ],
+  "elapsed_seconds": 14.874601374991471,
+  "peak_RSS_bytes": 400916480
+}

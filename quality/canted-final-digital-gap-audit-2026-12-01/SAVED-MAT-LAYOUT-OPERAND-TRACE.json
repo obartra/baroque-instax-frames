@@ -1,0 +1,354 @@
+{
+  "schema": "saved-metadata-only-current-canted-layout-trace/v1",
+  "status": "GEOMETRY_BOUND_LAYOUT_ANCESTRY_FOUND__NOMINAL_8p55_AND79p1784_PERCENT__ACTUAL_WHOLE_PHOTO_VISIBILITY_NOT_ESTABLISHED",
+  "current_subject": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/current-goal-progress-2026-11-28/current-trial-subjects-r04/canted-octagon.json",
+    "sha256": "20a25e5b4144537a410af887beb00be386be19ee50f97a9426baf9a441c0ee73"
+  },
+  "archive_members_read_without_extraction": [
+    {
+      "archive_path": "/Users/os/repos/baroque-instax-frames/archive/Development-records.tar.xz",
+      "archive_sha256": "03695e93ce186f5b9271127f5c4976562570014cd120d24d831068f9b247c360",
+      "member": "quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/saved-body-guard-stage/CONFIG.json",
+      "member_sha256": "1eed0017493a063a9a91a3b47f0662b82d1f498edffa007a2dfb8d74431f06c1",
+      "member_bytes": 9113,
+      "read_in_memory_only": true
+    },
+    {
+      "archive_path": "/Users/os/repos/baroque-instax-frames/archive/Development-records.tar.xz",
+      "archive_sha256": "03695e93ce186f5b9271127f5c4976562570014cd120d24d831068f9b247c360",
+      "member": "quality/canted-2d38-uniform-8p25-mat-inset-preflight-2026-11-30/CONFIG.json",
+      "member_sha256": "3cddd195609f2bcf172c042ddcd517d38fe1dd5b33f5bac2aec3f6232ebd2c68",
+      "member_bytes": 3021,
+      "read_in_memory_only": true
+    },
+    {
+      "archive_path": "/Users/os/repos/baroque-instax-frames/archive/Development-records.tar.xz",
+      "archive_sha256": "03695e93ce186f5b9271127f5c4976562570014cd120d24d831068f9b247c360",
+      "member": "quality/canted-2d38-uniform-8p25-mat-inset-preflight-2026-11-30/output/REPORT.json",
+      "member_sha256": "4014332ea3fdeb5f0ba6b32ace71093f7101f109f2e27164ed449c00e4502dff",
+      "member_bytes": 19496,
+      "read_in_memory_only": true
+    },
+    {
+      "archive_path": "/Users/os/repos/baroque-instax-frames/archive/Development-records.tar.xz",
+      "archive_sha256": "03695e93ce186f5b9271127f5c4976562570014cd120d24d831068f9b247c360",
+      "member": "quality/canted-9964-uniform-8p55-process-aware-mat-body-2026-11-30/AUTHOR-HANDOFF.json",
+      "member_sha256": "7fb96c3a17ef6618cd9d4f6edda1ecd0d63bade2fb7be8f3e987ca649900fb1e",
+      "member_bytes": 5516,
+      "read_in_memory_only": true
+    },
+    {
+      "archive_path": "/Users/os/repos/baroque-instax-frames/archive/Development-records.tar.xz",
+      "archive_sha256": "03695e93ce186f5b9271127f5c4976562570014cd120d24d831068f9b247c360",
+      "member": "quality/canted-9964-uniform-8p55-process-aware-mat-body-2026-11-30/CONFIG.json",
+      "member_sha256": "c23cae0a9a95ab4a2742e8d3b824105cef561ccf5a09f6307ec3b854f53fbb98",
+      "member_bytes": 2997,
+      "read_in_memory_only": true
+    },
+    {
+      "archive_path": "/Users/os/repos/baroque-instax-frames/archive/Development-records.tar.xz",
+      "archive_sha256": "03695e93ce186f5b9271127f5c4976562570014cd120d24d831068f9b247c360",
+      "member": "quality/canted-9964-uniform-8p55-process-aware-mat-body-2026-11-30/preflight/REPORT.json",
+      "member_sha256": "eadb10e42ec77813c7b623a9b33f374fb99b9f268030b1f6d528460580a04b34",
+      "member_bytes": 3683,
+      "read_in_memory_only": true
+    },
+    {
+      "archive_path": "/Users/os/repos/baroque-instax-frames/archive/Development-records.tar.xz",
+      "archive_sha256": "03695e93ce186f5b9271127f5c4976562570014cd120d24d831068f9b247c360",
+      "member": "quality/canted-090-8p0mm-continuous-photo-mask-rail-trial-2026-11-29/FROZEN-ONE-BODY-PLAN.json",
+      "member_sha256": "6890cc80688fbff9d4d3c659e42508631472e55c7dde53433708a499f77ccf47",
+      "member_bytes": 8150,
+      "read_in_memory_only": true
+    }
+  ],
+  "outer_nominal_mat_boundary_Q": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-090-8p0mm-continuous-photo-mask-rail-trial-2026-11-29/POSED-NOMINAL-QUIET-Q.wkb",
+    "sha256": "b1b9339c6ab73d742dca0b6dc438b21b68e3e7866ce75a9ec7423de4878e3aff",
+    "valid": true,
+    "type": "Polygon",
+    "area_mm2": 4053.623101753499,
+    "bounds_mm": [
+      -37.856268579426306,
+      -26.47120394225297,
+      38.339222098894744,
+      30.514149551912126
+    ],
+    "empty": false
+  },
+  "base8mm_AP": {
+    "binding": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-090-8p0mm-continuous-photo-mask-rail-trial-2026-11-29/NEW-8p0-NOMINAL-APERTURE.wkb",
+      "sha256": "1f89c1393c90c31b6c53b8d9e347bf8b328037855afd1e3c2ccd7c148ca9e953",
+      "valid": true,
+      "type": "Polygon",
+      "area_mm2": 2359.0851252531534,
+      "bounds_mm": [
+        -29.855817673174027,
+        -18.47097839912984,
+        30.338619833611748,
+        22.513666565443977
+      ],
+      "empty": false
+    },
+    "saved_WKT": "POLYGON ((30.338619833611748 14.009939258485268, 30.334132612592963 -11.31020245568645, 23.16409816169413 -18.47097839912984, -22.565240227838434 -18.46786309098101, -29.852044690186755 -11.193073490283933, -29.855817673174027 16.530969720015424, -23.874456295135538 22.513666565443977, 21.530314936438415 22.507049879943622, 30.338619833611748 14.009939258485268))",
+    "saved_test_Q_inset8_symdiff": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-2d38-uniform-8p25-mat-inset-preflight-2026-11-30/output/OLD-AP-VS-Q-INSET8-SYMDIFF.wkb",
+      "sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "type": "Polygon",
+      "empty": true,
+      "area_mm2": 0.0,
+      "bounds_mm": null,
+      "wkt": "POLYGON EMPTY"
+    }
+  },
+  "offset_chain": {
+    "8_to8p25": {
+      "config": {
+        "archive_path": "/Users/os/repos/baroque-instax-frames/archive/Development-records.tar.xz",
+        "archive_sha256": "03695e93ce186f5b9271127f5c4976562570014cd120d24d831068f9b247c360",
+        "member": "quality/canted-2d38-uniform-8p25-mat-inset-preflight-2026-11-30/CONFIG.json",
+        "member_sha256": "3cddd195609f2bcf172c042ddcd517d38fe1dd5b33f5bac2aec3f6232ebd2c68",
+        "member_bytes": 3021,
+        "read_in_memory_only": true
+      },
+      "unchanged_Q": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-090-8p0mm-continuous-photo-mask-rail-trial-2026-11-29/POSED-NOMINAL-QUIET-Q.wkb",
+        "sha256": "b1b9339c6ab73d742dca0b6dc438b21b68e3e7866ce75a9ec7423de4878e3aff"
+      },
+      "join_style": "mitre=2, true parallel-edge inward offset, no one-sided band or scale",
+      "inset_mm": 0.25,
+      "edge_normal_distances_mm": [
+        [
+          0.249999999999999,
+          0.24999999999999978
+        ],
+        [
+          0.2499999999999999,
+          0.2499999999999991
+        ],
+        [
+          0.24999999999999795,
+          0.2499999999999986
+        ],
+        [
+          0.24999999999999822,
+          0.24999999999999822
+        ],
+        [
+          0.24999999999999925,
+          0.2499999999999988
+        ],
+        [
+          0.2499999999999983,
+          0.2500000000000009
+        ],
+        [
+          0.2500000000000025,
+          0.25000000000000194
+        ],
+        [
+          0.2500000000000008,
+          0.24999999999999822
+        ]
+      ],
+      "direct_Q_inset8p25_symdiff": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-2d38-uniform-8p25-mat-inset-preflight-2026-11-30/output/NEW-AP-VS-Q-INSET8p25-SYMDIFF.wkb",
+        "sha256": "3af24be4c77eabeefb09bad910ca79222a1dc84892734c9a838c46b14a5bd3d0",
+        "type": "MultiPolygon",
+        "empty": false,
+        "area_mm2": 4.3416173876680614e-13,
+        "bounds_mm": [
+          -29.605803582353644,
+          -18.220971350907245,
+          30.088601012821655,
+          22.263651472116848
+        ],
+        "wkt": "MULTIPOLYGON (((30.086376193748926 1.3497249205812465, 30.088601012821652 13.903760920599256, 21.633321493771465 22.060318424844656, 30.088601012821655 13.903760920599257, 30.086376193748926 1.3497249205812465)), ((30.084150980360096 -11.20653609566754, 30.086376193748926 1.3497249205812465, 30.0841509803601 -11.206536095667541, 27.074448049705563 -14.212352663263019, 30.084150980360096 -11.20653609566754)), ((23.060646428493982 -18.220971350907245, -22.46180059271032 -18.217870137219176, -22.473554440927835 -18.20613566935706, -22.461800592710322 -18.217870137219172, 23.06064642849398 -18.22097135090724, 27.074448049705563 -14.212352663263019, 23.060646428493982 -18.220971350907245)), ((-29.602058798883714 -11.089385159618692, -22.473554440927835 -18.20613566935706, -29.602058798883714 -11.089385159618695, -29.603931190618678 2.669030805115979, -29.602058798883714 -11.089385159618692)), ((-29.605803582353644 16.427446769861174, -29.605803582353644 16.427446769861177, -23.772204123639934 22.262348704942955, -29.605803582353644 16.427446769861174)), ((21.42936978984816 22.25706458768779, -23.770901647271867 22.263651472116845, -23.770901647271863 22.263651472116848, 21.429369789848156 22.257064587687793, 21.633321493771465 22.060318424844656, 21.42936978984816 22.25706458768779)))"
+      },
+      "literal_nonempty_tiny_residue_preserved": true
+    },
+    "8p25_to8p55": {
+      "old_AP": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-2d38-uniform-8p25-mat-inset-preflight-2026-11-30/output/NEW-8p25-AP.wkb",
+        "sha256": "58d0dadf1ef1f317137b7b6b1271a488931d78bf357c8f98cca00c91b501175c"
+      },
+      "new_AP": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-9964-process-aware-aperture-preflight-2026-11-30/output/NEW-PROSPECTIVE-AP.wkb",
+        "sha256": "acfdf884e2a9cdc47a505961763c8e234782f49e841b69152783091f96cbd1a9"
+      },
+      "sole_operand": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-9964-uniform-8p55-process-aware-mat-body-2026-11-30/preflight/OPERAND-AP-8p25-TO-8p55-GRAY0-0p36.npz",
+        "sha256": "7a52cda8049e77406b848a6d3dc07c7c9a4b624f0ee8ccc77838a86fa20c0a4b",
+        "vertices": 32,
+        "faces": 64,
+        "empty": false,
+        "status": "Error.NoError",
+        "bounds_mm": [
+          [
+            -29.605803582353644,
+            -18.220971350907245,
+            0.0
+          ],
+          [
+            30.088601012821655,
+            22.263651472116845,
+            0.36
+          ]
+        ],
+        "volume_mm3_descriptor": 19.726837999701242,
+        "all_Z_exact0": false
+      },
+      "saved_nominal_mat_mm": 8.55,
+      "saved_added_ring_mm": 0.3,
+      "saved_total_inset_from8mm": 0.55,
+      "source_set_operation": "Sole0.30mm inward Grayring fromcurrent8.25AP to8.55AP atZ0..36. Sourcefull1.44millionuppertrianglecoordinatesprotected, no externalstock, flower/rim/room/snaps/backor637processchange."
+    }
+  },
+  "nominal_photo_metric": {
+    "percent": 79.17842672680388,
+    "image_dimensions_mm": [
+      62,
+      46
+    ],
+    "image_center_XY": [
+      0,
+      0
+    ],
+    "definition": "100 * area(planned8p55AP intersect rectangle[-31,-23,31,23]) / 2852",
+    "scope": "Analytic nominal aperture/image fraction only. No upper sculptural occlusion, native silhouette, lens perspective or user proportion approval."
+  },
+  "geometry_bound_lineage": {
+    "8p55_body": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-9964-uniform-8p55-process-aware-mat-body-2026-11-30/body-raw/ACTUAL-CANTED-TRUE-8p55-MAT-FRONT-UNQUALIFIED.npz",
+      "sha256": "9b460734a2186a7e20faf589017a3b9160d698ec496142d64a1a0f228e3fe549",
+      "vertices": 820453,
+      "faces": 1640614,
+      "status": "Error.NoError",
+      "empty": false,
+      "volume_mm3_descriptor": 18420.368119927858,
+      "bounds_mm": [
+        [
+          -59.943710858636344,
+          -46.81611082458496,
+          0.0
+        ],
+        [
+          61.79063962879506,
+          60.3556545328815,
+          11.237065646582993
+        ]
+      ],
+      "all_vertex_Z_nonnegative": true,
+      "all_vertex_Z_exact0": false
+    },
+    "guard_source9b46": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-9964-uniform-8p55-process-aware-mat-body-2026-11-30/body-raw/ACTUAL-CANTED-TRUE-8p55-MAT-FRONT-UNQUALIFIED.npz",
+      "sha256": "9b460734a2186a7e20faf589017a3b9160d698ec496142d64a1a0f228e3fe549"
+    },
+    "diagnostic_parent418": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-25e495-minus-all3I-diagnostic-2026-11-30/body/RAW-DIAGNOSTIC-FRONT.npz",
+      "sha256": "418c67db63d2f70fcac3f97ee7859a0886448d93f8e150049b8ae40706fae2b1"
+    },
+    "current_bccbf": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/body/RAW-ONE-MICRON-REGULARIZED-FRONT.npz",
+      "sha256": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307",
+      "vertices": 562395,
+      "faces": 1125154,
+      "status": "Error.NoError",
+      "empty": false,
+      "volume_descriptor_mm3": 18442.780195347375,
+      "bounds_mm": [
+        [
+          -59.943710858636344,
+          -46.81600535583497,
+          0.0
+        ],
+        [
+          61.79063962879506,
+          60.3556545328815,
+          11.237065646582993
+        ]
+      ],
+      "kernel_tolerance_mm": 6.179063962879506e-11
+    },
+    "regularization_operation": "ORIGINAL418 import with reservedfreshIDs => as_original().simplify(tolerance=0.001), existing actualkernel tolerance unchanged",
+    "same_mat_extension": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-9964-uniform-8p55-process-aware-mat-body-2026-11-30/preflight/OPERAND-AP-8p25-TO-8p55-GRAY0-0p36.npz",
+      "sha256": "7a52cda8049e77406b848a6d3dc07c7c9a4b624f0ee8ccc77838a86fa20c0a4b",
+      "vertices": 32,
+      "faces": 64,
+      "empty": false,
+      "status": "Error.NoError",
+      "bounds_mm": [
+        [
+          -29.605803582353644,
+          -18.220971350907245,
+          0.0
+        ],
+        [
+          30.088601012821655,
+          22.263651472116845,
+          0.36
+        ]
+      ],
+      "volume_mm3_descriptor": 19.726837999701242,
+      "all_Z_exact0": false
+    },
+    "current_six_additions_do_not_redraw_AP": "Independent sculpture46c6ccda9a01dd8fc07aeb260c00667a8a4e49ef5b554d88ef321f217cd44615; reuse exact same six source identities through strict fresh input readback, not equality of different editable archive containers.",
+    "current_compact_handoff": "314c8c57634fd2a38054f8727429a4eea23647f5fbe4d5fd88dc0da3fe97d771",
+    "limits": "Source9b46\u219225e495\u2192418\u2192bccbf is a real lineage, but regularization/other repairs are not blanket global mat preservation. Current compact handoff proves same8p55 extension missing/removed-intersection EMPTY while full source graybedslab includes basal ornament and is not valid nominal-mat ownership."
+  },
+  "current_photo_display": {
+    "source_selection_report": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-corrected-taper-primary0-one-back-2026-12-01/SOURCE-SELECTION-REPORT.json",
+      "sha256": "94eb482d291d7e669475f3c045af184c476bbd2a8692f43e85038499da4b049d"
+    },
+    "film": {
+      "sheet_xy_mm": [
+        86,
+        54
+      ],
+      "image_xy_mm": [
+        62,
+        46
+      ],
+      "sheet_center_xy": [
+        -4,
+        0
+      ],
+      "image_center_xy": [
+        0,
+        0
+      ],
+      "floor_z_mm": -1.199,
+      "thickness_mm": 1.16
+    },
+    "virtual_image": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-corrected-taper-primary0-one-back-2026-12-01/DISPLAY-ONLY-VIRTUAL-IMAGE.npz",
+      "sha256": "71d06519e9a5a1705ed1add04d66eba6ac255482ee546e500f4ebc109b7d359d"
+    },
+    "virtual_film": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-corrected-taper-primary0-one-back-2026-12-01/DISPLAY-ONLY-VIRTUAL-FILM.npz",
+      "sha256": "51b94a82336c67be02c8a3e43e965f62647816aa5022ed25a50dbe02a3cb689a"
+    },
+    "construction": "Image[-31,+31]x[-23,+23] at sheet_top+1e-5; current film floor-1.199 thickness1.16, centered[-4,0]. Display fixtures are not manufacturing evidence."
+  },
+  "remaining_missing": {
+    "current_actual_whole_photo_visible_fraction": "Not found in these exact saved metadata.79.1784% is aperture-only; do not relabel actual current visible photograph.",
+    "current_full8p55_edge_table": "8\u21928.25 full edge normals are saved;8.55 is bound to original8AP.buffer(-.55,mitre2) producer and saved newAP hash. No current whole-mesh all-edge table was found.",
+    "current_mat_ownership": "Existing independent visible continuity + finite sections exist; the old full Graybedslab residual is not a mat-only domain."
+  },
+  "smallest_remaining_operations": {
+    "metadata_reuse": "No restore or new source build required for nominal8.55/79.1784% layout provenance. Bind archive member references and scope in typed packet.",
+    "if_actual_photo_fraction_required": "One fresh bounded NPZ read-only front-orthographic silhouette query: bind six current NPZ sources and6f back, exact installed identity and virtual image62x46 center0. Clip triangles to strictly above actual imageplane then project positive facets into image rectangle; union complete intersecting triangles with no area cutoff. Save total area, visible area/fraction, exact input hashes and residual WKB only. No engine/parser/raster/ray/body needed.",
+    "if_global_mat_certificate_required": "Recover tiny8.55AP andQ bytes from an existing retained config/report or their deterministic saved polygon construction, bind expected original hashes before use. Measure8 paired edge normals and preserve literal symdiff. This is a planar layout certificate; current source occupancy remains separately scoped by exact existing sections/visible review, or requires an explicitly bounded mat-only assay rather than sourceGraybedslab."
+  },
+  "no_source_mesh_loaded": true,
+  "no_numeric_geometry_or_ray_work": true,
+  "no_archive_restored": true,
+  "no_body_native_parser_render_index_changed": true,
+  "print_authorized": false,
+  "publication_authorized": false
+}

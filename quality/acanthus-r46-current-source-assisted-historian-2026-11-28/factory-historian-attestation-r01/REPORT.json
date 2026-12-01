@@ -1,0 +1,140 @@
+{
+  "schema": "current-hash-bound-independent-historian-attestation-r01",
+  "design_id": "acanthus-gallery",
+  "revision": "r46-three-low-continuous-returns-r01",
+  "criterion": "historian",
+  "decision": "PASS",
+  "blockers": [],
+  "subjects": {
+    "source": "67b1d12052ecc667a30f0be9160325c1ef3d6a813630e18dc07b8988594bd9a2",
+    "config": "4a29ccdcd121c4df5fc1407730f99271cf06a301fa7c2f9343e4a3ae8c30e00f",
+    "front_mesh": "faaf86b3c94c6b5c8903dafc86fe35bfd655216deb78afd30661c3c3e7785cbf",
+    "back_mesh": "3c57e99eeb30d4a544a40ff331248928fd5f5a44e8092c9e68e909e6c6ce13de",
+    "front_material": "a887de456e5b74cc78d1105d673561e3c83b44c7c8334e73605e617803a02043",
+    "oblique_left": "03b0b365dd7c44f6ebc3b51512dd8be8b0fd39e266256601924a30696e9de3c7",
+    "oblique_right": "1d6898881ab59cb57ddfacf7786b28faba949af1002e5649967d04c1b3666cd5",
+    "bottom_edges": "172e3f80df4578f310c0b5dfe2d42422136e178c7b2b83f1d31ec901961e48d5",
+    "installed": "a887de456e5b74cc78d1105d673561e3c83b44c7c8334e73605e617803a02043",
+    "critical_sections": "e1adc6ab0f56558dd0208f677b15fde27e561ca04fb4f05b4fd5c933b01d9757"
+  },
+  "subject_files": {
+    "source": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/one-approved-connected-reverse-r01/Master-Complete-Collar-Reverse-DIAGNOSTIC-UNAPPROVED.npz",
+      "sha256": "67b1d12052ecc667a30f0be9160325c1ef3d6a813630e18dc07b8988594bd9a2"
+    },
+    "config": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/digital-handoff-draft-r01/EXACT-PAIR-CONFIG.json",
+      "sha256": "4a29ccdcd121c4df5fc1407730f99271cf06a301fa7c2f9343e4a3ae8c30e00f"
+    },
+    "front_mesh": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/Production-Gray-Black-Literal-All-Faces.npz",
+      "sha256": "faaf86b3c94c6b5c8903dafc86fe35bfd655216deb78afd30661c3c3e7785cbf"
+    },
+    "back_mesh": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/one-matched-pair-r01/carrier-remnant-retirement-r01/Matching-Back-Assembled.npz",
+      "sha256": "3c57e99eeb30d4a544a40ff331248928fd5f5a44e8092c9e68e909e6c6ce13de"
+    },
+    "front_material": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/FRONT.png",
+      "sha256": "a887de456e5b74cc78d1105d673561e3c83b44c7c8334e73605e617803a02043"
+    },
+    "oblique_left": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/LEFT20.png",
+      "sha256": "03b0b365dd7c44f6ebc3b51512dd8be8b0fd39e266256601924a30696e9de3c7"
+    },
+    "oblique_right": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/RIGHT20.png",
+      "sha256": "1d6898881ab59cb57ddfacf7786b28faba949af1002e5649967d04c1b3666cd5"
+    },
+    "bottom_edges": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/BOTTOM20.png",
+      "sha256": "172e3f80df4578f310c0b5dfe2d42422136e178c7b2b83f1d31ec901961e48d5"
+    },
+    "installed": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/FRONT.png",
+      "sha256": "a887de456e5b74cc78d1105d673561e3c83b44c7c8334e73605e617803a02043"
+    },
+    "critical_sections": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/digital-handoff-draft-r01/CRITICAL-SECTIONS.json",
+      "sha256": "e1adc6ab0f56558dd0208f677b15fde27e561ca04fb4f05b4fd5c933b01d9757"
+    }
+  },
+  "scope": "Exact configured current digital production pair's visible source-assisted historical composition and modern construction adaptation, including back source Z−0.04mm in supplied nominal installed views. No physical/native/fit approval, exact-3D preservation certificate, antique authentication or blanket collection approval.",
+  "review_mode": "Supplemental, not blind. Continues unchanged frozen first observations, current composition assessment and actual-production comparison; no new qualification attempt or current peer verdict. New exact manifest/config and six actual installed neutral/intended images were independently inspected.",
+  "supersession": "Earlier derived-seat appearance INSUFFICIENT EVIDENCE was appropriate before installed images existed. These six new bound views resolve that visual evidence gap only. Earlier reports remain unmodified; their native/physical/fit limitations remain.",
+  "prior_reports": [
+    {
+      "path": "quality/acanthus-r46-current-source-assisted-historian-2026-11-28/FIRST-OBSERVATIONS.json",
+      "sha256": "c8025e871f1e6ca6a9569e27ee31ed125d1d1d1c5210df50570358d8fbac0983"
+    },
+    {
+      "path": "quality/acanthus-r46-current-source-assisted-historian-2026-11-28/response.json",
+      "sha256": "4c5fca73c24ae8e405c5f48a5069b1841f9216593da2261dcd59744b638018f5"
+    },
+    {
+      "path": "quality/acanthus-r46-current-source-assisted-historian-2026-11-28/actual-production-supplement-r01/REPORT.json",
+      "sha256": "faf1f4e0d2e8bda87238e40b362001ea57472e847cd30b646f3b02170977f586"
+    }
+  ],
+  "qualification": {
+    "path": "quality/fresh-source-assisted-historian-qualification-2026-11-27-r01/response.json",
+    "sha256": "b1a7723233cfc94ed449d93faa7ea4b451e15e449a6734ea96e77c65000e06c0",
+    "scope": "Unchanged fixed six-claim source-assisted relational judgment qualification; not authentication or date certification. No retry or self-score."
+  },
+  "inventory_draft": {
+    "path": "studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/digital-handoff-draft-r01/FACTORY-HANDOFF-DRAFT.json",
+    "sha256": "9d6422a55dc6e27f3f9396131c08c211dd083af0df7fbcb8a6851aac9ccd6b12"
+  },
+  "collector_contract": {
+    "path": "source/frame_factory.py",
+    "sha256": "ddec679297d475a29b48de9db82e05939f834039e62d04c632f6f4c6feb7d783",
+    "rule": "REPORT_SUBJECTS['historian'] equals ten APPEARANCE subjects; all ten exact hashes independently checked against draft."
+  },
+  "config_observation": "Exact config uses literal Gray/Black front production parts and unchanged source back, with identity front installed transform and back Z−0.04mm. The declared source is a modern AI-derived R37 sculptural master, not an antique or untouched raw source. Gray mat/base, Black ornament and Black back are modern materials. Native/process/fit entries in the config are declared context, not historian-certified outcomes.",
+  "observations": [
+    {
+      "view": "FRONT.png",
+      "finding": "The current installed frame keeps a continuous moulded rectangle, long top/bottom acanthus spines, subordinate diagonal flowers, complete curled ends and multiple outside bays. The gray mat is visually quiet and distinct from the rail; inward curls remain above it. The illustration's virtual image/film is not measured physical masking evidence."
+    },
+    {
+      "view": "LEFT20.png and RIGHT20.png",
+      "finding": "Opposed lows show substantial differentiated leaves, scoops and cups above the stock. The installed holder does not visibly rise through the upper carving or fill the entire outside ornament envelope. Neutral relief is more legible than the dark intended palette."
+    },
+    {
+      "view": "BOTTOM20.png",
+      "finding": "Complete bottom spray and rolled tips remain. The three local returns remain visible as angular accents under the central leaf, with a surviving low opening; no new broad outside apron or filled lower envelope is evident."
+    },
+    {
+      "view": "SIDE0.png",
+      "finding": "The back adds visible rear depth and a restrained lower holder band behind the carving. It stays within the carved silhouette at this supplied view and reads as a separate modern holder, not a new projecting shelf. Tiny seam/contact/clearance behavior is not certified."
+    },
+    {
+      "view": "REVERSE.png",
+      "finding": "The black holder has rectangular perimeter stock and local attachment areas beneath the existing surround; it is visibly modern. Its placement does not replace the outer foliate silhouette or principal outside gaps with a full rectangular plaque. Hidden joints, sockets and mechanics remain outside historian scope."
+    },
+    {
+      "view": "CRITICAL-SECTIONS.json and prior complete lower section image",
+      "finding": "The factory critical-sections subject is an index binding current front/back, installed views, geometry/intake references and mat context. Actual lower all-height sections were inspected in the frozen review; they show local underside additions beneath retained upper contours. Binding the index does not independently accept its engineering references or certify unshown production details."
+    }
+  ],
+  "source_assisted_reasoning": "The object-specific source relationships already established from actual Met1971.513.83 lower alternatives and Cooper Hewitt Peyrotte1921-6-213-2 image280600/A2 and1921-6-213-1 titlepage remain visible in this exact installed composition: a legible rail, ornament overlapping its bands, long common leaf spines, unequal scooped lobes, rolled terminals and flowers subordinate to leaf flow. This is a modern recomposition, not reproduction of any one identified antique or hypothetical completion of a partial drawing. Source-master hash is bound as declared provenance; no universal exact source-to-production identity is asserted.",
+  "construction_reasoning": "The previously inspected NGV c1710 frame documentation provides structural precedent for assembled rail/profile stock, deeper carved blocks and applied projecting leaf pieces. Substantial rooted stock is compatible with historical carved-frame construction. These particular polymer descents, gray mat, black holder and rear seating transform are modern adaptations; no historical FDM angle rule or universal flat rear is inferred.",
+  "strongest_objection": "Short triangular/serrated brace rhythm in the central lower leaf's underside arch, visible in neutral BOTTOM20 and SIDE0 and more clearly in the prior complete lower low/reverse details. It reads as a manufacturing accommodation rather than a smoothly carved leaf belly. It remains local/subordinate beneath the complete branch and does not defeat the whole composition under the expressly permitted permanent planar-root direction.",
+  "strongest_counterexample_test": "An installed back could convert source-preserved ornament into a filled panel, expose a shelf, bury a flower/curl, or close the principal outside bays. New front/opposed-low/bottom/side/reverse images show no macroform instance. A visible modern rear holder itself is not proof of such a defect; its exact dimensions, collision and physical effects belong to other criteria.",
+  "uncertainty": "Dark intended material obscures tiny lip/vein detail; neutral views resolve macroform better. Lower fin/brace edges and occluded root/back contacts remain least certain. Whole-render similarity is not exact 3D equality and does not waive disclosed production/canonical or native discrepancies.",
+  "limitations": [
+    "Only historian criterion; no adoption of peer or native engineering judgments.",
+    "Nominal installed appearance at configured back Z−0.04mm; not retention, entry path, roof strength, spring force, all-pose masking or collision validation.",
+    "No exact source preservation or microscopic finish certificate; canonical and production subjects remain separately identified.",
+    "No authentication, precise antique dating, or claim that FDM webs replicate historical wooden joints.",
+    "Physical adhesion, bridging, material, finish and real assembly unvalidated by this report.",
+    "No print or publication authorization."
+  ],
+  "evidence_inventory": "EVIDENCE-INVENTORY.json",
+  "native_approval": false,
+  "physical_approval": false,
+  "print_authorized": false,
+  "publication_authorized": false,
+  "no_shared_index_handoff_or_geometry_edits": true
+}
+

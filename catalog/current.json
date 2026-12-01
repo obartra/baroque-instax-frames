@@ -1,294 +1,377 @@
 {
-  "title": "Eight floral Instax Mini frames",
-  "schema_version": 1,
-  "status": "Six restored-overflow fronts digitally validated; revised physical print checks pending. Existing matching backs unchanged.",
-  "film_mm": [
-    86,
-    54
-  ],
-  "magnets_mm": [
-    6,
-    3
-  ],
-  "magnets_per_frame": 3,
-  "illustration_palette_is_example": true,
+  "schema_version": 2,
+  "release": "v0.4.0-rc.1",
+  "status": "EXPERIMENTAL DIGITAL REVIEW",
+  "physically_validated_pairs": 0,
+  "physical_quality_validated": false,
+  "formal_publish_gate_granted": false,
+  "claim": "Modern period-inspired designs, not authenticated reproductions.",
+  "full_pack_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-Editable-3MF.zip",
+  "previous_stable_release": "v0.3.0",
+  "package_audit": {
+    "path": "quality/current-eight-digital-package-file-audit-2026-12-01/FINAL-COLLECTION-PACKAGE-AUDIT-r02.json",
+    "sha256": "76b584aab9209738367245f2bbee7113307de3073e7b1ff30a719d2d22aff916"
+  },
   "frames": [
     {
-      "id": "12-Rocaille-Canted-Octagon-Mat-Overflow-v2",
       "name": "Canted Octagon",
+      "orientation": "landscape",
+      "id": "canted-octagon",
       "slug": "canted-octagon",
-      "model": "models/current/12-Rocaille-Canted-Octagon-Mat-Overflow-v2-Instax-Mini-3-Magnets.3mf",
-      "sha256": "92ac8a6b46a6c34f77a46bd816e8838c971c2d7b182ca78fde58a921429d5691",
-      "geometry": "validation/current/12-Rocaille-Canted-Octagon-Mat-Overflow-v2-geometry.json",
-      "slicer": "validation/current/12-Rocaille-Canted-Octagon-Mat-Overflow-v2-slicer.json",
-      "back_toolpaths": "validation/current/12-Rocaille-Canted-Octagon-Mat-Overflow-v2-back-toolpaths.json",
-      "orientation": "landscape",
+      "revision": "current-six-front-6f-back-digital-r01",
       "dimensions_mm": [
-        104.66580200195312,
-        81.90205383300781,
-        8.429955780506134
+        121.73435048743141,
+        107.17165988871648,
+        11.237065646582993
       ],
-      "depth_mm": 12.709955787658691,
-      "image_visible_percent": 90.81346423562412,
-      "mat_height_mm": 0.68,
-      "mat_layers": 7,
-      "front_minutes": 136.7,
-      "back_minutes": 54.7,
-      "revision": "v0.3.0 \u00b7 Restored mat overflow",
+      "depth_mm": 14.837065646582992,
+      "image_visible_percent": 79.17842672680389,
+      "image_visibility_scope": "Saved projected image fraction for this exact digital pair; not physical measurement.",
+      "nominal_aperture_image_overlap_percent": null,
+      "front_minutes": 221.63333333333333,
+      "back_minutes": 35.733333333333334,
+      "download_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-canted-octagon.zip",
+      "handoff": {
+        "path": "deliverables/current/canted-octagon/FACTORY-HANDOFF.json",
+        "sha256": "c1418e719d95287fe84b7f58caf981b3419919ca99c6c65ec5d08d266908d5b4"
+      },
+      "editable_projects": {
+        "front": {
+          "path": "deliverables/current/canted-octagon/Front-Editable.3mf",
+          "sha256": "8adfc51dd753e87d0875708a609cf59e2bb142ce169932bb6a1666f8cc8be7a3"
+        },
+        "back": {
+          "path": "deliverables/current/canted-octagon/Back-Editable.3mf",
+          "sha256": "af9d98ae11ae6529c54c60ddc73a602904f4a4ec87073eff3920dea0d7a81380"
+        }
+      },
       "views": {
-        "front": "renders/current/canted-octagon-front.png",
-        "angle": "renders/current/canted-octagon-side-perspective-v2.png",
-        "back": "renders/current/canted-octagon-back.png",
-        "fit": "renders/current/canted-octagon-rear-fit.png"
+        "front": "quality/canted-corrected-taper-primary0-one-back-2026-12-01/intended-installed-pair/NEW-ASSEMBLED-FRONT.png",
+        "angle": "quality/canted-corrected-taper-primary0-one-back-2026-12-01/intended-installed-pair/NEW-ASSEMBLED-LOW-LEFT.png",
+        "right": "quality/canted-corrected-taper-primary0-one-back-2026-12-01/intended-installed-pair/NEW-ASSEMBLED-LOW-RIGHT.png",
+        "bottom": "quality/canted-corrected-taper-primary0-one-back-2026-12-01/intended-installed-pair/NEW-ASSEMBLED-LOW-BOTTOM.png"
       },
-      "stl": {
-        "archive": "models/current/stl/canted-octagon-stl.zip",
-        "sha256": "b9a8b6d0c61590ee8c114cdc97fc2f5244657126e4b8f68368e183b1a82dbe68"
-      },
-      "existing_back_compatible": true,
-      "previous_release": "v0.2.0"
+      "view_sha256": {
+        "front": "69157fd5e722a1cb124a04cc12d66d8ab5c964b11fea82597df435ea10bdec97",
+        "angle": "81ae2eea2669448982e8109e5294562f01ef1bdcc433e8045aec5a6ded9edfad",
+        "right": "3d36e9456802a36f9d3a02d314d70b94d3e19f80e5faaafc32bdb2437be26bf8",
+        "bottom": "3b97274e92d53d305303206daf7320a52862841fb7b161c0826295bfb2db2906"
+      }
     },
     {
-      "id": "13-Rocaille-Segmental-Arch",
       "name": "Segmental Arch",
+      "orientation": "portrait",
+      "id": "segmental-arch",
       "slug": "segmental-arch",
-      "model": "models/current/13-Rocaille-Segmental-Arch-Instax-Mini-3-Magnets.3mf",
-      "sha256": "fdc77998a07e4fc0259b65eca4fbab76aca84645aec31fa05b634ace9f162c1a",
-      "geometry": "validation/current/13-Rocaille-Segmental-Arch-geometry.json",
-      "slicer": "validation/current/13-Rocaille-Segmental-Arch-slicer.json",
-      "back_toolpaths": "validation/current/13-Rocaille-Segmental-Arch-back-toolpaths.json",
-      "orientation": "portrait",
+      "revision": "63533-423c-99c5-current-rebuilt-pair-r01",
       "dimensions_mm": [
-        102.56433486938477,
-        114.46229553222656,
-        8.545444786548615
+        125.0,
+        125.0589402137895,
+        13.62998734965041
       ],
-      "depth_mm": 12.825444793701172,
-      "image_visible_percent": 90.78481391977867,
-      "mat_height_mm": 0.68,
-      "mat_layers": 7,
-      "front_minutes": 206.8,
-      "back_minutes": 58.9,
-      "revision": "Reinforced mat \u00b7 Period floral catalog",
-      "views": {
-        "front": "renders/current/segmental-arch-front.png",
-        "angle": "renders/current/segmental-arch-side-perspective-v2.png",
-        "back": "renders/current/segmental-arch-back.png",
-        "fit": "renders/current/segmental-arch-rear-fit.png"
+      "depth_mm": 17.22998734965041,
+      "image_visible_percent": null,
+      "image_visibility_scope": "Actual aperture\u2229registered nominal46\u00d762 image rectangle, not actual visible image after upper ornament or rail occlusion.",
+      "nominal_aperture_image_overlap_percent": 85.78378048734935,
+      "front_minutes": 318.51930338541666,
+      "back_minutes": 34.610225423177084,
+      "download_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-segmental-arch.zip",
+      "handoff": {
+        "path": "quality/segmental-native-project-storage-migration-2026-12-01/r01-collected/FACTORY-HANDOFF.json",
+        "sha256": "0a035c0dc36577c685cda8f9e1167c7c82abde7cfb5bf0c2612c1c187b220538"
       },
-      "stl": {
-        "archive": "models/current/stl/segmental-arch-stl.zip",
-        "sha256": "c1da7a4fb67b8b4f8a4e54a854b710f834518b5342c7b4b600a28b3ad1bcdc38"
+      "editable_projects": {
+        "front": {
+          "path": "deliverables/current/segmental-arch/Front-Editable.3mf",
+          "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3"
+        },
+        "back": {
+          "path": "deliverables/current/segmental-arch/Back-Editable.3mf",
+          "sha256": "1413e0e7b4d376bfb5a407a4bad8e0abce9afbea6eb43f53bb5137d369ee71fc"
+        }
+      },
+      "views": {
+        "front": "quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/FRONT.png",
+        "angle": "quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/LOW-LEFT.png",
+        "right": "quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/LOW-RIGHT.png",
+        "bottom": "quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/LOW-BOTTOM.png"
+      },
+      "view_sha256": {
+        "front": "caf91c09a76b9af7aca78341101e31c5b94bbd0a05eed62d33c985e6e3e89b58",
+        "angle": "af2e2fcfacdf9f748522847de50967892ff52f59771fbd2e48abaab84aee6ac2",
+        "right": "0b6ac7d8f2e9c93b951fb7b8dc65439b0d92f9b0ae7da4a26c356eba06a35d35",
+        "bottom": "9552afc959f8cdcef976a133e5bbd5c5d74d3b5869f83ea362aa00a2f0fd957e"
       }
     },
     {
-      "id": "14-Rocaille-Cushion-Cartouche-Mat-Overflow-v2",
       "name": "Cushion Cartouche",
+      "orientation": "landscape",
+      "id": "cushion-cartouche",
       "slug": "cushion-cartouche",
-      "model": "models/current/14-Rocaille-Cushion-Cartouche-Mat-Overflow-v2-Instax-Mini-3-Magnets.3mf",
-      "sha256": "69c75a127dbf309e6a2534958b04ccf6bfa93c25c6fec3e986654f668e6f3e4b",
-      "geometry": "validation/current/14-Rocaille-Cushion-Cartouche-Mat-Overflow-v2-geometry.json",
-      "slicer": "validation/current/14-Rocaille-Cushion-Cartouche-Mat-Overflow-v2-slicer.json",
-      "back_toolpaths": "validation/current/14-Rocaille-Cushion-Cartouche-Mat-Overflow-v2-back-toolpaths.json",
-      "orientation": "landscape",
+      "revision": "r64-native-owned-g1-short-foot-r01",
       "dimensions_mm": [
-        111.4495735168457,
-        98.34385681152344,
-        8.530303299427032
+        125.0,
+        121.55063786514638,
+        12.279015369850535
       ],
-      "depth_mm": 12.81030330657959,
-      "image_visible_percent": 91.08794389724042,
-      "mat_height_mm": 0.68,
-      "mat_layers": 7,
-      "front_minutes": 179.5,
-      "back_minutes": 56.3,
-      "revision": "v0.3.0 \u00b7 Restored mat overflow",
+      "depth_mm": 15.919015369850536,
+      "image_visible_percent": 68.89066032516122,
+      "image_visibility_scope": "Saved projected image fraction for this exact digital pair; not physical measurement.",
+      "nominal_aperture_image_overlap_percent": null,
+      "front_minutes": 465.54248046875,
+      "back_minutes": 54.27359212239583,
+      "download_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-cushion-cartouche.zip",
+      "handoff": {
+        "path": "quality/cushion-native-project-storage-migration-2026-12-01/r01-collected/FACTORY-HANDOFF.json",
+        "sha256": "bd41806898f80877cac394e2d700b1d9eb575cccc69891e37cff9103272ca28b"
+      },
+      "editable_projects": {
+        "front": {
+          "path": "deliverables/current/cushion-cartouche/Front-Editable.3mf",
+          "sha256": "7d57264f793e06aa76461909717edc2eb624cdf956243354455f80eb83d7c17a"
+        },
+        "back": {
+          "path": "deliverables/current/cushion-cartouche/Back-Editable.3mf",
+          "sha256": "b57705ceb7379295152e17448e2ca2f82a844aeff4dd92ca352a9bbba72ca3fd"
+        }
+      },
       "views": {
-        "front": "renders/current/cushion-cartouche-front.png",
-        "angle": "renders/current/cushion-cartouche-side-perspective-v2.png",
-        "back": "renders/current/cushion-cartouche-back.png",
-        "fit": "renders/current/cushion-cartouche-rear-fit.png"
+        "front": "quality/cushion-r64-current-installed-pair-views-2026-11-28/views/FRONT.png",
+        "angle": "quality/cushion-r64-current-installed-pair-views-2026-11-28/views/LEFT20.png",
+        "right": "quality/cushion-r64-current-installed-pair-views-2026-11-28/views/RIGHT20.png",
+        "bottom": "quality/cushion-r64-current-installed-pair-views-2026-11-28/views/BOTTOM20.png"
       },
-      "stl": {
-        "archive": "models/current/stl/cushion-cartouche-stl.zip",
-        "sha256": "bfcffb8c379a17e045612c024776ed8548ac356623b03665010d384cc6800895"
-      },
-      "existing_back_compatible": true,
-      "previous_release": "v0.2.0"
-    },
-    {
-      "id": "15-Rocaille-Floral-Corners-Mat-Overflow-v2",
-      "name": "Floral Corners",
-      "slug": "floral-corners",
-      "model": "models/current/15-Rocaille-Floral-Corners-Mat-Overflow-v2-Instax-Mini-3-Magnets.3mf",
-      "sha256": "6642c9268641acf04c77777f03c8a6faa47caef55bdd851bf640d141dd08e204",
-      "geometry": "validation/current/15-Rocaille-Floral-Corners-Mat-Overflow-v2-geometry.json",
-      "slicer": "validation/current/15-Rocaille-Floral-Corners-Mat-Overflow-v2-slicer.json",
-      "back_toolpaths": "validation/current/15-Rocaille-Floral-Corners-Mat-Overflow-v2-back-toolpaths.json",
-      "orientation": "landscape",
-      "dimensions_mm": [
-        116.33224105834961,
-        92.18149185180664,
-        8.294952690601349
-      ],
-      "depth_mm": 12.574952697753906,
-      "image_visible_percent": 92.56661991584853,
-      "mat_height_mm": 0.68,
-      "mat_layers": 7,
-      "front_minutes": 182.6,
-      "back_minutes": 56.3,
-      "revision": "v0.3.0 \u00b7 Restored mat overflow",
-      "views": {
-        "front": "renders/current/floral-corners-front.png",
-        "angle": "renders/current/floral-corners-side-perspective-v2.png",
-        "back": "renders/current/floral-corners-back.png",
-        "fit": "renders/current/floral-corners-rear-fit.png"
-      },
-      "stl": {
-        "archive": "models/current/stl/floral-corners-stl.zip",
-        "sha256": "7919457bfa4ac30b4ae802bb3557b109cad81324cfffca6787e66a3c9f8df007"
-      },
-      "existing_back_compatible": true,
-      "previous_release": "v0.2.0"
-    },
-    {
-      "id": "16-Botanical-Garland-Mat-Overflow-v4",
-      "name": "Botanical Garland",
-      "slug": "botanical-garland",
-      "model": "models/current/16-Botanical-Garland-Mat-Overflow-v4-Instax-Mini-3-Magnets.3mf",
-      "sha256": "9cfc24e95b5d036570425a379901ac40cd7878d19f7619b94163e304b5e1f6de",
-      "geometry": "validation/current/16-Botanical-Garland-Mat-Overflow-v4-geometry.json",
-      "slicer": "validation/current/16-Botanical-Garland-Mat-Overflow-v4-slicer.json",
-      "back_toolpaths": "validation/current/16-Botanical-Garland-Mat-Overflow-v4-back-toolpaths.json",
-      "orientation": "landscape",
-      "dimensions_mm": [
-        114.25285720825195,
-        96.02960968017578,
-        8.347162544727325
-      ],
-      "depth_mm": 12.627162551879882,
-      "image_visible_percent": 92.56661991584853,
-      "mat_height_mm": 0.68,
-      "mat_layers": 7,
-      "front_minutes": 170.8,
-      "back_minutes": 56.3,
-      "revision": "v0.3.0 \u00b7 Restored mat overflow",
-      "views": {
-        "front": "renders/current/botanical-garland-front.png",
-        "angle": "renders/current/botanical-garland-side-perspective-v2.png",
-        "back": "renders/current/botanical-garland-back.png",
-        "fit": "renders/current/botanical-garland-rear-fit.png"
-      },
-      "stl": {
-        "archive": "models/current/stl/botanical-garland-stl.zip",
-        "sha256": "a1058e654e252a41c51f6667d41f1b68690931597431ba98d9653391c406ef26"
-      },
-      "existing_back_compatible": true,
-      "previous_release": "v0.2.0"
-    },
-    {
-      "id": "17-Rocaille-Acanthus-Gallery",
-      "name": "Acanthus Gallery",
-      "slug": "acanthus-gallery",
-      "model": "models/current/17-Rocaille-Acanthus-Gallery-Instax-Mini-3-Magnets.3mf",
-      "sha256": "b38a16892d1a0516d91320f1a289a94fc3d8d98b83d7177fb38dc7b3875fe837",
-      "geometry": "validation/current/17-Rocaille-Acanthus-Gallery-geometry.json",
-      "slicer": "validation/current/17-Rocaille-Acanthus-Gallery-slicer.json",
-      "back_toolpaths": "validation/current/17-Rocaille-Acanthus-Gallery-back-toolpaths.json",
-      "orientation": "landscape",
-      "dimensions_mm": [
-        107.18792724609375,
-        98.73992538452148,
-        7.809982597827911
-      ],
-      "depth_mm": 12.089982604980468,
-      "image_visible_percent": 92.56661991584853,
-      "mat_height_mm": 0.68,
-      "mat_layers": 7,
-      "front_minutes": 170.5,
-      "back_minutes": 56.3,
-      "revision": "Reinforced mat \u00b7 Period floral catalog",
-      "views": {
-        "front": "renders/current/acanthus-gallery-front.png",
-        "angle": "renders/current/acanthus-gallery-side-perspective-v2.png",
-        "back": "renders/current/acanthus-gallery-back.png",
-        "fit": "renders/current/acanthus-gallery-rear-fit.png"
-      },
-      "stl": {
-        "archive": "models/current/stl/acanthus-gallery-stl.zip",
-        "sha256": "51f9f4958bd6c31aa022e701d310bfdbbc3400ba0fb1ee51422539bfbae023dd"
+      "view_sha256": {
+        "front": "919bffaf83935fb27ff3bdfa43aabf155017104866305bfd2d7b407915858ba5",
+        "angle": "ab263eb01530845f6ca737b9be18570a78d1ac42c5119d0fe9a64f483ec79f2c",
+        "right": "f80cd9dea10282ea08a3a05a5bf7bcb135ae8f23579b7159d1703f8e07283f7f",
+        "bottom": "c18e2b09e7d8a2998df955d26f325edfd65cf38f772172a3407e8b9df5709803"
       }
     },
     {
-      "id": "11-Period-Floral-Portrait-Oval-Mat-Overflow-v2",
-      "name": "Portrait Oval",
-      "slug": "portrait-oval",
-      "model": "models/current/11-Period-Floral-Portrait-Oval-Mat-Overflow-v2-Instax-Mini-3-Magnets.3mf",
-      "sha256": "d829933bd1e8da13208c2dd770380ad6d218017c264b3d17c26f4308b840b885",
-      "geometry": "validation/current/11-Period-Floral-Portrait-Oval-Mat-Overflow-v2-geometry.json",
-      "slicer": "validation/current/11-Period-Floral-Portrait-Oval-Mat-Overflow-v2-slicer.json",
-      "back_toolpaths": "validation/current/11-Period-Floral-Portrait-Oval-Mat-Overflow-v2-back-toolpaths.json",
-      "orientation": "portrait",
+      "name": "Floral Corners",
+      "orientation": "landscape",
+      "id": "floral-corners",
+      "slug": "floral-corners",
+      "revision": "r44-local-roots-combined-r01",
       "dimensions_mm": [
-        100.60132217407227,
-        118.38312911987305,
-        9.204297363758087
+        148,
+        123.72491567226729,
+        9.907562352214585
       ],
-      "depth_mm": 13.484297370910644,
-      "image_visible_percent": 72.70084225882984,
-      "mat_height_mm": 0.68,
-      "mat_layers": 7,
-      "front_minutes": 200.1,
-      "back_minutes": 55.2,
-      "revision": "v0.3.0 \u00b7 Restored mat overflow",
+      "depth_mm": 13.507562352214585,
+      "image_visible_percent": 72.54494,
+      "image_visibility_scope": "Saved projected image fraction for this exact digital pair; not physical measurement.",
+      "nominal_aperture_image_overlap_percent": null,
+      "front_minutes": 416.6328125,
+      "back_minutes": 52.233333333333334,
+      "download_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-floral-corners.zip",
+      "handoff": {
+        "path": "studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/digital-handoff-r01/FACTORY-HANDOFF-EMBEDDED-OUTPUTS.json",
+        "sha256": "50925fca0fbe5b5cc8827c78ae4e4f1bac5807e9dc63fa3d8d847ab4d271f24f"
+      },
+      "editable_projects": {
+        "front": {
+          "path": "deliverables/current/floral-corners/Front-Editable.3mf",
+          "sha256": "4ee165cb54ed359e184d3d9417fabe4d8bea65368b15dc33d153006a12af11c4"
+        },
+        "back": {
+          "path": "deliverables/current/floral-corners/Back-Editable.3mf",
+          "sha256": "ea7e9c844481755f294606d34fc7d97ea653f2800072ecbe1aeb35a1c829590b"
+        }
+      },
       "views": {
-        "front": "renders/current/portrait-oval-front.png",
-        "angle": "renders/current/portrait-oval-side-perspective-v2.png",
-        "back": "renders/current/portrait-oval-back.png",
-        "fit": "renders/current/portrait-oval-rear-fit.png"
+        "front": "studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/actual-views/INTENDED-FRONT.png",
+        "angle": "studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/actual-views/INTENDED-LEFT20.png",
+        "right": "studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/actual-views/INTENDED-RIGHT20.png",
+        "bottom": "studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/actual-views/INTENDED-BOTTOM12.png"
       },
-      "stl": {
-        "archive": "models/current/stl/portrait-oval-stl.zip",
-        "sha256": "536467e26143dc61688b7ffe15e583c5444faad21d97e8a66ea9116e6110c6b4"
-      },
-      "existing_back_compatible": true,
-      "previous_release": "v0.2.0"
+      "view_sha256": {
+        "front": "610b27eac6771890b70b9d3ac218b0f2acc462e9165392b20e668fe0cbd50bd8",
+        "angle": "e7f8042c3aa62d3d4a016b73aa8eea35d228f59feea71a8db470620795922ba9",
+        "right": "7439966cbea2fe4b692dc68f4b496ec478428e105590846202995bfa6eec851a",
+        "bottom": "3cde752cf31488bf6accec70255f39f93928eb11764a0095fc5b053a7fcefba0"
+      }
     },
     {
-      "id": "18-Rocaille-Landscape-Oval-Mat-Overflow-v2",
-      "name": "Landscape Oval",
-      "slug": "landscape-oval",
-      "model": "models/current/18-Rocaille-Landscape-Oval-Mat-Overflow-v2-Instax-Mini-3-Magnets.3mf",
-      "sha256": "fa03bfd24437ed36a2658a6265944d69ac9f1f2c5fe609b88a078cd8cfe4a09b",
-      "geometry": "validation/current/18-Rocaille-Landscape-Oval-Mat-Overflow-v2-geometry.json",
-      "slicer": "validation/current/18-Rocaille-Landscape-Oval-Mat-Overflow-v2-slicer.json",
-      "back_toolpaths": "validation/current/18-Rocaille-Landscape-Oval-Mat-Overflow-v2-back-toolpaths.json",
+      "name": "Botanical Garland",
       "orientation": "landscape",
+      "id": "botanical-garland",
+      "slug": "botanical-garland",
+      "revision": "current-five-front-b55-back-digital-r01",
       "dimensions_mm": [
-        116.99404907226562,
-        91.35118103027344,
-        8.26689749956131
+        117.45937766550642,
+        104.75937689840794,
+        12.714587500437624
       ],
-      "depth_mm": 12.546897506713867,
-      "image_visible_percent": 72.70084225882988,
-      "mat_height_mm": 0.68,
-      "mat_layers": 7,
-      "front_minutes": 161.5,
-      "back_minutes": 54.7,
-      "revision": "v0.3.0 \u00b7 Restored mat overflow",
+      "depth_mm": 16.314587500437625,
+      "image_visible_percent": 80.86133787765074,
+      "image_visibility_scope": "Saved projected image fraction for this exact digital pair; not physical measurement.",
+      "nominal_aperture_image_overlap_percent": null,
+      "front_minutes": 261.7,
+      "back_minutes": 43.733333333333334,
+      "download_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-botanical-garland.zip",
+      "handoff": {
+        "path": "deliverables/current/botanical-garland/FACTORY-HANDOFF.json",
+        "sha256": "62dd346e2b3727b5fda51f73ebab0f3533201535f178bb0394b9f4555f3d2c73"
+      },
+      "editable_projects": {
+        "front": {
+          "path": "deliverables/current/botanical-garland/Front-Editable.3mf",
+          "sha256": "23acd2f4614a4d59015162e666dc12c79f4a37b3261503258e828a33a31e9f42"
+        },
+        "back": {
+          "path": "deliverables/current/botanical-garland/Back-Editable.3mf",
+          "sha256": "a9a44330e101370f123177df57cb40b737190f6e03fda1426efc33cb4d99e81a"
+        }
+      },
       "views": {
-        "front": "renders/current/landscape-oval-front.png",
-        "angle": "renders/current/landscape-oval-side-perspective-v2.png",
-        "back": "renders/current/landscape-oval-back.png",
-        "fit": "renders/current/landscape-oval-rear-fit.png"
+        "front": "quality/botanical-coherent-wholeform-root-preflight-2026-12-01/actual-intended-black-views/FRONT/output/FRONT-PLUS-INTENDED-BLACK-STOCK.png",
+        "angle": "quality/botanical-current5-independent-whole-sculpture-2026-12-01/LOWLEFT-INTENDED/output/LOWLEFT-INTENDED.png",
+        "right": "quality/botanical-current5-whole-material-completion-2026-12-01/LOWRIGHT/output/LOWRIGHT-ASSEMBLED-INTENDED-GRAY-BLACK.png",
+        "bottom": "quality/botanical-current5-whole-material-completion-2026-12-01/LOWBOTTOM/output/LOWBOTTOM-ASSEMBLED-INTENDED-GRAY-BLACK.png"
       },
-      "stl": {
-        "archive": "models/current/stl/landscape-oval-stl.zip",
-        "sha256": "53cee506a9f6bd29fc385ae708cd8f2e7720afccc93729961386c29c3d528772"
+      "view_sha256": {
+        "front": "cc523f6cfec81a965ef6b2329bbe368d8a1c1ecd8b87537818af1bc6ee47d80b",
+        "angle": "b09519cab9773590c7fb7f001c0e4bac1fed70567e2a83d6525938cb713909ed",
+        "right": "706121219a3d770f1c78a0fa59e7067a444a08caa9c42f65906015e576376cd0",
+        "bottom": "709424c8a497dd13f9cb86a993d3334a1050a55664503791f7e4623c3abb5f09"
+      }
+    },
+    {
+      "name": "Acanthus Gallery",
+      "orientation": "landscape",
+      "id": "acanthus-gallery",
+      "slug": "acanthus-gallery",
+      "revision": "r46-three-low-continuous-returns-r01",
+      "dimensions_mm": [
+        120.0,
+        105.75759138450364,
+        10.622429115215553
+      ],
+      "depth_mm": 14.262429115215554,
+      "image_visible_percent": 69.53757680260037,
+      "image_visibility_scope": "Saved projected image fraction for this exact digital pair; not physical measurement.",
+      "nominal_aperture_image_overlap_percent": null,
+      "front_minutes": 225.12330729166666,
+      "back_minutes": 52.207194010416664,
+      "download_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-acanthus-gallery.zip",
+      "handoff": {
+        "path": "quality/acanthus-native-project-storage-migration-2026-12-01/r01-collected/FACTORY-HANDOFF.json",
+        "sha256": "dd0044ff107324bbad7d5698300e92c9ed3d777798360a0ca92d978a0719dcc5"
       },
-      "existing_back_compatible": true,
-      "previous_release": "v0.2.0"
+      "editable_projects": {
+        "front": {
+          "path": "deliverables/current/acanthus-gallery/Front-Editable.3mf",
+          "sha256": "b8f41f85761e1ffd025a1501d2f3a06dee0a089744b669858ea928cd21794b00"
+        },
+        "back": {
+          "path": "deliverables/current/acanthus-gallery/Back-Editable.3mf",
+          "sha256": "aa92839cb47d47291b5ff8c11ca47e578f31723d416b57ee652d1702de663a7a"
+        }
+      },
+      "views": {
+        "front": "studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/FRONT.png",
+        "angle": "studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/LEFT20.png",
+        "right": "studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/RIGHT20.png",
+        "bottom": "studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/BOTTOM20.png"
+      },
+      "view_sha256": {
+        "front": "a887de456e5b74cc78d1105d673561e3c83b44c7c8334e73605e617803a02043",
+        "angle": "03b0b365dd7c44f6ebc3b51512dd8be8b0fd39e266256601924a30696e9de3c7",
+        "right": "1d6898881ab59cb57ddfacf7786b28faba949af1002e5649967d04c1b3666cd5",
+        "bottom": "172e3f80df4578f310c0b5dfe2d42422136e178c7b2b83f1d31ec901961e48d5"
+      }
+    },
+    {
+      "name": "Portrait Oval",
+      "orientation": "portrait",
+      "id": "portrait-oval",
+      "slug": "portrait-oval",
+      "revision": "current-r06-ten-front-327-back-digital-draft-r01",
+      "dimensions_mm": [
+        121.0524837754601,
+        142.04257924714165,
+        12.375240315615972
+      ],
+      "depth_mm": 15.975240315615972,
+      "image_visible_percent": 71.32932768402128,
+      "image_visibility_scope": "Saved projected image fraction for this exact digital pair; not physical measurement.",
+      "nominal_aperture_image_overlap_percent": null,
+      "front_minutes": 402.23333333333335,
+      "back_minutes": 43.583333333333336,
+      "download_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-portrait-oval.zip",
+      "handoff": {
+        "path": "deliverables/current/portrait-oval/FACTORY-HANDOFF.json",
+        "sha256": "1ddb2ff63ec0ed037e8a00e3ed5d9f8ebddf964eb28f8eadad1fb628491957e2"
+      },
+      "editable_projects": {
+        "front": {
+          "path": "deliverables/current/portrait-oval/Front-Editable.3mf",
+          "sha256": "24c1e44da43c6cb782134a977efa4c4a8c1eef9639df62a3538e0a16a8988baf"
+        },
+        "back": {
+          "path": "deliverables/current/portrait-oval/Back-Editable.3mf",
+          "sha256": "27477319602494940eedee0c1fe71c9c01aa192ad6eb5f93ce5d5ffb1ca34ebb"
+        }
+      },
+      "views": {
+        "front": "quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/views/PHOTO-INSTALLED-FRONT/PHOTO-INSTALLED-FRONT.png",
+        "angle": "quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/views/PHOTO-INSTALLED-LOW-LEFT/PHOTO-INSTALLED-LOW-LEFT.png",
+        "right": "quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/views/PHOTO-INSTALLED-LOW-RIGHT/PHOTO-INSTALLED-LOW-RIGHT.png",
+        "bottom": "quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/views/PHOTO-INSTALLED-LOW-BOTTOM/PHOTO-INSTALLED-LOW-BOTTOM.png"
+      },
+      "view_sha256": {
+        "front": "a80f0594f1784a867462edc427df38626fd592bf57fe938325a52eedc4301327",
+        "angle": "7bfb63393aa22d1d32569efb451200e935ff3bcf9677f0f72cfea082048c4db9",
+        "right": "7a8dcfaae6b326c1bec6d08b4db273dcecb29cc3d3cebb3e67c615f82e80730d",
+        "bottom": "2c1466dd5e70acad452925666c85277771874f2549cb854c20cd5de191ed5554"
+      }
+    },
+    {
+      "name": "Landscape Oval",
+      "orientation": "landscape",
+      "id": "landscape-oval",
+      "slug": "landscape-oval",
+      "revision": "r46-two-continuing-form-underside-returns-r01",
+      "dimensions_mm": [
+        140.79868093917244,
+        123.26161510065982,
+        12.153136926510374
+      ],
+      "depth_mm": 15.793136926510375,
+      "image_visible_percent": 70.18762207977402,
+      "image_visibility_scope": "Saved projected image fraction for this exact digital pair; not physical measurement.",
+      "nominal_aperture_image_overlap_percent": null,
+      "front_minutes": 345.48492838541665,
+      "back_minutes": 50.61223551432292,
+      "download_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-landscape-oval.zip",
+      "handoff": {
+        "path": "quality/landscape-native-project-storage-migration-2026-12-01/r01-collected/FACTORY-HANDOFF.json",
+        "sha256": "f2590aba49823d9c9f8b426450e7d49782c1644efa275346397d54f37fe627ff"
+      },
+      "editable_projects": {
+        "front": {
+          "path": "deliverables/current/landscape-oval/Front-Editable.3mf",
+          "sha256": "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360"
+        },
+        "back": {
+          "path": "deliverables/current/landscape-oval/Back-Editable.3mf",
+          "sha256": "8444cbc6742c23c61e47bd23f32aedcca21ef0e3e541f08b8909a816f150a6cc"
+        }
+      },
+      "views": {
+        "front": "studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/one-batch-literal-body-r02-complete-vertex-hull/INTENDED-HEIGHT-COLOR-INSTALLED-DISPLAY.png",
+        "angle": "studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/one-batch-literal-body-r02-complete-vertex-hull/actual-whole-r01/whole-low-left.png",
+        "right": "studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/one-batch-literal-body-r02-complete-vertex-hull/actual-whole-r01/whole-low-right.png",
+        "bottom": "studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/source-to-current-cardinals-r01/whole-bottom.png"
+      },
+      "view_sha256": {
+        "front": "266e57ba72a2a367c279f13b5dd43c867108c06a2c708dab327730cb7ec42a30",
+        "angle": "771561d303042e1c715116f739726589d54a91e85a9e6eacb6a9677014539eba",
+        "right": "7b68320c86ce25d10bbcc04de2cf8b4eeed127f1be34fca658e99f31fa3213a6",
+        "bottom": "275daf11972ca6cbcfcae064f02a5e3bc12d69891e8af12712acacac7d1b385f"
+      }
     }
-  ],
-  "release": "v0.3.0"
+  ]
 }

@@ -1,0 +1,381 @@
+{
+  "schema": "botanical-current5-final-independent-manufacturing/v1",
+  "created_utc": "2026-12-01T11:24:48.250427+00:00",
+  "reviewer": "/root/botanical_current_final_manufacturing",
+  "verdict": "PASS",
+  "status": "PASS_BOUNDED_CURRENT_EXACT_PAIR_DIGITAL_MANUFACTURING__USER_VISUAL_AND_PHYSICAL_HOLD",
+  "scope": "Exact five-positive-front native a4abafb plus exact b55 back/current native9e72cd5, digital construction, ordered consequences, native fit/slab boundaries, functional profiles, fixed100 masking, actual process and bounded fixed-size choice. This is not physical force, retention, adhesion, finish, dimensional-plastic calibration, historian/sculpture approval, absolute minimum, prototype authorization or publication.",
+  "independence": {
+    "maker_of_geometry": false,
+    "author_of_instrument": false,
+    "whole_first_frozen_before_peer_or_author_verdicts": true,
+    "task_packet_exposure": "Exact artifacts and named strongest counterexamples supplied; not blind to possible issues. Whole first observations frozen before opening maker/peer verdicts.",
+    "later_narrative_exposure": "After own first, read author contexts/reconciliation and prior independent195 technical consequence scope; reuse its bounded unchanged scope with explicit evidence inspection. No current sculpture/historian final verdict used to set this manufacturing decision.",
+    "calibration": "Own six technical control decisions frozen before old grading; root graded6/6 against dated retained expected mapping. Original private key cache missing; neither inherited calibration nor a recovered-key claim. Calibration scope digital clearance/detail/root chronology only."
+  },
+  "subjects": {
+    "front_editable_sha256": "23acd2f4614a4d59015162e666dc12c79f4a37b3261503258e828a33a31e9f42",
+    "front_native_sha256": "a4abafb83025fec8676fe292c33fa9b7d0412f3ea8d46801acfbf8a02c888992",
+    "front_embedded_gcode_sha256": "6a89e5b27268b290d6ab7cbebb0e2910a60f00c01bc2e35a9d6fa12255dd173e",
+    "back_source_sha256": "b55e493c02e1f634c75ad3d8013e24a01dddb1fb910b3b01ade5ba59dba7f728",
+    "back_editable_sha256": "a9a44330e101370f123177df57cb40b737190f6e03fda1426efc33cb4d99e81a",
+    "back_native_sha256": "9e72cd5ecfdf0a02a846d76e0c775dc307df9634bcd828b08340d41b77b0675e",
+    "back_embedded_gcode_sha256": "38d62572b9de799c0642e7b99255b70cfec910590dea7caed64ecfcb810e2692",
+    "back_canonical_sha256": "0d4a098ab560587ef6612b2cf873618b5ee5a0578acd6542ca630e69b7a20217",
+    "native_to_installed": {
+      "front": [
+        -128,
+        -128,
+        0
+      ],
+      "back": [
+        -128,
+        -128,
+        -3.6
+      ]
+    },
+    "hardware": "Three own sites at47.407865890457145,-24.68004666066659 rot60; -38.06480449140931,31.537993251402824 rot0;21.904942083755483,-30.996680358651926 rot120. Full unscaled8mm split-snap profile, rear-entry socket ceiling4.7/roof4.7..5.2; no T/keyhole replacement."
+  },
+  "criteria": [
+    {
+      "criterion": "whole installed construction appearance",
+      "decision": "PASS",
+      "observation": "Actual complete front, rear, low-bottom and low-left viewed before other opinions; low-right later supplied. A separate open back and shallow lower returns sit beneath projecting voluminous ornament, with no located new outside carrier shelf or whole-envelope plaque in those actual views. Accepted thin lower cut edges are not a veto.",
+      "limit": "Manufacturing construction observation only; independent sculpture/historian and user proportion approval remain separate. Empty-aperture rear projection cannot alone establish photo interference."
+    },
+    {
+      "criterion": "current source and editable/native identity",
+      "decision": "PASS",
+      "observation": "All five positive normal inputs and b55 back retain strict ordered f32 coordinates/face arrays and declared installed poses. Durable fronteditable23acd matches readback. Independently streamed both current native archives and embedded Metadata/plate_1.gcode hashes; both match canonical audit.",
+      "limit": "Minimum sliced archives omit post-slice geometry; emitted paths are the native evidence. No F64master-versus-finite-bead identity claim."
+    },
+    {
+      "criterion": "supports-off ordered native consequences",
+      "decision": "PASS",
+      "observation": "195 contexts (57families/138parents;201source units) inspected with actual source/native records, updatedindividualsocket exclusions and prior bounded independent technical scope.155 have later rooted material:104full and51partial domains;40have no later rooted material. All362 bridge groups retain positive actual prior/strictly-earlier banks. Fresh exact back61323commands/79groups has0flags/0no-prior/0unrooted families.",
+      "reasoning": "No zero-warning requirement or grain/size waiver imposed. Initial lower arrivals can curl/string/droop/foul nozzle before actual later courses. Later coverage does not backdate initial rooting; partial remains partial. Terminal caps can lose actual exposed crest detail. These are explicit bounded digital fabrication risks; no located compulsory loss of a complete primary flower, rail or functional socket is established by supplied current records.",
+      "limit": "PASS accepts scoped digital preparation with these risks, not physical adhesion or reliable surface finish."
+    },
+    {
+      "criterion": "complete actual native installed pair",
+      "decision": "PASS",
+      "observation": "All187 eligible strict positive native HEIGHT slab pairs empty at dockdz0/-0.15;183decimal-positive plus4float-boundary pairs retained. Whole native commands rather than peg-only/hulls used; no eligible AABB-skipped pairs.",
+      "limit": "Nominal WIDTH footprints/actual HEIGHT, not measured plastic tolerance or insertion travel."
+    },
+    {
+      "criterion": "full original blind sockets and roofs",
+      "decision": "PASS",
+      "observation": "64frontcourse rows/180cavity witnesses retain original complete entry/neck/head targets. Every actual mating-depth center is clear with local Xchord minima3.61956/3.63991/3.63393mm and Y2.36030/2.37933/2.38088mm; whole187pair assay supplies full native mating geometry clearance independently of centers. Actual roof bridge358 site1 has positive ordered banks and3.835914mm maximum previous-only uncovered interval.",
+      "reasoning": "Roof courseTOP4.76 starts4.68 and enters nominal cavity4.68..4.70; witness4.6899998 closes centers, above installed pegtips+4.4. This boundary incursion is real and is not a mating obstruction. All3 roof XYtargets first cumulatively covered4.84. Later literal cumulative site2 nonempty values persist as saved arithmetic results; addition cannot remove prior material, so they cannot physically reopen a proved earlier covered sky.",
+      "limit": "Every literal cavity incursion and per-course roof deficit remains retained; cumulative XYclosure is not a uniform0.5mm sheet or strength certificate."
+    },
+    {
+      "criterion": "full original8mm split pegs and open forks",
+      "decision": "PASS",
+      "observation": "79backcourses/237complete peg section rows retain emitted material in every original positive component at all3sites through installed+4.4. Flare, stem, retention lip and tapered head have current course witnesses.210full local-depth fork assays connect both actual mouths; minimum connected mouth~0.517398646mm, open upper forks1.4mm.",
+      "reasoning": "Literal target deficit occurs221/237rows, including first lip courseTOP3.2 (~.885192mm2 max) before succeeding3.3/3.4 lip courses. These complete raw differences represent finite deposition/profile phase differences and are preserved; intended original source profile is full/unscaled and native split/profile continuation is demonstrated, rather than demanding literal F64 contour equality.",
+      "limit": "Not measured snapforce, fatigue, retention or hand insertion/removal."
+    },
+    {
+      "criterion": "actual room seating/contact roles",
+      "decision": "PASS",
+      "observation": "Complete86.3x54.3x1.2mm room centered[-4,0], Z[-1.2,0], tested at12active nativebackcourses and both docks.10rows contact expected original source-height-active beam/tip material;40local native contact components all overlap actual original tip and free-beam plans,0unclassified/fixed-only components. Last2roomcourses have no material.",
+      "reasoning": "Room contacts are assigned from actual posed15x.95x3.4beams and1.15x.8elliptical tips, never protective boxes. All40components also contact moat boundary outside the designated outboard root. Original tips intentionally extend beyond the inward moat edge: e.g positive tipX10.35..12.65 versus moatendX10.7; shiftedmodule2tip4.35..6.65 versus moatend4.7. Thus crossing the clipped moat boundary alone is not proof of an unintended new rigid tie. No one-free-end topology is specified by the original working platform.10literal outside-source-anatomy rows remain; max.002972909160850328mm2, around shiftedmodule2tip edge, and their native local component overlaps true tip/beam. This is bead-boundary/contact interpretation, not an area waiver or exact spring identity claim.",
+      "limit": "40moat-boundary warnings remain; physical compliance/preload/sliding effort unknown. No physical motion claim inferred from source overlap, whole-back ancestry, or topology alone."
+    },
+    {
+      "criterion": "three magnet bores and closed roofs",
+      "decision": "PASS",
+      "observation": "90fullR3.15/96gon bore witnesses retain real incursions, yet every nominalR3disc is strictly clear; minimum center-to-native-ink3.0827303898506853mm. All3 actual native magnet roofs cumulatively close across5courses.",
+      "limit": "R3.15design void is not literally empty in finite beads; this proves nominal disc reception digitally, not pressfit, adhesive clearance or magnetretention."
+    },
+    {
+      "criterion": "fixed100 actual film masking",
+      "decision": "PASS",
+      "observation": "10declaredviews x10poses at physical1.16mm sheet:98literalEMPTY plus2cases closed by3exact inward Fraction/rational actual-command-core certificates. Strict projected clearance minima>.0379239mm and forwarddepth>.1332036mm cover every retained residual component; all10negativeenclosure controls expose film.",
+      "reasoning": "Accept positive containment proof on actual inward command prisms; do not round original residuals away or say100EMPTY. Current front5/back and native bindings match.",
+      "limit": "Fixed finite cohort only; separate thinner-stock/stress/control cases are not physical1.16mm failures or approvals. Not allangle/opacity certification."
+    },
+    {
+      "criterion": "actual colour, heat and process",
+      "decision": "PASS",
+      "observation": "Front modeltool0GrayTOP.20..36, exactly1transition totool1Black atTOP.44 through12.68. Back onlyBlack61323commands,0modeltransitions. Actual nozzle commands220C/bed55C (normal140C start conditioning and0off events preserved); PLA only, noPETG, enable_support0/supportfilament0/interface0, tower0, raft0, no_brim. Front .20first/.08detail/.5firstlinewidth/EFC0,100%infill; exactback reviewed phase .20first/.10detail/.5firstlinewidth/EFC.15,100%infill.",
+      "limit": "Back .10 is explicit back-only phase, not silent front process transfer. Digital settings do not calibrate actual material or printer."
+    },
+    {
+      "criterion": "current fixed size/photo preservation",
+      "decision": "PASS",
+      "observation": "Exact current source full envelope~117.45938x104.75938mm, Z0..12.71459front plus3.6back depth. Actual all5+b55 source orthographic photo query at62x46mm nominal image gives2306.165356mm2/2852mm2=80.86133788% visible.",
+      "reasoning": "Accept this bounded tested fixed-size digital choice with room/masking/mechanics evidence; do not reduce it merely to improve bounds or force zero warnings. It clears roughly70%image target.",
+      "limit": "No absolute smallest-feasible proof, global matwidth certificate, native/lowview visible-area or user proportion approval."
+    }
+  ],
+  "strongest_counterexamples": [
+    {
+      "case": "family3378/parent36176",
+      "finding": "Exposed LRseed-head terminal crest atTOP7.16 has no later rooted material in exact domain. PreviousMID7.04000005 sourcefull, currentMID7.12000005/TOP deficits real; front/lowleft finitewitnesses exposed, lowright covered. Source finitecrest ends7.185840524259051/7.185808277596918.",
+      "decision": "Accept explicit terminal crest/seed-head finish loss and fouling risk within bounded digital scope; no claim it is buried or harmless, and no loss of full primary flower located. Strongest reason to reject if physical/user review finds missing crest unacceptable."
+    },
+    {
+      "case": "parent6556",
+      "finding": "Exact source exists at previousMID.8/currentMID.88/TOP.92 yet actual leading no-frozen-contact interval.5555826414229953mm remains. Currentwhole-owner rooted material at.92, later actual full domain1.8/1.88; source finiteupper3.25..4.04 preserves continuation.",
+      "decision": "Real lower-arrival/fouling risk accepted; future courses do not anchor onset retroactively; no complete leaf/scroll failure established."
+    },
+    {
+      "case": "old3409/3418 current comparison",
+      "finding": "Same-course missing.01912223709980972mm2 remains despite current3409localstockgain. Old3418domain wholly retained by rootedcurrent3417TOP7.64; old3409largelycurrent3408TOP7.56.",
+      "decision": "Accept lower crest edge/width loss risk; upper recovery neither erases same-course omitted width nor proves exact source contour fidelity."
+    },
+    {
+      "case": "bridge358/socket1",
+      "finding": "BridgeTOP4.76 maxprevious-onlygap3.835914185435854mm and reaches roof/cavity boundary; actual endpointbanks include previous and strictlyearlier samecourse command IDs.",
+      "decision": "Anchored digital roof bridge accepted with retained sag/finish uncertainty, correct matingdepth and cumulativeclosure; total42.332mm path is not a span."
+    }
+  ],
+  "least_certain_region": "Shifted module2 room-contact tip native bead perimeter and its40aggregate moat-boundary-risk contacts across the4modules; also exposed terminal3378/36176crest. Digital role assignment is supported, physical compliance, adhesion and finish remain untested.",
+  "census": {
+    "front_commands": 1036083,
+    "front_allgroups": 157,
+    "front_functional_courses": 64,
+    "back_commands": 61323,
+    "back_courses": 79,
+    "room_courses": 12,
+    "raw_functional_records": 2023,
+    "verified_selected_memberships": 155,
+    "all195": 195,
+    "sourceunits": 201,
+    "bridges": 362,
+    "HEIGHTpairs": 187
+  },
+  "raw_residue_policy": "No original nonempty geometry called EMPTY, no area/grain/old-bead identity waiver. All literal target deficits, incursions, cumulative-union anomalies and warning raw banks stay bound in original evidence. No new geometry query performed.",
+  "prior_scope_reuse": "Own wholefirst and controls are new. Prior independent195 technical consequence classification reused only for exact unchanged contexts after inspecting all current native chronology rows, changed3378/6556/36176source evidence, critical counterexamples and updatedsocket exclusions. This is disclosed narrative-exposed scoped evidence reuse, not an entirely new blind195experiment.",
+  "operations": {
+    "geometry_changes": 0,
+    "new_geometry_queries": 0,
+    "engine_runs": 0,
+    "parser_changes_or_runs": 0,
+    "renders": 0,
+    "index_edits": 0,
+    "prints": 0,
+    "publication": 0,
+    "read_only": "Saved evidence JSON/gzip/xz, actual images, source formulas and streaming hashes only; no source body recalculation."
+  },
+  "holds": {
+    "user_visible_acceptance": "Required for exact current revision",
+    "physical_validation": "Required before physical quality/fit/retention/publication claim",
+    "print_authorized": false,
+    "publication_authorized": false
+  },
+  "evidence_bindings": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-whole-material-completion-2026-12-01/FROZEN-HANDOFF.json",
+      "sha256": "81f42537e3eaeaf83e00ca72194a7ab505d196c5c6352003f40538c06d05cc58",
+      "bytes": 10828
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-five-normal-exact-input-2026-12-01/FROZEN-EXACT-REPRESENTATION.json",
+      "sha256": "334aed3b3ee9ea2715b24af5a0b6858c2990ad2a8789254bff469bebfa76a858",
+      "bytes": 4327
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-five-normal-exact-input-2026-12-01/STRICT-EDITABLE-READBACK.json",
+      "sha256": "1b9dfd88cf1004b712513725edf8cbed385110cac5673e45a7e811e392ff53a2",
+      "bytes": 6220
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/Front-Editable.3mf",
+      "sha256": "23acd2f4614a4d59015162e666dc12c79f4a37b3261503258e828a33a31e9f42",
+      "bytes": 56612614
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-five-normal-native-result-2026-12-01/Botanical3409-FiveNormal-EFC0-One-Minimum-Sliced-UNAPPROVED.3mf",
+      "sha256": "a4abafb83025fec8676fe292c33fa9b7d0412f3ea8d46801acfbf8a02c888992",
+      "bytes": 12187193
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-complete-current-native-comparison-2026-12-01/canonical/PARSE-AUDIT.json",
+      "sha256": "1b46b5adc9f3d43e1983cf22649f6d3b67aa190006f697f63414de03b9f0747d",
+      "bytes": 4719
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-unchanged-b55-back-current-native-2026-12-01/editable/Botanical-Exact-Unchanged-B55-Back-Editable-UNAPPROVED.3mf",
+      "sha256": "a9a44330e101370f123177df57cb40b737190f6e03fda1426efc33cb4d99e81a",
+      "bytes": 827389
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-unchanged-b55-back-current-native-2026-12-01/native/Botanical-Exact-Unchanged-B55-Back-Minimum-Sliced-UNAPPROVED.3mf",
+      "sha256": "9e72cd5ecfdf0a02a846d76e0c775dc307df9634bcd828b08340d41b77b0675e",
+      "bytes": 718792
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-unchanged-b55-back-current-native-2026-12-01/canonical/PARSE-AUDIT.json",
+      "sha256": "4beb42107fce78de42a800fbc6262000b2357c4d526be8e7a4e0a821dc7f498e",
+      "bytes": 4287
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-unchanged-b55-back-current-native-2026-12-01/canonical/ACTUAL-PATHS.npz",
+      "sha256": "0d4a098ab560587ef6612b2cf873618b5ee5a0578acd6542ca630e69b7a20217",
+      "bytes": 867159
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-unchanged-b55-back-current-native-2026-12-01/STRICT-EDITABLE-BACK-READBACK.json",
+      "sha256": "00ae6de576acd6be044c36aea41c461ed6f1d4c2463bce0ee528d0012afd6ad5",
+      "bytes": 2078
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-unchanged-b55-back-current-native-2026-12-01/CURRENT-BACK-CANONICAL-INVENTORY-HEAT-AND-MATERIAL.json",
+      "sha256": "5bd3c7473de478d13e1e6245068419c97c72adc81002fd7fd4e321e2cef16a40",
+      "bytes": 8570
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/FINAL-COMPLETE-FUNCTIONAL-HANDOFF.json",
+      "sha256": "b9e4d19d6b654bcec74e6ec5501370099fcb3fa96e0b0a19c327e1989e1e1150",
+      "bytes": 9591
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/functional/REPORT.json.xz",
+      "sha256": "d9772c84fc577f49def7728b489dc4ca6853ff552a6eda6b6aca29e3b7d51626",
+      "bytes": 165712
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/functional/RAW-FUNCTIONAL.xz",
+      "sha256": "9e3db198aa857da97e51886eaa54b73a14e772772fdb305ac735a6d63e27db66",
+      "bytes": 1350296
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/COMPLETE-RAW-READBACK.json",
+      "sha256": "415acb522d807554c75dd4d5ce6561fe97e188812c5ccb672e9c9f3a201a5290",
+      "bytes": 1442
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/COMPLETE-FUNCTIONAL-OBSERVATIONS.json",
+      "sha256": "8c280662c729438d6e7285915c98ebec066f5d4941d9cae8a0b2306a3af24867",
+      "bytes": 28791
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/AUTHENTICATED-SAVED-SOURCE-EVIDENCE.json",
+      "sha256": "c9f6cac7fd060bae9cde05d07e75236c57d32512a2f6755125c62b213d9e2366",
+      "bytes": 11153
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-pair-HEIGHT-2026-12-01/FROZEN-HANDOFF.json",
+      "sha256": "d402595131ec2f6ba27fa0bdf8fb14769b1da44d682df21bbe263dd9450fe394",
+      "bytes": 6490
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-pair-HEIGHT-2026-12-01/output/REPORT.json.gz",
+      "sha256": "37c81184a3c19dba49af8ad1580d6163d0f48c5ddf43b0b8e37b820112ca5f71",
+      "bytes": 64104
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-pair-HEIGHT-2026-12-01/output/RAW-GEOMETRY.wkb.gz",
+      "sha256": "59c2bdc3b8e441b1324f8daf97220669ee00398d51c259b317320a6333f8f656",
+      "bytes": 37316
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-complete-context-proposal-2026-12-01/AUTHOR-195-CONTEXT-PROPOSALS.json.gz",
+      "sha256": "e979febbe32950922c1bf4ff2f9fe866e3cf9cb0ada6a35186a3fecf4e3bac40",
+      "bytes": 56638
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-complete-context-proposal-2026-12-01/RAW-NATIVE-CONTEXT.jsonl.gz",
+      "sha256": "0927d2369354b0d6d8cb64062e711b71dd76d476eef2b98c7f62f906e7051196",
+      "bytes": 4732709
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-complete-context-proposal-2026-12-01/RAW-SOURCE-CONTEXT.jsonl.gz",
+      "sha256": "35ff8908b7f9d78ee8ccfbea1cc14c6fdb8c78c574be14e2769bfcadc11b3c73",
+      "bytes": 1461215
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-complete-context-proposal-2026-12-01/AUTHOR-EXCEPTION-CONTEXT.json",
+      "sha256": "6e9bd8618d8d9268cc709691cd819150b0af8f8cf1f7773a1fa42ae1f12df1eb",
+      "bytes": 4126
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical195-individual-socket-ownership-2026-12-01/ROOT-AUTHOR-RECONCILIATION.json",
+      "sha256": "d34cda565f7e405462509f29a88e4e7a2a14baf2963871fd71e2b7a2f7ad2c82",
+      "bytes": 1381
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical195-individual-socket-ownership-2026-12-01/ALL195-UPDATED-AUTHOR-CONTEXT-PROPOSALS.json.gz",
+      "sha256": "62047cfcf491986acded1c74459d900109bc1a21fb9bdc74bede023e15a6c5f8",
+      "bytes": 57174
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical195-individual-socket-ownership-2026-12-01/FROZEN-SOCKET-OWNERSHIP-HANDOFF.json",
+      "sha256": "0d7abfc76abce937d8f61dfa5133473d7998dcd922dcc9e47ea565058886fe04",
+      "bytes": 6875
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical195-independent-consequence-2026-12-01/FROZEN-ROLE-HANDOFF.json",
+      "sha256": "011a496b6861634cf89b29e9fc0aa233b8d5ec495db7954cee60b3a92313b835",
+      "bytes": 1095
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical195-independent-consequence-2026-12-01/FROZEN-INDEPENDENT-TECHNICAL-CONSEQUENCE-REVIEW.json.gz",
+      "sha256": "6a7db1fa1cfe1069be569c2e0c082e17a992850b82f0d3ff42d226ca4232b905",
+      "bytes": 19311
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-complete-current-native-comparison-2026-12-01/ordered-comparison/REPORT.json.gz",
+      "sha256": "8190c3517df489bd7dd1399fb2293b3587ee122212953206e5970d84efa6dea0",
+      "bytes": 148619
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-complete-current-native-comparison-2026-12-01/two-parent-onset-intervals/REPORT.json",
+      "sha256": "252ad22927a26b79e3ded66c4f9fd7585df98b0423c0525357f7efa2408d54ec",
+      "bytes": 154857
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-complete-current-native-comparison-2026-12-01/local/EXACT-3409-3418-LOCAL-GAIN.json",
+      "sha256": "2a93da373dee73df89a43a52a6d67fdbebb3c4cdbb7c2beca55ba4f752487d2d",
+      "bytes": 116992
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-current100-mask-preflight-2026-12-01/FIXED100-POSITIVE-COVERAGE-ASSESSMENT.json",
+      "sha256": "5559898e21e80b5aa5bddad891fdefe10b0c74a438205cfb168d5f20f54aa237",
+      "bytes": 2980
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-current100-mask-preflight-2026-12-01/two-boundary-positive-proof/DURABLE-EXACT-PROOF-HANDOFF.json",
+      "sha256": "ccd85303a43b613ffd10dcb315082b4fd9c2eb5b8b12195c7950c4588d77ad32",
+      "bytes": 14244
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current-whole-photo-projective-area-2026-12-01/SUMMARY.json",
+      "sha256": "cfa732a0ace0e9c31f08fb7d251a14e67cb719a20177a7975e76f59f03e6a0cf",
+      "bytes": 4268
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/configured-back-construction-r01/SOURCE-DEFINED-ORIGINAL-MECHANICAL-PROFILE-MANIFEST-v2.json",
+      "sha256": "92b803a0e87bfb73f0176fc365a8d6df59cb7ab64245a244e27126a99221d216",
+      "bytes": 16938
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/all-eight-current-back-spring-scope-audit-2026-12-01/FROZEN-CURRENT-BACK-SPRING-SCOPE-MAP.json",
+      "sha256": "65dd66d29f13f702024b1c8896381549ad9be0757a2011e7db68be18e927259b",
+      "bytes": 69869
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-final-independent-manufacturing-2026-12-01/WHOLE-FIRST-FROZEN.json",
+      "sha256": "7585fd1a218dd293a29edfb7c5eae1912581eab4f32f1c0d560ae9942180ebce",
+      "bytes": 3406
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-final-independent-manufacturing-2026-12-01/CONTROL-RESPONSE-FROZEN.json",
+      "sha256": "e0f8e455e8127b828f3bdc6761a75cfbb3757cd6f1dba0ce48f3747b556cf4e0",
+      "bytes": 1560
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-final-independent-manufacturing-2026-12-01/ROOT-CONTROL-GRADE.json",
+      "sha256": "e5866c31b01d7b81b926326423581b3e94dd578555c482d71578d7e6e7048851",
+      "bytes": 2939
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-final-independent-manufacturing-2026-12-01/ALL195-SCOPED-DECISIONS.json",
+      "sha256": "bc0c36872fffff70dbfbe3f6917a38b247e4cec6a5784d01d44b1fc7cc38a17c",
+      "bytes": 87396
+    }
+  ]
+}

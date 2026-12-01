@@ -1,0 +1,80 @@
+{
+  "status": "AUTHOR_VERIFIED_EXACT_INPUT_PATH_EQUIVALENCE",
+  "checks": [
+    {
+      "label": "canted-original-exact-gcode",
+      "old": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r06-mask-native/factory-native-front6-classic-thin-r01/factory-run-r01/paths/ACTUAL-PATHS.npz",
+        "sha256": "4cc094c948a436f07ab8b6f5e09e479f707831f1d2bdcf923098e9ca61cb0a2d"
+      },
+      "new": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r06-mask-native/factory-native-front6-classic-thin-r01/original-path-audit-r02-failclosed/paths/ACTUAL-PATHS.npz",
+        "sha256": "4cc094c948a436f07ab8b6f5e09e479f707831f1d2bdcf923098e9ca61cb0a2d"
+      },
+      "arrays_equal": {
+        "points": true,
+        "offset": true,
+        "line": true,
+        "z": true,
+        "width": true,
+        "height": true,
+        "tool": true,
+        "role": true,
+        "stroke": true,
+        "volume": true
+      },
+      "screen_fields_equal_except_runtime": {
+        "scope": true,
+        "gcode_sha256": true,
+        "logical_layers_completed": true,
+        "positive_commands": true,
+        "whole_layer_no_prior_overlap_component_count": true,
+        "stroke_start_flag_count": true,
+        "all_stroke_start_flags": true,
+        "all_bridge_group_checks": true,
+        "largest_bridge_intervals": true,
+        "rows": true,
+        "method": true
+      },
+      "scope": "Exactsamegcodeparsedagain, notnewdesignapproval"
+    },
+    {
+      "label": "landscape-r08-exact-gcode",
+      "old": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r04-compact-standard/factory-native-r08-rim-foundation-r01/factory-native-audit-r01/paths/ACTUAL-PATHS.npz",
+        "sha256": "25c448ef7fdfafe62bd683ba59f257738366a4c93ea947571e53490a3d866a2c"
+      },
+      "new": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r04-compact-standard/factory-native-r08-rim-foundation-r01/factory-native-audit-r02-failclosed/paths/ACTUAL-PATHS.npz",
+        "sha256": "25c448ef7fdfafe62bd683ba59f257738366a4c93ea947571e53490a3d866a2c"
+      },
+      "arrays_equal": {
+        "points": true,
+        "offset": true,
+        "line": true,
+        "z": true,
+        "width": true,
+        "height": true,
+        "tool": true,
+        "role": true,
+        "stroke": true,
+        "volume": true
+      },
+      "screen_fields_equal_except_runtime": {
+        "scope": true,
+        "gcode_sha256": true,
+        "logical_layers_completed": true,
+        "positive_commands": true,
+        "whole_layer_no_prior_overlap_component_count": true,
+        "stroke_start_flag_count": true,
+        "all_stroke_start_flags": true,
+        "all_bridge_group_checks": true,
+        "largest_bridge_intervals": true,
+        "rows": true,
+        "method": true
+      },
+      "scope": "Exactsamegcodeparsedagain, notnewdesignapproval"
+    }
+  ],
+  "print_authorized": false
+}

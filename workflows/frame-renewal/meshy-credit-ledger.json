@@ -1,0 +1,717 @@
+{
+  "schema_version": 2,
+  "campaign_id": "frame-renewal-2026-11-24",
+  "cap_credits": 800,
+  "authorization": "Capture process so it can be reapplied to all other frames, including agent-controlled Meshy generations; total budget 200 credits, ask if more needed.",
+  "authorized_local_date": "2026-11-24",
+  "timezone": "America/New_York",
+  "created_at": "2026-11-24T21:25:26.553882+00:00",
+  "scope": "All additional campaign Meshy costs from this authorization onward; not prior pilot work, not per-frame/session.",
+  "transactions": [
+    {
+      "id": "segmental-arch-r03-001",
+      "design": "segmental-arch",
+      "operation": "image-to-3d",
+      "reserved_credits": 25,
+      "request_sha256": "fe577afaf9af167b9b3f31ca993b9331dedb38e8a5d27a2499fab6b939bfc645",
+      "state": "settled",
+      "created_at": "2026-11-25T04:20:21.196853+00:00",
+      "events": [
+        {
+          "at": "2026-11-25T04:20:21.196987+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/segmental-arch/r01/MESHY-r03-25credit-QUOTE.png"
+        },
+        {
+          "at": "2026-11-25T04:20:53.622033+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/segmental-arch/r01/MESHY-r03-SUBMITTED.png"
+        },
+        {
+          "at": "2026-11-25T04:22:51.922330+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/segmental-arch/r01/MESHY-r03-CREATED-25credits.txt"
+        }
+      ],
+      "task_id": "chat:-0CAs9B3aLB6OLBaMQPpY:image-to-3d:1",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "botanical-garland-r03-001",
+      "design": "botanical-garland",
+      "operation": "image-to-3d",
+      "reserved_credits": 25,
+      "request_sha256": "51aeb4709831f23a2b630d1d55e84b29c532674c2339bdebd7577fefc85ba127",
+      "state": "settled",
+      "created_at": "2026-11-25T14:38:41.984268+00:00",
+      "events": [
+        {
+          "at": "2026-11-25T14:38:41.984415+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/botanical-garland/r01/MESHY-r03-25credit-QUOTE.png"
+        },
+        {
+          "at": "2026-11-25T14:39:56.617112+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/botanical-garland/r01/MESHY-r03-SUBMITTED.png"
+        },
+        {
+          "at": "2026-11-25T14:41:45.816965+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/botanical-garland/r01/MESHY-r03-CREATED-25credits.txt"
+        }
+      ],
+      "task_id": "chat:YUMCBJNyx_91XCPF2IBDV:image-to-3d:1",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "acanthus-gallery-r03-001",
+      "design": "acanthus-gallery",
+      "operation": "image-to-3d",
+      "reserved_credits": 25,
+      "request_sha256": "dd0115547223a47d6671b4888d71ce7caf57d452ff7c07921ae1eab88f9a4347",
+      "state": "settled",
+      "created_at": "2026-11-25T15:08:11.256116+00:00",
+      "events": [
+        {
+          "at": "2026-11-25T15:08:11.256267+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/acanthus-gallery/r01/MESHY-r03-QUOTE.png"
+        },
+        {
+          "at": "2026-11-25T15:09:10.916043+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/acanthus-gallery/r01/MESHY-r03-SUBMITTED.png"
+        },
+        {
+          "at": "2026-11-25T15:12:33.257026+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/acanthus-gallery/r01/MESHY-r03-CREATED.png"
+        }
+      ],
+      "task_id": "chat:EF0VDfwFJoouGCo9skUtD:image-to-3d:1",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "floral-corners-r02-001",
+      "design": "floral-corners",
+      "operation": "image-to-3d",
+      "reserved_credits": 25,
+      "request_sha256": "c3f57dc94a08c0c38737d9962efe12790d28bc0cbfc7903b371b35b5b299490f",
+      "state": "settled",
+      "created_at": "2026-11-25T15:29:25.844403+00:00",
+      "events": [
+        {
+          "at": "2026-11-25T15:29:25.844609+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/floral-corners/r01/MESHY-r02-QUOTE.png"
+        },
+        {
+          "at": "2026-11-25T15:29:38.883871+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/floral-corners/r01/MESHY-r02-SUBMITTED.png"
+        },
+        {
+          "at": "2026-11-25T15:37:01.194596+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/floral-corners/r01/MESHY-r02-CREATED.txt"
+        }
+      ],
+      "task_id": "chat:dzNxGFa7dL7a8k_VisrQw:image-to-3d:1",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "cushion-cartouche-r04-001",
+      "design": "cushion-cartouche",
+      "operation": "image-to-3d",
+      "reserved_credits": 25,
+      "request_sha256": "54dda3e34ce4732975ae62b9f4b714e4e10e0dbaea1d68b04be7a9213fed686c",
+      "state": "settled",
+      "created_at": "2026-11-25T16:02:24.184712+00:00",
+      "events": [
+        {
+          "at": "2026-11-25T16:02:24.184854+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/cushion-cartouche/r01/MESHY-r04-PRECONFIRM.txt"
+        },
+        {
+          "at": "2026-11-25T16:03:41.795649+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/cushion-cartouche/r01/MESHY-r04-SUBMITTED.png"
+        },
+        {
+          "at": "2026-11-25T16:07:51.441633+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/cushion-cartouche/r01/MESHY-r04-CREATED.txt"
+        }
+      ],
+      "task_id": "chat:GMjOosKcTglmBesSj59AX:image-to-3d:1",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "portrait-oval-r03-001",
+      "design": "portrait-oval",
+      "operation": "image-to-3d",
+      "reserved_credits": 25,
+      "request_sha256": "276cff4e1b82672e265a3a7bd753a770ed81a4461a70b2e188cf350dbab93d1b",
+      "state": "settled",
+      "created_at": "2026-11-25T16:14:25.787981+00:00",
+      "events": [
+        {
+          "at": "2026-11-25T16:14:25.788104+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/portrait-oval/r01/MESHY-r03-QUOTE.png"
+        },
+        {
+          "at": "2026-11-25T16:14:42.063534+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/portrait-oval/r01/MESHY-r03-SUBMITTED.png"
+        },
+        {
+          "at": "2026-11-25T16:25:15.451522+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/portrait-oval/r01/MESHY-r03-CREATED.png"
+        }
+      ],
+      "task_id": "chat:vVXwFeIcGJW29gMPN4hdy:image-to-3d:1",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "landscape-oval-r02-001",
+      "design": "landscape-oval",
+      "operation": "image-to-3d",
+      "reserved_credits": 25,
+      "request_sha256": "1bcb364b67e5ef8534027f7362c9169b7b8347aa5fafaa48f4e642cf16d41ae6",
+      "state": "settled",
+      "created_at": "2026-11-25T16:16:42.687385+00:00",
+      "events": [
+        {
+          "at": "2026-11-25T16:16:42.687536+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/landscape-oval/r01/MESHY-r02-QUOTE.png"
+        },
+        {
+          "at": "2026-11-25T16:17:19.004786+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/landscape-oval/r01/MESHY-r02-SUBMITTED.png"
+        },
+        {
+          "at": "2026-11-25T16:27:14.961768+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/landscape-oval/r01/MESHY-r02-CREATED.png"
+        }
+      ],
+      "task_id": "chat:vs_WUNG1LZQvrYM2DIFY8:image-to-3d:1",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "canted-octagon-r02-001",
+      "design": "canted-octagon",
+      "operation": "image-to-3d",
+      "reserved_credits": 25,
+      "request_sha256": "149decbafbd54e5ff798610bfecce3a1a833d1c0fa856f18357b2edc62cb7eaa",
+      "state": "settled",
+      "created_at": "2026-11-25T16:24:38.018839+00:00",
+      "events": [
+        {
+          "at": "2026-11-25T16:24:38.018982+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/canted-octagon/r01/MESHY-r02-QUOTE.png"
+        },
+        {
+          "at": "2026-11-25T16:24:50.337431+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/canted-octagon/r01/MESHY-r02-SUBMITTED.png"
+        },
+        {
+          "at": "2026-11-25T16:28:55.811876+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/canted-octagon/r01/MESHY-r02-CREATED.png"
+        }
+      ],
+      "task_id": "chat:EVOOf8uXkgFspiZ2LQBqN:image-to-3d:1",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "segmental-arch-r05-001",
+      "design": "segmental-arch",
+      "operation": "image-to-3d",
+      "reserved_credits": 25,
+      "request_sha256": "5284e6b9d961dc15023b9fc3d65cd65ca0928364df4f9cd1bf2ab8b30fec27b3",
+      "state": "settled",
+      "created_at": "2026-11-25T22:52:43.137384+00:00",
+      "events": [
+        {
+          "at": "2026-11-25T22:52:43.137531+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/segmental-arch/r03-parallel-renewal/ROOT-MESHY-r05-ACTUAL-APPROVAL-25credits.jpg"
+        },
+        {
+          "at": "2026-11-25T22:53:03.237222+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/segmental-arch/r03-parallel-renewal/ROOT-MESHY-r05-SUBMITTED.jpg"
+        },
+        {
+          "at": "2026-11-25T22:57:42.973110+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/segmental-arch/r03-parallel-renewal/ROOT-MESHY-r05-CREATED-DOM.txt"
+        }
+      ],
+      "task_id": "chat:-0CAs9B3aLB6OLBaMQPpY:r05-image-to-3d:img_upload_20261125_960807b4",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "cushion-r08-rounded-001",
+      "design": "cushion-cartouche",
+      "operation": "single-image-rounded-reverse-Ultra4K",
+      "reserved_credits": 25,
+      "request_sha256": "e66c0c8b9cb875d90fdcd10f329dabb5253daeb2cd28c162ff81c82e05bb2d25",
+      "state": "settled",
+      "created_at": "2026-11-26T06:25:06.735081+00:00",
+      "events": [
+        {
+          "at": "2026-11-26T06:25:06.735204+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/cushion-cartouche/r08-rounded-reverse-concept/MESHY-PENDING-QUOTE-r01.jpg"
+        },
+        {
+          "at": "2026-11-26T06:25:26.395141+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/cushion-cartouche/r08-rounded-reverse-concept/MESHY-SUBMITTED-r01.jpg"
+        },
+        {
+          "at": "2026-11-26T06:31:41.256504+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/cushion-cartouche/r08-rounded-reverse-concept/RAW-SOURCE-INDEX-r08.json"
+        }
+      ],
+      "task_id": "chat-GMjOosKcTglmBesSj59AX-rounded-concept-Image-to-3D-started-20261126T0625Z",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "floral-corners-r26-001",
+      "design": "floral-corners",
+      "operation": "single-image-to-3d",
+      "reserved_credits": 25,
+      "request_sha256": "2d2313580d4e317d30a41859fdaa262d9e96c9fa37b5a29658faf2939331c77f",
+      "state": "settled",
+      "created_at": "2026-11-26T20:20:45.126955+00:00",
+      "events": [
+        {
+          "at": "2026-11-26T20:20:45.127087+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/floral-corners/r26-rounded-reverse-source-trial/MESHY-QUOTE-r01.png"
+        },
+        {
+          "at": "2026-11-26T20:21:04.061407+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/floral-corners/r26-rounded-reverse-source-trial/MESHY-SUBMITTED-r01.png"
+        },
+        {
+          "at": "2026-11-26T20:22:48.122656+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/floral-corners/r26-rounded-reverse-source-trial/MESHY-CREATED-CHARGED-r01.png"
+        }
+      ],
+      "task_id": "chat:QjQqvRdbhWQNBvYu3Sn8M:image-to-3d:1",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "floral-corners-r32-001",
+      "design": "floral-corners",
+      "operation": "single-image-editable-Ultra2K",
+      "reserved_credits": 25,
+      "request_sha256": "17eafe21ef8134adabdc64b3eaf5719ccab25f216249aefd6d8110a143683919",
+      "state": "settled",
+      "created_at": "2026-11-26T21:23:03.561160+00:00",
+      "events": [
+        {
+          "at": "2026-11-26T21:23:03.561301+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/floral-corners/r32-editable2k-source-trial-r01/MESHY-PENDING-QUOTE.png"
+        },
+        {
+          "at": "2026-11-26T21:23:21.108494+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/floral-corners/r32-editable2k-source-trial-r01/MESHY-SUBMITTED.png"
+        },
+        {
+          "at": "2026-11-26T21:24:59.891595+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/floral-corners/r32-editable2k-source-trial-r01/MESHY-COMPLETED-CHARGED.png"
+        }
+      ],
+      "task_id": "chat:QjQqvRdbhWQNBvYu3Sn8M:r32-image-to-3d:img_upload_20261126_52c7bdea",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "acanthus-gallery-r22-001",
+      "design": "acanthus-gallery",
+      "operation": "single-image-editable-Ultra2K",
+      "reserved_credits": 25,
+      "request_sha256": "cbfd55eff25dc8d45fb7518ce56a15ad6392e575082ab6a11383f2acf74780fb",
+      "state": "settled",
+      "created_at": "2026-11-27T01:31:01.709504+00:00",
+      "events": [
+        {
+          "at": "2026-11-27T01:31:01.709619+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/acanthus-gallery/r22-film-sized-moulded-rail-concept-r01/MESHY-QUOTE-r01.png"
+        },
+        {
+          "at": "2026-11-27T01:32:07.633375+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/acanthus-gallery/r22-film-sized-moulded-rail-concept-r01/MESHY-SUBMITTED-r01.png"
+        },
+        {
+          "at": "2026-11-27T01:33:37.691495+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/acanthus-gallery/r22-film-sized-moulded-rail-concept-r01/MESHY-COMPLETED-CHARGED-r01.png"
+        }
+      ],
+      "task_id": "chat:6Iutef6SzITMozudl1Ca2:r22-image-to-3d:img_upload_20261127_ddbd284a",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "acanthus-gallery-r28-001",
+      "design": "acanthus-gallery",
+      "operation": "targeted-local-model-edit",
+      "reserved_credits": 20,
+      "request_sha256": "ca4dcc495e8d285b83986a66e0f94a60dd7c1bd4cacf92069518f6f7be5a2ac0",
+      "state": "settled",
+      "created_at": "2026-11-27T02:41:27.338622+00:00",
+      "events": [
+        {
+          "at": "2026-11-27T02:41:27.338739+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/acanthus-gallery/r28-targeted-mesh-edit-capability-r01/EXACT-LOCAL-EDIT-QUOTE.jpg"
+        },
+        {
+          "at": "2026-11-27T02:42:21.126497+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/acanthus-gallery/r28-targeted-mesh-edit-capability-r01/EDIT-SUBMITTED.jpg"
+        },
+        {
+          "at": "2026-11-27T02:44:08.793878+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/acanthus-gallery/r28-targeted-mesh-edit-capability-r01/EDIT-COMPLETED-CHARGED20.jpg"
+        }
+      ],
+      "task_id": "chat:6Iutef6SzITMozudl1Ca2:r28-edit-model:eru_69ab1eba64b5605c",
+      "charged_credits": 20,
+      "quote_exceeded": false
+    },
+    {
+      "id": "acanthus-gallery-r33-001",
+      "design": "acanthus-gallery",
+      "operation": "direct-sidewall-local-model-edit",
+      "reserved_credits": 20,
+      "request_sha256": "ed395f5dd2d4f54b6ff5265618f46f316afb42629cd0d3314b20b3cfba9d7ca1",
+      "state": "settled",
+      "created_at": "2026-11-27T03:29:07.594925+00:00",
+      "events": [
+        {
+          "at": "2026-11-27T03:29:07.595075+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/acanthus-gallery/r33-direct-sidewall-mesh-edit-r01/selection-refinement-r02/FROZEN-SELECTED-EDIT-REQUEST.json"
+        },
+        {
+          "at": "2026-11-27T03:30:56.788282+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/acanthus-gallery/r33-direct-sidewall-mesh-edit-r01/selection-refinement-r02/EXECUTION-STARTED-UI.txt"
+        },
+        {
+          "at": "2026-11-27T03:39:05.336524+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/acanthus-gallery/r33-direct-sidewall-mesh-edit-r01/CHARGE-AND-DOWNLOAD.json"
+        }
+      ],
+      "task_id": "chat:6Iutef6SzITMozudl1Ca2:r33-edit-model:eru_c1c669e3b3e72840",
+      "charged_credits": 20,
+      "quote_exceeded": false
+    },
+    {
+      "id": "landscape-r11-concept02-generation-20261127",
+      "design": "landscape-oval",
+      "operation": "image-to-3D Ultra2K untextured one trial",
+      "reserved_credits": 25,
+      "request_sha256": "8fe22ca8baddd6f1116e372065ce5dad297d89671a4d633121cc17858472f0e2",
+      "state": "settled",
+      "created_at": "2026-11-27T04:43:10.234528+00:00",
+      "events": [
+        {
+          "at": "2026-11-27T04:43:10.234651+00:00",
+          "action": "reserve",
+          "evidence": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r11-rounder-quiet-oval-concept/concept2/meshy-generation-r01/REQUEST-BOUND.json"
+        },
+        {
+          "at": "2026-11-27T04:45:30.105698+00:00",
+          "action": "submitted",
+          "evidence": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r11-rounder-quiet-oval-concept/concept2/meshy-generation-r01/EXECUTION-COMPLETED.json"
+        },
+        {
+          "at": "2026-11-27T04:45:30.139141+00:00",
+          "action": "settle",
+          "evidence": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r11-rounder-quiet-oval-concept/concept2/meshy-generation-r01/EXECUTION-COMPLETED.json"
+        }
+      ],
+      "task_id": "chat:VwEYmJwgquG7tFYoyDVYs:Created3Dmodel:LandscapeOvalR11concept02",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "portrait-r12-concept02-generation-20261127",
+      "design": "portrait-oval",
+      "operation": "one image-to-3D untextured Ultra2K source trial",
+      "reserved_credits": 25,
+      "request_sha256": "fd6a82386debb9cdcafdbfddd75758a8ac23913deca96e39f5cf653679458096",
+      "state": "settled",
+      "created_at": "2026-11-27T05:12:43.671528+00:00",
+      "events": [
+        {
+          "at": "2026-11-27T05:12:43.671643+00:00",
+          "action": "reserve",
+          "evidence": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/portrait-oval/r12-rounder-portrait-rail-concept-r01/concept2/meshy-generation-r01/REQUEST-BOUND.json"
+        },
+        {
+          "at": "2026-11-27T05:19:15.924747+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/portrait-oval/r12-rounder-portrait-rail-concept-r01/concept2/meshy-generation-r01/EXECUTION-COMPLETED.json"
+        },
+        {
+          "at": "2026-11-27T05:19:15.994842+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/portrait-oval/r12-rounder-portrait-rail-concept-r01/concept2/meshy-generation-r01/EXECUTION-COMPLETED.json"
+        }
+      ],
+      "task_id": "chat:fvar9o9aM77c9Z-zLBdn6:Created3Dmodel:PortraitOvalR12concept02",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "canted-r16-concept04-source-001",
+      "design": "canted-octagon",
+      "operation": "image-to-3d-ultra2k",
+      "reserved_credits": 25,
+      "request_sha256": "43a5399fc227b4b2b56c0828f60dd0523725e3338791077080577b93aa9bbbc3",
+      "state": "settled",
+      "created_at": "2026-11-27T09:18:06.839411+00:00",
+      "events": [
+        {
+          "at": "2026-11-27T09:18:06.839592+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/canted-octagon/r16-source-reset-concept-brief-r01/MESHY-TRIAL04-QUOTE.png"
+        },
+        {
+          "at": "2026-11-27T09:18:27.431176+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/canted-octagon/r16-source-reset-concept-brief-r01/MESHY-TRIAL04-STARTED.png"
+        },
+        {
+          "at": "2026-11-27T09:22:18.498218+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/canted-octagon/r16-source-reset-concept-brief-r01/MESHY-TRIAL04-COMPLETED.png"
+        }
+      ],
+      "task_id": "chat-0njdYRXrFQrVsKxDulzop-image-to-3d-concept04",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "botanical-garland-r13-75-source-001",
+      "design": "botanical-garland",
+      "operation": "single-image-to-3d-meshy75-ultra4k",
+      "reserved_credits": 25,
+      "request_sha256": "7d6082c7549076423cb70a236773fb9cff8478035f96a2db99a4b49bd41e97e4",
+      "state": "settled",
+      "created_at": "2026-11-27T12:19:43.625197+00:00",
+      "events": [
+        {
+          "at": "2026-11-27T12:19:43.625377+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/botanical-garland/r13-meshy75-source-counterfactual-r01/QUOTE-OBSERVED-UI.json"
+        },
+        {
+          "at": "2026-11-27T12:20:31.866668+00:00",
+          "action": "unknown",
+          "evidence": "studies/frame-renewal/botanical-garland/r13-meshy75-source-counterfactual-r01/SUBMISSION-OBSERVED-UI.json"
+        },
+        {
+          "at": "2026-11-27T12:20:31.905341+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/botanical-garland/r13-meshy75-source-counterfactual-r01/SUBMISSION-OBSERVED-UI.json"
+        }
+      ],
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "canted-octagon-r30-001",
+      "design": "canted-octagon",
+      "operation": "regional-perimeter-sidewall-edit",
+      "reserved_credits": 20,
+      "request_sha256": "3d538faf9e2206650fcad07086f4322ef4e98d4ae082c3d31ea9d4ad752a62c4",
+      "state": "settled",
+      "created_at": "2026-11-27T15:07:34.343171+00:00",
+      "events": [
+        {
+          "at": "2026-11-27T15:07:34.343317+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/canted-octagon/r30-perimeter-underside-source-edit-r01/ACTUAL-PAID-CARD-UI.txt"
+        },
+        {
+          "at": "2026-11-27T15:07:57.749332+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/canted-octagon/r30-perimeter-underside-source-edit-r01/EXECUTION-STARTED-UI.txt"
+        },
+        {
+          "at": "2026-11-27T15:15:50.964418+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/canted-octagon/r30-perimeter-underside-source-edit-r01/COMPLETED-CHARGE-AND-DOWNLOAD.json"
+        }
+      ],
+      "task_id": "chat-0njdYRXrFQrVsKxDulzop-r30-edit118-approved-20261127T1507Z",
+      "charged_credits": 20,
+      "quote_exceeded": false
+    },
+    {
+      "id": "segmental-arch-r16-meshy75-001",
+      "design": "segmental-arch",
+      "operation": "single-image-Meshy7.5-Ultra2K-counterfactual",
+      "reserved_credits": 25,
+      "request_sha256": "2c4e5893a5c38b31f460c540cab4155a79e09867413ebe9c71e7ec4a3da57907",
+      "state": "settled",
+      "created_at": "2026-11-27T19:48:14.611981+00:00",
+      "events": [
+        {
+          "at": "2026-11-27T19:48:14.612147+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/segmental-arch/r16-meshy75-whole-source-counterfactual-r01/ACTUAL-QUOTE.png"
+        },
+        {
+          "at": "2026-11-27T19:48:30.160153+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/segmental-arch/r16-meshy75-whole-source-counterfactual-r01/SUBMITTED.png"
+        },
+        {
+          "at": "2026-11-27T19:50:19.731733+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/segmental-arch/r16-meshy75-whole-source-counterfactual-r01/EXECUTION-COMPLETED.json"
+        }
+      ],
+      "task_id": "chat--0CAs9B3aLB6OLBaMQPpY-r16-Meshy75-Ultra2K-approved-20261127T1948Z",
+      "charged_credits": 25,
+      "quote_exceeded": false
+    },
+    {
+      "id": "landscape-r39-complete-flower-edit-20261127",
+      "design": "landscape-oval",
+      "operation": "edit_model",
+      "reserved_credits": 20,
+      "request_sha256": "24e0bd1536221787296d60cced5eed066a08c69823a2f801388c4d985153e404",
+      "state": "released",
+      "created_at": "2026-11-27T20:43:52.425010+00:00",
+      "events": [
+        {
+          "at": "2026-11-27T20:43:52.425198+00:00",
+          "action": "reserve",
+          "evidence": "studies/frame-renewal/landscape-oval/r39-complete-small-flower-source-edit-r01/QUOTE-READY.jpg"
+        },
+        {
+          "at": "2026-11-27T20:44:08.482406+00:00",
+          "action": "release",
+          "evidence": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r39-complete-small-flower-source-edit-r01/RESERVATION-CORRECTION.json"
+        }
+      ]
+    },
+    {
+      "id": "landscape-r39-complete-flower-edit-20261127-r02",
+      "design": "landscape-oval",
+      "operation": "edit_model",
+      "reserved_credits": 20,
+      "request_sha256": "97ca7e1ffc07097ca6430b862dbc84a7511032e979d0b951e1fc77203d683738",
+      "state": "settled",
+      "created_at": "2026-11-27T20:44:08.515909+00:00",
+      "events": [
+        {
+          "at": "2026-11-27T20:44:08.516107+00:00",
+          "action": "reserve",
+          "evidence": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r39-complete-small-flower-source-edit-r01/QUOTE-READY.jpg"
+        },
+        {
+          "at": "2026-11-27T20:44:23.676298+00:00",
+          "action": "submitted",
+          "evidence": "studies/frame-renewal/landscape-oval/r39-complete-small-flower-source-edit-r01/APPROVED-STARTING.jpg"
+        },
+        {
+          "at": "2026-11-27T20:48:29.698364+00:00",
+          "action": "settle",
+          "evidence": "studies/frame-renewal/landscape-oval/r39-complete-small-flower-source-edit-r01/COMPLETED-CHARGE.jpg"
+        }
+      ],
+      "task_id": "https://www.meshy.ai/agent/whADraYWy6wgQXoXmJVbD?chat=VwEYmJwgquG7tFYoyDVYs#Landscape-Oval-R39-edit-model",
+      "charged_credits": 20,
+      "quote_exceeded": false
+    },
+    {
+      "id": "segmental-r17-lower-scroll-edit-20261127-r01",
+      "design": "segmental-arch",
+      "operation": "edit-model-complete-lower-scrolls",
+      "reserved_credits": 20,
+      "request_sha256": "39654137ad8459658f863a1a3247f73bddda25a4b1c27cc86fbcd4f2e839e70f",
+      "state": "settled",
+      "created_at": "2026-11-27T21:12:46.117043+00:00",
+      "events": [
+        {
+          "at": "2026-11-27T21:12:46.117239+00:00",
+          "action": "reserve",
+          "evidence": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/segmental-arch/r17-lower-scroll-source-edit-r01/QUOTE-READY.jpg"
+        },
+        {
+          "at": "2026-11-27T21:12:58.217151+00:00",
+          "action": "submitted",
+          "evidence": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/segmental-arch/r17-lower-scroll-source-edit-r01/APPROVED-STARTING.jpg"
+        },
+        {
+          "at": "2026-11-27T21:15:34.623280+00:00",
+          "action": "settle",
+          "evidence": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/segmental-arch/r17-lower-scroll-source-edit-r01/COMPLETED-CHARGE.jpg"
+        }
+      ],
+      "task_id": "https://www.meshy.ai/agent/vPf4rjYwcIZTvM7ewalnk?chat=-0CAs9B3aLB6OLBaMQPpY#r17-lower-scroll-edit-20261127",
+      "charged_credits": 20,
+      "quote_exceeded": false
+    }
+  ],
+  "updated_at": "2026-11-27T21:15:34.623428+00:00",
+  "per_frame_caps": {
+    "acanthus-gallery": 100,
+    "botanical-garland": 100,
+    "canted-octagon": 100,
+    "cushion-cartouche": 100,
+    "floral-corners": 100,
+    "landscape-oval": 100,
+    "portrait-oval": 100,
+    "segmental-arch": 100
+  },
+  "authorization_update": {
+    "user_instruction": "can you spawn parallel tasks for each once you have the process down? each gets 100 credits tops per frame",
+    "authorized_local_date": "2026-11-25",
+    "evidence": "/Users/os/repos/baroque-instax-frames/workflows/frame-renewal/authorizations/2026-11-25-per-frame-100.json",
+    "prior_cap_credits": 200,
+    "existing_spend_counts_toward_per_frame_caps": true
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "schema": "current-hash-bound-independent-historian-attestation-r01",
+  "design_id": "cushion-cartouche",
+  "revision": "r64-native-owned-g1-short-foot-r01",
+  "criterion": "historian",
+  "decision": "PASS",
+  "blockers": [],
+  "subjects": {
+    "source": "00c77f31a33055f9554a9c9e5f0d7125b5fd91c3e07d956d5b237ea96481dea6",
+    "config": "1e14808fd16290cecc2fdc0100ec5a4f40daf3d305d466e3ecea1c23b8aa9bb3",
+    "front_mesh": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57",
+    "back_mesh": "1b0a9c52677442bfa5b886d6f2aa0ff20a86c029e123b563f261fe59d34c53e5",
+    "front_material": "919bffaf83935fb27ff3bdfa43aabf155017104866305bfd2d7b407915858ba5",
+    "oblique_left": "ab263eb01530845f6ca737b9be18570a78d1ac42c5119d0fe9a64f483ec79f2c",
+    "oblique_right": "f80cd9dea10282ea08a3a05a5bf7bcb135ae8f23579b7159d1703f8e07283f7f",
+    "bottom_edges": "c18e2b09e7d8a2998df955d26f325edfd65cf38f772172a3407e8b9df5709803",
+    "installed": "919bffaf83935fb27ff3bdfa43aabf155017104866305bfd2d7b407915858ba5",
+    "critical_sections": "8b0637844a7732c2526989d22e6f153cd89130358203670184d77c7f6733040f"
+  },
+  "subject_files": {
+    "source": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r58-four-owner-continuous-belly-root-prospect-r01/actual-one-material-body-r02/Full-Front-R58-Literal-Gray-Black-UNAPPROVED.npz",
+      "sha256": "00c77f31a33055f9554a9c9e5f0d7125b5fd91c3e07d956d5b237ea96481dea6"
+    },
+    "config": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/EXACT-PAIR-CONFIG.json",
+      "sha256": "1e14808fd16290cecc2fdc0100ec5a4f40daf3d305d466e3ecea1c23b8aa9bb3"
+    },
+    "front_mesh": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/Full-Front-R64-UNAPPROVED.npz",
+      "sha256": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57"
+    },
+    "back_mesh": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Matching-Back-Original-Snaps-UNAPPROVED.npz",
+      "sha256": "1b0a9c52677442bfa5b886d6f2aa0ff20a86c029e123b563f261fe59d34c53e5"
+    },
+    "front_material": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/FRONT.png",
+      "sha256": "919bffaf83935fb27ff3bdfa43aabf155017104866305bfd2d7b407915858ba5"
+    },
+    "oblique_left": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/LEFT20.png",
+      "sha256": "ab263eb01530845f6ca737b9be18570a78d1ac42c5119d0fe9a64f483ec79f2c"
+    },
+    "oblique_right": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/RIGHT20.png",
+      "sha256": "f80cd9dea10282ea08a3a05a5bf7bcb135ae8f23579b7159d1703f8e07283f7f"
+    },
+    "bottom_edges": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/BOTTOM20.png",
+      "sha256": "c18e2b09e7d8a2998df955d26f325edfd65cf38f772172a3407e8b9df5709803"
+    },
+    "installed": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/FRONT.png",
+      "sha256": "919bffaf83935fb27ff3bdfa43aabf155017104866305bfd2d7b407915858ba5"
+    },
+    "critical_sections": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/CRITICAL-SECTIONS.json",
+      "sha256": "8b0637844a7732c2526989d22e6f153cd89130358203670184d77c7f6733040f"
+    }
+  },
+  "scope": "Exact configured current digital pair visible source-assisted composition and modern construction adaptation only. Modern French Rococo-inspired miniature, not reproduction/authentication of one period object. Installed back source Z−0.04mm in supplied nominal views. Full historical-role qualification, formal prototype phase, manufacturing and physical eligibility remain INSUFFICIENT EVIDENCE; no print/publication approval.",
+  "review_mode": "Supplemental bounded factory criterion, not blind. All six current installed neutral/intended whole-pair images independently inspected and response frozen before exemplar attestation or peer decisions. Exact ten-subject config/inventory checked after frozen response. No control retry or v2 score.",
+  "supersession": "Resolves exact installed-pair visible composition binding only. Original full-role/control-coverage IE reports and frozen answers remain immutable and valid within their scopes. This does not relabel the full historian gate PASS or waive other criteria.",
+  "prior_reports": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-source-assisted-historian-2026-11-28/01-WHOLE-FIRST-FROZEN.md",
+      "sha256": "aea6ea64919b4fedf025b25f8f8723cc49670db406156f0896d360a7be0ee122"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-source-assisted-historian-2026-11-28/02-DETAILS-FROZEN.md",
+      "sha256": "926d76da6e1e49d515de19201681a3f40dfd43421a30777346acc9e7fd3fc88a"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-source-assisted-historian-2026-11-28/04-SOURCE-COMPARISON-FROZEN.md",
+      "sha256": "344440ec8b34434dfe8130a1c8764021eacbc24eb7659fadb1fb3fd50ca818a6"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-source-assisted-historian-2026-11-28/REPORT.json",
+      "sha256": "2250edd909948540ce1d9bdfa25af6639f5c1baf2722326b52664d5d9e925a85"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-source-assisted-historian-2026-11-28/08-CONTROL-COVERAGE-SUPPLEMENT.md",
+      "sha256": "058479e54867699081cd27c72c00bf8e420f86c8a45b08871d7ca446633ed15c"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-source-assisted-historian-2026-11-28/installed-pair-bounded-review-r01/01-WHOLE-PAIR-FIRST-FROZEN.md",
+      "sha256": "abb0738e29fb92827829944d7555f0556e328e5fed87a1fc28a7f84f7ad7e746"
+    }
+  ],
+  "qualification": {
+    "response": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-source-assisted-historian-2026-11-28/05-SIX-SOURCE-CLAIMS-FROZEN.md",
+      "sha256": "bc892583933be9f278d3c8a89d4d2ac24babcb741041e2f9921b0f1a7dc3971a"
+    },
+    "root_score": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-source-assisted-historian-2026-11-28/ROOT-SIX-SOURCE-CLAIMS-SCORE-r01.json",
+      "sha256": "f07b70500ccfaa05af8f8661858400f1d8bf58bb2494fe9e799750fdbf9956a3"
+    },
+    "scope": "Root scored all six fixed predeclared source-assisted relational requirements satisfied; prior Met source familiarity disclosed. Limited to source reading, explicit adaptation and inference boundaries. Not authentication, unseen-source generalisation or full historical-role qualification."
+  },
+  "other_controls": {
+    "style_score": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-source-assisted-historian-2026-11-28/ROOT-FROZEN-STYLE-SCORE-r01.json",
+      "sha256": "ea3edc2e626ef5b9b8d872ae32c5bbcb389c3d29edc905bc61988eb9943c7eaf"
+    },
+    "style_scope": "Five genuinely blind answers matched; S19/D93 exposed and excluded from blind score. No7/7 blind credential.",
+    "source_form_response": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-source-assisted-historian-2026-11-28/07-SOURCE-FORM-RESPONSES-FROZEN.md",
+      "sha256": "c4f0ff58ae73885568cb940392e9b9aa0bc7644a8a08921925a65a7a896b5b74"
+    },
+    "source_form_scope": "One-pass observations frozen; expected curator actual-evidence labels pending, so unscored. Referenced geometry payloads absent. No invented score or transferred qualification.",
+    "full_role_control_coverage": "INSUFFICIENT EVIDENCE; unchanged, separate from this bounded factory criterion."
+  },
+  "inventory_draft": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/FACTORY-HANDOFF-DRAFT.json",
+    "sha256": "8bcce6a69530e2fe0bc43d13318d314fda6a5049f851e2b0ff56caab4d12ae26"
+  },
+  "artifact_inventory": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/ARTIFACT-INVENTORY.json",
+    "sha256": "c0746fc851de701123d2ab31489dae4ac3a3c0f08d13afcac4db8f991d0dce0f"
+  },
+  "collector_contract": {
+    "path": "/Users/os/repos/baroque-instax-frames/source/frame_factory.py",
+    "sha256": "2f9b866b0e03b680c7711a9b6609d376650dde2d3438a909f9016cba71bdbd18",
+    "rule": "REPORT_SUBJECTS[historian] equals ten APPEARANCE subjects. All ten hashes independently checked and equal the exact current draft/inventory; TEN-SUBJECT-VERIFICATION.json records the checks."
+  },
+  "config_observation": "Config explicitly identifies source as engineered R58 Meshy-derived baseline, not period object or untouched rawAI master. R64 Gray/Black front parts are literal; front installed transform identity and back source translation(0,0,−0.04)mm are declared. Photo room, mat, supports-off/process, fit/native references are engineering context, not historian-certified outcomes.125mm width,68.89066% image visibility and unproven globally smallest size are disclosed context, not precise historical or manufacturing findings.",
+  "observations": [
+    {
+      "view": "FRONT.png, both panels",
+      "finding": "Installed frame preserves continuous waved multi-profile rail, top shell crest, bottom leaf-scroll crest, diagonal large flower bowls and subordinate buds/flowers. Curled outer tips/notches remain legible; holder does not protrude beyond carved outline from front. Black reduces fine detail but primary shell rib fan, bowl rims and rail still read. Gray mat is a disclosed modern framing choice."
+    },
+    {
+      "view": "LEFT20.png and RIGHT20.png, both panels",
+      "finding": "Opposed cameras show deep cupped flowers, turned petals, rounded buds, rail crests and concave scroll channels. Basal faces remain below sculpted tops. Rear straight carrier edge appears within carved footprint and does not bury bowls or fill whole ornament envelope."
+    },
+    {
+      "view": "BOTTOM20.png, both panels",
+      "finding": "Lower scroll, bowls and roots retain varied heights and relation to rail. Short flat cut edges follow local ornament lobes. No new bottom-only apron or broad independent outside shelf shown; upper shell remains distinct above aperture."
+    },
+    {
+      "view": "SIDE0.png, both panels",
+      "finding": "Back adds plainly visible layered rear depth and straight mechanical edges below front basal plane, inward of long carved envelope. It reads as separate modern carrier rather than projecting plinth. Local underside voids and irregular relief heights remain. This does not verify connector clearance/retention."
+    },
+    {
+      "view": "REVERSE.png, both panels",
+      "finding": "Rectangular open back lies behind ring/photo opening with top/bottom slots; virtual film makes the carrier visually explicit. Outside it, sculptural outline remains indented with tips/local recesses rather than rectangular whole-envelope plaque. No claim of historical joinery or functional cavities."
+    },
+    {
+      "view": "CRITICAL-SECTIONS.json",
+      "finding": "This subject is an evidence index binding current mesh pair, previously inspected actual whole/detail packet, installed views and engineering references. It is not an actual new cross-section image. Binding its bytes does not endorse engineering conclusions or certify source-to-current 3D identity; no unseen sections invented."
+    }
+  ],
+  "source_assisted_reasoning": "Personally inspected institutional Met1975.1.2538 Swept frame, French ca.1740–45 (two actual archived whole images counted as one object) and Oppenord1971.513.83 Designs for a Picture Frame, ca.1730–40 (full sheet, lower oblique rail/corner proposals and upper crest/profile junction). They supply specific running-profile/ornament-overflow, shell/leaf hierarchy and rooted overlap comparisons. In the installed R64 these relationships remain readable: continuous moulded body, leaves arising along curved limbs, shell fan rooted above rail, differentiated diagonal flower bowls and subordinate buds. R64 undulating sight, crowded pebble ground and large floral proportions are modern recomposition, not replicas or precise phase indicators. Archived source images/metadata were hash checked; Met identities/dates checked live. Full mapping and uncertainties remain in04-SOURCE-COMPARISON-FROZEN.md.",
+  "construction_reasoning": "Previously inspected NGV work4271 c1710 frame section/ornament documentation distinguishes structural stock from upper carved masses and primary ribs/scoops from ground detail; this is earlier construction context, not Rococo dating. Getty institutional guide is supplementary. R64 flat rear body, local shell web, gray mat and separate rectangular polymer holder are explicitly modern adaptations; front/low/reverse show these remain subordinate to complete raised shell/flower/rail forms. A period frontal photograph cannot authenticate their hidden underside. Current user accepts thin basal cut edges, so flatness alone supplies no veto.",
+  "strongest_objection": "Dense granular ground, repeated acanthus fans, huge diagonal bowls and cushion sight could read as generalized revival cartouche rather than one specific French early-LouisXV composition. Installed SIDE0 additionally exposes layered carrier edges beneath an irregular sculpted front. These are substantial modern departures; the broad inspired claim remains supported by continuous rail, differentiated crest/flower hierarchy and rooted overlap order. Exact workshop/phase/reproduction claims would not be supported.",
+  "strongest_counterexample_test": "Searched whether installed back creates a projecting shelf, buries shell/flowers, replaces moulding with hardware or closes principal outside bays into a rectangular plaque. Front/opposed-low/bottom/side/reverse show no macroform instance. A separate modern rear carrier and accepted short basal cuts alone do not establish those failures. No source-specific complete void-preservation certificate is claimed.",
+  "uncertainty": "Fine dark-material lip/vein readability, small occluded rear-carrier/front contacts and closures behind lower external roots are least certain. Neutral views resolve macroform better. Static render similarity cannot establish physical fit, source-to-current microscopic fidelity or every original intended gap.",
+  "limitations": [
+    "Only bounded factory historian criterion; no engineering peer conclusions used as basis for style.",
+    "Full historical-role/control coverage, formal prototype phase and physical eligibility remain IE; no authentication or exact antique dating.",
+    "Nominal installed appearance at declared backZ−0.04mm only; no retention, insertion, socket roof, force, collision or all-pose masking certificate.",
+    "No native path/supports-free/bridging/color/heat/physical adhesion or finish approval.",
+    "R58 baseline is provenance context, not an approved untouched master; no full source-to-current exact preservation claim.",
+    "Virtual film/image are illustrations; no physical photograph tested.",
+    "No print, dispatch, publication or blanket collection approval."
+  ],
+  "evidence_inventory": "EVIDENCE-INVENTORY.json",
+  "native_approval": false,
+  "physical_approval": false,
+  "prototype_approval": false,
+  "print_authorized": false,
+  "publication_authorized": false,
+  "no_shared_index_handoff_or_geometry_edits": true
+}

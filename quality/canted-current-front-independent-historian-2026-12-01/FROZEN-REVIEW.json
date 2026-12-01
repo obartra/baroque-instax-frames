@@ -1,0 +1,393 @@
+{
+  "role": "Independent historian",
+  "claim_level": "period_inspired",
+  "claimed_target": "Modern miniature French Rococo-inspired ca. 1730–1750, not identified-object reproduction",
+  "exact_subject": {
+    "subject_record": "/Users/os/repos/baroque-instax-frames/quality/current-goal-progress-2026-11-28/current-trial-subjects-r01/canted-octagon.json",
+    "subject_record_sha256": "b5ba5e658b9e710f85d39bc7e55c2bae4df11358858648e1f633c6b00a099c92",
+    "preview_record": "/Users/os/repos/baroque-instax-frames/quality/canted-six-exact-pair-final-preview-2026-11-30/neutral-installed-pair/output/NEUTRAL-INSTALLED-PREVIEW.json",
+    "preview_record_sha256": "ff8913f20043d590b7a7a13c8b19be3e223aaef7947f56a8a57cd47747893cb7",
+    "subject_source_list_matches_preview": true,
+    "hash_checks": [
+      {
+        "kind": "source",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/body/RAW-ONE-MICRON-REGULARIZED-FRONT.npz",
+        "sha256": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307",
+        "matches_binding": true
+      },
+      {
+        "kind": "source",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/two-local-bedward-closure-trial/output/UR-leaf-ACTUAL-NEW-LOCAL-STOCK-UNAPPROVED.npz",
+        "sha256": "7775922ac53a818091b264cfb83a1b9a7b00dc334d2c942af8a595358586841d",
+        "matches_binding": true
+      },
+      {
+        "kind": "source",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/two-local-bedward-closure-trial/output/UL-spray-ACTUAL-NEW-LOCAL-STOCK-UNAPPROVED.npz",
+        "sha256": "9970f68a59edae3ae494f532455c098954ea351ed19ae1e8844e92d2ddea6457",
+        "matches_binding": true
+      },
+      {
+        "kind": "source",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/unjoined-stock-maquette/BOTTOM-volute-ACTUAL-UNJOINED-UNDERLEAF-STOCK.npz",
+        "sha256": "f011e4e0fdabd4671dadc4e98f637ddbc0b029486a3392365413ebcf69662a02",
+        "matches_binding": true
+      },
+      {
+        "kind": "source",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/unjoined-stock-maquette/LR-leaf-ACTUAL-UNJOINED-UNDERLEAF-STOCK.npz",
+        "sha256": "819470871f7b92351806e84972d8e79d2d1bcb4d934125080c32ffdcf2b342fd",
+        "matches_binding": true
+      },
+      {
+        "kind": "source",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/saved-body-guard-stage/output/ACTUAL-CANONICAL-WALL-1.npz",
+        "sha256": "99ba8383881f0162763927ce726178b9a441bbc4fc4fbd158c898b0b8b80c0d6",
+        "matches_binding": true
+      },
+      {
+        "kind": "source",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-b167-9915-one-stepped-lightseal-candidate-2026-11-30/back/actual/ACTUAL-BACK.npz",
+        "sha256": "67f58a1be834ea3280741e2fc3ad7326ec39333112d65f024439666807277ae6",
+        "matches_binding": true
+      },
+      {
+        "kind": "view",
+        "id": "ASSEMBLED-FRONT",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-exact-pair-final-preview-2026-11-30/neutral-installed-pair/output/ASSEMBLED-FRONT.png",
+        "sha256": "b203c2df37bf78b70817d6cf6b5f800141ebf59a9da5cc85fece6e4ef91c3e2f",
+        "matches_binding": true
+      },
+      {
+        "kind": "view",
+        "id": "ASSEMBLED-LOW-LEFT",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-exact-pair-final-preview-2026-11-30/neutral-installed-pair/output/ASSEMBLED-LOW-LEFT.png",
+        "sha256": "01612d435fad49e73344f20e1c2cc1e902ae836e1fcdb370a2afae3efec89248",
+        "matches_binding": true
+      },
+      {
+        "kind": "view",
+        "id": "ASSEMBLED-LOW-RIGHT",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-exact-pair-final-preview-2026-11-30/neutral-installed-pair/output/ASSEMBLED-LOW-RIGHT.png",
+        "sha256": "4e1bbd6d9a67f099ddcb67c6d804535fb9c2127d0394164e2e327009cc2d5925",
+        "matches_binding": true
+      },
+      {
+        "kind": "view",
+        "id": "ASSEMBLED-LOW-BOTTOM",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-exact-pair-final-preview-2026-11-30/neutral-installed-pair/output/ASSEMBLED-LOW-BOTTOM.png",
+        "sha256": "ec49b1a9f7605d12565248c9d0e30715ad9fedb0fe0f6bb9a353e4848aa334aa",
+        "matches_binding": true
+      },
+      {
+        "kind": "view",
+        "id": "ASSEMBLED-REAR",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-exact-pair-final-preview-2026-11-30/neutral-installed-pair/output/ASSEMBLED-REAR.png",
+        "sha256": "6452885b2a6870b09a567e17b04ee2ecee0efeea0386dbe8334045715afecbb6",
+        "matches_binding": true
+      }
+    ],
+    "scope": "Six front parts and current 67f58a back; source identity and visual evidence only. No array geometry analysis/native/fit conclusions."
+  },
+  "whole_first_frozen_utc": "2026-12-01T00:09:09.546768+00:00",
+  "whole_first_before_material_reports_or_peer_author_findings": {
+    "views_inspected": [
+      "ASSEMBLED-FRONT",
+      "ASSEMBLED-LOW-LEFT",
+      "ASSEMBLED-LOW-RIGHT",
+      "ASSEMBLED-LOW-BOTTOM",
+      "ASSEMBLED-REAR"
+    ],
+    "front_historical_verdict": "PASS, bounded period-inspired historical plausibility; not reproduction/dating authentication or full assembled-pair visual approval",
+    "whole_circuit": "A complete canted rectangular/octagonal moulded rail establishes the stable inner circuit. The ornament then redirects that circuit: a large upper fan shell sits on paired opposing volutes, a diagonal leaf/stem spray rises across the upper-left cant, a tall upper-right blossom crosses the opposing cant, a left flower branch descends around the lower-left cant, and a large asymmetric basal C-scroll/leaf turns the bottom centre. Small rosettes bridge ornament to rail. The rail itself remains geometrically regular, but external stem and volute paths attach at its turns and centres in a coherent hierarchy.",
+    "junctions": [
+      {
+        "location": "top-centre shell/paired scrolls/top rail, ASSEMBLED-FRONT and LOW-BOTTOM",
+        "observation": "Shell ribs converge toward a pendant between two opposed volutes. Their broad coils rest across the top moulding and taper outward into the upper foliage run. The crown is visibly rooted on the rail, not floating above it."
+      },
+      {
+        "location": "upper-left canted turn, ASSEMBLED-FRONT and LOW-LEFT",
+        "observation": "The narrow leaf-bearing stem ascends with the oblique corner and forks outward; moulding remains continuous and readable beneath it. The stem joins the side flower branch rather than making an independent repeated corner stamp."
+      },
+      {
+        "location": "upper-right canted turn, ASSEMBLED-FRONT and LOW-RIGHT",
+        "observation": "A large cupped flower overlaps the cant and terminates the high right branch. The branch continues down past two buds into leaves along the upright; layered flower/stem/rail order is visible, although the exact crowded root is partly hidden."
+      },
+      {
+        "location": "bottom-centre and lower-left cant, ASSEMBLED-FRONT and LOW-BOTTOM",
+        "observation": "One large off-centre C-volute springs from a lobed leaf and returns over the lower rail; a smaller rosette and descending stem connect it toward the lower-left flower. This gives a distinct basal response to the more bilateral crown, while the lower-right cant remains relatively open."
+      }
+    ],
+    "strongest_reason_to_reject_front_target": "The regular polygonal rail could support several later revival or classical designs; broad smooth relief, evenly moulded coils and large open flowers might make a generic later decorative object. The cited swept French references will not by themselves establish this exact canted rail or the flower arrangement. A reproduction/authentication claim would exceed the evidence.",
+    "strongest_counterreading_to_acceptance": "Shells and foliage alone could mask an arbitrary collage. Here the opposed crown coils, asymmetric basal return, diagonal sprays following cants, and plant-like branches carrying flowers/buds create a visible corner/centre circuit beyond motif presence. This supports a modest period-inspired claim while leaving exact polygon provenance uncertain.",
+    "current_pair_visible_limit": "Low obliques and LOW-BOTTOM show a substantial dark functional rear mass, including sharp straight projecting segments below parts of the ornament/rail. It is visibly thicker than a thin basal cut edge and changes the low-angle silhouette. This is not rejected for lacking historical joinery: its exposed compositional effect needs affected-appearance review, and a future changed back cannot inherit this exact pair view judgment. No contour construction or fit remedy is proposed.",
+    "uncertainty": "Small underleaf roots at upper-left spray, upper-right flower and lower-left descending branch are occluded or pixelated; no general claim about their continuity, invisibility or carved underside is possible. Current coarse low-angle shading limits subtle anatomy reading.",
+    "modern_adaptations": "Mat, polymer, snaps and truly hidden/local functional roots are allowed. The virtual image and broad mat are modern and do not authenticate a period aperture. Thin lower cut edges alone are accepted and not an objection."
+  },
+  "independence": "No maker/author decision reports, peer verdicts, success INDEX, native or fit findings read. Exact identity and preview metadata only.",
+  "verified_material_bindings": [
+    {
+      "view": "front-material",
+      "all_current_bindings_match": false,
+      "checks": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/current-goal-progress-2026-11-28/current-trial-subjects-r01/canted-octagon.json",
+          "expected_sha256": "b5ba5e658b9e710f85d39bc7e55c2bae4df11358858648e1f633c6b00a099c92",
+          "sha256": "b5ba5e658b9e710f85d39bc7e55c2bae4df11358858648e1f633c6b00a099c92",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/body/RAW-ONE-MICRON-REGULARIZED-FRONT.npz",
+          "expected_sha256": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307",
+          "sha256": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/two-local-bedward-closure-trial/output/UR-leaf-ACTUAL-NEW-LOCAL-STOCK-UNAPPROVED.npz",
+          "expected_sha256": "7775922ac53a818091b264cfb83a1b9a7b00dc334d2c942af8a595358586841d",
+          "sha256": "7775922ac53a818091b264cfb83a1b9a7b00dc334d2c942af8a595358586841d",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/two-local-bedward-closure-trial/output/UL-spray-ACTUAL-NEW-LOCAL-STOCK-UNAPPROVED.npz",
+          "expected_sha256": "9970f68a59edae3ae494f532455c098954ea351ed19ae1e8844e92d2ddea6457",
+          "sha256": "9970f68a59edae3ae494f532455c098954ea351ed19ae1e8844e92d2ddea6457",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/unjoined-stock-maquette/BOTTOM-volute-ACTUAL-UNJOINED-UNDERLEAF-STOCK.npz",
+          "expected_sha256": "f011e4e0fdabd4671dadc4e98f637ddbc0b029486a3392365413ebcf69662a02",
+          "sha256": "f011e4e0fdabd4671dadc4e98f637ddbc0b029486a3392365413ebcf69662a02",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/unjoined-stock-maquette/LR-leaf-ACTUAL-UNJOINED-UNDERLEAF-STOCK.npz",
+          "expected_sha256": "819470871f7b92351806e84972d8e79d2d1bcb4d934125080c32ffdcf2b342fd",
+          "sha256": "819470871f7b92351806e84972d8e79d2d1bcb4d934125080c32ffdcf2b342fd",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/saved-body-guard-stage/output/ACTUAL-CANONICAL-WALL-1.npz",
+          "expected_sha256": "99ba8383881f0162763927ce726178b9a441bbc4fc4fbd158c898b0b8b80c0d6",
+          "sha256": "99ba8383881f0162763927ce726178b9a441bbc4fc4fbd158c898b0b8b80c0d6",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-exact-pair-final-preview-2026-11-30/combined-review-stock/ALL-FIVE-STOCKS-ORDERED-LITERAL-NO-UNION.npz",
+          "expected_sha256": "0f55680d49537f7e6bdf05fee04088ec7d18ef050f957c7aafa5b753dfc90887",
+          "sha256": null,
+          "matches": false
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-b167-9915-one-stepped-lightseal-candidate-2026-11-30/back/actual/ACTUAL-BACK.npz",
+          "expected_sha256": "67f58a1be834ea3280741e2fc3ad7326ec39333112d65f024439666807277ae6",
+          "sha256": "67f58a1be834ea3280741e2fc3ad7326ec39333112d65f024439666807277ae6",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/source/critic_mesh_renderer_bounded_v2.py",
+          "expected_sha256": "ead8efd3e0ff1d704a1b4830fc2cba1af254e8b4c102d5f9a25f30e1d0c4ec3f",
+          "sha256": "ead8efd3e0ff1d704a1b4830fc2cba1af254e8b4c102d5f9a25f30e1d0c4ec3f",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/source/render_utils.py",
+          "expected_sha256": "a35cc6cad965304777d0e7ce6819eaa206909bd5ceb74cbf6fad62ea2cc747cf",
+          "sha256": "a35cc6cad965304777d0e7ce6819eaa206909bd5ceb74cbf6fad62ea2cc747cf",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-exact-pair-final-preview-2026-11-30/front-material/output/ACTUAL-SEPARATE-SOURCE-AND-STOCK-INTENDED.png",
+          "sha256": "2da931d17207fd1624755d73706c0f2561e5d7373efa6e0999a78fa41e12da80",
+          "expected_sha256": "2da931d17207fd1624755d73706c0f2561e5d7373efa6e0999a78fa41e12da80",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-exact-pair-final-preview-2026-11-30/front-material/CONFIG.json",
+          "sha256": "5189aa9350aab6f721cfc62a59fa5e8201e74af0c295afa88be7a59f59e798c7",
+          "matches": true
+        }
+      ],
+      "image": "/Users/os/repos/baroque-instax-frames/quality/canted-six-exact-pair-final-preview-2026-11-30/front-material/output/ACTUAL-SEPARATE-SOURCE-AND-STOCK-INTENDED.png",
+      "scope": "Current six-part front only. The bound back is metadata, not depicted in this source+stock material render; no full installed-pair material claim."
+    },
+    {
+      "view": "left-low-material",
+      "all_current_bindings_match": false,
+      "checks": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/current-goal-progress-2026-11-28/current-trial-subjects-r01/canted-octagon.json",
+          "expected_sha256": "b5ba5e658b9e710f85d39bc7e55c2bae4df11358858648e1f633c6b00a099c92",
+          "sha256": "b5ba5e658b9e710f85d39bc7e55c2bae4df11358858648e1f633c6b00a099c92",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/body/RAW-ONE-MICRON-REGULARIZED-FRONT.npz",
+          "expected_sha256": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307",
+          "sha256": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/two-local-bedward-closure-trial/output/UR-leaf-ACTUAL-NEW-LOCAL-STOCK-UNAPPROVED.npz",
+          "expected_sha256": "7775922ac53a818091b264cfb83a1b9a7b00dc334d2c942af8a595358586841d",
+          "sha256": "7775922ac53a818091b264cfb83a1b9a7b00dc334d2c942af8a595358586841d",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/two-local-bedward-closure-trial/output/UL-spray-ACTUAL-NEW-LOCAL-STOCK-UNAPPROVED.npz",
+          "expected_sha256": "9970f68a59edae3ae494f532455c098954ea351ed19ae1e8844e92d2ddea6457",
+          "sha256": "9970f68a59edae3ae494f532455c098954ea351ed19ae1e8844e92d2ddea6457",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/unjoined-stock-maquette/BOTTOM-volute-ACTUAL-UNJOINED-UNDERLEAF-STOCK.npz",
+          "expected_sha256": "f011e4e0fdabd4671dadc4e98f637ddbc0b029486a3392365413ebcf69662a02",
+          "sha256": "f011e4e0fdabd4671dadc4e98f637ddbc0b029486a3392365413ebcf69662a02",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/unjoined-stock-maquette/LR-leaf-ACTUAL-UNJOINED-UNDERLEAF-STOCK.npz",
+          "expected_sha256": "819470871f7b92351806e84972d8e79d2d1bcb4d934125080c32ffdcf2b342fd",
+          "sha256": "819470871f7b92351806e84972d8e79d2d1bcb4d934125080c32ffdcf2b342fd",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/saved-body-guard-stage/output/ACTUAL-CANONICAL-WALL-1.npz",
+          "expected_sha256": "99ba8383881f0162763927ce726178b9a441bbc4fc4fbd158c898b0b8b80c0d6",
+          "sha256": "99ba8383881f0162763927ce726178b9a441bbc4fc4fbd158c898b0b8b80c0d6",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-exact-pair-final-preview-2026-11-30/combined-review-stock/ALL-FIVE-STOCKS-ORDERED-LITERAL-NO-UNION.npz",
+          "expected_sha256": "0f55680d49537f7e6bdf05fee04088ec7d18ef050f957c7aafa5b753dfc90887",
+          "sha256": null,
+          "matches": false
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-b167-9915-one-stepped-lightseal-candidate-2026-11-30/back/actual/ACTUAL-BACK.npz",
+          "expected_sha256": "67f58a1be834ea3280741e2fc3ad7326ec39333112d65f024439666807277ae6",
+          "sha256": "67f58a1be834ea3280741e2fc3ad7326ec39333112d65f024439666807277ae6",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/source/critic_mesh_renderer_bounded_v2.py",
+          "expected_sha256": "ead8efd3e0ff1d704a1b4830fc2cba1af254e8b4c102d5f9a25f30e1d0c4ec3f",
+          "sha256": "ead8efd3e0ff1d704a1b4830fc2cba1af254e8b4c102d5f9a25f30e1d0c4ec3f",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/source/render_utils.py",
+          "expected_sha256": "a35cc6cad965304777d0e7ce6819eaa206909bd5ceb74cbf6fad62ea2cc747cf",
+          "sha256": "a35cc6cad965304777d0e7ce6819eaa206909bd5ceb74cbf6fad62ea2cc747cf",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-exact-pair-final-preview-2026-11-30/left-low-material/output/ACTUAL-SEPARATE-SOURCE-AND-STOCK-INTENDED.png",
+          "sha256": "f3bf446111e922bdc8e32bc5447daad015a211ea4ca6ecd231a0ef3342cbf6e9",
+          "expected_sha256": "f3bf446111e922bdc8e32bc5447daad015a211ea4ca6ecd231a0ef3342cbf6e9",
+          "matches": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-exact-pair-final-preview-2026-11-30/left-low-material/CONFIG.json",
+          "sha256": "37e5687f467e78d561e2600626cf6d33ede55662928ef10a264a71eb6e905939",
+          "matches": true
+        }
+      ],
+      "image": "/Users/os/repos/baroque-instax-frames/quality/canted-six-exact-pair-final-preview-2026-11-30/left-low-material/output/ACTUAL-SEPARATE-SOURCE-AND-STOCK-INTENDED.png",
+      "scope": "Current six-part front only. The bound back is metadata, not depicted in this source+stock material render; no full installed-pair material claim."
+    }
+  ],
+  "source_assisted_comparisons": [
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "object_id": 460701,
+      "object_number": "1975.1.2533",
+      "catalogue_title": "Swept frame",
+      "catalogue_date": "ca. 1735–45",
+      "catalogue_region": "French",
+      "date_region_basis": "Institutional catalogue statements, not independent dating from form.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/460701",
+      "main_image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/460701/915615/main-image",
+      "main_image_sha256": "5b50847fabbeaa86cc4c54f79dcffeeb7770d1f2dcb6bb60540905c69f595288",
+      "actually_inspected_image": "/Users/os/repos/baroque-instax-frames/quality/historian-fresh-style-calibration-2026-12-01/Met-460701-inspected.jpg",
+      "inspected_details": "Whole frontal photograph, all corners, midpoint cartouches, sight edge and bowed rail reserves; inspected independently during calibration.",
+      "feature_mapping": [
+        {
+          "active": "Crown shell, converging ribs and opposed top volutes",
+          "reference": "Ribbed fan-like corner forms and paired curling centre cartouches.",
+          "reasoning": "Supports the active distinction between a radial shell and coiling scroll, rooted on a rail and organized by centre hierarchy. Active placement and scale are different, not copied."
+        },
+        {
+          "active": "Upper-left diagonal stem/spray and lower central C-return",
+          "reference": "Corner curls turn back toward the rail while smaller trailing ornaments carry movement into long reserves.",
+          "reasoning": "The active leaf paths likewise connect a major scroll to subordinate elements; the plant run crosses the canted rail rather than remaining in a broad reserve."
+        }
+      ],
+      "differences_and_limits": "Reference has four large swept corner masses and regular midpoint accents around a rectangle; active design has a regular canted polygon, asymmetric flowers and one large basal return. It does not document the exact active polygon or flower arrangement. A frontal source cannot establish concealed undercuts or underside architecture."
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "object_id": 461722,
+      "object_number": "1975.1.2272",
+      "catalogue_title": "Swept frame",
+      "catalogue_date": "1735–40",
+      "catalogue_region": "French",
+      "date_region_basis": "Institutional catalogue statements, not independent dating from form.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/461722",
+      "main_image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/461722/916251/main-image",
+      "main_image_sha256": "70cd432550a7c4d12a73697c586956c69d3b1475cb560162639054b629e4d125",
+      "actually_inspected_image": "/Users/os/repos/baroque-instax-frames/quality/historian-fresh-style-calibration-2026-12-01/Met-461722-inspected.jpg",
+      "inspected_details": "Whole frontal photograph, upper corner fans, top paired centre scrolls, basal cartouche, fine rail foliage and sight-edge bands; inspected independently during calibration.",
+      "feature_mapping": [
+        {
+          "active": "Upper-right flower crossing the cant and upper-left leaf spray following the opposite cant",
+          "reference": "Diagonal upper corner fans bridge outer contour to inner rail.",
+          "reasoning": "Supports emphasis at architectural turns and diagonal redirection, not the exact flower species/form. The active corner treatment remains deliberately unequal."
+        },
+        {
+          "active": "Large crown shell versus small rosettes, buds and continuous moulding",
+          "reference": "Dominant corner/centre cartouches stand above dense subordinate carving and narrow inner bands.",
+          "reasoning": "Both organize large primary accents against smaller connecting details. The active lower ornament density and broad smooth relief are modern miniature simplifications requiring separate sculpture judgment."
+        }
+      ],
+      "differences_and_limits": "Reference is nearly square, rectangular and densely swept at corners; active rail stays angular and the floral branch is more open and naturalistic. Reference damaged/separated joints are not treated as intended voids. The exact active canted-rail precedent remains unestablished by these two objects."
+    }
+  ],
+  "material_views_used": false,
+  "material_exclusion_reason": "Both material-view configs, their current six source bindings/back, renderer bindings and intended-image hashes match. However, the separately bound ALL-FIVE-STOCKS-ORDERED-LITERAL-NO-UNION.npz is absent, so its hash cannot be reverified. Following the only-if-current-bindings-match constraint, intended material images were not inspected or used. No intermediate was recreated.",
+  "source_assisted_conclusion": "The frozen modest front-style judgment stands: the regular canted rail is not, alone, proof of French Rococo, but the attached stem/volute circuit, unequal corner accents and clear crown/basal hierarchy are coherent with the inspected reference relationships. This is a new period-inspired composition, not an identified-object reproduction. The exact polygon/flower arrangement has no object-specific precedent established here; a stronger historical claim remains unsupported.",
+  "criterion_decisions": [
+    {
+      "criterion": "Whole visible front architectural circuit for period-inspired target",
+      "verdict": "PASS",
+      "observation": "Complete canted rail with differentiated upper fan/paired coils, diagonal sprays, branch-bearing flowers/buds and asymmetric lower return.",
+      "comparison_and_reasoning": "Unlike a geometric rail carrying arbitrary stamps, the exposed plant paths and scroll roots link corners and centres. Comparators support these relationships, with explicit angular-rail and flower-placement differences.",
+      "limit": "Modest inspiration only; no exact canted-rail/date authentication."
+    },
+    {
+      "criterion": "At least two inspected institutional objects, feature mapping and differences",
+      "verdict": "PASS",
+      "observation": "Met460701/1975.1.2533 and461722/1975.1.2272 actual main images inspected, IDs/URLs/hashes retained.",
+      "comparison_and_reasoning": "Specific rib/scroll construction, diagonal turn accents and primary/secondary hierarchy mapped rather than generic ornate/Rococo labels.",
+      "limit": "They do not prove the exact polygon or modern underside."
+    },
+    {
+      "criterion": "Current assembled pair exposed rear mass at low angles",
+      "verdict": "REVISE for affected appearance; not a historical authenticity or construction ruling",
+      "observation": "Dark sharp-sided rear segments visibly project below portions of ornament in LOW-LEFT/LOW-RIGHT/LOW-BOTTOM.",
+      "comparison_and_reasoning": "This changes the low-angle silhouette beyond the light carved/front circuit. The issue is exposed effect, not existence of allowed modern functional material or accepted thin cut edges.",
+      "limit": "No proposed remedy, contour construction, back fit or manufacturing approval. Future changed back needs affected-view reassessment."
+    },
+    {
+      "criterion": "Intended-material final sculpture and tiny concealed junctions",
+      "verdict": "INSUFFICIENT EVIDENCE",
+      "observation": "Only verified neutral installed pair views used; small roots are occluded/pixelated.",
+      "comparison_and_reasoning": "Neutral preview supports visible hierarchy and cupped forms but cannot establish all surface transitions, carved finish or actual gray/black appearance.",
+      "limit": "Broad sculpture/physical gates remain open; no inherited passes."
+    }
+  ],
+  "final_historian_verdict": "PASS only for bounded historical plausibility of the exact current front composition. Current assembled-pair low-angle appearance is not approved: REVISE exposed rear-mass effect. Intended-material/tiny-junction acceptance remains INSUFFICIENT EVIDENCE.",
+  "future_revision_scope": "A changed back is a new exact artifact. Front-style reasoning may remain informative if every front source stays fixed, but no current assembled-pair/oblique appearance result transfers automatically; affected neutral/intended views must be reviewed.",
+  "limitations": "No peer/author verdicts or success INDEX read. No full-mesh analysis, CAD, new renders, native/fit/plan approval, paid action, print or publication. Bounded official-source search did not establish an exact canted French1730–1750 comparator; no search title/snippet used as image evidence.",
+  "final_frozen_utc": "2026-12-01T00:10:46.970757+00:00"
+}

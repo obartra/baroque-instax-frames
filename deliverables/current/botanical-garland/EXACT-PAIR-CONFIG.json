@@ -1,0 +1,104 @@
+{
+  "design_id": "botanical-garland",
+  "revision": "current-five-front-b55-back-digital-r01",
+  "front_normal_parts": [
+    {
+      "name": "CURRENT-5edb-UNCHANGED",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/botanical0583-plus62fc-one-pure-union-2026-11-30/output/ACTUAL-BOTANICAL-0583-PLUS62FC-FOUR-FINITE-LOWER-JOINS-DIAGNOSTIC.npz",
+        "sha256": "5edb3e46b96c7abd72005929a2bbbdc0fb603a55364142ae5e4ae30b2a2056cc"
+      },
+      "pose": "installed identity"
+    },
+    {
+      "name": "PL-local-bud-underside",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-5edb-one-fullnormal-native-2026-11-30/one-local-bud-stock-maquette/output-v02/ACTUAL-BUD-PL-UNDERSIDE-STOCK-UNAPPROVED.npz",
+        "sha256": "49a665e16637a9cf09555ac676b2774f7995b1a213a67477c28d4208844dc06f"
+      },
+      "pose": "installed identity"
+    },
+    {
+      "name": "ROOT-full-current1401-reviewed-local-stem",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-5edb-one-fullnormal-native-2026-11-30/one-full-current1401-bank-column-maquette/output/ACTUAL-FULL-CURRENT1401-BANK-COLUMN-UNAPPROVED.npz",
+        "sha256": "2fde7de762d7502dcc80066c83e0391f487e3da318c92490862c6795c6a56966"
+      },
+      "pose": "installed identity"
+    },
+    {
+      "name": "BASAL-seven-left-mask-patches-Z0-to0p20",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-seven-basal-mask-correction-r01-2026-11-30/build-v2/output/ACTUAL-SEVEN-BASAL-PATCHES-SEPARATE-NORMAL-UNAPPROVED.npz",
+        "sha256": "4635d4afc07d67e2f53e6e10b25637bdfbd500bbaa535d05247580c59a8fc0c0"
+      },
+      "pose": "installed identity"
+    },
+    {
+      "name": "ROOT-3409-30DEG-BROADER-RIBBON-UPPER-SEEDHEAD-GAP-CLOSURE-UNAPPROVED",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-coherent-wholeform-root-preflight-2026-12-01/STANDALONE-3409-30DEG-BROADER-RIBBON-UNAPPROVED.npz",
+        "sha256": "6e5b142eab5af8a01a3ed182190d83a516416abe08ab0229626f250c0ceb1e41"
+      },
+      "pose": "installed identity"
+    }
+  ],
+  "matching_back": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-366e-carrier-only-perside0p10-plan-2026-11-30/one-candidate-raw/BACK.npz",
+    "sha256": "b55e493c02e1f634c75ad3d8013e24a01dddb1fb910b3b01ade5ba59dba7f728"
+  },
+  "coordinate_contract": "AllsourceNPZinstalledidentity. Frontnative[-128,-128,0],backnative[-128,-128,-3.6]. Fulloriginal8mm splitpegs and rearentryblind sockets; room86.3x54.3x1.2mmcenter[-4,0].",
+  "front_editable": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/Front-Editable.3mf",
+    "sha256": "23acd2f4614a4d59015162e666dc12c79f4a37b3261503258e828a33a31e9f42"
+  },
+  "back_editable": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-unchanged-b55-back-current-native-2026-12-01/editable/Botanical-Exact-Unchanged-B55-Back-Editable-UNAPPROVED.3mf",
+    "sha256": "a9a44330e101370f123177df57cb40b737190f6e03fda1426efc33cb4d99e81a"
+  },
+  "front_native": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-five-normal-native-result-2026-12-01/Botanical3409-FiveNormal-EFC0-One-Minimum-Sliced-UNAPPROVED.3mf",
+    "sha256": "a4abafb83025fec8676fe292c33fa9b7d0412f3ea8d46801acfbf8a02c888992"
+  },
+  "back_native": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-unchanged-b55-back-current-native-2026-12-01/native/Botanical-Exact-Unchanged-B55-Back-Minimum-Sliced-UNAPPROVED.3mf",
+    "sha256": "9e72cd5ecfdf0a02a846d76e0c775dc307df9634bcd828b08340d41b77b0675e"
+  },
+  "front_input_identity": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-five-normal-exact-input-2026-12-01/FROZEN-EXACT-REPRESENTATION.json",
+    "sha256": "334aed3b3ee9ea2715b24af5a0b6858c2990ad2a8789254bff469bebfa76a858"
+  },
+  "front_native_identity": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-five-normal-native-result-2026-12-01/FROZEN-NATIVE-IDENTITY.json",
+    "sha256": "79339b27893b9f5541df58314e3a78b5e79370efe9544eea4a41b2e463bb3809"
+  },
+  "back_native_handoff": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-unchanged-b55-back-current-native-2026-12-01/FROZEN-CURRENT-B55-BACK-NATIVE-HANDOFF.json",
+    "sha256": "81679047d068e16190a3af7dbaf85427b1d469dbf4c36a74ba2446fa122ed230"
+  },
+  "front_process": {
+    "printer": "P2S0.4",
+    "first_layer_mm": 0.2,
+    "detail_mm": 0.08,
+    "color_sequence": "GraythroughTOP0.36;oneBlacktransitionat0.44",
+    "supports": false,
+    "tower": false,
+    "raft": false,
+    "brim": false,
+    "elefant_foot_compensation_mm": 0
+  },
+  "back_process": {
+    "printer": "P2S0.4",
+    "first_layer_mm": 0.2,
+    "detail_mm": 0.1,
+    "color": "Black",
+    "supports": false,
+    "tower": false,
+    "raft": false,
+    "brim": false,
+    "elefant_foot_compensation_mm": 0.15
+  },
+  "source_role": "Current engineered assembly is main5edb plus4separate positiveparts. RawMeshy/master intake and full original transfer remain separate; thisconfig grants no newproduction intake.",
+  "print_authorized": false,
+  "publication_authorized": false
+}

@@ -1,0 +1,83 @@
+{
+  "scope": "Independent adversarial process/code revision only, no frame or print approval. R01 findings F1..F5 addressed; current adapters remain per-frame and not a universal unattended geometry factory.",
+  "prior_review": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/collection-r04-sculpture-2026-11-25/process-review-r01/REVIEW.json",
+    "sha256": "6dee66676eefc7b2c710dd7c9a8e4016eb8ba193c8cbd4c941fa24cdd1897293"
+  },
+  "files": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_factory.py",
+      "sha256": "99d8cd04b1b592279fd2e2412d4801a1baeed893a6f77a825205eb48d62ca00c"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_layout.py",
+      "sha256": "1ade4818a1dad8b3e463570ff477a6cdac9978dcaac10ea9184e0401bb99b12e"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_factory.py",
+      "sha256": "1a1e618a42af59bf72a6ecefbe4cd2ce9b8298b647de4c83e33d6685d334f0d9"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_layout.py",
+      "sha256": "4b4e482b5a1d73989931abf3463c1729deb8edcb976974508d191a789eea1ad8"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/docs/FRAME-FACTORY.md",
+      "sha256": "6925db2c8977248d1026437c8376e96033af55a963d6de261c4c7993180183c3"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/docs/FRAME-RENEWAL-PLAYBOOK.md",
+      "sha256": "6b0c5a03676c9a1e671fab4aec96ae035848c24067e71adafa9b8230efd9861a"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_meshy_budget.py",
+      "sha256": "d25b73ba5fc528af8b3935c6e82a4fef18fcfe1696d7dde06f0590789b876ab4"
+    }
+  ],
+  "fixes": {
+    "F1": "Resolved declared output contract in key, cache identity/count check.",
+    "F2": "Recursively revalidate current transitive stage contracts, helpers, inputs, argv, environment; reject cycles/unknown IDs.",
+    "F3": "Exact PASS only, empty blockers and structured current design/revision/criterion plus named current subject hashes. Completeness still does not prove truth or independence.",
+    "F4": "Finite positive border measurements, finite nonnegative tolerance; bool rejected.",
+    "F5": "Valid Polygon regions and finite nonnegative core wall; no shrink-to-zero favorable diagnostic."
+  },
+  "test_commands": [
+    [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "source",
+      "-p",
+      "test_frame_factory.py",
+      "-v"
+    ],
+    [
+      "/Users/os/Library/Caches/Codex/frame-renewal-env/bin/python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "source",
+      "-p",
+      "test_frame_layout.py",
+      "-v"
+    ]
+  ],
+  "verification": {
+    "factory_tests": 12,
+    "layout_tests": 5,
+    "all_frame_contract_tests": 42,
+    "status": "PASS",
+    "command": "/Users/os/Library/Caches/Codex/frame-renewal-env/bin/python -m unittest discover -s source -p test_frame_*.py -q"
+  },
+  "known_limits": [
+    "Declared dependencies must be complete; no automatic transitive Python-import discovery.",
+    "Reviewed local scripts run as operator; declaration is not a hostile-code sandbox.",
+    "No UI/Meshy/print/publish actions in runner.",
+    "File/schema assertions do not establish true aesthetic judgment, review independence or formal/current user approval."
+  ],
+  "print_authorized": false,
+  "additional_fix": "Historical budget migration test now uses a fixed isolated eight-transaction legacy fixture instead of asserting stale200total against live225spend. Production ledger/controller unchanged."
+}

@@ -1,3 +1,5 @@
+> **Legacy six-design build instructions.** This page describes the earlier models and does not rebuild the renewed eight-frame collection. For the current experimental exports use [v0.4.0-rc.1 packaging](../publishing/v0.4.0-rc.1/README.md); for new designs use the [frame factory operating procedure](FRAME-FACTORY-QUICKSTART.md). Do not run these old promotion commands over the current catalog.
+
 # Building and rendering
 
 The distributed projects are in `models/`. Generated work goes into ignored

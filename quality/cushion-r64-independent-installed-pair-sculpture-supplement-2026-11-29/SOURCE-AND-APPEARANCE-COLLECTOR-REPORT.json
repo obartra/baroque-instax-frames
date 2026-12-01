@@ -1,0 +1,407 @@
+{
+  "design_id": "cushion-cartouche",
+  "revision": "r64-native-owned-g1-short-foot-r01",
+  "claim": "period_inspired",
+  "subjects": {
+    "source": "00c77f31a33055f9554a9c9e5f0d7125b5fd91c3e07d956d5b237ea96481dea6",
+    "config": "1e14808fd16290cecc2fdc0100ec5a4f40daf3d305d466e3ecea1c23b8aa9bb3",
+    "front_mesh": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57",
+    "back_mesh": "1b0a9c52677442bfa5b886d6f2aa0ff20a86c029e123b563f261fe59d34c53e5",
+    "front_material": "919bffaf83935fb27ff3bdfa43aabf155017104866305bfd2d7b407915858ba5",
+    "oblique_left": "ab263eb01530845f6ca737b9be18570a78d1ac42c5119d0fe9a64f483ec79f2c",
+    "oblique_right": "f80cd9dea10282ea08a3a05a5bf7bcb135ae8f23579b7159d1703f8e07283f7f",
+    "bottom_edges": "c18e2b09e7d8a2998df955d26f325edfd65cf38f772172a3407e8b9df5709803",
+    "installed": "919bffaf83935fb27ff3bdfa43aabf155017104866305bfd2d7b407915858ba5",
+    "critical_sections": "8b0637844a7732c2526989d22e6f153cd89130358203670184d77c7f6733040f"
+  },
+  "subject_bindings": {
+    "source": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r58-four-owner-continuous-belly-root-prospect-r01/actual-one-material-body-r02/Full-Front-R58-Literal-Gray-Black-UNAPPROVED.npz",
+      "sha256": "00c77f31a33055f9554a9c9e5f0d7125b5fd91c3e07d956d5b237ea96481dea6"
+    },
+    "config": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/EXACT-PAIR-CONFIG.json",
+      "sha256": "1e14808fd16290cecc2fdc0100ec5a4f40daf3d305d466e3ecea1c23b8aa9bb3"
+    },
+    "front_mesh": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/Full-Front-R64-UNAPPROVED.npz",
+      "sha256": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57"
+    },
+    "back_mesh": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Matching-Back-Original-Snaps-UNAPPROVED.npz",
+      "sha256": "1b0a9c52677442bfa5b886d6f2aa0ff20a86c029e123b563f261fe59d34c53e5"
+    },
+    "front_material": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/FRONT.png",
+      "sha256": "919bffaf83935fb27ff3bdfa43aabf155017104866305bfd2d7b407915858ba5"
+    },
+    "oblique_left": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/LEFT20.png",
+      "sha256": "ab263eb01530845f6ca737b9be18570a78d1ac42c5119d0fe9a64f483ec79f2c"
+    },
+    "oblique_right": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/RIGHT20.png",
+      "sha256": "f80cd9dea10282ea08a3a05a5bf7bcb135ae8f23579b7159d1703f8e07283f7f"
+    },
+    "bottom_edges": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/BOTTOM20.png",
+      "sha256": "c18e2b09e7d8a2998df955d26f325edfd65cf38f772172a3407e8b9df5709803"
+    },
+    "installed": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/FRONT.png",
+      "sha256": "919bffaf83935fb27ff3bdfa43aabf155017104866305bfd2d7b407915858ba5"
+    },
+    "critical_sections": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/CRITICAL-SECTIONS.json",
+      "sha256": "8b0637844a7732c2526989d22e6f153cd89130358203670184d77c7f6733040f"
+    }
+  },
+  "draft": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/FACTORY-HANDOFF-DRAFT.json",
+    "sha256": "8bcce6a69530e2fe0bc43d13318d314fda6a5049f851e2b0ff56caab4d12ae26"
+  },
+  "qualification": {
+    "status": "REUSED_OWN_5_OF_5_BOUNDED_SOURCE_ASSISTED_SCULPTURE_TRANSFER",
+    "frozen_controls": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-r37-independent-sculpture-2026-11-27/CONTROLS-INDEPENDENT-FREEZE.json",
+      "sha256": "c31b46dff254cc8df54131ced992804f46a90b3bf71e5795b5ae860c8ec7052a"
+    },
+    "root_score": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-r37-independent-sculpture-2026-11-27/ROOT-BOUNDED-CALIBRATION-SCORE.json",
+      "sha256": "4bbf831c6b605526e687f0e40879366d262254552a9733f8c5b49805f222d7b5"
+    },
+    "scope": "Uppervolume/rail/negative-space/source-transfer sensitivity; not a universalhistorian/physical/native qualification. Controls verifiedafterfirstfreeze, notretaken."
+  },
+  "independence": "Did not author R64/front/back. Authored prior CushionR59\u201362 lower-stock experiments and previously reviewed R64front-only; disclosed family knowledge. All6 current pair images/firstresponse frozen before draft/pose/peercontext. No currentpeer verdictread; controls verifiedafterfirstfreeze and notretaken.",
+  "installed_pose": {
+    "binding": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/INSTALLED-POSE-BINDING.json",
+      "sha256": "e394d7c669dbea923ec362b197071305796f87f4e24c0724c382456fa382a49b"
+    },
+    "raw_back": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Matching-Back-Original-Snaps-UNAPPROVED.npz",
+      "sha256": "1b0a9c52677442bfa5b886d6f2aa0ff20a86c029e123b563f261fe59d34c53e5"
+    },
+    "installed_back": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/Installed-Back-SourceZ-minus0p04.npz",
+      "sha256": "b6d4b2e0f026eda11ac7d21e01cff6c0c2d6ba49f99785cfdbe462bb1fff903a"
+    },
+    "back_translation_mm": [
+      0.0,
+      0.0,
+      -0.04
+    ],
+    "exact_raw_faces_and_translated_vertices_verified": true,
+    "scope": "CADsourceback at declared\u2212.04seat. No actual quantized/physical back geometry or new fit claim."
+  },
+  "actual_camera_evidence": {
+    "manifest": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/MANIFEST.json",
+      "sha256": "d69413cc5b64d639acf2d7993787ee4c51164f5b9f3164eff8db746e2f18c6fb"
+    },
+    "all_six_images": [
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/FRONT.png",
+        "sha256": "919bffaf83935fb27ff3bdfa43aabf155017104866305bfd2d7b407915858ba5"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/LEFT20.png",
+        "sha256": "ab263eb01530845f6ca737b9be18570a78d1ac42c5119d0fe9a64f483ec79f2c"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/RIGHT20.png",
+        "sha256": "f80cd9dea10282ea08a3a05a5bf7bcb135ae8f23579b7159d1703f8e07283f7f"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/BOTTOM20.png",
+        "sha256": "c18e2b09e7d8a2998df955d26f325edfd65cf38f772172a3407e8b9df5709803"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/SIDE0.png",
+        "sha256": "0627b617f1f9f1d82b74b4af91fc80d8198d14a6a095f10934b8d339f3d2d911"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/REVERSE.png",
+        "sha256": "a5f748fbfa2d9f31250adfe83b9a668395fb23bffd17a488c491a9d967ac8383"
+      }
+    ],
+    "poses": [
+      {
+        "name": "FRONT",
+        "elevation": 90,
+        "azimuth": -90,
+        "camera_limits_mm": [
+          [
+            -63.479840419022125,
+            -59.73022725304185
+          ],
+          [
+            63.52015958097788,
+            63.820410612104546
+          ]
+        ]
+      },
+      {
+        "name": "LEFT20",
+        "elevation": 20,
+        "azimuth": 180,
+        "camera_limits_mm": [
+          [
+            -63.820410612104546,
+            -25.930701496795354
+          ],
+          [
+            59.73022725304185,
+            34.06251045625083
+          ]
+        ]
+      },
+      {
+        "name": "RIGHT20",
+        "elevation": 20,
+        "azimuth": 0,
+        "camera_limits_mm": [
+          [
+            -59.730227253041846,
+            -25.944491462346228
+          ],
+          [
+            63.82041061210454,
+            34.04872049069994
+          ]
+        ]
+      },
+      {
+        "name": "BOTTOM20",
+        "elevation": 20,
+        "azimuth": -90,
+        "camera_limits_mm": [
+          [
+            -63.479840419022125,
+            -24.648258264350964
+          ],
+          [
+            63.52015958097788,
+            34.165202356950445
+          ]
+        ]
+      },
+      {
+        "name": "SIDE0",
+        "elevation": 0,
+        "azimuth": -90,
+        "camera_limits_mm": [
+          [
+            -63.479840419022125,
+            -4.640000000000001
+          ],
+          [
+            63.52015958097788,
+            13.279015369850535
+          ]
+        ]
+      },
+      {
+        "name": "REVERSE",
+        "elevation": -90,
+        "azimuth": -90,
+        "camera_limits_mm": [
+          [
+            -63.479840419022125,
+            -63.820410612104546
+          ],
+          [
+            63.52015958097788,
+            59.73022725304185
+          ]
+        ]
+      }
+    ],
+    "all_actual_opaque_triangles": true,
+    "neutral_and_intended_panels": true
+  },
+  "criterion": "source_and_appearance",
+  "decision": "PASS",
+  "blockers": [],
+  "reviewer": "/root/acanthus_r37_independent_sculpture",
+  "status": "CURRENT_EXACT_DECLARED_SOURCE_VISIBLE_TRANSFER_AND_PAIR_APPEARANCE_PASS",
+  "first_installed_response": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-installed-pair-sculpture-supplement-2026-11-29/FIRST-RESPONSE.json",
+    "sha256": "bf877093b8b7304f68bcce1dc92cd9b5a585473c827bb1f1d10b86ed2254203e"
+  },
+  "prior_frozen_front_response": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-current-appearance-2026-11-28/FIRST-FROZEN-WHOLE-RESPONSE.md",
+    "sha256": "7f24fe6da8f0dd3a81e2ce2672148a03e38fdfb1d76f8a148d3a08b4207349d0"
+  },
+  "source_comparison_packet": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/ACTUAL-VIEWS-ONLY.json",
+    "sha256": "b7d5be48a17c87e944648a0ba2fd7a42cbb8d781ab4a07f7c4e7720266b1738a"
+  },
+  "source_comparison_images": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/WHOLE/FRONT.png",
+      "sha256": "c33c419a3bde161829eea2791d25b0cca3ddd4a134eb6909b6de2a5647eb4c06"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/WHOLE/LEFT20.png",
+      "sha256": "eb58db367f75525070fbc586c921da6ee4078c0e9f936711d324fa4643c179da"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/WHOLE/RIGHT20.png",
+      "sha256": "d7f9394fe22512fcdd4f32f7f159c4f61012b84d0451613ee0509a18e2a9483b"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/WHOLE/BOTTOM20.png",
+      "sha256": "b8555f0db2f6b1ae5ce2c8cae829c52850d138fe6fa980902d61f6e07c683955"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/WHOLE/REVERSE.png",
+      "sha256": "6f6b79ca0d6f95a608275ca76b3bcac6c142fe5b3e0edb8fa5536f9e9fa823d4"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/G1/FRONT.png",
+      "sha256": "e8ba3174287e60920837ece4d4340f1342ad6beb3ee55b1c2f8fb34a41d1f7b3"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/G1/RIGHT15.png",
+      "sha256": "47a51ebdabb531b1bac7b271c3194ea20e316ee397d585bb7b5a9a2a21c38412"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/G1/LEFT15.png",
+      "sha256": "8d244e73b03dc4902ff70f18f599cca63844595a5adbc9d034c35dddea8b9c37"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/SHELL/FRONT.png",
+      "sha256": "92910d43c9dd21b6e5ef39ff10bf1b5269536e6032347809183441582934c6e4"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/SHELL/RIGHT15.png",
+      "sha256": "19ca4e5dd514faccfd6ee4bf1fedff6e304fe8d45d77884b945f0ab73b1d5549"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/SHELL/LEFT15.png",
+      "sha256": "13e30d4a7ae6ef949de5f53c2365c8f5e22362d12c4be9587efe31819341a7ea"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/INTENDED/FRONT.png",
+      "sha256": "902178533316e0cc5a98c9abfe4fe0d2772e07fe257a5491a1e11803ce7e9281"
+    }
+  ],
+  "source_definition": "ExactR58engineeredliteral00c77f31 is the declaredbaseline. It is already a sculptural/manufacturing adaptation, not untouched rawMeshy or an identifiedperiodobject. This criterion doesnot retroactively certify every historical/rawAIunderside or exactCSGidentity.",
+  "findings": [
+    {
+      "criterion": "Wholecarving and rim transfer",
+      "decision": "PASS",
+      "finding": "Matched actualR58/R64 FRONT and opposed20/BOTTOM20 images show the same deep flowerbowls, completeturnedlips, swollenshell crown/horns, full scrollterminals and undulatingnestedrail. No croppedupperpetals, compressedcupvolume, buriedrim or new wholeenvelopebacking is located.",
+      "evidence": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/WHOLE/FRONT.png",
+          "sha256": "c33c419a3bde161829eea2791d25b0cca3ddd4a134eb6909b6de2a5647eb4c06"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/WHOLE/LEFT20.png",
+          "sha256": "eb58db367f75525070fbc586c921da6ee4078c0e9f936711d324fa4643c179da"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/WHOLE/RIGHT20.png",
+          "sha256": "d7f9394fe22512fcdd4f32f7f159c4f61012b84d0451613ee0509a18e2a9483b"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/WHOLE/BOTTOM20.png",
+          "sha256": "b8555f0db2f6b1ae5ce2c8cae829c52850d138fe6fa980902d61f6e07c683955"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/WHOLE/REVERSE.png",
+          "sha256": "6f6b79ca0d6f95a608275ca76b3bcac6c142fe5b3e0edb8fa5536f9e9fa823d4"
+        }
+      ]
+    },
+    {
+      "criterion": "LocalG1 source-terminal transfer",
+      "decision": "PASS",
+      "finding": "R58/R64 matchedG1 FRONT keeps roundedterminal and fullreturnedcurl in the same relativeform. Opposed15details disclose basalstockbelow the roundtip; no newfrontpolygon/notchstand or amputatedlobe. ExactCAD/nativethroat/adhesion is outside this visibletransfer decision.",
+      "evidence": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/G1/FRONT.png",
+          "sha256": "e8ba3174287e60920837ece4d4340f1342ad6beb3ee55b1c2f8fb34a41d1f7b3"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/G1/LEFT15.png",
+          "sha256": "8d244e73b03dc4902ff70f18f599cca63844595a5adbc9d034c35dddea8b9c37"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/G1/RIGHT15.png",
+          "sha256": "47a51ebdabb531b1bac7b271c3194ea20e316ee397d585bb7b5a9a2a21c38412"
+        }
+      ]
+    },
+    {
+      "criterion": "Shellsource and modern localunderside distinction",
+      "decision": "PASS",
+      "finding": "Matched shellFRONT/RIGHT15 retain the scallopedreturnedboundary/radialchannels/roundedhorns. LEFT15 shows a localized newangular underreturn beneath the previousbasalfloor beside the roundbud. It is an explicitmodernunderside change, not exactrawsourceundersideidentity; it doesnot visiblycrop the upperhorn/lip or create a wholeoutsidecurtain/apron.",
+      "evidence": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/SHELL/FRONT.png",
+          "sha256": "92910d43c9dd21b6e5ef39ff10bf1b5269536e6032347809183441582934c6e4"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/SHELL/LEFT15.png",
+          "sha256": "13e30d4a7ae6ef949de5f53c2365c8f5e22362d12c4be9587efe31819341a7ea"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/SHELL/RIGHT15.png",
+          "sha256": "19ca4e5dd514faccfd6ee4bf1fedff6e304fe8d45d77884b945f0ab73b1d5549"
+        }
+      ]
+    },
+    {
+      "criterion": "Installed pair/intendedmaterials preserve source appearance",
+      "decision": "PASS",
+      "finding": "The sixnew actualinstalledviews independently extend this comparison beyond frontonly: originalback at declared\u2212.04 remains withinfrontoutline, outsidebays stayopen, bowls/lips remain legible and Graymat stays insideBlackmoulding. SIDE0/reverse disclose functionalrearcarrier ratherthan inferredfrontapproval. Virtualphoto is illustrative; no numericaloptics/fitdecision.",
+      "evidence": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/FRONT.png",
+          "sha256": "919bffaf83935fb27ff3bdfa43aabf155017104866305bfd2d7b407915858ba5"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/LEFT20.png",
+          "sha256": "ab263eb01530845f6ca737b9be18570a78d1ac42c5119d0fe9a64f483ec79f2c"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/RIGHT20.png",
+          "sha256": "f80cd9dea10282ea08a3a05a5bf7bcb135ae8f23579b7159d1703f8e07283f7f"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/BOTTOM20.png",
+          "sha256": "c18e2b09e7d8a2998df955d26f325edfd65cf38f772172a3407e8b9df5709803"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/SIDE0.png",
+          "sha256": "0627b617f1f9f1d82b74b4af91fc80d8198d14a6a095f10934b8d339f3d2d911"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/REVERSE.png",
+          "sha256": "a5f748fbfa2d9f31250adfe83b9a668395fb23bffd17a488c491a9d967ac8383"
+        }
+      ]
+    }
+  ],
+  "strongest_counterexample": {
+    "image": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/actual-views-r01/SHELL/LEFT15.png",
+      "sha256": "13e30d4a7ae6ef949de5f53c2365c8f5e22362d12c4be9587efe31819341a7ea"
+    },
+    "finding": "Angulartriangular underreturn is visibly lessnaturallycurved than the shell above and differs fromR58basalstock.",
+    "disposition": "Accepted only as a localizedmodernfunctionalunderside below completeoriginalupperforms under the user\u2019s thin-edge/localramp allowance. Not evidence of authenticperiodjoinery or universalapproval of flatwall stock. It neither fills anoutsidebay nor becomeswhole-outlinecurtain in currentwhole/opposedviews."
+  },
+  "least_certain_region": "Hiddeninner shellreturn/root junction and exactquantizedbackseat. Image-basedsource-transfer comparison cannot establish internal/physical/native behavior.",
+  "scope_limits": [
+    "Same10schema subjects bound as sculpture, but source_and_appearance findings independently address exactR58\u2192R64visibletransfer, not copiedsculpture conclusion.",
+    "No newgeometry/render/native/meshquery; re-inspected all12existingactualfront/detail/intendedimages plus6currentinstalledimages.",
+    "No peer/currentmakerverdict was used to infer appearance. Own priorR59\u201362 authorship and sourceexposure disclosed; currentR64notauthoredbyreviewer.",
+    "Fullhistoricalauthenticity, exactrawAI/Booleanidentity, numericalmat/filmfit, hiddenmechanics, nativeprintability and physicalperformance remain unassessed here."
+  ],
+  "print_authorized": false,
+  "publication_authorized": false,
+  "created_utc": "2026-11-29T08:08:14.506218+00:00"
+}

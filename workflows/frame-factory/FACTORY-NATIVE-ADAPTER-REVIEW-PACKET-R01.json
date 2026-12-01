@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-11-26T04:27:09.948235+00:00",
+  "scope": "Parameterize retained compact native parser/screen for any exact project/slice/Gcode. Not native MFG approval.",
+  "files": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_parse.py",
+      "sha256": "2f483ae0b70cad160f047eaab02adfa1ad200e5c2bdcd2d3f82e12af8a3b977a"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_layers.py",
+      "sha256": "7bb9ff347fb39b3e7eaf72f73c75e97417b0246ef3bd8475a12dafe90678cc8c"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_native_parse.py",
+      "sha256": "37df96b17680fa46ceb84eb2b4df490ebaec63b92e9db385d8a78b2520dd67fa"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r06-mask-native/factory-native-front6-r01/GENERIC-NATIVE-EQUIVALENCE-R01.json",
+      "sha256": "8a5376a6e0ab909748aad95187967b45b18aecbe57aa215b74d221802883c7e5"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r06-mask-native/factory-native-front6-r01/factory-native-audit-r01/recipe.json",
+      "sha256": "5cfa3aaa046dd6f3ffb4e713833e2392c2e920ef1370e606f22e4114d637757a"
+    }
+  ],
+  "test_result": "3 PASS: XYZ/E mode controls plus real free island, embedded Gcode mismatch and unsupported model arc fail, IJ curved path endpoints/arc shape checked",
+  "current_integration": "Exact Canted6 all12 path arrays bitwise identical to retained legacy parser; complete ordered-screen fields identical exceptruntime. 151layers/570210commands/26components/109starts remain unapproveddiagnostics.",
+  "deltas": [
+    "Replace per-frame hardcoded paths with explicit CLI inputs",
+    "G90/G91 and G92 XYZ position tracking",
+    "Unsupported positive model arcs without IJ fail",
+    "Sliced-archive Gcode mismatch/CRC failure returns nonzero"
+  ],
+  "known_limits": [
+    "Nominal bead footprints and conservative prior-layer bridge intervals require interpretation",
+    "No relative arc centre mode G90.1/G91.1 or plane switching claim; emitted Bambu source must remain inspected",
+    "Declared source-to-bed transform is separate from parser; this script records bed coordinates",
+    "No score/area cutoff is an approval"
+  ],
+  "print_authorized": false
+}

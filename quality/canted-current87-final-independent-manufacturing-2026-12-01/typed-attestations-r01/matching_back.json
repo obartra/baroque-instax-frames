@@ -1,0 +1,81 @@
+{
+  "schema": "frame-factory-independent-criterion-attestation/v1",
+  "design_id": "canted-octagon",
+  "revision": "current-six-front-6f-back-digital-r01",
+  "claim": "period_inspired",
+  "reviewer": "/root/canted87_final_manufacturing",
+  "maker": false,
+  "attestation_kind": "Typed binding of existing independent current digital acceptance, not a review reset or new measurement.",
+  "source_role": "Current engineered sculptural master is first positive NPZ plus five other positives; untouched rawMeshy posedsource is archived and remains a separate historical origin, not newly reread master-intake certification.",
+  "independence": "Reviewer did not author the source/body, native engine output, parser or numerical assays. Whole actual object was inspected before peer verdicts in the bound original independent review.",
+  "decision_semantics": "PASS means independent acceptance within the stated bounded digital scope and explicit retained risks. It does not assert that every start is supported, every source bead is emitted, every relief is universally open, or physical fit/finish is validated. It does not authorize prototype dispatch, printing or publication.",
+  "prior_independent_acceptance": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current87-final-independent-manufacturing-2026-12-01/FROZEN-INDEPENDENT-MANUFACTURING-RECONCILIATION.json",
+    "sha256": "fedf209510b5d68e366505ae978f71594da00b1045826f563c9f944cfb04d55f"
+  },
+  "exact_pair_config": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/canted-octagon/EXACT-PAIR-CONFIG.json",
+    "sha256": "c5a6ee09c486d1b61c43d174317685235c8565fb963866626fd8f8f34edb8344"
+  },
+  "artifact_inventory": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/canted-octagon/ARTIFACT-INVENTORY.json",
+    "sha256": "c12b14e6cbc361ca866332c4bf1235d12873f367449aac197014564aa1ded903"
+  },
+  "draft_binding": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/canted-octagon/FACTORY-HANDOFF-DRAFT.json",
+    "sha256": "372caf0f8dbc5d31e5d10bb600b01bbb6c9fd438b3264a96a1c44a0389d37661"
+  },
+  "complete_assembly": "Exact config binds current engineered main positive bccbf and five additional positive normal parts, plus matching6f back. The source key is the main engineered master; the five parts remain distinct. Untouched raw Meshy source is archived lineage, not claimed production master intake.",
+  "controls": {
+    "new_body": false,
+    "new_native": false,
+    "native_parser_replay": false,
+    "new_measurement_or_test": false,
+    "index_changed": false,
+    "physical_test_claimed": false,
+    "majority_cancellation": false
+  },
+  "print_authorized": false,
+  "publication_authorized": false,
+  "physical_acceptance": false,
+  "criterion": "matching_back",
+  "decision": "PASS",
+  "blockers": [],
+  "subjects": {
+    "front_mesh": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307",
+    "back_mesh": "6f06009484a44615dbeb419833fa3f3811ed3f96af123c46b30ce300830364f6",
+    "back_gcode": "fdd47b48ea387fc6aaf375739a714c348c9c680bd7be5738b846a984004f7663",
+    "installed": "2cd237ab0c4954e1f9cd14f692f16abd40e4a63a76388f29ca7fec00ef237130",
+    "toolpath_critical": "2ef6e3bcb8262043f4059fc8dbe8662e7075281a2225d48645e4c68e8bac96ff"
+  },
+  "scope": "Exact6f final back paired with exact current six front positives. Full original unscaled8mm split-snap morphology, open fork slots, nominal installed clearance, magnet bores/roofs and bounded onset/relief risk acceptance.",
+  "findings": [
+    "The complete current back retains all three full original8mm source-defined snap profiles: stem, split slot, barb/head and tip. Root-boundary residues remain, not exact whole-solid set equality. All237 source/native positive course records remain; both prongs receive ink.",
+    "All210 actual fork rows remain full-depth/centerline open, with saved minimum center chord0.5169099061174904mm. Magnet bore center-to-native radius minimum3.0772603680968356mm; all3 cumulative magnet roofs complete byTOP3.4.",
+    "Exact full185 HEIGHT pair checks retain EMPTY commanded installed intersections at backdz0/-0.15. The open86.3x54.3x1.2 room is separately passed.",
+    "Six back onsets and18 chronological bank groups have independent bounded digital disposition. Apparent hard-tip tether based on a protective gate was withdrawn; actual source has original contacts and does not require one free cantilever end."
+  ],
+  "risks": [
+    "Real lower inner-lip/source-empty relief deposits can leave loose material, change relief compliance or contaminate the mechanism. No complete spring mobility certificate is claimed.",
+    "No finite obstruction of a required original opening is demonstrated. Unknown force/compliance alone is not a new digital redesign blocker.",
+    "Physical assembly/insertion/removal force, retention, fatigue, magnet fit and repeated use remain untested."
+  ],
+  "supporting_reports": {
+    "full_original_snap_disposition": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-full-snap-boundary-interpretation-2026-12-01/SCOPED-FUNCTIONAL-SNAP-DISPOSITION.json",
+      "sha256": "4a0547256d1f1bc1ac351612fca5bc81d9742d408e6d53e6e41947b3aa5322ff"
+    },
+    "current_back_consequences": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted6f-functional-risk-independent-r01-2026-12-01/FROZEN-INDEPENDENT-SCOPED-DECISION.json",
+      "sha256": "399b29118be663039b2646237f58df3f4e3698d50dffe765b370dd073dcab859"
+    },
+    "full_installed_HEIGHT": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/COMPLETE-ALL185-LITERAL-AND183-NOMINAL-HEIGHT-HANDOFF.json",
+      "sha256": "e20d3c315323824743dc4bacf5e3461b6d1168299a24d9423717eecc74c450c0"
+    },
+    "independent_acceptance": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current87-final-independent-manufacturing-2026-12-01/FROZEN-INDEPENDENT-MANUFACTURING-RECONCILIATION.json",
+      "sha256": "fedf209510b5d68e366505ae978f71594da00b1045826f563c9f944cfb04d55f"
+    }
+  }
+}

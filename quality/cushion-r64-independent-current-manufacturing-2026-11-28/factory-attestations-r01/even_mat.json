@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "design_id": "cushion-cartouche",
+  "revision": "r64-native-owned-g1-short-foot-r01",
+  "claim": "period_inspired",
+  "criterion": "even_mat",
+  "role": "independent_engineering",
+  "reviewer": "/root/cushion_r64_current_manufacturing",
+  "reviewer_independent_of_geometry_and_native_project_author": true,
+  "decision": "PASS",
+  "blockers": [],
+  "subjects": {
+    "config": "1e14808fd16290cecc2fdc0100ec5a4f40daf3d305d466e3ecea1c23b8aa9bb3",
+    "front_mesh": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57",
+    "front_material": "919bffaf83935fb27ff3bdfa43aabf155017104866305bfd2d7b407915858ba5",
+    "critical_sections": "8b0637844a7732c2526989d22e6f153cd89130358203670184d77c7f6733040f"
+  },
+  "scope": "Currentexactconfigured digitalplanninghandoff, boundedcriterion describedbelow; notprototype/physical/printorpublicationapproval.",
+  "utc": "2026-11-29T08:05:32.169708+00:00",
+  "observation": "Declaredarchitecturalnominaldatum is thefrozenanalytic inwardnormaloffset w=6.062182083987571mm oneveryparameterowner. Fourdeclarednominalborders areidenticalwith0nominaldifference andheight.36mm. Exactcurrentmat-holewhole-loopreadback versus7200analyticownersamples hasHausdorff5.0762e\u22129mm andpolygon symmetricdifference2.80294e\u22127mm\u00b2; noactualnewstock enters itsaperture. Installedfront/left/right/bottomviews show thecontinuousquietgraymat aroundthesightopening.",
+  "comparison_to_target": "Userrequest is EVEN NOMINAL mat. The0declaredtolerance refers totheanalyticdesignwidth, not aphysical/manufacturingtoleranceor an assertion thateverycarved ornament/mouldingedge hasexactcontinuouscorrespondence to thedatum.",
+  "reason": "Frozenconstant-normal architecturalconstruction pluscurrentactualaperture readback satisfies thisnominalcriterion. An additionalcontinuousactualcarved-width certificatewould change thecriterion andisnotrequired. Theearlier IE forsuchan exactcarved-correspondencecertificate remainscorrectinitsdifferent scope.",
+  "counterexample": "Visibleflower/mouldingcrossings andnonaffinerawmat-residual components remain; nominalevennessdoesnotassert equalvisibleclearwidthtoeveryornamentedge, exactemptyBoolean or physicalwidthaccuracy.",
+  "remaining_action": "Retainanalyticdefinition,currentwholeloopreadback andnominalscope. No newcarving/mat alteration neededbythiscriterion.",
+  "evidence": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r23-global-quiet-architecture-readonly-r01/EXACT-ANALYTIC-ACTIVE-OFFSET-OWNER.json",
+      "sha256": "a1f84efde76bb64bf3be0b4eb7c39abc6fa0039fdbef2741ad3829ac5e49b662"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-layout-r01/REPORT.json",
+      "sha256": "2b38689b47ead6e7066599fd4dcd9422fdf99bf487f9fc2a1c2eb9e0fa36a631"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/SAVED-RESIDUAL-ALL-COMPONENT-COORDINATES.json",
+      "sha256": "4f44a879440b67f96eb030abcb4dbd82cb70a3ab933d9cd685cfc23bd5a77f7b"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/NEW-STOCK-AP-PROJECTION-SUPPLEMENT-r01.json",
+      "sha256": "c64ad7af75b99f737e136f0aa7b428597eab0a5d122d1ba859efa1e7c7bea213"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/MANIFEST.json",
+      "sha256": "d69413cc5b64d639acf2d7993787ee4c51164f5b9f3164eff8db746e2f18c6fb"
+    }
+  ],
+  "draft": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/FACTORY-HANDOFF-DRAFT.json",
+    "sha256": "8bcce6a69530e2fe0bc43d13318d314fda6a5049f851e2b0ff56caab4d12ae26"
+  },
+  "config": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/EXACT-PAIR-CONFIG.json",
+    "sha256": "1e14808fd16290cecc2fdc0100ec5a4f40daf3d305d466e3ecea1c23b8aa9bb3"
+  },
+  "prior_current_review": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/GAIN-AND-RISK-REVIEW.json",
+    "sha256": "5ef7951f0d12fe0d602529a01642491bd63b56143c0125f78660a76df20f9166"
+  },
+  "baseline_REVISE": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-current-manufacturing-2026-11-28/REVIEW.json",
+    "sha256": "22616a1a62c14a7a014e7fc8be8ea9c91f2ba16fc8d57068a72e1004088f82a5"
+  },
+  "least_certain_region": "Actualphysicaladhesion/finefinishandforces; nominal1.16mmfilmstockmeasurement; these arenotassertedbythisdigitalcriterion.",
+  "limits": [
+    "Boundeddigitalengineeringonly; physicaladhesion/finefinish/bridging/snapforces/filmthickness/userpermission remainINSUFFICIENT EVIDENCE.",
+    "Baseline15%gyroid native70b32f67\u20269f0b remainsREVISE; thisselection binds differentnativea74cf0fe\u202667bb.",
+    "NominalfilmPASSislimitedto100finite1.16mmcases; thin-stresscounterexamples remain.",
+    "Nominalmatpass doesnotcertify continuousactualcarvedwidthorzerophysicalerror.",
+    "No geometry/projectedit,reslice,printeractionorpublication performed fortheseattestations."
+  ],
+  "print_authorized": false,
+  "publication_authorized": false,
+  "physical_acceptance": "INSUFFICIENT EVIDENCE",
+  "user_permission": "INSUFFICIENT EVIDENCE"
+}

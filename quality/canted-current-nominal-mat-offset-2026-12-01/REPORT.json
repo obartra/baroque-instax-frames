@@ -1,0 +1,166 @@
+{
+  "status": "ALL8_NOMINAL_OFFSET_EDGES_MEASURED_DERIVED_AP_BYTE_MATCHES_ORIGINAL8p55_OPERAND",
+  "trace": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-final-digital-gap-audit-2026-12-01/SAVED-MAT-LAYOUT-OPERAND-TRACE.json",
+    "sha256": "4c80ddc9dc1b84d4af26e44a7be122af06471161648c26bf56c7104d5fbc1059"
+  },
+  "expected_new_AP_SHA256": "acfdf884e2a9cdc47a505961763c8e234782f49e841b69152783091f96cbd1a9",
+  "rows": [
+    {
+      "old_edge": 0,
+      "normal": [
+        0.9999999842966376,
+        -0.00017721942471628333
+      ],
+      "candidate": {
+        "edge": 0,
+        "additional_normal_distances_mm": [
+          0.5499999999999998,
+          0.5500000000000009
+        ],
+        "nominal_total_mat_width_mm": [
+          8.55,
+          8.55
+        ]
+      }
+    },
+    {
+      "old_edge": 1,
+      "normal": [
+        0.7066498030643581,
+        -0.7075634641706029
+      ],
+      "candidate": {
+        "edge": 1,
+        "additional_normal_distances_mm": [
+          0.5499999999999998,
+          0.549999999999998
+        ],
+        "nominal_total_mat_width_mm": [
+          8.55,
+          8.549999999999997
+        ]
+      }
+    },
+    {
+      "old_edge": 2,
+      "normal": [
+        -6.812493360533718e-05,
+        -0.9999999976794967
+      ],
+      "candidate": {
+        "edge": 2,
+        "additional_normal_distances_mm": [
+          0.5499999999999973,
+          0.5499999999999987
+        ],
+        "nominal_total_mat_width_mm": [
+          8.549999999999997,
+          8.549999999999999
+        ]
+      }
+    },
+    {
+      "old_edge": 3,
+      "normal": [
+        -0.706523102491574,
+        -0.7076899784832908
+      ],
+      "candidate": {
+        "edge": 3,
+        "additional_normal_distances_mm": [
+          0.5500000000000012,
+          0.5499999999999994
+        ],
+        "nominal_total_mat_width_mm": [
+          8.55,
+          8.549999999999999
+        ]
+      }
+    },
+    {
+      "old_edge": 4,
+      "normal": [
+        -0.9999999907396679,
+        -0.00013609064607614547
+      ],
+      "candidate": {
+        "edge": 4,
+        "additional_normal_distances_mm": [
+          0.5499999999999977,
+          0.5499999999999988
+        ],
+        "nominal_total_mat_width_mm": [
+          8.549999999999997,
+          8.549999999999999
+        ]
+      }
+    },
+    {
+      "old_edge": 5,
+      "normal": [
+        -0.7071857063572637,
+        0.7070278472054532
+      ],
+      "candidate": {
+        "edge": 5,
+        "additional_normal_distances_mm": [
+          0.5499999999999996,
+          0.5500000000000018
+        ],
+        "nominal_total_mat_width_mm": [
+          8.549999999999999,
+          8.550000000000002
+        ]
+      }
+    },
+    {
+      "old_edge": 6,
+      "normal": [
+        0.0001457266549445017,
+        0.999999989381871
+      ],
+      "candidate": {
+        "edge": 6,
+        "additional_normal_distances_mm": [
+          0.5500000000000005,
+          0.5499999999999993
+        ],
+        "nominal_total_mat_width_mm": [
+          8.55,
+          8.549999999999999
+        ]
+      }
+    },
+    {
+      "old_edge": 7,
+      "normal": [
+        0.6942790028820178,
+        0.7197059581225871
+      ],
+      "candidate": {
+        "edge": 7,
+        "additional_normal_distances_mm": [
+          0.5499999999999989,
+          0.5499999999999976
+        ],
+        "nominal_total_mat_width_mm": [
+          8.549999999999999,
+          8.549999999999997
+        ]
+      }
+    }
+  ],
+  "width_min_mm": 8.549999999999997,
+  "width_max_mm": 8.550000000000002,
+  "prior_numeric_spread_tolerance_mm": 0.001,
+  "nominal_mat_mm": 8.55,
+  "scope": "Original8AP is savedexactQinset8; newlyderivedbuffer(-.55,mitre2) byteidenticaltooriginalcurrentlayout8p55AP. Layoutproof only; existingactual-meshvisibility/underflowersections/stockancestryseparate.",
+  "limits": [
+    "No global solidownership of mat or exact-allpoint originalQ-byte recovery claimed",
+    "Floating analytical widths, not physical accuracy",
+    "No user proportion/print/publication approval"
+  ],
+  "print_authorized": false,
+  "publication_authorized": false
+}

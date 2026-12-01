@@ -1,0 +1,469 @@
+{
+  "status": "CURRENT_CAUSE_SPECIFIC_PAIR_MECHANICS_AND_LAYOUT_REPLAY_COMPLETE_NOT_WHOLE_MANUFACTURING_APPROVAL",
+  "reviewer": "/root/canted_r39_fresh_historical_evidence",
+  "role": "Independent AI current Cushion geometry/native reviewer; authored this configured read-only assay adaptation, not independent validation of its implementation.",
+  "exposure": "Prior campaign/Canted/Botanical author exposure disclosed. No R64 geometry/root-helper authorship. Current first observations frozen before oldR58 verdict; old scripts/raw records used only as methods and unchanged-back bounded evidence. No old REVIEW verdict read or transferred.",
+  "first_observations": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/FRESH-FIRST-OBSERVATIONS.json",
+    "sha256": "f48d626ba62909174da7843228c1f9ec3848444d7b489f931974f9200134194f"
+  },
+  "exact_current_inputs": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/Full-Front-R64-UNAPPROVED.npz",
+      "sha256": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/current-native-r01/paths/ACTUAL-PATHS.npz",
+      "sha256": "70b32f678a8c20242bfded99eb6e724a6c13803c97407513c2543e4556d59f0b"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Matching-Back-Original-Snaps-UNAPPROVED.npz",
+      "sha256": "1b0a9c52677442bfa5b886d6f2aa0ff20a86c029e123b563f261fe59d34c53e5"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/paths-r01/ACTUAL-PATHS.npz",
+      "sha256": "fb38994a2115e0a133ef52abf47ae0f1a1ae5d41a6e477c43dd150337046071a"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/EXPECTED-BACK-PRINT-POSE.npz",
+      "sha256": "aeaf3e969d806913be6d1434bdfc1c443cb057aa246bfaca7e88f96d73fdf150"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Full-Socket-Cutters.npz",
+      "sha256": "b2be92ef8bfc81cb1a2579e0f725a1f4fdbc73053c7622cf16adb93b72180788"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Exact-Photo-Room-86p3x54p3x1p2.npz",
+      "sha256": "3023363b5d480cfdb2e0a850852209e151d71d0647ba838f96ce64480e77deae"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Full-Original-Pegs.npz",
+      "sha256": "57085e680e59212f2f6120b3d213652f0a19399aa8d71947fedc3eb2c643a41f"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Original-Four-Springs.npz",
+      "sha256": "01f863bbe4a9f86d4a3521a9792845c3a9327cabe6684d84497614aaf904282b"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r23-global-quiet-architecture-readonly-r01/READONLY-MAT-SHADOW-PRIMITIVE-NOT-BODY.npz",
+      "sha256": "1004b00bd868be1738547e5d7c080b028219c0d3f38e43cdd8626959d27141f7"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r23-global-quiet-architecture-readonly-r01/EXACT-ANALYTIC-ACTIVE-OFFSET-OWNER.json",
+      "sha256": "a1f84efde76bb64bf3be0b4eb7c39abc6fa0039fdbef2741ad3829ac5e49b662"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r58-independent-current-manufacturing-2026-11-28/audit_pair.py",
+      "sha256": "cf5adcdf2d58fb18dc30f2b422f02ca5028960fa486ea480cdbd7a655785306b"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r58-independent-current-manufacturing-2026-11-28/derive_current_seating.py",
+      "sha256": "2160e3d2558ca912ad079d2e04873d458f2e4fa8fb0447045b1505e49fe81f4d"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r58-independent-current-manufacturing-2026-11-28/native_pair_prisms.py",
+      "sha256": "1267e05143ebc8cc37d5b52be8b24fe6b19b6cea097291a8425bcbdf5e45a566"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r58-independent-current-manufacturing-2026-11-28/back_room_magnets_and_residuals.py",
+      "sha256": "53d12bc1baefd785fc832d4b6ece59230fb9815e56493970dfeff90d6240f19a"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r58-independent-current-manufacturing-2026-11-28/CURRENT-BACK-ROOM-MAGNET-AND-RESIDUAL-SUPPLEMENT.json",
+      "sha256": "fbc889bb833b86514ff98edcb07bf30438a48b7a804a181ac2628e1960dbf340"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r58-independent-current-manufacturing-2026-11-28/CURRENT-PAIR-SOURCE-AND-NATIVE-MECHANICS.json",
+      "sha256": "7f0af786e54c0abbb50227648698860491c124d15d68809a414ee55b07b19a7e"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/REPORT.json",
+      "sha256": "66d52e3d62766a0573226cc9dcfd205c0c811f9c94de7e3070a7685542745f73"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/current-native-r01/TERMINAL.json",
+      "sha256": "5dd21fb9a944523aafb72c5f8499f228420bd452f6644ae0c5abc1e1cb502470"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/current-native-r01/SOURCE-HEIGHT-READBACK.json",
+      "sha256": "7159916c9f43bb4adfd48a541ce0db0e61ed19135a008c55f0a40e6c5c8232e3"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/current-native-r01/paths/PARSE-AUDIT.json",
+      "sha256": "33d0c9fe324987e7ead1e03c2a36e6025c0f78b1bd8ef503b7c7126f93c63223"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/SOURCE-PRINT-POSE.json",
+      "sha256": "8b75a99168711a3c27c3d9f5e5165d876756e09f5f7a6d034f7b244a255ee5ea"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/SOURCE-READBACK-CONFIG.json",
+      "sha256": "c20997fd7523631b1f6008f68f5450a7291188ee4fac2872539c81840241242a"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/SOURCE-READBACK.json",
+      "sha256": "6c442ba7175c35e0b5bb809fadce7833d40225927e4dc783f03b79b9bb86d0ff"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/PROCESS-TRIAL.json",
+      "sha256": "c9c671a61e34f0f9006bc9d67631ea79e6fff9c944d1a71e19cd162c9052fceb"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/paths-r01/PARSE-AUDIT.json",
+      "sha256": "ca2b45d8873da0bd7517d607f363de1a627aacb845d59c7d89c771b3092533bc"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/plate_1.gcode",
+      "sha256": "9b8dba3ac6addfb262f9893f2c02f034791a6e8f156ed39786e19884d0b18d76"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/Process-Trial-Editable-UNAPPROVED.3mf",
+      "sha256": "edcf88f1997f5b2e6b9319d84872f3a15533c3104ab31c53fd5a44860f72ca70"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/Process-Trial-Sliced-UNAPPROVED.3mf",
+      "sha256": "b57705ceb7379295152e17448e2ca2f82a844aeff4dd92ca352a9bbba72ca3fd"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/author-toolkit-r06/pair_geometry.py",
+      "sha256": "d0038f2e1477a563ed5d900b5b3d34840566f511ef2e10612b5efcc66ff8da86"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/build_catalog.py",
+      "sha256": "4b6dca97002663f3aeec39c80560c16f9cd4a677ad4b0287d25c59dd5821c3c4"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/run_current_pair_assays.py",
+      "sha256": "51f4b29883a7d143e83ebdaf0817c6fc6b6037c69cff99ec76e1e358304ae2e5"
+    },
+    {
+      "path": "/Users/os/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3.12",
+      "sha256": "3dd983e951109e4921a5a9502a9ade6136f30203528652a5880c67a9ec54ea91"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/read_current_layout_r02.py",
+      "sha256": "50e06f2717a77f9918fb1f037df9b8d62d9169e201b69b78f2b5ecc8047e4733"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "current_pair_identity",
+      "decision": "PASS_BOUNDED_IDENTITY",
+      "observation": "Current body3616e3bf/native5dd21fb9 and unchanged back1b0a9c52 are directly bound. Current source not replaced with R58 arrays. Back print pose has every ordered face and vertex equal to current back translated+3.6mm.",
+      "evidence": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/FRESH-FIRST-OBSERVATIONS.json",
+          "sha256": "f48d626ba62909174da7843228c1f9ec3848444d7b489f931974f9200134194f"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/BACK-POSE-EXACT-READBACK.json",
+          "sha256": "56dc90a6ef816accc87c285e184d2253209972875a224048d1fe635438f6739d"
+        }
+      ]
+    },
+    {
+      "id": "current_native_seat",
+      "decision": "PASS_NOMINAL_DIGITAL_SEAT",
+      "observation": "Highest actual back carrier course sharing current front first-course bead footprint is3.64mm. Thus print\u2192installedZ\u22123.64 and original back source\u2192installed\u2212.04mm, independently derived from this current front; physical compression/force unproved.",
+      "evidence": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/CURRENT-NATIVE-SEATING-DERIVATION.json",
+        "sha256": "2f9a62cfdd74260d2a6054c480b248ab7856bc3808e5185809762ebc56ec9923"
+      }
+    },
+    {
+      "id": "full_current_mated_native_snaps",
+      "decision": "PASS_BOUNDED_TESTED_PRISMS",
+      "observation": "Every actual distinct(TOP,height) slab in all3 full6x4mm socket/snap envelopes retained: 439 overlapping-slab records, nominal Q32 bead intersections [0.0, 0.0, 0.0]mm3. Each source full8mm peg profile remains unscaled. Native lastTOP7.96 means .04mm terminal tip omission; no transfer of exact-full8mm printed-height claim. Working retention lips and slot courses remain in the bounded unchanged-native evidence.",
+      "evidence": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/CURRENT-ALL-EXACT-HEIGHT-MATED-SNAP-PRISMS.json.gz",
+        "sha256": "ccc87a4cb3761e055e0d499213c6c72d50757b9af922ae4d490e317fab6171a8"
+      }
+    },
+    {
+      "id": "current_socket_cavities_and_closed_roofs",
+      "decision": "PASS_BOUNDED_CURRENT_NATIVE_FUNCTIONAL_EVIDENCE",
+      "observation": "All192 site/course records saved; no cavity centre blocked below4.7mm roof. Full first roof rectangle4.3x2.4mm is covered atTOP4.76 for all3;4.68 lies below roof and is not a missing-roof finding. Upper roof/infill nominal gaps retained (.0413..3195mm2 at4.84; .0473..3248 at5.16). Current source full.5mm roofs-minus-front are EMPTY all3. Native cavity nominal bead intrusion up to.0493684748mm2 retained and tested independently by full mated-prism zero intersection.",
+      "evidence": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/CURRENT-ALL-FRONT-SOCKET-COURSES.json.gz",
+          "sha256": "ebc6208dc36852d3bc4b1abc0855baa08c9582b0ab6d46235b4f9f17daac2e19"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/SOURCE-WALL-ROOF-PREFIX.json",
+          "sha256": "e23879cce4cf7e3939acb59cb4591481589ef8714eb7707c40786e9eba9d3d01"
+        }
+      ]
+    },
+    {
+      "id": "source_raw_residues",
+      "decision": "RETAINED_NOT_RECLASSIFIED_EMPTY",
+      "observation": "Source wall differences have15 complete raw components, all affine within coordinate-scale gamma8 plane bound. Current room intersection has89 components entirely atZ0, not a volumetric room blockage. Socket-intersection33 components include9 non-affine aggregate components; mat difference125 includes6 non-affine. Therefore no blanket all-residues-planar or signed-volume zero proof is claimed. Complete raw faces/vertices/components remain available; nominal native mating supplies separate functional evidence.",
+      "evidence": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/SAVED-RESIDUAL-ALL-COMPONENT-COORDINATES.json",
+        "sha256": "4f44a879440b67f96eb030abcb4dbd82cb70a3ab933d9cd685cfc23bd5a77f7b"
+      }
+    },
+    {
+      "id": "unchanged_back_profiles_room_and_slots",
+      "decision": "PASS_BOUNDED_UNCHANGED_DIGITAL_EVIDENCE_PHYSICAL_FIT_IE",
+      "observation": "Exact back/source/print-pose/editable/sliced/Gcode/parser identities revalidated, not an inherited R58 pair verdict. All234 native slot site/course records saved; minimum centre slot gap1.399112000000mm. Source room86.3x54.3x1.2mm unchanged; native support lip printTOP2.44 at current seat gives installed\u22121.2mm. Original double-attached springs, full unscaled8mm split pegs, 3magnet wells retain prior exact-source/native evidence only. Room/peg/spring boundary raw residues, intentional flexure occupancy and tip omission remain; no spring-force, stock-thickness tolerance, magnet-seating or physical snap acceptance.",
+      "evidence": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/UNCHANGED-BACK-ALL-SLOT-COURSES.json.gz",
+          "sha256": "91a1519a77632153d4f5ccf6233bf7aff354f70c4af8c62a33398a7146bdce1a"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r58-independent-current-manufacturing-2026-11-28/CURRENT-BACK-ROOM-MAGNET-AND-RESIDUAL-SUPPLEMENT.json",
+          "sha256": "fbc889bb833b86514ff98edcb07bf30438a48b7a804a181ac2628e1960dbf340"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/SOURCE-READBACK-CONFIG.json",
+          "sha256": "c20997fd7523631b1f6008f68f5450a7291188ee4fac2872539c81840241242a"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/SOURCE-READBACK.json",
+          "sha256": "6c442ba7175c35e0b5bb809fadce7833d40225927e4dc783f03b79b9bb86d0ff"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/PROCESS-TRIAL.json",
+          "sha256": "c9c671a61e34f0f9006bc9d67631ea79e6fff9c944d1a71e19cd162c9052fceb"
+        }
+      ]
+    },
+    {
+      "id": "current_numeric_layout_and_nominal_mat",
+      "decision": "BOUNDED_CURRENT_NUMERIC_READBACK_COMPLETE_NO_NEW_CONTINUUM_CERTIFICATE",
+      "observation": "NEW actual complete mat project has one outer loop and one picture-hole containing image centre, both retained; old WKT is absent/retired and never recreated as old bytes. Current image62x46centre0, full room86.3x54.3x1.2 and physical sheet centre(\u22124,0) retained. Actual current visible frontal fraction68.89066032516122%, approximately70%, not literal>=70. All720 projected front loops retained; AP incision11 loops totals5.1189e\u221210mm2, not relabeled zero; no frontal white outside image. Both full guarded additive stock and actual saved new-stock difference have zero AP intersection. Actual mat hole vs7200 explicit analytic normal-offset samples:5.0762e\u22129mm polygon Hausdorff;2.80294e\u22127mm2 symmetric difference. Nominal width6.062182083987571mm is the declared analytic owner/datum, not equal visible widths through ornament. Current full mat difference remains nonempty. Existing analytic interval bounds are conditional floating bounds, not a newly proven exact current continuous width or actual moulded-rail correspondence certificate.",
+      "evidence": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-layout-r01/REPORT.json",
+          "sha256": "2b38689b47ead6e7066599fd4dcd9422fdf99bf487f9fc2a1c2eb9e0fa36a631"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/NEW-STOCK-AP-PROJECTION-SUPPLEMENT-r01.json",
+          "sha256": "c64ad7af75b99f737e136f0aa7b428597eab0a5d122d1ba859efa1e7c7bea213"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r23-global-quiet-architecture-readonly-r01/CONTINUUM-OFFSET-OWNER-BOUNDS.json",
+          "sha256": "3a9ad11a8a2f4ffd51fd0c63147f48dd055682169a403767930a5023200585c5"
+        }
+      ]
+    }
+  ],
+  "representation_method_change": "Mated native slab replay groups every distinct actual command height; does not take a representative first-command height. Q32 footprints reuse exercised assay. Per-slab intersections may not be summed as a calibrated union physical volume; all intersections zero here.",
+  "strongest_countercase": "Nominal circular bead fits and current CAD roof presence cannot establish real snap force, dimensional shrinkage, film preload, or magnet seating. Source cavity/mat Boolean residues are not all planar. The measured68.89% image is below literal70%; actual moulded-rail correspondence/continuous visible width is not newly certified. No whole manufacturing/physical acceptance may be inferred.",
+  "least_certain": "Actual material/stock deflection and full spring/magnet physical fit; source cavity aggregate boundary interpretation; quantitative ideal datum-to-actual moulded-rail correspondence.",
+  "remaining": "Current complete unsupported-start/bridge disposition, appearance/historical scope and whole300-case optical replay are separate. No print/publication. This record supplies exact current pair-mechanical observations, not complete-product approval.",
+  "runs": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/ONE-R64-CURRENT-PAIR-MECHANICS-ASSAYS-RESOURCE-WATCH.json",
+      "sha256": "68de45e5b8e5e901e5b7c7fa1de875a81ef0c80a92ee4bcbebe3dda01178392f"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/ONE-R64-CURRENT-MAT-APERTURE-LAYOUT-READBACK-RESOURCE-WATCH.json",
+      "sha256": "c41e3a7a62a27551b6702e53769942501132122a1d7a65dc4298482462b6e2ea"
+    }
+  ],
+  "primary_outputs": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/TERMINAL.json",
+      "sha256": "b9bf0e4049c272c70456e64d1b20eff1593aacf9555629bedc25eda01322dca6"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-layout-r01/REPORT.json",
+      "sha256": "2b38689b47ead6e7066599fd4dcd9422fdf99bf487f9fc2a1c2eb9e0fa36a631"
+    }
+  ],
+  "all_current_output_bindings": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/AP-INTERSECT-ACTUAL-NEW-STOCK-MINUS-SOURCE.npz",
+      "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/AP-INTERSECT-GUARDED-TWO-LOCAL-STOCKS.npz",
+      "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/CURRENT-PAIR-ASSAY-CONFIG-r02.json",
+      "sha256": "09bb75e61a7cfe0e8d43a314afa4bd762664ecd5b2324ab62ed6fc1be1a74215"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/CURRENT-PAIR-ASSAY-CONFIG.json",
+      "sha256": "f752b1a886b0030bedcda11432418beabe43985e3baf827f3c756d0a7000f54e"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/FRESH-FIRST-OBSERVATIONS.json",
+      "sha256": "f48d626ba62909174da7843228c1f9ec3848444d7b489f931974f9200134194f"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/LAYOUT-GUARD.json",
+      "sha256": "ff5b2d693cefca81754d68a5a231e44dd42d88ea724ef87ec6feca397e1b4351"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/MECHANICS-GUARD-r02.json",
+      "sha256": "b6d2bee85b56de787b30d2af34a6a851a0e9d71dd3e27af9c3efe1a805531990"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/MECHANICS-GUARD.json",
+      "sha256": "f5a356031ccd5c5da63b11602c5f0f9391a0e1fcc3b2eb894c5ad4e68ded8242"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/NEW-STOCK-AP-PROJECTION-SUPPLEMENT-r01.json",
+      "sha256": "c64ad7af75b99f737e136f0aa7b428597eab0a5d122d1ba859efa1e7c7bea213"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/ONE-R64-CURRENT-MAT-APERTURE-LAYOUT-READBACK-RESOURCE-WATCH.json",
+      "sha256": "c41e3a7a62a27551b6702e53769942501132122a1d7a65dc4298482462b6e2ea"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/ONE-R64-CURRENT-MAT-APERTURE-LAYOUT-READBACK-STDOUT.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/ONE-R64-CURRENT-PAIR-MECHANICS-ASSAYS-RESOURCE-WATCH.json",
+      "sha256": "68de45e5b8e5e901e5b7c7fa1de875a81ef0c80a92ee4bcbebe3dda01178392f"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/ONE-R64-CURRENT-PAIR-MECHANICS-ASSAYS-STDOUT.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/SAVED-RESIDUAL-ALL-COMPONENT-COORDINATES.json",
+      "sha256": "4f44a879440b67f96eb030abcb4dbd82cb70a3ab933d9cd685cfc23bd5a77f7b"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/BACK-POSE-EXACT-READBACK.json",
+      "sha256": "56dc90a6ef816accc87c285e184d2253209972875a224048d1fe635438f6739d"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/CURRENT-ALL-EXACT-HEIGHT-MATED-SNAP-PRISMS.json.gz",
+      "sha256": "ccc87a4cb3761e055e0d499213c6c72d50757b9af922ae4d490e317fab6171a8"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/CURRENT-ALL-FRONT-SOCKET-COURSES.json.gz",
+      "sha256": "ebc6208dc36852d3bc4b1abc0855baa08c9582b0ab6d46235b4f9f17daac2e19"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/CURRENT-NATIVE-SEATING-DERIVATION.json",
+      "sha256": "2f9a62cfdd74260d2a6054c480b248ab7856bc3808e5185809762ebc56ec9923"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/FRONT-INTERSECT-CURRENT-SEATED-BACK.npz",
+      "sha256": "fe62c178759d421554cd00e48e3e2487759e4a0c70fcf71dd98b6b279b4232f7"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/FRONT-INTERSECT-FULL-ROOM.npz",
+      "sha256": "35708596e7851f2bffc70b75bca7319fe2ae090115d8a7c0de7e769dc70d4eaa"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/FRONT-INTERSECT-FULL-SOCKETS.npz",
+      "sha256": "9a36dd42bcfed24fda76c05f77409cc611a46abce81d006251e98480e10e5638"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/SITE0-FULL-ROOF-MISSING.npz",
+      "sha256": "fe62c178759d421554cd00e48e3e2487759e4a0c70fcf71dd98b6b279b4232f7"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/SITE0-FULL-WALL-MISSING.npz",
+      "sha256": "55fb812390515bd89e42b88763edc3dfe097b366a845820d6b3bf31493b7b986"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/SITE1-FULL-ROOF-MISSING.npz",
+      "sha256": "fe62c178759d421554cd00e48e3e2487759e4a0c70fcf71dd98b6b279b4232f7"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/SITE1-FULL-WALL-MISSING.npz",
+      "sha256": "87fa048a5136941e2f76a6b826637e3a9241f6d4502b3670ed4d27f5bd39f490"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/SITE2-FULL-ROOF-MISSING.npz",
+      "sha256": "fe62c178759d421554cd00e48e3e2487759e4a0c70fcf71dd98b6b279b4232f7"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/SITE2-FULL-WALL-MISSING.npz",
+      "sha256": "49ce689465c2faa518cb4f2662b8abde8cc40314e7bc3f0a9aaed7adcfe0f704"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/SOURCE-QUERY-PREFIX.json",
+      "sha256": "20235c291fd51ecb9850e5b039edf23ae2c3d083804f1ede5da38a8b9fefddf0"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/SOURCE-WALL-ROOF-PREFIX.json",
+      "sha256": "e23879cce4cf7e3939acb59cb4591481589ef8714eb7707c40786e9eba9d3d01"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/TERMINAL.json",
+      "sha256": "b9bf0e4049c272c70456e64d1b20eff1593aacf9555629bedc25eda01322dca6"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/UNCHANGED-BACK-ALL-SLOT-COURSES.json.gz",
+      "sha256": "91a1519a77632153d4f5ccf6233bf7aff354f70c4af8c62a33398a7146bdce1a"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-layout-r01/ALL-ACTUAL-FRONTAL-OPENING-LOOPS.npz",
+      "sha256": "25dac57079117413d916f9138f99a0d4f850e92252f50ecc9c042f10a7cbf63c"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-layout-r01/ALL-ANALYTIC-OWNER-SAMPLES-AND-ACTUAL-HOLE.npz",
+      "sha256": "0ec39262385383acb6822a97fc1dff6498d726f6822ff366a964c8ca86ca185a"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-layout-r01/ALL-CURRENT-FRONT-PROJECTION-LOOPS.npz",
+      "sha256": "203ebb318b75a2c86a3e567e1c27b29300aa36e3fd9297462ea9e4fba7bdbce7"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-layout-r01/ALL-NOMINAL-APERTURE-LOOPS.npz",
+      "sha256": "508af57de9f5cb807dc9edf4eebcc6191dc6475f30a90451128a8e74ac49860d"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-layout-r01/ALL-ORIGINAL-MAT-PROJECTION-LOOPS.npz",
+      "sha256": "f3f91f1edc7c971a8fa3d02b8d43118469b0ac5a119db3e1eee265c429467165"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-layout-r01/ALL-SOURCE-STOCK-APERTURE-INCURSIONS.npz",
+      "sha256": "ee92723fa9c65a9ca560cae03ee4e5eaf8d6a76bad54a0f3b22568f369dbb346"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-layout-r01/ALL-VISIBLE-IMAGE-LOOPS.npz",
+      "sha256": "25dac57079117413d916f9138f99a0d4f850e92252f50ecc9c042f10a7cbf63c"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-layout-r01/ALL-WHITE-OUTSIDE-IMAGE.npz",
+      "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-layout-r01/FULL-ORIGINAL-MAT-PRIMITIVE-MINUS-CURRENT-BODY.npz",
+      "sha256": "cb8e24f348d9de2134a214d00b6655abfe73a0ee822019d96cec4a6c078d3b10"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-layout-r01/REPORT.json",
+      "sha256": "2b38689b47ead6e7066599fd4dcd9422fdf99bf487f9fc2a1c2eb9e0fa36a631"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/prepare_config.py",
+      "sha256": "d991243cbd9a0f3de16e296321448bdd71ee6fe1b23b64d733487759f8d84b05"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/read_current_layout.py",
+      "sha256": "dde369af9cdb76e989c1454d10c9c4d48ca84fcadc98cbe99c44fc81909e5de6"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/read_current_layout_r02.py",
+      "sha256": "50e06f2717a77f9918fb1f037df9b8d62d9169e201b69b78f2b5ecc8047e4733"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/read_saved_new_stock_aperture.py",
+      "sha256": "48bb49ab5e73d75ec897cd4b360de6b7eb636b1cd2d6dbb75ac4772170a1a8da"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/read_saved_residual_coordinates.py",
+      "sha256": "944a15590f829caaf893e86fb43520ffabc78c7ab054225e893369639fc6f2b0"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/run_current_pair_assays.py",
+      "sha256": "51f4b29883a7d143e83ebdaf0817c6fc6b6037c69cff99ec76e1e358304ae2e5"
+    }
+  ],
+  "no_live_jobs": true,
+  "print_authorized": false
+}

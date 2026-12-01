@@ -1,0 +1,40 @@
+{
+  "status": "ONE_FIXED_NEW_BED_SPINE_GEOMETRY_PENDING_FRESH_APPEARANCE_NO_NATIVE",
+  "author_handoff": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/AUTHOR-HANDOFF.json",
+    "sha256": "3dfddf5b74c594840e773087f15787e4877bda534942ba62172c049a5edfd85f"
+  },
+  "neutral_review_intake": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/NEUTRAL-REVIEW-INTAKE.json",
+    "sha256": "ebeaa1302620e08db1db43b6c90c0156b8f5ff7162b0e77d29b780b477516bfe"
+  },
+  "frozen_packet": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/FROZEN-PACKET.json",
+    "sha256": "f01f7bffa5f6223945fe73357ea2137ec8856e75dca4c40bba3f0797b48265b4"
+  },
+  "geometry_report": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/one-actual-bed-spine-batch-r01/GEOMETRY-REPORT.json",
+    "sha256": "e9ad78f7901cb8a444e520937484d65159c68e81a71367c4879d389b5073caab"
+  },
+  "candidate_parts": {
+    "Front": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/one-actual-bed-spine-batch-r01/Front.npz",
+      "sha256": "d6cb99d9c7b0d4dc407e6a9dd837aa6802fe30716b01cec3b99caf17e47726bd"
+    },
+    "Front-Gray": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/one-actual-bed-spine-batch-r01/Front-Gray.npz",
+      "sha256": "1089f9fba99735185b3c8b85b423b22e84f6eb21c3bcb1f6cfcc9dde366bae3a"
+    },
+    "Front-Black": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/one-actual-bed-spine-batch-r01/Front-Black.npz",
+      "sha256": "1ddb4091c237a2e8b8e8e8d97ee4751cd7346b8536babee59ce1d3709fafd381"
+    }
+  },
+  "unchanged_matching_back": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/one-matched-pair-r01/carrier-remnant-retirement-r01/Matching-Back-Assembled.npz",
+    "sha256": "3c57e99eeb30d4a544a40ff331248928fd5f5a44e8092c9e68e909e6c6ce13de"
+  },
+  "native_run": false,
+  "print_authorized": false,
+  "publication_authorized": false
+}

@@ -1,0 +1,68 @@
+{
+  "status": "NEW_R02_SOURCE_DIAGNOSTIC_REQUIRES_INDEPENDENT_RETEST",
+  "print_authorized": false,
+  "new_helper": {
+    "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_source_probe.py",
+    "sha256": "f623405330313939d065cf4383b53cdf9c20ae32f36ee54e565f0f4cf8c87493"
+  },
+  "new_tests": {
+    "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_native_source_probe.py",
+    "sha256": "c66d587c9471bdf86cb8dd123a342b5c6ca34f316aecb74a27bf3f6763f17604"
+  },
+  "unchanged_import": {
+    "path": "/Users/os/repos/baroque-instax-frames/source/frame_factory.py",
+    "sha256": "ddec679297d475a29b48de9db82e05939f834039e62d04c632f6f4c6feb7d783"
+  },
+  "tests": {
+    "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/UNIT-CHECK-R07.json",
+    "sha256": "27b3ed0de6abed7101f94982b2c49b076180c0d0f5cc1b4afb3d18b0e05ae25d"
+  },
+  "version_matched_primary": {
+    "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/native-layer-plane-evidence-r01/EVIDENCE.json",
+    "sha256": "9175a1f31379dbb2bb986476f5f013b52b8f4df9bb24bdd91fd205ba049c0838"
+  },
+  "retained_R01_exercised_sources": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/structural-native-specialist-2026-11-25/source-probe-code-review-r01/FROZEN-frame_native_source_probe-r01.py",
+      "sha256": "da0cac518c7691d7c5e364cdee871f281474ab5ded093beb1a6ef704315668bf"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/structural-native-specialist-2026-11-25/source-probe-code-review-r01/FROZEN-test_frame_native_source_probe-r01.py",
+      "sha256": "d9599dd8915b9aed5db99ba2dea9493389f77519d6ef2a5b87989ad45f5c0e96"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/structural-native-specialist-2026-11-25/source-probe-code-review-r01/ADVERSARIAL-OBSERVATIONS.json",
+      "sha256": "c71c6f4f3e665b56ce0b5a045a68982d0db495d1cd3ad8fc69b1cc57f932ece8"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/structural-native-specialist-2026-11-25/source-probe-code-review-r01/ADDITIONAL-FROZEN-R01-CONTROLS.json",
+      "sha256": "910fe050e3cd5cd93be71faddb8d18df52459bb07a50fb4ed9e0a31702ef3c8c"
+    }
+  ],
+  "actual_equivalence": {
+    "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/SOURCE-PROBE-R02-ACTUAL-EQUIVALENCE.json",
+    "sha256": "30bc685ad3e02cd26a859682aedbdc40261a6795eb0ed4fec24594ad37349dfa"
+  },
+  "actual_config": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r04-compact-standard/factory-native-r09-low-outer-footing-r01/source-probe-boundary-r03/CONFIG.json",
+    "sha256": "ab427e9c3d9216771356c05e29faef581e198a4220a994dc1f4841a7234f76cb"
+  },
+  "actual_observations": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r04-compact-standard/factory-native-r09-low-outer-footing-r01/source-probe-boundary-r03/OBSERVATIONS.json",
+    "sha256": "0c03fd3ff997c8941c7e966c58aad95595d8ed3337bfbd027f25e73cf8bad7be"
+  },
+  "changes": [
+    "Reject malformed source indices/array shapes and nonpositive oriented closed material volume.",
+    "Require alternating entering/leaving normals for outside-to-outside vertical source crossings; uncertainty returns null.",
+    "Check independent native-axis X/Y rays for numerical point-on-surface proximity to detect lateral boundaries missed by vertical-only rays.",
+    "Keep finite diagnostics and explicit query heights separate from whole-contour/physical assertions."
+  ],
+  "adversarial_retest_request": "Reproduce lateral side/edge/rotated-side and entirely inverted closed source failures against current code, plus interior/void/rotated/nested/tangent controls. Seek another false solid classification; do not just confirm fixes.",
+  "limits": [
+    "Finite/float ray casts, not exact-arithmetic general point-in-mesh proof.",
+    "Querymidplanes/offset require perartifact establishment; extrusionheight is separate.",
+    "No targetarea exclusions; explicit current targets do not establish survival of missing or relocated anatomy.",
+    "Earlier contact may be unanchored; future contact cannot anchor.",
+    "R05 native parser approval does not approve this helper; frame manufacturing remains on hold."
+  ]
+}

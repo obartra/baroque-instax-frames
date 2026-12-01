@@ -1,0 +1,50 @@
+{
+  "status": "FROZEN_INDEPENDENT_V2_MATERIAL_APPEARANCE_ADDENDUM",
+  "date": "2026-12-01",
+  "disposition": "FAVOURABLE_ADDED_DIGITAL_MATERIAL_COVERAGE_NO_NEW_LOCATED_CATEGORY_DEFECT",
+  "scope": "All five existing actual-mesh intended-material views of the unchanged Segmental current assembly; added material coverage only, preserving earlier whole-object and twelve-section scope limits.",
+  "prior_frozen_records": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-pair-independent-sculpture-2026-12-01/FROZEN-REVIEW.json",
+      "sha256": "fc8f88889bf20d3558dd98d55ade34d9b6a789d477276df734f11f45c90f64c8"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-pair-independent-sculpture-2026-12-01/SECTION-ADDENDUM.json",
+      "sha256": "a6a1cb082d786f989ec91fec2bea5c593e2dbdcdaa81d4662f93b470050b3ffe"
+    }
+  ],
+  "binding_audit": {
+    "file": "BINDING-AUDIT.json",
+    "sha256": "037224b286aff6c100e7ff0f58d9d7b63dae73eec2713cf7e1d5048babab005a"
+  },
+  "material_first": {
+    "file": "MATERIAL-FIRST-FROZEN.json",
+    "sha256": "b5a402bcd2abfe97b92d3ede66eda9323480dab16efec78e3469f80cf1b8a25d",
+    "exposure": "Prior exact neutral/section review known. All five material views inspected and first observations frozen before reopening neutral images or reading the independent display-adapter review. No supplied author/root material verdict adopted."
+  },
+  "exact_subject": "Same ordered63533/423c/99c5 positive fronts and6468227a48b750a4b75956a0a43c590e71a24dc65d662b13c351a84ea64a9180 back as the frozen neutral review. Current source, v2 producer/config/helpers/loader and all five image hashes verify. Cameras, limits, width, PNG dimensions and subject order match neutral; raw already-installed coordinates, no guessed transforms.",
+  "material": "All three fronts GrayRGB[.63,.65,.66] at/below installedZ.36 and BlackRGB[.16,.17,.18] above; whole back Black. Existing facets are display-partitioned at the height plane without caps/new solid. Intended continuous RGB depiction only, no calibrated PLA, cast shadows or layerbeads.",
+  "evidence_root": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2",
+  "inspected": ["FRONT.png", "LOW-RIGHT.png", "LOW-LEFT.png", "LOW-BOTTOM.png", "REAR.png"],
+  "observations": [
+    {
+      "criterion": "Whole hierarchy, cups/folds and visible mat/rail",
+      "result": "FAVOURABLE_ADDED_MATERIAL_SCOPE",
+      "evidence": "FRONT retains black raised moulded architecture around the gray segmental mat, upper ribbed shell, smaller lower shell, open upper cups and outward leaf/stem sprays. Both opposed lows retain changing cup concavity, scalloped lips, shell ribs and raised leaves. The material separation clarifies mat versus carving without locating a new cropped, flat or buried major upper form. Small anatomy has lower contrast and is not certified individually."
+    },
+    {
+      "criterion": "Installed lower/rear outline",
+      "result": "FAVOURABLE_WITH_SAME_EXPOSED_STRIP_CAUTION",
+      "evidence": "LOW-BOTTOM still shows a long straight dark rear strip beneath the basal rail, approximatelyX300..805,Y360..385 in the1100-wide view. It reads as low edge depth aligned with the straight basal structure rather than a located broad outboard horizontal pad. Opposed lows show little outer dark carrier mass. Thin gray basal cuts coexist with raised upper forms; they remain accepted.",
+      "strongest_counterreading": "The strip is plainly visible and the shared black color makes its boundary less conspicuous. A user could dislike its prominence; geometry is unchanged and no common-color camouflage waiver is applied. The favourable reading rests on its low edge-like profile/alignment, already inspectable in contrasting neutral views, not on disappearance of black. No numeric universal thickness limit or measured containment is inferred."
+    },
+    {
+      "criterion": "Rear material coverage",
+      "result": "OBSERVED_ONLY",
+      "evidence": "REAR shows separate dark open carrier/slotted features and gray/black rear front surfaces assigned by actual height. This increases material coverage without proving insertion/removability, contact, snap profiles, magnet/spring integrity, roofs, masking or physical material appearance."
+    }
+  ],
+  "display_authority": "The independent v2 adapter's212 tiny cases/code/config review was read after material-first freezing. It supports reviewed display use only, not current full-mesh partition correctness as a universal theorem or any sculpture/physical approval. Current configurations use reviewed view controls; v1 images were not used for this formal addendum.",
+  "limits": "No extension of the earlier twelve finite section stations into a universal rail/union/contact certificate. No new historical/specialist fine-flower, functional/native, physical PLA, pair, print or publication approval. Original frozen reviews remain unchanged.",
+  "execution": "Existing saved actual images and streaming metadata only. Bounded v5 hash audit terminal success with512MiB/120s/8GiBfloor; storage checked. No rerender, new geometry, body/native work or paid operation."
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "frame-factory-independent-criterion-attestation/v1",
+  "design_id": "canted-octagon",
+  "revision": "current-six-front-6f-back-digital-r01",
+  "claim": "period_inspired",
+  "reviewer": "/root/canted87_final_manufacturing",
+  "maker": false,
+  "attestation_kind": "Typed binding of existing independent current digital acceptance, not a review reset or new measurement.",
+  "source_role": "Current engineered sculptural master is first positive NPZ plus five other positives; untouched rawMeshy posedsource is archived and remains a separate historical origin, not newly reread master-intake certification.",
+  "independence": "Reviewer did not author the source/body, native engine output, parser or numerical assays. Whole actual object was inspected before peer verdicts in the bound original independent review.",
+  "decision_semantics": "PASS means independent acceptance within the stated bounded digital scope and explicit retained risks. It does not assert that every start is supported, every source bead is emitted, every relief is universally open, or physical fit/finish is validated. It does not authorize prototype dispatch, printing or publication.",
+  "prior_independent_acceptance": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current87-final-independent-manufacturing-2026-12-01/FROZEN-INDEPENDENT-MANUFACTURING-RECONCILIATION.json",
+    "sha256": "fedf209510b5d68e366505ae978f71594da00b1045826f563c9f944cfb04d55f"
+  },
+  "exact_pair_config": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/canted-octagon/EXACT-PAIR-CONFIG.json",
+    "sha256": "c5a6ee09c486d1b61c43d174317685235c8565fb963866626fd8f8f34edb8344"
+  },
+  "artifact_inventory": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/canted-octagon/ARTIFACT-INVENTORY.json",
+    "sha256": "c12b14e6cbc361ca866332c4bf1235d12873f367449aac197014564aa1ded903"
+  },
+  "draft_binding": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/canted-octagon/FACTORY-HANDOFF-DRAFT.json",
+    "sha256": "372caf0f8dbc5d31e5d10bb600b01bbb6c9fd438b3264a96a1c44a0389d37661"
+  },
+  "complete_assembly": "Exact config binds current engineered main positive bccbf and five additional positive normal parts, plus matching6f back. The source key is the main engineered master; the five parts remain distinct. Untouched raw Meshy source is archived lineage, not claimed production master intake.",
+  "controls": {
+    "new_body": false,
+    "new_native": false,
+    "native_parser_replay": false,
+    "new_measurement_or_test": false,
+    "index_changed": false,
+    "physical_test_claimed": false,
+    "majority_cancellation": false
+  },
+  "print_authorized": false,
+  "publication_authorized": false,
+  "physical_acceptance": false,
+  "criterion": "color_and_heat",
+  "decision": "PASS",
+  "blockers": [],
+  "subjects": {
+    "config": "c5a6ee09c486d1b61c43d174317685235c8565fb963866626fd8f8f34edb8344",
+    "front_project": "8adfc51dd753e87d0875708a609cf59e2bb142ce169932bb6a1666f8cc8be7a3",
+    "back_project": "af9d98ae11ae6529c54c60ddc73a602904f4a4ec87073eff3920dea0d7a81380",
+    "front_gcode": "507d31f544e4dd1e39473c1e883c048f1b5599276aa119224591cae37ebea147",
+    "back_gcode": "fdd47b48ea387fc6aaf375739a714c348c9c680bd7be5738b846a984004f7663"
+  },
+  "scope": "Exact editable/native front and back actual command/material/thermal process, retaining their separately justified detail-layer settings.",
+  "findings": [
+    "Front actual757225 commands/138 courses: Gray throughTOP0.20-0.36, one Black transition atTOP0.44 through11.16. Back actual60446 commands/79 courses is black only.",
+    "Actual model nozzle220C/bed55C; staged140C warmup and end heat-off are retained. Actual support/tower/brim/raft OFF, no forbidden model roles or PETG support use.",
+    "Front process is0.20/0.08mm. The independently reconstructed matching back uses0.20/0.10mm, as explicitly recorded rather than falsely labelled0.08.",
+    "Installed P2S end-contextT65535 occurs after model commands; it is not misclassified as a model-material transition."
+  ],
+  "risks": [
+    "No physical thermal calibration, spool state, printer dispatch, actual adhesion or firmware guarantee is issued.",
+    "This acceptance is bound to the exact native commands/settings, not an arbitrary future reslice or copied process label."
+  ],
+  "supporting_reports": {
+    "actual_process_verification": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-independent-manufacturing-2026-12-01/INDEPENDENT-CURRENT-C6-6F-MANUFACTURING-REVIEW.json",
+      "sha256": "0946e1429268ff819b0b932c9fd00671cc5f4723e9e4646d6bc10e794acd5a53"
+    },
+    "independent_current_acceptance": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current87-final-independent-manufacturing-2026-12-01/FROZEN-INDEPENDENT-MANUFACTURING-RECONCILIATION.json",
+      "sha256": "fedf209510b5d68e366505ae978f71594da00b1045826f563c9f944cfb04d55f"
+    },
+    "front_native_input_identity": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-exact-six-normal-min-save-native-ram-result-2026-12-01/DURABLE-NATIVE-IDENTITY-AND-COPY-MANIFEST.json",
+      "sha256": "94fae942591422c5bd8c258bcc801b0d63a11d0f599511449d0be90530ee7fc5"
+    },
+    "back_native_handoff": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-corrected-taper-primary0-one-back-2026-12-01/native-back-only/FROZEN-EXACT-BACK-NATIVE-AUTHOR-HANDOFF.json",
+      "sha256": "98742be0282d93bb30e0f26c1ca28c463b08654d47a34bf71c9bf9258572a270"
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.07999999821186066,
+    "peak_rss_mb": 1692.359375,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 277.68048095703125,
+                "Bridge": 156.4164276123047,
+                "Custom": 403.42156982421875,
+                "Flush": 92.86589813232422,
+                "Gap infill": 37.931400299072266,
+                "Inner wall": 2331.716552734375,
+                "Internal solid infill": 3337.441650390625,
+                "Outer wall": 3544.007080078125,
+                "Overhang wall": 3.9419593811035156,
+                "Sparse infill": 1283.2418212890625,
+                "Top surface": 156.9842071533203,
+                "Travel": 1888.9127197265625,
+                "Undefined": 1881.476806640625
+            },
+            "filament_change_times": 1,
+            "filaments": [
+                {
+                    "filament_id": "GFA01",
+                    "id": 1,
+                    "main_used_g": 3.659803867340088,
+                    "total_used_g": 3.7944438457489014
+                },
+                {
+                    "filament_id": "GFA00",
+                    "id": 2,
+                    "main_used_g": 21.295276641845703,
+                    "total_used_g": 21.295276641845703
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 12992.546875,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 105.75759887695313,
+                        "height": 10.622428894042969,
+                        "width": 120.0,
+                        "x": 68.0,
+                        "y": 75.12120056152344,
+                        "z": 0.0
+                    },
+                    "id": 5,
+                    "name": "Acanthus-R37-Current-Front UNAPPROVED LOCAL DIAGNOSTIC",
+                    "triangle_count": 1162204
+                }
+            ],
+            "times": {
+                "conflict_check_time": 0,
+                "detect_overhangs_time": 84,
+                "export_gcode_time": 2526,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 910,
+                "infill_generate_time": 1873,
+                "infill_time": 6817,
+                "ironing_time": 0,
+                "make_perimeters_time": 4830,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 11,
+                "prepare_infill_time": 4944,
+                "region_split_time": 2,
+                "skirt_brim_time": 1,
+                "slice_layers_time": 1506,
+                "sliced_time": 15473,
+                "sliced_time_with_cache": 2527,
+                "support_detect_time": 0,
+                "support_interface_time": 0,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 0,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 122,
+                "wall_time": 3322,
+                "wipe_tower_time": 48
+            },
+            "total_predication": 13507.3984375,
+            "triangle_count": 1162204,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 4175,
+        "export_slicedata_time": 0,
+        "export_time": 4519,
+        "import_time": 1233,
+        "load_slicedata_time": 0,
+        "prepare_time": 1236
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab X2D 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle",
+        "Bambu Lab H3C 0.4 nozzle"
+    ],
+    "wall_loops": 2
+}

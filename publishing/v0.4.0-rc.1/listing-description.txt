@@ -1,0 +1,35 @@
+v0.4.0-rc.1 — RENEWED EIGHT-FRAME DIGITAL REVIEW (2026-12-01)
+
+EXPERIMENTAL: Eight renewed digital pairs; zero renewed pairs physically validated. Current historian, sculpture and manufacturing reviews are scoped to exact digital artifacts. They do not prove physical fit, snap force, insertion, bed adhesion, bridges or finish. These are modern Rococo-inspired designs, not authenticated antique reproductions.
+
+NEW DOWNLOADS
+Use Floral-Instax-Frames-v0.4.0-rc.1-Community-3MF.zip attached to this listing, or the GitHub prerelease:
+https://github.com/obartra/baroque-instax-frames/releases/tag/v0.4.0-rc.1
+All sixteen editable front/back projects:
+https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-Editable-3MF.zip
+Current measured sizes, actual-mesh previews and assembly animation:
+https://obartra.github.io/baroque-instax-frames/
+Changelog:
+https://github.com/obartra/baroque-instax-frames/blob/main/CHANGELOG.md
+
+WHAT CHANGED
+All eight designs now have renewed carving, structural rails with local support-free underside roots/ramps, revised mats and individually matched backs. The visible upper ornament is preserved and selected petals overlap the mat or image. Keep the front and back from the same current design package. Do not mix in v0.3.0 backs or copy the old color-change height.
+
+FILES AND SETTINGS
+Each design has TWO SEPARATE editable Bambu Studio projects: Front-Editable.3mf and Back-Editable.3mf, plus instructions and checksums. Open as projects and re-slice for your own printer, nozzle and loaded filament. Some exact project archives retain machine-specific embedded Gcode; it is review material, not a universal ready-to-run print.
+Reviewed fronts use P2S, 0.4 mm, PLA, 0.20 mm first/0.08 mm detail layers; supports, PETG, prime tower, raft and brim OFF. Gray runs from the bed through the completed mat/base, then one transition to black. The matching back is black; retain its own saved layer setting. The release includes editable 3MF projects; older STL packs describe the previous generation.
+
+PHOTO AND ASSEMBLY
+For full, uncut 86 x 54 mm Instax Mini film, with an 86.3 x 54.3 x 1.2 mm working room (rotated for portrait). The entire film border is masked in the reviewed digital configuration. The shaped openings and ornament crop some of the image; compare each design’s measured preview before choosing. Do not cut instant film.
+Three 6 x 3 mm disc magnets fit the back pockets. Original split snap pegs mate with rear-entry blind sockets beneath the carved face. Keep glue clear of the photo room and snap slots. Inspect each design’s current open loading channel and registered film orientation; do not infer loading direction from old diagrams. Physical assembly remains unvalidated.
+
+DESIGNS
+Canted Octagon, Segmental Arch, Cushion Cartouche, Floral Corners, Botanical Garland, Acanthus Gallery, Portrait Oval and Landscape Oval.
+
+LEGACY FILES, PHOTOS AND APP PROFILE
+The existing Botanical Garland app print profile, real photographs and older diagrams document earlier geometry. They do not validate or represent this renewed prerelease. Files without v0.4.0-rc.1 are legacy downloads. The v0.3.0 release remains available separately:
+https://github.com/obartra/baroque-instax-frames/releases/tag/v0.3.0
+
+LICENSE AND PROVENANCE
+AI-assisted sculptural studies and custom CAD; modern period-inspired designs rather than antique scans or reproductions. Models, renders and documentation are CC0 to the extent rights can be waived; code is MIT. Third-party reference material retains its own rights. Source and detailed license scope:
+https://github.com/obartra/baroque-instax-frames

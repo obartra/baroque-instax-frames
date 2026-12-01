@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.4.0-rc.1 — Renewed eight-frame digital review — 2026-12-01
+
+- Experimental prerelease of all eight renewed fronts and their matching backs, with 16 portable editable 3MF projects, per-design downloads and checksums. Re-slice for your own printer; do not mix parts from older releases.
+- Preserves volumetric ornament, revised architectural rails and even nominal mats with complete uncut-film-border masking in the checked digital configurations. Original split snap pegs engage rear-entry blind sockets.
+- Reviewed front process: PLA, P2S 0.4 mm, 0.20 mm first/0.08 mm detail, supports off, gray through completed mat/base followed by one black transition. Retain each matching back’s saved settings.
+- Updated current catalog, measured sizes/crop, printing and assembly notes, actual-mesh previews, GitHub Pages and the current Segmental Arch illustrative rear-assembly animation. Old assembly diagrams and real-print photos are explicitly legacy.
+- Current historian, sculpture and manufacturing reports remain scoped digital reviews; zero renewed pairs have physical validation. This is not a physically validated production release, formal publication-gate approval or authenticated antique reproduction. Native starts, bridge finish, snap fit and insertion still need physical checks.
+- v0.3.0 remains available as the prior stable release. Its compatibility and color-height instructions apply only to that version.
+
 ## v0.3.0 — Restored flower overlap — 2026-11-20
 
 ### Fixed
