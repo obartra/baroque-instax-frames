@@ -11,7 +11,6 @@ from urllib.parse import quote, urlencode, urlsplit
 from html import escape
 from html.parser import HTMLParser
 from xml.etree import ElementTree as ET
-import argparse
 import hashlib
 import json
 import re
@@ -23,8 +22,8 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'dist'
 REPO = 'https://github.com/obartra/baroque-instax-frames'
 URL = 'https://obartra.github.io/baroque-instax-frames/'
-SEO_TITLE = 'Instax Mini Magnetic Frames — Experimental Editable 3MF Collection'
-DESCRIPTION = 'Eight renewed floral Instax Mini frame pairs in editable 3MF. Experimental digital review v0.4.0-rc.1; physical fit and print quality remain unvalidated.'
+SEO_TITLE = 'Free Instax Mini Magnetic Photo Frames — STL & 3MF'
+DESCRIPTION = 'Eight free floral Instax Mini magnetic photo frames. Download STL or Bambu Studio 3MF files, keep the film uncut, and assemble with three hidden magnets.'
 
 
 def json_script(value):
@@ -119,7 +118,7 @@ def build():
 
     source = (ROOT / 'README.md').read_text()
     title = source.splitlines()[0].removeprefix('# ')
-    intro = re.search(r'(Eight floral frames.*?)(?:\n\n)', source, re.S).group(1) + '\n\n**v0.4.0-rc.1 · EXPERIMENTAL DIGITAL REVIEW · zero physically validated pairs.**'
+    intro = re.search(r'(Eight floral frames.*?)(?:\n\n)', source, re.S).group(1)
     hero = re.search(r'<p align="center">.*?</p>', source, re.S).group(0)
     hero = hero.replace('align="center"', 'class="hero-image"')
     hero = render(hero)
@@ -133,16 +132,16 @@ def build():
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(original, target)
         videos[name] = target.relative_to(OUT).as_posix()
-    video = f'''<span class="insertion-scene" role="img" aria-label="Renewed Segmental Arch actual front and matching back with the complete film; illustrative rear assembly, not validated snap or insertion motion."><video id="insertion-demo" class="insertion-video" width="{poster['width']}" height="{poster['height']}" muted playsinline preload="none" poster="{poster['url']}" aria-hidden="true">
+    video = f'''<span class="insertion-scene" role="img" aria-label="Segmental Arch frame holding an uncut Instax Mini photo; the rear channel lets the whole photo slide out and back in."><video id="insertion-demo" class="insertion-video" width="720" height="720" muted playsinline preload="none" poster="{poster['url']}" aria-hidden="true">
       <source data-src="{videos['photo-insertion.webm']}" type="video/webm">
       <source data-src="{videos['photo-insertion.mp4']}" type="video/mp4">
-    </video><img class="insertion-poster" src="{poster['url']}" srcset="{poster['url']} {poster['width']}w" sizes="(max-width: 700px) 88vw, 540px" width="{poster['width']}" height="{poster['height']}" alt="" aria-hidden="true" fetchpriority="high"></span>'''
+    </video><img class="insertion-poster" src="{poster['url']}" srcset="{poster['url']} 720w" sizes="(max-width: 700px) 88vw, 540px" width="720" height="720" alt="" aria-hidden="true" fetchpriority="high"></span>'''
     hero = re.sub(r'<img[^>]*>', lambda _: video, hero, count=1)
-    hero = hero.replace('Current Segmental Arch · actual mesh · digital preview', 'Current exact digital pair · animation is not physical validation')
+    hero = hero.replace('Segmental Arch · actual frame mesh, simulated photo', 'Actual 3D model · simulated photo')
     intro_html = render(intro)
     # The README supplies section headings, text, tables, illustrations, licenses
     # and download/view links. Site-specific content is presentation/navigation.
-    start = source.index('<a name="release-status"></a>')
+    start = source.index('![All eight current frames')
     body = source[start:]
     sections = re.split(r'<a name="([^"]+)"></a>', body)
     content = '<section class="overview" aria-label="All eight frames">' + render(sections[0]) + '</section>'
@@ -182,15 +181,11 @@ def build():
                        'STRUCTURED_DATA': json_script(structured)}.items():
         template = template.replace('{{' + key + '}}', value)
     (OUT / 'index.html').write_text(template)
-    icon = asset(next(frame for frame in frames if frame['slug']=='segmental-arch')['views']['front'])
+    icon = asset('assets/brand/project-icon.png')
     with Image.open(OUT / icon['url']) as im:
         im.resize((96, 96), Image.Resampling.LANCZOS).save(OUT / 'favicon.png')
     shutil.copy2(OUT / icon['url'], OUT / 'social-preview.webp')
-    with Image.open(OUT / icon['url']) as im:
-        im.thumbnail((1100, 600), Image.Resampling.LANCZOS)
-        canvas = Image.new('RGB', (1200, 630), '#f6f4ee')
-        canvas.paste(im, ((1200-im.width)//2, (630-im.height)//2))
-        canvas.save(OUT / 'social-preview.png')
+    shutil.copy2(ROOT / 'assets/brand/social-preview.png', OUT / 'social-preview.png')
     with Image.open(OUT / 'social-preview.png') as im:
         assert im.size == (1200, 630), 'Sharing preview dimensions'
     for frame in frames:
@@ -198,7 +193,7 @@ def build():
     (OUT / '.nojekyll').touch()
     (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n')
     urls = [URL] + [frame_url(frame) for frame in frames]
-    page_images = {URL: [URL + asset(next(frame for frame in frames if frame['slug']=='segmental-arch')['views']['front'])['url'], URL + poster['url']]}
+    page_images = {URL: [URL + asset('renders/Eight-frames-current.png')['url'], URL + poster['url']]}
     page_images.update({frame_url(frame): [URL + asset(path)['url'] for path in frame['views'].values()] for frame in frames})
     (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'
                                    + ''.join(f'<url><loc>{escape(url)}</loc>' + ''.join(f'<image:image><image:loc>{escape(src)}</image:loc></image:image>' for src in page_images[url]) + '</url>' for url in urls) + '</urlset>\n')
@@ -212,48 +207,91 @@ def build():
 def write_frame_page(frame, notes, asset, resources):
     name = frame['name']
     url = frame_url(frame)
-    page_title = f'{name} Instax Mini Frame — Experimental Editable 3MF'
-    description = f"{name} editable front and matching back: experimental digital review, with physical fit and print quality unvalidated."
-    views = {key: asset(path) for key, path in frame['views'].items()}
-    image_url = URL + views['front']['url']
-    download = frame['download_url']
+    page_title = f'{name} Instax Mini Frame — Free STL & 3MF'
+    description = f"Free {frame['orientation']} {name.lower()} magnetic frame for uncut Instax Mini photos. Download STL and 3MF files, with matching back and three magnet pockets."
+    view_info = {key: asset(path) for key, path in frame['views'].items()}
+    image_url = URL + view_info['front']['url']
+    raw = REPO.replace('github.com', 'raw.githubusercontent.com') + '/main/'
+    model_url = raw + quote(frame['model'])
+    stl_url = raw + quote(frame['stl']['archive'])
+    report_url = REPO + '/issues/new?' + urlencode({'template':'print-report.md', 'title':f'[Print report] {name}'})
     structured = {'@context': 'https://schema.org', '@type': 'CreativeWork', '@id': url,
-                  'url': url, 'name': name + ' experimental Instax Mini frame',
-                  'description': description, 'image': image_url,
+                  'url': url, 'name': f'{name} Instax Mini magnetic photo frame',
+                  'description': notes['intro'], 'image': image_url,
                   'license': 'https://creativecommons.org/publicdomain/zero/1.0/',
-                  'isPartOf': {'@id': URL}, 'version': 'v0.4.0-rc.1',
-                  'encoding': [{'@type': 'MediaObject', 'encodingFormat': 'application/zip', 'contentUrl': download}]}
-    def image(key, label):
-        info = views[key]
-        srcset = ', '.join(f'../../{path} {width}w' for path, width in info['variants'])
-        return f'<figure><a href="../../{info["url"]}"><img src="../../{info["url"]}" srcset="{srcset}" sizes="(max-width: 700px) 88vw, 560px" width="{info["width"]}" height="{info["height"]}" alt="{escape(name + ": " + label)}" loading="lazy" decoding="async"></a><figcaption>{escape(label)} · current actual mesh</figcaption></figure>'
-    w, h = frame['dimensions_mm'][:2]
-    visible = frame['image_visible_percent']
-    crop = (f'{visible:.1f}% saved projected image visibility.' if visible is not None else
-            '85.8% nominal aperture/image overlap; actual visible image after upper ornament occlusion is unmeasured.')
-    times = f"Front {frame['front_minutes']:.0f} min; back {frame['back_minutes']:.0f} min. Native estimates, not physical measurements."
-    gallery = ''.join(image(key, label) for key, label in [('front','Front'),('angle','Left oblique'),('right','Right oblique'),('bottom','Bottom edges')])
-    related = ''.join(f'<li><a href="../{choice["slug"]}/">{escape(choice["slug"].replace("-", " ").title())}</a> — {escape(choice["reason"])}</li>' for choice in notes['related'])
-    handoff = REPO + '/blob/main/' + quote(frame['handoff']['path'])
+                  'mainEntityOfPage': {'@type': 'WebPage', '@id': url, 'primaryImageOfPage': image_url},
+                  'isPartOf': {'@id': URL},
+                  'encoding': [{'@type': 'MediaObject', 'encodingFormat': 'model/3mf', 'contentUrl': model_url},
+                               {'@type': 'MediaObject', 'encodingFormat': 'application/zip', 'contentUrl': stl_url}]}
+
+    def image(key, alt, eager=False):
+        info = view_info[key]
+        loading = 'fetchpriority="high"' if eager else 'loading="lazy"'
+        srcset = ', '.join(f'../../{url} {width}w' for url, width in info['variants'])
+        sizes = ('(max-width: 700px) 88vw, 560px' if eager
+                 else '(max-width: 700px) 88vw, 400px')
+        return f'<a href="../../{info["url"]}"><img src="../../{info["url"]}" srcset="{srcset}" sizes="{sizes}" alt="{escape(alt)}" width="{info["width"]}" height="{info["height"]}" {loading} decoding="async" style="--canvas:{info["canvas"]}"></a>'
+
+    def duration(minutes):
+        minutes = round(minutes)
+        return f'{minutes//60} h {minutes%60:02d} min' if minutes >= 60 else f'{minutes} min'
+
+    width, height = frame['dimensions_mm'][:2]
+    orientation = frame['orientation'].capitalize()
+    catalog = {f['slug']: f for f in json.loads((ROOT/'catalog/current.json').read_text())['frames']}
+    related = []
+    for choice in notes['related']:
+        other = catalog[choice['slug']]
+        info = asset(other['views']['front'])
+        srcset = ', '.join(f'../../{url} {width}w' for url, width in info['variants'])
+        related.append(f'''<li><a href="../{other['slug']}/"><img src="../../{info['url']}" srcset="{srcset}" sizes="(max-width: 700px) 42vw, 360px" width="{info['width']}" height="{info['height']}" alt="{escape(other['name'])} front render" loading="lazy" decoding="async"><strong>{escape(other['name'])}</strong><span>{escape(choice['reason'])}</span></a></li>''')
+    related = ''.join(related)
     document = f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{escape(page_title)}</title><meta name="description" content="{escape(description)}"><link rel="canonical" href="{url}">
-<link rel="icon" href="../../favicon.png"><link rel="stylesheet" href="../../{resources['style.css']}">
-<meta property="og:type" content="website"><meta property="og:title" content="{escape(page_title)}"><meta property="og:description" content="{escape(description)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{image_url}">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(page_title)}"><meta name="twitter:description" content="{escape(description)}"><meta name="twitter:image" content="{image_url}">
-<script type="application/ld+json">{json_script(structured)}</script></head><body>
-<a class="skip-link" href="#main">Skip to content</a><header class="site-header"><a class="wordmark" href="../../">Floral Instax Frames</a><nav><a href="../../#choose-a-frame">Collection</a><a href="{REPO}">GitHub</a></nav></header>
-<main id="main" class="frame-detail"><p class="eyebrow">v0.4.0-rc.1 · EXPERIMENTAL DIGITAL REVIEW</p>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f4ee"><title>{escape(page_title)}</title>
+<meta name="description" content="{escape(description)}"><link rel="canonical" href="{url}">
+<link rel="icon" type="image/png" href="../../favicon.png">
+<meta property="og:type" content="website"><meta property="og:title" content="{escape(page_title)}">
+<meta property="og:description" content="{escape(description)}"><meta property="og:url" content="{url}">
+<meta property="og:image" content="{image_url}"><meta property="og:image:alt" content="{escape(name)} actual CAD front render">
+<meta property="og:image:width" content="{view_info['front']['width']}"><meta property="og:image:height" content="{view_info['front']['height']}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(page_title)}"><meta name="twitter:description" content="{escape(description)}"><meta name="twitter:image" content="{image_url}"><meta name="twitter:image:alt" content="{escape(name)} actual CAD front render">
+<link rel="stylesheet" href="../../{resources['style.css']}">
+<script type="application/ld+json">{json_script(structured)}</script>
+</head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><a class="wordmark" href="../../"><span class="brand-mark" aria-hidden="true">❦</span> Floral Instax Frames</a>
+<nav aria-label="Main navigation"><a href="../../#choose-a-frame">Collection</a><a href="../../#print-and-assemble">Assembly</a><a href="{REPO}">GitHub ↗</a></nav></header>
+<main id="main" class="frame-detail">
+<p class="breadcrumbs"><a href="../../">All frames</a> / {escape(name)}</p>
+<section class="detail-hero"><div><p class="eyebrow">{orientation} · Free STL &amp; 3MF</p>
 <h1>{escape(name)}<br><em>Instax Mini frame</em></h1><p>{escape(notes['intro'])}</p>
-<p><strong>Zero physically validated renewed pairs.</strong> Physical fit, snap force, insertion, bridge finish and surface quality remain unvalidated. Digital file and bounded review checks do not grant the formal prototype or physical-publication quality gate.</p>
-<p><a class="button primary" href="{download}">Download editable pair ZIP</a></p><p>Two separate editable 3MF projects: front and matching back. Open each as a project, choose your printer and filament, and reslice. Embedded paths are machine-specific review material.</p>
-<section class="detail-section"><h2>Size and photo fit</h2><p>{escape(notes['fit'])}</p><p>{w:.1f} × {h:.1f} mm front; {frame['depth_mm']:.1f} mm installed depth. {escape(crop)}</p><p>Whole 86 × 54 mm Instax Mini film; nominal room 86.3 × 54.3 × 1.2 mm. Three Ø6 × 3 mm magnets. {escape(times)}</p></section>
-<section class="detail-section"><h2>Current digital views</h2><div class="detail-gallery">{gallery}</div></section>
-<section class="detail-section"><h2>Experimental assembly and evidence</h2><p>Use this design's matching back. Inspect each current design’s open channel and registered film orientation; do not infer insertion direction from old diagrams. Review actual starts, bridges, blind socket roofs and split peg slots. Gray runs through the completed base at 0.36 mm, then black at the next layer top 0.44 mm; back black. Do not reuse the older 0.68 mm instructions.</p><p><a href="{REPO}/blob/main/docs/PRINTING.md">Printing and assembly notes</a> · <a href="{handoff}">Exact current handoff</a> · <a href="{REPO}/releases/tag/v0.4.0-rc.1">Experimental release</a></p><p>Revision: {escape(frame['revision'])}. Modern period-inspired design, not an authenticated reproduction. <a href="{REPO}/releases/tag/v0.3.0">v0.3.0 remains the prior stable release</a>; its files and backs are separate.</p></section>
-<section class="detail-section"><h2>Compare shapes</h2><ul>{related}</ul><p>Models, renders and documentation: <a href="{REPO}/blob/main/LICENSING.md">CC0 within the documented license scope</a>.</p></section></main><footer><a href="../../">All eight frames</a><small>Instax is a FUJIFILM trademark; independent project.</small></footer></body></html>'''
-    target = OUT / 'frames' / frame['slug']
+<div class="hero-actions"><a class="button primary" href="{model_url}">Download 3MF</a><a class="button secondary" href="{stl_url}">Download STL ZIP</a></div>
+<p class="detail-download-note">3MF: matching front and back on two plates.<br>STL ZIP: mat, ornament, back and import guide.</p>
+<p><a href="{REPO}/releases/download/v0.3.0/Floral-Instax-Frames-v0.3.0-Two-Color-P2S.zip">Two-color P2S pack · all eight designs with plate previews</a></p>
+<p><a href="../../#before-you-print">Print settings and filament changes</a> · <a href="{REPO}/releases/latest">Download all eight designs</a></p></div>
+<figure>{image('angle', name + ' Instax Mini frame, upright side perspective showing its thickness', True)}<figcaption>Actual CAD render · example materials</figcaption></figure></section>
+<section class="detail-section"><h2>Photo fit and dimensions</h2><p>{escape(notes['fit'])}</p>
+<p class="detail-crop">About <strong>{frame['image_visible_percent']:.0f}% of the image area</strong> remains visible through this opening. The complete film sheet stays uncut.</p>
+<dl class="frame-specs"><div><dt>Film</dt><dd>Instax Mini · 86 × 54 mm, uncut</dd></div><div><dt>Overall size</dt><dd>{width:.1f} × {height:.1f} mm</dd></div>
+<div><dt>Assembled depth</dt><dd>{frame['depth_mm']:.1f} mm</dd></div><div><dt>Magnets</dt><dd>Three <a href="https://www.amazon.com/s?k=6x3mm+neodymium+disc+magnets">6 × 3 mm disc magnets</a></dd></div>
+<div><dt>Inner mat</dt><dd>{frame['mat_height_mm']:.2f} mm · {frame['mat_layers']} supplied layers</dd></div><div><dt>Estimated print time</dt><dd>Front {duration(frame['front_minutes'])} · back {duration(frame['back_minutes'])}</dd></div></dl>
+<p class="detail-small">{escape(frame.get("revision", "Current catalog"))}. <a href="{REPO}/blob/main/docs/UPGRADING-v0.3.0.md">v0.3.0 upgrade guide</a>. Revised fronts are digitally validated; physical checks are pending.</p>
+<p class="detail-small">Times are slicer estimates for the supplied Bambu P2S / 0.4 mm profile. The shaped opening crops the photograph; the instant film stays whole.</p></section>
+<section class="detail-section"><h2>Front, back and full-film fit</h2><div class="detail-gallery">
+<figure>{image('front', name + ' magnetic Instax Mini frame front view')}<figcaption>Front · actual CAD render</figcaption></figure>
+<figure>{image('back', name + ' matching back with three magnet pockets')}<figcaption>Matching back · three magnet pockets</figcaption></figure>
+<figure>{image('fit', name + ' rear drawing showing the complete uncut Instax Mini film behind the frame')}<figcaption>Rear photo-fit drawing · full film sheet</figcaption></figure></div></section>
+<section class="detail-section"><h2>Make this frame</h2><ol><li>Print the front and its matching back.</li><li>Glue three magnets into the back pockets.</li><li>Snap the front and back together; the clips may also be glued.</li><li>Slide in the whole photo, narrow-border edge first.</li><li>Place it on a magnetic surface.</li></ol><p><a href="../../#print-and-assemble">Follow the illustrated assembly guide →</a></p>
+<p>For other slicers, import the mat and ornament together as parts of one object, preserving their coordinates. Print the back separately. <a href="{REPO}/blob/main/docs/PRINTING.md#using-the-stl-downloads">STL alignment and color-change guide</a>.</p></section>
+<aside class="print-feedback"><strong>Printed this frame?</strong><a href="https://www.printables.com/model/1920140-rococo-instax-mini-magnetic-frames-8-designs/comments">Share a make on Printables</a><a href="https://makerworld.com/en/models/3636176-rococo-instax-mini-magnetic-frames-8-designs">Share on MakerWorld</a><a href="{escape(report_url,quote=True)}">Report a print or fit issue</a></aside>
+<section class="detail-section"><h2>Compare other shapes</h2><ul class="related-frames">{related}</ul><p><a href="../../#choose-a-frame">See all eight designs →</a></p><p>New Rococo-inspired compositions developed with AI-assisted carving studies and custom CAD. Models are free under <a href="{REPO}/blob/main/LICENSING.md">CC0, within the documented license scope</a>.</p></section>
+</main><footer><a href="../../">Floral Instax Frames</a><small>Instax is a FUJIFILM trademark; this is an independent project.</small></footer>
+</body></html>'''
+    target = OUT/'frames'/frame['slug']
     target.mkdir(parents=True)
-    (target / 'index.html').write_text(document)
+    (target/'index.html').write_text(document)
 
 
 def verify():
@@ -272,7 +310,7 @@ def verify():
                         target, width = candidate.strip().rsplit(' ', 1)
                         assert re.fullmatch(r'[1-9][0-9]*w', width), 'Invalid responsive image width'
                         self.targets.append(target)
-            if attrs.get('href','').endswith('.zip') and '/v0.4.0-rc.1/' in attrs['href'] and not attrs['href'].endswith('-Editable-3MF.zip'): self.downloads.append(attrs['href'])
+            if attrs.get('href','').endswith('.3mf'): self.downloads.append(attrs['href'])
             if attrs.get('href','').endswith('-stl.zip'): self.stls.append(attrs['href'])
             if tag=='link' and attrs.get('rel')=='canonical': self.canonicals.append(attrs['href'])
             if tag=='meta': self.metas[attrs.get('name',attrs.get('property',''))]=attrs.get('content','')
@@ -297,8 +335,8 @@ def verify():
             if target.endswith('/'):local=local/'index.html'
             assert local.is_file(), 'Missing site asset: '+target
     assert len(doc.downloads)==8, 'Expected eight model downloads'
-    assert all('/releases/download/v0.4.0-rc.1/' in p for p in doc.downloads), 'Stale editable pair download'
-    assert not doc.stls, 'Legacy STL files presented as current'
+    assert all('/main/models/current/' in p for p in doc.downloads), 'Stale model download'
+    assert len(doc.stls)==8 and all('/main/models/current/stl/' in p for p in doc.stls), 'Expected eight current STL archives'
     assert '{{' not in (OUT/'index.html').read_text(), 'Unresolved template'
     titles=set(); canonicals=set()
     pages=[OUT/'index.html']+sorted((OUT/'frames').glob('*/index.html'))
@@ -314,8 +352,8 @@ def verify():
         assert structured['@id']==canonical, 'Structured data belongs to another page'
         assert 'Instax Mini' in parsed.title, 'Exact film format missing from title'
         if page!=OUT/'index.html':
-            assert len(parsed.downloads)==1 and not parsed.stls, 'Editable project pair ZIP missing'
-            assert structured['@type']=='CreativeWork' and len(structured['encoding'])==1, 'Design file metadata missing'
+            assert len(parsed.downloads)==len(parsed.stls)==1, 'Design page download pair missing'
+            assert structured['@type']=='CreativeWork' and len(structured['encoding'])==2, 'Design file metadata missing'
         for target in parsed.targets:
             if target.startswith('#'):
                 assert target[1:] in parsed.ids, 'Missing design-page anchor: '+target
@@ -342,10 +380,4 @@ def verify():
 
 
 if __name__=='__main__':
-    parser = argparse.ArgumentParser()
-    parser.add_argument('--output', type=Path, default=OUT, help='Build destination; may point to a RAM scratch volume')
-    args = parser.parse_args()
-    OUT = args.output.resolve()
-    if OUT == ROOT or ROOT.is_relative_to(OUT):
-        parser.error('Output must not contain the repository')
     build()

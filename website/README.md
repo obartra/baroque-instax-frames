@@ -1,24 +1,100 @@
-# GitHub Pages — renewed experimental collection
+# GitHub Pages
 
-The site reads the root [README](../README.md), [current catalog](../catalog/current.json) and design-specific [notes](frame-notes.json). The current consumer version is **v0.4.0-rc.1 — EXPERIMENTAL DIGITAL REVIEW**, with zero physically validated renewed pairs. The prior v0.3.0 remains a separate stable release. The updated `source/write_current_readme.py` refreshes only the marked frame table from this catalog and preserves reviewed release and assembly prose.
+A small static site built from the root [README](../README.md), using the
+[Segmental Arch project icon](../assets/brand/README.md) and the current catalog
+images. It has no framework, hosted database, tracking or external fonts.
 
-Each design page links to a versioned release ZIP containing separate editable front and matching-back projects. No local absolute symlink is a public download. Images use real repository-relative paths to the exact handoff-bound PNGs already retained in the working source; those 32 image files must be tracked for a portable checkout. The builder checks their identity through the catalog verifier and creates responsive lossless WebP derivatives. Front, left oblique, right oblique and bottom views share one selector. Cameras and framing vary, so sizes must be compared numerically.
+## One source of content
 
-The hero loads the actual-mesh illustrative rear-assembly demonstration, keeps a still poster during loading and for reduced motion, and plays once when visible. The animation assets and exact input record live in [assets/demo](../assets/demo/README.md). It is not a validated snap or film-insertion motion. This digital demonstration does not prove physical insertion, snaps or print quality. Source, poster and playback verification must match the renewed pair before deployment.
+`tools/build_pages.py` reads the README on every build. The frame table, model
+links, print settings, illustrated steps, photo-fit explanation and license
+sections are not copied into a second set of page content. Edit
+`source/write_current_readme.py` and regenerate the README when changing this
+project's generated documentation; a direct README edit is also reflected in
+the next site build.
 
-The home page and eight design pages retain distinct search titles, canonical URLs, sharing metadata, CreativeWork/CollectionPage structured data, a sitemap and the Search Console verification tag. No physical review ratings, reproduction authentication or physical qualification are claimed. Release links are pinned to v0.4.0-rc.1; current projects are not the previous two-plate 3MF or STL packs.
+The theme and navigation live here. The hero uses a small pre-rendered actual-mesh
+video: it starts on the still poster, pulls back and turns around, removes and
+reinserts the photo, then returns to the identical close front pose. The 16-second
+sequence plays once when visible. A still overlay stays in place until a decoded
+video frame is ready and returns at the end, avoiding a blank loading swap.
+The poster and first/last source frames are pixel-identical. Reduced-motion
+visitors get the still poster. There are no animation buttons or native video controls.
+JavaScript turns the README's individual view links into one shared selector
+above the collection. Front, Angled, Back and Photo fit update all eight previews
+and their enlargement links together. Native radio controls support keyboard
+navigation. Without JavaScript, the individual image links and downloads remain
+available. JavaScript attaches the video sources only when the intro is visible and reduced
+motion is not requested. The still has a high-priority image preload; offscreen
+and reduced-motion visits do not fetch the video. The animation remains unchanged.
 
-## Build and check
+The assembly guide and each design page link to public print-sharing pages
+and the repository print/fit template. Design-specific report links prefill
+the issue title; opening a link does not submit anything.
 
-Use the existing Pages runtime and its `website/requirements.txt` dependencies:
+## Search and sharing
+
+The collection has a descriptive Instax Mini search title, a canonical URL,
+Open Graph and large-card sharing metadata, and CollectionPage / ItemList
+structured data. The wide sharing preview is rendered from the unchanged
+Segmental Arch model by `source/render_social_preview.py`.
+
+The README's shape guide compares the visible image area for rectangles, shaped
+corners and ovals; its rounded percentages come from the checked catalog. Each
+design page gives its own crop percentage and three visual alternatives, with
+context about orientation and crop rather than a list of every other design.
+Comparison choices live in `frame-notes.json` and are checked for valid targets.
+
+Eight static design pages under `frames/<slug>/` are generated from
+`catalog/current.json` and the design-specific notes in `frame-notes.json`.
+Dimensions, depth, print-time estimates, file links and views come from the
+catalog. These pages have distinct titles, descriptions and CreativeWork file
+metadata; they do not claim commercial offers or review ratings. The catalog
+links to them, and `sitemap.xml` includes all nine canonical URLs. The build
+checks metadata, JSON-LD, internal page/asset links, downloads and the sitemap.
+The sitemap also lists the current four render views on each design page and
+the collection overview and intro still. These 34 image entries point to the
+same full-size assets shown on the site. Builds check that each asset exists.
+Page metadata identifies a representative image, with explicit social image
+dimensions and alternative text for the design pages.
+
+The Google Search Console verification meta tag lives in the home template and
+must remain present after verification. The site's project-directory
+`robots.txt` is not the host-root robots file; submit the sitemap in Search
+Console to make discovery explicit. The site adds no visitor-tracking script.
+3MF downloads always point to `models/current/` on `main`; the matching STL ZIPs
+point to `models/current/stl/`. Both use direct file links. Source and detailed
+documentation links open the corresponding repository files.
+
+## Build locally
 
 ```sh
-python tools/verify_current_catalog.py
-python tools/build_pages.py --output /path/to/scratch/site
+python -m venv .venv-pages
+.venv-pages/bin/pip install -r website/requirements.txt
+.venv-pages/bin/python tools/build_pages.py
+python -m http.server 8000 --directory dist
 ```
 
-The default output remains `dist/` for the [Pages workflow](../.github/workflows/pages.yml). An explicit output path allows a RAM scratch volume without allocating a second site in the repository. The chosen output folder is replaced during the build; use a dedicated scratch directory. The builder checks nine pages, responsive assets, metadata, anchors, current download links and sitemap coverage. The catalog verifier's optional `--local-artifacts` streams hashes of all 16 local editable aliases when the full working sources are available.
+Open `http://localhost:8000`. The generated `dist/` folder is ignored by Git.
+The build validates image files, section anchors and all eight model links.
+Image, video, CSS and JavaScript filenames include their content hashes to avoid
+serving an older cached version after a new deployment.
+Only the used image assets are packaged, as lossless WebP derivatives. Responsive
+320, 480, 640 and 960 pixel variants let phones and catalog cards load smaller previews;
+Mobile `sizes` values follow the actual 88% content width and two-column card
+gaps; enlargement links still open the full-size site image. The shared view selector
+updates these responsive sources along with each preview. Original
+renders and model files remain unchanged. The page paper is the same
+`#f6f4ee` as the front/angled render canvases. Rear and rear-fit views use that same canvas; assembly illustrations
+have their own matching surrounds. No image is recolored to match the theme.
 
-The [Pages workflow](../.github/workflows/pages.yml) builds pushes to main and deploys through GitHub Actions; pull requests build without deployment. A local build, an upload and a publicly available release are distinct states. Check the actual release downloads, deployed content, mobile layout and renewed demonstration after publication.
+## Automatic publishing
 
-Code/theme: [MIT](../LICENSES/MIT.txt). Images/docs: [CC0](../LICENSES/CC0-1.0.txt), within the [license scope](../LICENSING.md).
+[The Pages workflow](../.github/workflows/pages.yml) builds on every push to
+`main` and deploys the static output to
+<https://obartra.github.io/baroque-instax-frames/>. Pull requests build and check
+the page without publishing. GitHub Pages must use the GitHub Actions build type.
+The deployment environment exposes the live URL in GitHub Actions.
+
+Code and theme: [MIT](../LICENSES/MIT.txt). Project images and documentation:
+[CC0](../LICENSES/CC0-1.0.txt), within the project's [license scope](../LICENSING.md).
