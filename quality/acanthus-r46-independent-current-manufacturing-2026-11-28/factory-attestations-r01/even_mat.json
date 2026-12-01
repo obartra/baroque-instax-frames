@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "design_id": "acanthus-gallery",
+  "revision": "r46-three-low-continuous-returns-r01",
+  "criterion": "even_mat",
+  "decision": "PASS",
+  "blockers": [],
+  "reviewer": "Independent current manufacturing reviewer /root/landscape_r36_current_whole_sculpture; not current Acanthus geometry/native author",
+  "subjects": {
+    "config": "4a29ccdcd121c4df5fc1407730f99271cf06a301fa7c2f9343e4a3ae8c30e00f",
+    "front_mesh": "faaf86b3c94c6b5c8903dafc86fe35bfd655216deb78afd30661c3c3e7785cbf",
+    "front_material": "a887de456e5b74cc78d1105d673561e3c83b44c7c8334e73605e617803a02043",
+    "critical_sections": "e1adc6ab0f56558dd0208f677b15fde27e561ca04fb4f05b4fd5c933b01d9757"
+  },
+  "scope": "Equal nominal architectural rectangular mat inset with actual Gray stock; ornament overlap separate, no printed dimensional-tolerance certificate.",
+  "configuration_scope": "ONLY exact r01 factory config bound here: actual literal production front, original assembled back with additional source Z-.04/native XYZ[-128,-128,-3.64]. Old native-3.60 REVISE; not silently approved.",
+  "findings": [
+    "Recomputed quiet-rectangle minus aperture inset yields four borders exactly6.820781905501875mm. Actual raw-triangle Gray sectionZ.10 has0nominal-mat deficit/0aperture intrusion and0cuts/dangles/invalidrings.",
+    "Gray bed-to.36 actual process supplies completed base/mat before singleBlacktransition. Current FRONT/LEFT20/RIGHT20/BOTTOM20 actualinstalledviews examined; organic inward carving remains separate from nominal evenness.",
+    "Secondary Z.24/.32 raw contours have retained cuts/dangles and are diagnostic only; cleanZ.10 supplies the stock projection witness. No globalmesh-equivalence or every-height cert."
+  ],
+  "residual_physical_and_native_risks": [
+    "Front15 whole no-prior components,150 flags and18 zero-contact complete parents remain individually disposed; not zero islands. Source-present buried omissions, pre-join lower-lip fragment4225 and terminal crests retain physical droop/adhesion/finish risk.",
+    "BridgeTOP2.20 line302024 has4.375078mm free initial prefix, older start-disk contactTOP1.96 and.4 bridge-flow/height metadata; not a calibrated deposited-height/bridge-quality guarantee.",
+    "Two inherited isolated first-bed miniature deposits retain adhesion risk; no generic area/grain waiver.",
+    "Rigid width/2 bead-edge corner contacts remain at extreme film poses (max.0015974099mm\u00b2 command); zero non-spring centerline entry does not prove all-play physical fit. Original spring contours intentionally contact film.",
+    "Rigid insertion nominal interference remains. Split-peg compression/retention, spring force/fatigue, magnet retention, roof strength, thermal/printed tolerances and measured film stock are physically unvalidated.",
+    "Canonical Front and actual production parts are not exact-equivalent; C06 lower-fin cap difference and source-to-sliced699 microscopic Black seam/root collapsed faces remain explicitly reported.",
+    "No print/publication authorization, independent history/sculpture approval or global minimum-size proof."
+  ],
+  "evidence": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-r46-independent-current-manufacturing-2026-11-28/REVIEW.json",
+      "sha256": "ae2f12fe58a797caf64afc658e34a76ec2c06bc63e33a639e486c17efd7f478f"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-r46-independent-current-manufacturing-2026-11-28/FIRST-RESPONSE.md",
+      "sha256": "345b4033212a1d85445be7bc29e96dba83bbbb73291153f70c9a723994f9ba8c"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-r46-independent-current-manufacturing-2026-11-28/EVIDENCE-BINDINGS.json",
+      "sha256": "938313b7f6f619a0b89ea7cb13fcecd0e873a774fdc40b42444eccf8f9d8a983"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-r46-independent-current-manufacturing-2026-11-28/FINAL-CONFIG-INVENTORY-MAT-SIZE-READBACK.json",
+      "sha256": "dea627bec0cad9dd868f51d5fbff5f17137ca92f409aedcf13aac5a955895916"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/MANIFEST.json",
+      "sha256": "bad31b8c1744301f2432b7119239e151c9632b3461656002c262cec2030ecc4c"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-r46-independent-current-manufacturing-2026-11-28/FINAL-CURRENT-ARRAY-AND-OPTICAL-BINDING.json",
+      "sha256": "380781fb71845fba5dbb2f6bc766f968263d409be78f00bb57e12c9b722c9f0d"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/digital-handoff-draft-r01/FACTORY-HANDOFF-DRAFT.json",
+      "sha256": "9d6422a55dc6e27f3f9396131c08c211dd083af0df7fbcb8a6851aac9ccd6b12"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/digital-handoff-draft-r01/EXACT-PAIR-CONFIG.json",
+      "sha256": "4a29ccdcd121c4df5fc1407730f99271cf06a301fa7c2f9343e4a3ae8c30e00f"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-r46-independent-current-manufacturing-2026-11-28/FINAL-CONFIG-INVENTORY-MAT-SIZE-READBACK.json",
+      "sha256": "dea627bec0cad9dd868f51d5fbff5f17137ca92f409aedcf13aac5a955895916"
+    }
+  ],
+  "authorization": {
+    "physical_print_approved": false,
+    "print_authorized": false,
+    "publication_authorized": false
+  }
+}

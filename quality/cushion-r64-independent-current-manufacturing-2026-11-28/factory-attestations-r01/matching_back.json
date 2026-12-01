@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "design_id": "cushion-cartouche",
+  "revision": "r64-native-owned-g1-short-foot-r01",
+  "claim": "period_inspired",
+  "criterion": "matching_back",
+  "role": "independent_engineering",
+  "reviewer": "/root/cushion_r64_current_manufacturing",
+  "reviewer_independent_of_geometry_and_native_project_author": true,
+  "decision": "PASS",
+  "blockers": [],
+  "subjects": {
+    "front_mesh": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57",
+    "back_mesh": "1b0a9c52677442bfa5b886d6f2aa0ff20a86c029e123b563f261fe59d34c53e5",
+    "back_gcode": "9b8dba3ac6addfb262f9893f2c02f034791a6e8f156ed39786e19884d0b18d76",
+    "installed": "919bffaf83935fb27ff3bdfa43aabf155017104866305bfd2d7b407915858ba5",
+    "toolpath_critical": "7e21dd93ac7a2a01917a7cd7b821cf48cb0d23a03c8f77b04d31e3005bee51a4"
+  },
+  "scope": "Currentexactconfigured digitalplanninghandoff, boundedcriterion describedbelow; notprototype/physical/printorpublicationapproval.",
+  "utc": "2026-11-29T08:05:32.168024+00:00",
+  "observation": "Exactback1b0a9c52\u202653e5 isunchanged, withfulloriginal8mm source splitpegs atmatchedsites, verifiedsource\u2192print+3.6mmpose andnominalinstalledtranslation\u2212.04mm. EveryselectedGraypathfield exceptGcode linenumbers isbyteexact; thederivedseat\u22123.64print\u2192assembled remainsapplicable. All318actualheightmatingrecords show0nominaloverlap. Unchanged234slot-course rawrecords retaincenterfreegap\u22651.399112mm andnominalslotfringeingress\u2264.00138710mm\u00b2. Exactunchangedbackroom/magnetwall/roof/liprawmeasurements remainbound.",
+  "comparison_to_target": "Fullunscaled originals andseparateremovableback retained. NativebacklastTOP7.96 means.04mm terminaltipomission; no falseclaim thattheprintedpeg isexactly8.0mm. Nativefunctionalprofile/workinglips/opengaps aretheboundedclaim.",
+  "reason": "Currentfrontselectednative hasbeen pairedto theexactunchangedback viaactualbeadslabs. Reuseis limitedto hash/pose-verifiedunchangedbackmeasurements, not olderpairapproval.",
+  "counterexample": "Nominalclearance cannot establish physicalsnapforce,warping, magnetadhesion orretention; tinyfringeingress isnotcalledzero.",
+  "remaining_action": "Physical insertion/removal/retention/magnettests remainpending. No matchingbacksubstitution.",
+  "evidence": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/NATIVE-PAIR-REPLAY-TERMINAL.json",
+      "sha256": "ce4ac425af4fc69f29be42798f0141600a4d9b56939f50e48605919d55ef4f47"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/ALL318-DIAGNOSTIC-MATED-SNAP-PRISMS.json.gz",
+      "sha256": "03f0d79695e0bf9cd7963562122c4e72501f6dc2b40b0a5b45dcde1c69a7ee0a"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/BACK-POSE-EXACT-READBACK.json",
+      "sha256": "56dc90a6ef816accc87c285e184d2253209972875a224048d1fe635438f6739d"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/UNCHANGED-BACK-ALL-SLOT-COURSES.json.gz",
+      "sha256": "91a1519a77632153d4f5ccf6233bf7aff354f70c4af8c62a33398a7146bdce1a"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r58-independent-current-manufacturing-2026-11-28/CURRENT-BACK-ROOM-MAGNET-AND-RESIDUAL-SUPPLEMENT.json",
+      "sha256": "fbc889bb833b86514ff98edcb07bf30438a48b7a804a181ac2628e1960dbf340"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/INSTALLED-POSE-BINDING.json",
+      "sha256": "e394d7c669dbea923ec362b197071305796f87f4e24c0724c382456fa382a49b"
+    }
+  ],
+  "draft": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/FACTORY-HANDOFF-DRAFT.json",
+    "sha256": "8bcce6a69530e2fe0bc43d13318d314fda6a5049f851e2b0ff56caab4d12ae26"
+  },
+  "config": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/EXACT-PAIR-CONFIG.json",
+    "sha256": "1e14808fd16290cecc2fdc0100ec5a4f40daf3d305d466e3ecea1c23b8aa9bb3"
+  },
+  "prior_current_review": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/GAIN-AND-RISK-REVIEW.json",
+    "sha256": "5ef7951f0d12fe0d602529a01642491bd63b56143c0125f78660a76df20f9166"
+  },
+  "baseline_REVISE": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-current-manufacturing-2026-11-28/REVIEW.json",
+    "sha256": "22616a1a62c14a7a014e7fc8be8ea9c91f2ba16fc8d57068a72e1004088f82a5"
+  },
+  "least_certain_region": "Actualphysicaladhesion/finefinishandforces; nominal1.16mmfilmstockmeasurement; these arenotassertedbythisdigitalcriterion.",
+  "limits": [
+    "Boundeddigitalengineeringonly; physicaladhesion/finefinish/bridging/snapforces/filmthickness/userpermission remainINSUFFICIENT EVIDENCE.",
+    "Baseline15%gyroid native70b32f67\u20269f0b remainsREVISE; thisselection binds differentnativea74cf0fe\u202667bb.",
+    "NominalfilmPASSislimitedto100finite1.16mmcases; thin-stresscounterexamples remain.",
+    "Nominalmatpass doesnotcertify continuousactualcarvedwidthorzerophysicalerror.",
+    "No geometry/projectedit,reslice,printeractionorpublication performed fortheseattestations."
+  ],
+  "print_authorized": false,
+  "publication_authorized": false,
+  "physical_acceptance": "INSUFFICIENT EVIDENCE",
+  "user_permission": "INSUFFICIENT EVIDENCE"
+}

@@ -1,0 +1,54 @@
+{
+  "status": "EXACT_COPY_OF_EXERCISED_GENERIC_PREPARED_SCREEN_NOT_MANUFACTURING_APPROVAL",
+  "created_utc": "2026-11-27T16:26:27.270669+00:00",
+  "adapter": {
+    "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_layers_prepared.py",
+    "sha256": "710e9ec8061a5ccf8f74555511b1da4be3aecaa584b7c8bfa53d6e6d81ac02a1"
+  },
+  "exact_exercised_source": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/portrait-oval/r26-source-bound-native-causal-intake-r01/screen_native_layers_prepared.py",
+    "sha256": "710e9ec8061a5ccf8f74555511b1da4be3aecaa584b7c8bfa53d6e6d81ac02a1"
+  },
+  "byte_identical": true,
+  "unmodified_reference": {
+    "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_layers.py",
+    "sha256": "7bb9ff347fb39b3e7eaf72f73c75e97417b0246ef3bd8475a12dafe90678cc8c"
+  },
+  "complete_source_diff": [
+    "--- /Users/os/repos/baroque-instax-frames/source/frame_native_layers.py",
+    "+++ /Users/os/repos/baroque-instax-frames/source/frame_native_layers_prepared.py",
+    "@@ -22,18 +22,19 @@",
+    "   else:finish();first=i;cur=[co];last=i",
+    "  finish();gg=np.array(groups,dtype=object);ww=np.array(ww);bb=shapely.buffer(gg,ww/2,quad_segs=8);foot=shapely.union_all(bb);parts=list(foot.geoms)if hasattr(foot,'geoms')else[foot];flo=[];starts=[];bridges=[]",
+    "  if prev is not None:",
+    "-  flo=[{'area_mm2':g.area,'bounds_XY':list(g.bounds)}for g in parts if not g.intersects(prev)];tree=shapely.STRtree(bb);cache={}",
+    "+  shapely.prepare(prev)",
+    "+  flo=[{'area_mm2':g.area,'bounds_XY':list(g.bounds)}for g in parts if not prev.intersects(g)];tree=shapely.STRtree(bb);cache={}",
+    "   for j,g in enumerate(gg):",
+    "    if j==0 or st[j]!=st[j-1]:",
+    "     pt=Point(g.coords[0]);disk=pt.buffer(ww[j]/2,quad_segs=8)",
+    "-    if not disk.intersects(prev)and not np.any(tree.query(disk,predicate='intersects')<j):",
+    "+    if not prev.intersects(disk)and not np.any(tree.query(disk,predicate='intersects')<j):",
+    "      q={'z':z,'line':lines[j],'stroke':st[j],'role':roles[j],'xy':list(pt.coords)[0],'width':ww[j],'prior_nominal_edge_gap_mm':max(0,pt.distance(prev)-ww[j]/2),'group_length_mm':g.length,'group_endline':endlines[j]};starts.append(q);flagall.append(q)",
+    "    if roles[j]=='Bridge':",
+    "     if ww[j]not in cache:cache[ww[j]]=prev.buffer(ww[j]/2,quad_segs=8)",
+    "-    un=g.difference(cache[ww[j]]);uu=list(un.geoms)if hasattr(un,'geoms')else[un];uu=[q for q in uu if not q.is_empty and q.geom_type=='LineString'];q={'z':z,'line':lines[j],'endline':endlines[j],'width':ww[j],'group_length_mm':g.length,'max_prior_uncovered_centerline_interval_mm':max([v.length for v in uu]or[0]),'longest_interval_xy':list(max(uu,key=lambda u:u.length).coords)if uu else[],'group_start_prior_overlap':Point(g.coords[0]).buffer(ww[j]/2,quad_segs=8).intersects(prev),'group_end_prior_overlap':Point(g.coords[-1]).buffer(ww[j]/2,quad_segs=8).intersects(prev)};bridges.append(q);bridge_all.append(q)",
+    "+    un=g.difference(cache[ww[j]]);uu=list(un.geoms)if hasattr(un,'geoms')else[un];uu=[q for q in uu if not q.is_empty and q.geom_type=='LineString'];q={'z':z,'line':lines[j],'endline':endlines[j],'width':ww[j],'group_length_mm':g.length,'max_prior_uncovered_centerline_interval_mm':max([v.length for v in uu]or[0]),'longest_interval_xy':list(max(uu,key=lambda u:u.length).coords)if uu else[],'group_start_prior_overlap':prev.intersects(Point(g.coords[0]).buffer(ww[j]/2,quad_segs=8)),'group_end_prior_overlap':prev.intersects(Point(g.coords[-1]).buffer(ww[j]/2,quad_segs=8))};bridges.append(q);bridge_all.append(q)",
+    "  row={'z':z,'actual_commands':len(ix),'exact_width_role_stroke_contiguous_groups':len(gg),'bead_components':len(parts),'no_prior_overlap_components':flo,'stroke_start_flags':starts,'bridge_groups':len(bridges),'max_bridge_prior_uncovered_interval_mm':max([q['max_prior_uncovered_centerline_interval_mm']for q in bridges]or[0])}",
+    "  if prev is None:row['bed_footprints']=[{'area_mm2':g.area,'bounds':list(g.bounds)}for g in parts]",
+    "  rows.append(row);prev=foot",
+    "  if len(rows)%5==0 or len(rows)==1:print(args.label,len(rows),'Z',z,'seconds',round(time.monotonic()-start,1),'flags',len(flagall),'unattached',sum(len(q['no_prior_overlap_components'])for q in rows),flush=True)",
+    "- (O/'ALL-LAYER-CHECKPOINT.json').write_text(json.dumps({'completed_layers':len(rows),'last_z':z,'elapsed_s':time.monotonic()-start,'rows':rows,'method':'Exact same-width/role/stroke contiguous command merging, not geometry simplification; radiuswidth/2 nominal footprint8quadrantsteps. All stroke starts checked vs previous layer plus strictly earlier current groups. Bridgeprior-only spans conservatively retained.'},indent=2)+'\\n')",
+    "-out={'scope':'Independent full actual-layer nominal-bead component/start and bridge screen. This does not guarantee physicaladhesion, bridging, profileclearance, everybeaddeposit orfineformfidelity.','gcode_sha256':json.loads((O/'PARSE-AUDIT.json').read_text())['gcode_sha256'],'logical_layers_completed':len(rows),'positive_commands':len(zs),'whole_layer_no_prior_overlap_component_count':sum(len(q['no_prior_overlap_components'])for q in rows),'stroke_start_flag_count':len(flagall),'all_stroke_start_flags':flagall,'all_bridge_group_checks':bridge_all,'largest_bridge_intervals':sorted(bridge_all,key=lambda q:q['max_prior_uncovered_centerline_interval_mm'],reverse=True)[:15],'rows':rows,'seconds':time.monotonic()-start,'method':'Actual line/arccommands with<=.025mm arc samples; only exactlysamewidth/role/stroke contiguous commands merged. Nominalbead footprints radiuswidth/2,8quadrantsteps. All currentpositiveparts retained,noarea deletion. Sequentialstart test excludesfutureextrusion. Bridgeuncovered spans referencepriorlayer only; separately assessorderedlateralchain ifflagged.'};(O/'ALL-LAYER-SCREEN.json').write_text(json.dumps(out,indent=2)+'\\n');print('DONE',args.label,out['logical_layers_completed'],out['whole_layer_no_prior_overlap_component_count'],out['stroke_start_flag_count'],out['seconds'],flush=True)",
+    "+ (O/'ALL-LAYER-CHECKPOINT-PREPARED.json').write_text(json.dumps({'completed_layers':len(rows),'last_z':z,'elapsed_s':time.monotonic()-start,'rows':rows,'method':'Exact same-width/role/stroke contiguous command merging, not geometry simplification; radiuswidth/2 nominal footprint8quadrantsteps. All stroke starts checked vs previous layer plus strictly earlier current groups. Bridgeprior-only spans conservatively retained.'},indent=2)+'\\n')",
+    "+out={'scope':'Independent full actual-layer nominal-bead component/start and bridge screen. This does not guarantee physicaladhesion, bridging, profileclearance, everybeaddeposit orfineformfidelity.','gcode_sha256':json.loads((O/'PARSE-AUDIT.json').read_text())['gcode_sha256'],'logical_layers_completed':len(rows),'positive_commands':len(zs),'whole_layer_no_prior_overlap_component_count':sum(len(q['no_prior_overlap_components'])for q in rows),'stroke_start_flag_count':len(flagall),'all_stroke_start_flags':flagall,'all_bridge_group_checks':bridge_all,'largest_bridge_intervals':sorted(bridge_all,key=lambda q:q['max_prior_uncovered_centerline_interval_mm'],reverse=True)[:15],'rows':rows,'seconds':time.monotonic()-start,'method':'Actual line/arccommands with<=.025mm arc samples; only exactlysamewidth/role/stroke contiguous commands merged. Nominalbead footprints radiuswidth/2,8quadrantsteps. All currentpositiveparts retained,noarea deletion. Sequentialstart test excludesfutureextrusion. Bridgeuncovered spans referencepriorlayer only; separately assessorderedlateralchain ifflagged.'};(O/'ALL-LAYER-SCREEN-PREPARED.json').write_text(json.dumps(out,indent=2)+'\\n');print('DONE',args.label,out['logical_layers_completed'],out['whole_layer_no_prior_overlap_component_count'],out['stroke_start_flag_count'],out['seconds'],flush=True)"
+  ],
+  "differences": "Prepare unchanged previous-course geometry once; use symmetric intersects with prepared object as first operand in component/start/bridge endpoint predicates. Output names have PREPARED suffix. No buffer/group/tolerance/geometry/bridge-interval rule changes.",
+  "existing_evidence": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/portrait-oval/r26-source-bound-native-causal-intake-r01/PREPARED-SCREEN-REPLAY-RESULT.json",
+    "sha256": "9952f4766053f593b02f744ec8b8e7ef4d409dda4fd519e031387a431d07ecfd"
+  },
+  "scope": "Generic existing ACTUAL-PATHS/PARSE-AUDIT directory reader, no source or Gcode mutation. Every current positive component retained; flags require classification. The original shared adapter is untouched, preserving old bound producer bytes.",
+  "no_native_print_or_publication": true,
+  "independent_generic_adoption_review": "PENDING"
+}

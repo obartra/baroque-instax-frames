@@ -1,0 +1,163 @@
+{
+  "status": "R44_ISOLATED_COMBINED_GEOMETRY_DIAGNOSTIC_NO_NATIVE_OR_APPROVAL",
+  "adapter": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r40-cap-aware-matching-pair-r01/integrate_exact_pair.py",
+    "sha256": "1f9be6756b3fbaca8deff5103a2812c3c8102dec2ffb86f7fc67e2406045fc17"
+  },
+  "r38_full": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r38-partial-rear-trim-receding-contact-r01/cap-aware-finalunion-diagnostic-r01/closure-r03/Front-Cap-Aware-Union-DIAGNOSTIC-UNAPPROVED.npz",
+    "sha256": "f10b47265ba911539959ed47cd60428d8d8703f43c8670adee1254aab90b1479"
+  },
+  "r38_contract": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r38-partial-rear-trim-receding-contact-r01/cap-aware-finalunion-diagnostic-r01/closure-r03/BUILD-CONTRACT-FROZEN.json",
+    "sha256": "8a1a0e85b5cbbd7a7a366fe31877fd7de26d8ccb56fa9ef65cdd63af02a7092e"
+  },
+  "r39_build": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r39-rail-contained-open-back-control-r01/pair-direct-lands-r02/BUILD-REPORT.json",
+    "sha256": "0ad341adf7356dbfd3333c4042038129b1a1760b4bdcbf59df90133dfda8a170"
+  },
+  "r39_config": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r39-rail-contained-open-back-control-r01/CONFIG-DIRECT-LANDS-R02-FROZEN.json",
+    "sha256": "889fbe12b5e05fdac63111e8c753d785fed6b0f2944fcc8b83847c262dd4aaca"
+  },
+  "r39_projection": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r39-rail-contained-open-back-control-r01/ACTUAL-R38-CONTROL-PROJECTION.json",
+    "sha256": "33e3cadeaf8eeee138829146dff19fa3cc1ecd07f488986c6042eb7ffec8ebf2"
+  },
+  "original_profile_helper": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/author-toolkit-r06/pair_geometry.py",
+    "sha256": "d0038f2e1477a563ed5d900b5b3d34840566f511ef2e10612b5efcc66ff8da86"
+  },
+  "sites": [
+    {
+      "xy": [
+        -43.949758216891055,
+        32.27667426019914
+      ],
+      "rotation_deg": 45
+    },
+    {
+      "xy": [
+        52.99024178310894,
+        38.19667426019914
+      ],
+      "rotation_deg": 0
+    },
+    {
+      "xy": [
+        38.93024178310895,
+        -31.659325739800867
+      ],
+      "rotation_deg": 90
+    }
+  ],
+  "magnet_centers": [
+    [
+      0,
+      33.17456781438432
+    ],
+    [
+      -20.25890738089829,
+      -34.7
+    ],
+    [
+      20.25890738089829,
+      -34.7
+    ]
+  ],
+  "room_wkt": "POLYGON ((39.15 -27.15, 39.15 27.15, -47.15 27.15, -47.15 -27.15, 39.15 -27.15))",
+  "room_center_xy": [
+    -4,
+    0
+  ],
+  "room_mm": [
+    86.3,
+    54.3,
+    1.2
+  ],
+  "image_center_xy": [
+    0,
+    0
+  ],
+  "gray_material_plane_mm": 0.360009,
+  "gray_last_native_layer_mm": 0.36,
+  "black_first_native_layer_mm": 0.44,
+  "raw_to_installed_4x4": [
+    [
+      77.80763211887945,
+      0.0,
+      0.0,
+      0.4648041494069803
+    ],
+    [
+      0.0,
+      77.80763211887945,
+      0.0,
+      0.38026821409717365
+    ],
+    [
+      0.0,
+      0.0,
+      77.80763211887945,
+      3.132284040300934
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "bound_input_to_installed_4x4": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "aperture_xy_bounds_mm": [
+    -28.7973,
+    -17.961594285419153,
+    28.7973,
+    17.961594285419153
+  ],
+  "no_design_change": false,
+  "print_authorized": false,
+  "author_effective_config": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r40-cap-aware-matching-pair-r01/EFFECTIVE-CONFIG-FROZEN.json",
+    "sha256": "cc877173161ea7c6d31357104d49bfbdeba100249755e9ea1e80c14179b7dae6"
+  },
+  "source_is_exact_npz": true,
+  "r40_fixed_layout_config": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r40-cap-aware-matching-pair-r01/pair/RESOLVED-CONFIG.json",
+    "sha256": "58b2aa87edbd3f7e886efb14d22bd46b9eb83f39903180cbd6fd3bbd6aba99b7"
+  },
+  "r43_exact_handoff": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r43-h3-fine-shoulder-r01/CANDIDATE-HANDOFF.json",
+    "sha256": "849263e7c38cdd811ae233c19aedd71ea43173eb1fd3ba147f5edbc2005ad463"
+  },
+  "r42_overlapping_ramp": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r42-upper-palmette-reverse-root-r01/one-local-primitive-r01/LOCAL-RAMP-PRIMITIVE.npz",
+    "sha256": "07aa4c23cbb2a79d51c06cad9902d711753bd6a1a16132dd495326cac06bd530"
+  },
+  "local_changes_only": "R43 lower H3 shoulder plus R42 source-owned reverse ramp. Room/sites/transforms/aperture/materialplane/back unchanged; native layer settings not approved by this config."
+}

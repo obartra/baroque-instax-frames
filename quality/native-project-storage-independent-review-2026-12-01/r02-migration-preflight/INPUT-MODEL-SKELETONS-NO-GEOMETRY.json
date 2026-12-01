@@ -1,0 +1,674 @@
+{
+  "scope": "Literal original root/object/component/build metadata, counts and attribute keys. Geometry retained in original highprecision masters; no3MF geometry payload duplicated.",
+  "inputs": [
+    {
+      "design_id": "acanthus-gallery",
+      "side": "front",
+      "input_sha256": "52fa0e1dfcfc5d80f129740ad7e8f2d8feae0c1adee55626816ed8c7a02d45db",
+      "members": [
+        {
+          "member": "3D/3dmodel.model",
+          "root_attributes": {
+            "unit": "millimeter"
+          },
+          "root_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "text": "BambuStudio-02.09.02.62"
+            }
+          ],
+          "objects": [
+            {
+              "attributes": {
+                "id": "1",
+                "type": "model"
+              },
+              "components": [],
+              "vertices": 90614,
+              "triangles": 181076
+            },
+            {
+              "attributes": {
+                "id": "2",
+                "type": "model"
+              },
+              "components": [],
+              "vertices": 490522,
+              "triangles": 981128
+            },
+            {
+              "attributes": {
+                "id": "3",
+                "type": "model"
+              },
+              "components": [
+                {
+                  "objectid": "1"
+                },
+                {
+                  "objectid": "2"
+                }
+              ],
+              "vertices": 0,
+              "triangles": 0
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "3",
+              "transform": "1 0 0 0 1 0 0 0 1 128 128 0",
+              "printable": "1"
+            }
+          ],
+          "triangle_attribute_keys": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "vertex_attribute_keys": [
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      ]
+    },
+    {
+      "design_id": "acanthus-gallery",
+      "side": "back",
+      "input_sha256": "f8717754f7ad5f648075a09ec65abafc83e165761c7c18cf8d103377a89cbfc0",
+      "members": [
+        {
+          "member": "3D/3dmodel.model",
+          "root_attributes": {
+            "unit": "millimeter"
+          },
+          "root_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "text": "BambuStudio-02.09.02.62"
+            }
+          ],
+          "objects": [
+            {
+              "attributes": {
+                "id": "1",
+                "type": "model"
+              },
+              "components": [],
+              "vertices": 36547,
+              "triangles": 73130
+            },
+            {
+              "attributes": {
+                "id": "3",
+                "type": "model"
+              },
+              "components": [
+                {
+                  "objectid": "1"
+                }
+              ],
+              "vertices": 0,
+              "triangles": 0
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "3",
+              "transform": "1 0 0 0 1 0 0 0 1 128 128 0",
+              "printable": "1"
+            }
+          ],
+          "triangle_attribute_keys": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "vertex_attribute_keys": [
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      ]
+    },
+    {
+      "design_id": "landscape-oval",
+      "side": "front",
+      "input_sha256": "c83cb83656cce65b4dfb40120bea6eab8de1b0d0c98f088963f452dc389d2a07",
+      "members": [
+        {
+          "member": "3D/3dmodel.model",
+          "root_attributes": {
+            "unit": "millimeter"
+          },
+          "root_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "text": "BambuStudio-02.09.02.62"
+            }
+          ],
+          "objects": [
+            {
+              "attributes": {
+                "id": "1",
+                "type": "model"
+              },
+              "components": [],
+              "vertices": 816743,
+              "triangles": 1631462
+            },
+            {
+              "attributes": {
+                "id": "3",
+                "type": "model"
+              },
+              "components": [
+                {
+                  "objectid": "1"
+                }
+              ],
+              "vertices": 0,
+              "triangles": 0
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "3",
+              "transform": "1 0 0 0 1 0 0 0 1 128 128 0",
+              "printable": "1"
+            }
+          ],
+          "triangle_attribute_keys": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "vertex_attribute_keys": [
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      ]
+    },
+    {
+      "design_id": "landscape-oval",
+      "side": "back",
+      "input_sha256": "f18c038f316267f82036f15c7cd9238eebe8ffec75e8a1d9590cc25e0f53ec79",
+      "members": [
+        {
+          "member": "3D/3dmodel.model",
+          "root_attributes": {
+            "unit": "millimeter"
+          },
+          "root_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "text": "BambuStudio-02.09.02.62"
+            }
+          ],
+          "objects": [
+            {
+              "attributes": {
+                "id": "1",
+                "type": "model"
+              },
+              "components": [],
+              "vertices": 39333,
+              "triangles": 78698
+            },
+            {
+              "attributes": {
+                "id": "3",
+                "type": "model"
+              },
+              "components": [
+                {
+                  "objectid": "1"
+                }
+              ],
+              "vertices": 0,
+              "triangles": 0
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "3",
+              "transform": "1 0 0 0 1 0 0 0 1 128 128 0",
+              "printable": "1"
+            }
+          ],
+          "triangle_attribute_keys": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "vertex_attribute_keys": [
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      ]
+    },
+    {
+      "design_id": "floral-corners",
+      "side": "front",
+      "input_sha256": "4ee165cb54ed359e184d3d9417fabe4d8bea65368b15dc33d153006a12af11c4",
+      "members": [
+        {
+          "member": "3D/3dmodel.model",
+          "root_attributes": {
+            "unit": "millimeter"
+          },
+          "root_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "text": "BambuStudio-02.09.02.62"
+            }
+          ],
+          "objects": [
+            {
+              "attributes": {
+                "id": "1",
+                "type": "model"
+              },
+              "components": [],
+              "vertices": 102308,
+              "triangles": 200180
+            },
+            {
+              "attributes": {
+                "id": "2",
+                "type": "model"
+              },
+              "components": [],
+              "vertices": 572825,
+              "triangles": 1142246
+            },
+            {
+              "attributes": {
+                "id": "3",
+                "type": "model"
+              },
+              "components": [
+                {
+                  "objectid": "1"
+                },
+                {
+                  "objectid": "2"
+                }
+              ],
+              "vertices": 0,
+              "triangles": 0
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "3",
+              "transform": "1 0 0 0 1 0 0 0 1 128 128 0",
+              "printable": "1"
+            }
+          ],
+          "triangle_attribute_keys": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "vertex_attribute_keys": [
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      ]
+    },
+    {
+      "design_id": "floral-corners",
+      "side": "back",
+      "input_sha256": "ea7e9c844481755f294606d34fc7d97ea653f2800072ecbe1aeb35a1c829590b",
+      "members": [
+        {
+          "member": "3D/3dmodel.model",
+          "root_attributes": {
+            "unit": "millimeter"
+          },
+          "root_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "text": "BambuStudio-02.09.02.62"
+            }
+          ],
+          "objects": [
+            {
+              "attributes": {
+                "id": "1",
+                "type": "model"
+              },
+              "components": [],
+              "vertices": 36766,
+              "triangles": 73564
+            },
+            {
+              "attributes": {
+                "id": "3",
+                "type": "model"
+              },
+              "components": [
+                {
+                  "objectid": "1"
+                }
+              ],
+              "vertices": 0,
+              "triangles": 0
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "3",
+              "transform": "1 0 0 0 1 0 0 0 1 128 128 0",
+              "printable": "1"
+            }
+          ],
+          "triangle_attribute_keys": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "vertex_attribute_keys": [
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      ]
+    },
+    {
+      "design_id": "segmental-arch",
+      "side": "front",
+      "input_sha256": "4117053338ff5b262f0c7e8374b5138001e672d02192b7c2ded1c8d5d70ff094",
+      "members": [
+        {
+          "member": "3D/3dmodel.model",
+          "root_attributes": {
+            "unit": "millimeter"
+          },
+          "root_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "text": "BambuStudio-02.09.02.62"
+            }
+          ],
+          "objects": [
+            {
+              "attributes": {
+                "id": "1",
+                "type": "model"
+              },
+              "components": [],
+              "vertices": 937000,
+              "triangles": 1874160
+            },
+            {
+              "attributes": {
+                "id": "2",
+                "type": "model"
+              },
+              "components": [],
+              "vertices": 12508,
+              "triangles": 25008
+            },
+            {
+              "attributes": {
+                "id": "3",
+                "type": "model"
+              },
+              "components": [],
+              "vertices": 435,
+              "triangles": 866
+            },
+            {
+              "attributes": {
+                "id": "4",
+                "type": "model"
+              },
+              "components": [
+                {
+                  "objectid": "1"
+                },
+                {
+                  "objectid": "2"
+                },
+                {
+                  "objectid": "3"
+                }
+              ],
+              "vertices": 0,
+              "triangles": 0
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "4",
+              "transform": "1 0 0 0 1 0 0 0 1 128 128 0",
+              "printable": "1"
+            }
+          ],
+          "triangle_attribute_keys": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "vertex_attribute_keys": [
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      ]
+    },
+    {
+      "design_id": "segmental-arch",
+      "side": "back",
+      "input_sha256": "7d830db322e363225ccea3161b69ee54ac7ada865ccdd4a1127782c995d01884",
+      "members": [
+        {
+          "member": "3D/3dmodel.model",
+          "root_attributes": {
+            "unit": "millimeter"
+          },
+          "root_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "text": "BambuStudio-02.09.02.62"
+            }
+          ],
+          "objects": [
+            {
+              "attributes": {
+                "id": "1",
+                "type": "model"
+              },
+              "components": [],
+              "vertices": 15959,
+              "triangles": 31950
+            },
+            {
+              "attributes": {
+                "id": "3",
+                "type": "model"
+              },
+              "components": [
+                {
+                  "objectid": "1"
+                }
+              ],
+              "vertices": 0,
+              "triangles": 0
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "3",
+              "transform": "1 0 0 0 1 0 0 0 1 128 128 0",
+              "printable": "1"
+            }
+          ],
+          "triangle_attribute_keys": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "vertex_attribute_keys": [
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      ]
+    },
+    {
+      "design_id": "cushion-cartouche",
+      "side": "front",
+      "input_sha256": "41bd342d20cc7e28196f80817d36eb3671a0fea3bb9a24245b65f53c3200f011",
+      "members": [
+        {
+          "member": "3D/3dmodel.model",
+          "root_attributes": {
+            "unit": "millimeter"
+          },
+          "root_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "text": "BambuStudio-02.09.02.62"
+            }
+          ],
+          "objects": [
+            {
+              "attributes": {
+                "id": "1",
+                "type": "model"
+              },
+              "components": [],
+              "vertices": 1048157,
+              "triangles": 2096730
+            },
+            {
+              "attributes": {
+                "id": "3",
+                "type": "model"
+              },
+              "components": [
+                {
+                  "objectid": "1"
+                }
+              ],
+              "vertices": 0,
+              "triangles": 0
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "3",
+              "transform": "1 0 0 0 1 0 0 0 1 128 128 0",
+              "printable": "1"
+            }
+          ],
+          "triangle_attribute_keys": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "vertex_attribute_keys": [
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      ]
+    },
+    {
+      "design_id": "cushion-cartouche",
+      "side": "back",
+      "input_sha256": "edcf88f1997f5b2e6b9319d84872f3a15533c3104ab31c53fd5a44860f72ca70",
+      "members": [
+        {
+          "member": "3D/3dmodel.model",
+          "root_attributes": {
+            "unit": "millimeter"
+          },
+          "root_metadata": [
+            {
+              "attributes": {
+                "name": "Application"
+              },
+              "text": "BambuStudio-02.09.02.62"
+            }
+          ],
+          "objects": [
+            {
+              "attributes": {
+                "id": "1",
+                "type": "model"
+              },
+              "components": [],
+              "vertices": 39488,
+              "triangles": 79012
+            },
+            {
+              "attributes": {
+                "id": "3",
+                "type": "model"
+              },
+              "components": [
+                {
+                  "objectid": "1"
+                }
+              ],
+              "vertices": 0,
+              "triangles": 0
+            }
+          ],
+          "build_items": [
+            {
+              "objectid": "3",
+              "transform": "1 0 0 0 1 0 0 0 1 128 128 0",
+              "printable": "1"
+            }
+          ],
+          "triangle_attribute_keys": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "vertex_attribute_keys": [
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 15.953571499994723
+}

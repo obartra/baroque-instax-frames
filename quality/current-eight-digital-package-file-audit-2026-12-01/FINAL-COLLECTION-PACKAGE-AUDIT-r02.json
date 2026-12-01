@@ -1,0 +1,522 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-01T11:54:54.247208+00:00",
+  "status": "CURRENT_EIGHT_USABLE_DIGITAL_DELIVERY_PACKAGES",
+  "package_assembly_blockers": [],
+  "counts": {
+    "packages": 8,
+    "usable_exact_editable_and_sliced_files": 32,
+    "typed_current_report_identity_and_subject_hash_bindings": 88,
+    "factory_verified_file_references": 246,
+    "factory_blockers": 0,
+    "unavailable_derived_split_color_npz_intermediates": 4
+  },
+  "scope": "Final current eight-package file audit. Authoritative current handoff hashes, all source/config/declared artifacts, typed report identities/subjects, 32 short delivery aliases, editable actual mesh resources and sliced native Gcode checked. No geometry/native/render/test or artistic/numerical requalification.",
+  "storage_preflight": {
+    "status": "WITHIN_STORAGE_BUDGET",
+    "allocated_bytes": 2497933312,
+    "reserve_bytes": 524288,
+    "projected_bytes": 2498457600,
+    "limit_bytes": 2500000000,
+    "target_bytes": 2147483648,
+    "root": "/Users/os/repos/baroque-instax-frames"
+  },
+  "detailed_frozen_readback": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/current-eight-digital-package-file-audit-2026-12-01/FINAL-FROZEN-PACKAGE-FILE-AUDIT.json",
+    "sha256": "37408c6ee087460306f4d39d688a8e44df26a796b921944745d097f429835a6a",
+    "bytes": 259985
+  },
+  "detailed_readback_status_reconciliation": "Its four INCOMPLETE findings came from an additional walk of historical config front_parts fields, beyond current canonical full-front artifacts. Their literal missing paths remain preserved. The bounded resolutions below distinguish absent intermediate files from current usable deliveries; all original hash/ZIP/readback observations remain unchanged.",
+  "packages": [
+    {
+      "design_id": "acanthus-gallery",
+      "revision": "r46-three-low-continuous-returns-r01",
+      "handoff": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-native-project-storage-migration-2026-12-01/r01-collected/FACTORY-HANDOFF.json",
+        "sha256": "dd0044ff107324bbad7d5698300e92c9ed3d777798360a0ca92d978a0719dcc5",
+        "bytes": 24570
+      },
+      "status": "CURRENT_USABLE_DELIVERY",
+      "factory_status": "EVIDENCE_PACKAGE_COMPLETE_NOT_QUALITY_APPROVAL",
+      "factory_blockers": [],
+      "factory_verified_files": 28,
+      "current_typed_report_count": 11,
+      "usable_exact_delivery_file_count": 4,
+      "source_and_parts_and_pose_process_reference": "Detailed frozen readback package entry at bound readback path",
+      "editable_mesh_and_native_gcode_presence": "Actual ZIP records streamed and counted; exact model member SHA256 retained in detailed readback",
+      "execution_scope": "legacy_unbound",
+      "new_production_intake_current": false
+    },
+    {
+      "design_id": "landscape-oval",
+      "revision": "r46-two-continuing-form-underside-returns-r01",
+      "handoff": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-native-project-storage-migration-2026-12-01/r01-collected/FACTORY-HANDOFF.json",
+        "sha256": "f2590aba49823d9c9f8b426450e7d49782c1644efa275346397d54f37fe627ff",
+        "bytes": 26209
+      },
+      "status": "CURRENT_USABLE_DELIVERY",
+      "factory_status": "EVIDENCE_PACKAGE_COMPLETE_NOT_QUALITY_APPROVAL",
+      "factory_blockers": [],
+      "factory_verified_files": 29,
+      "current_typed_report_count": 11,
+      "usable_exact_delivery_file_count": 4,
+      "source_and_parts_and_pose_process_reference": "Detailed frozen readback package entry at bound readback path",
+      "editable_mesh_and_native_gcode_presence": "Actual ZIP records streamed and counted; exact model member SHA256 retained in detailed readback",
+      "execution_scope": "legacy_unbound",
+      "new_production_intake_current": false
+    },
+    {
+      "design_id": "floral-corners",
+      "revision": "r44-local-roots-combined-r01",
+      "handoff": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/digital-handoff-r01/FACTORY-HANDOFF-EMBEDDED-OUTPUTS.json",
+        "sha256": "50925fca0fbe5b5cc8827c78ae4e4f1bac5807e9dc63fa3d8d847ab4d271f24f",
+        "bytes": 16565
+      },
+      "status": "CURRENT_USABLE_DELIVERY",
+      "factory_status": "EVIDENCE_PACKAGE_COMPLETE_NOT_QUALITY_APPROVAL",
+      "factory_blockers": [],
+      "factory_verified_files": 30,
+      "current_typed_report_count": 11,
+      "usable_exact_delivery_file_count": 4,
+      "source_and_parts_and_pose_process_reference": "Detailed frozen readback package entry at bound readback path",
+      "editable_mesh_and_native_gcode_presence": "Actual ZIP records streamed and counted; exact model member SHA256 retained in detailed readback",
+      "execution_scope": "legacy_unbound",
+      "new_production_intake_current": false
+    },
+    {
+      "design_id": "canted-octagon",
+      "revision": "current-six-front-6f-back-digital-r01",
+      "handoff": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/canted-octagon/FACTORY-HANDOFF.json",
+        "sha256": "c1418e719d95287fe84b7f58caf981b3419919ca99c6c65ec5d08d266908d5b4",
+        "bytes": 19437
+      },
+      "status": "CURRENT_USABLE_DELIVERY",
+      "factory_status": "EVIDENCE_PACKAGE_COMPLETE_NOT_QUALITY_APPROVAL",
+      "factory_blockers": [],
+      "factory_verified_files": 33,
+      "current_typed_report_count": 11,
+      "usable_exact_delivery_file_count": 4,
+      "source_and_parts_and_pose_process_reference": "Detailed frozen readback package entry at bound readback path",
+      "editable_mesh_and_native_gcode_presence": "Actual ZIP records streamed and counted; exact model member SHA256 retained in detailed readback",
+      "execution_scope": "legacy_unbound",
+      "new_production_intake_current": false
+    },
+    {
+      "design_id": "segmental-arch",
+      "revision": "63533-423c-99c5-current-rebuilt-pair-r01",
+      "handoff": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-native-project-storage-migration-2026-12-01/r01-collected/FACTORY-HANDOFF.json",
+        "sha256": "0a035c0dc36577c685cda8f9e1167c7c82abde7cfb5bf0c2612c1c187b220538",
+        "bytes": 28811
+      },
+      "status": "CURRENT_USABLE_DELIVERY",
+      "factory_status": "EVIDENCE_PACKAGE_COMPLETE_NOT_QUALITY_APPROVAL",
+      "factory_blockers": [],
+      "factory_verified_files": 28,
+      "current_typed_report_count": 11,
+      "usable_exact_delivery_file_count": 4,
+      "source_and_parts_and_pose_process_reference": "Detailed frozen readback package entry at bound readback path",
+      "editable_mesh_and_native_gcode_presence": "Actual ZIP records streamed and counted; exact model member SHA256 retained in detailed readback",
+      "execution_scope": "legacy_unbound",
+      "new_production_intake_current": false
+    },
+    {
+      "design_id": "botanical-garland",
+      "revision": "current-five-front-b55-back-digital-r01",
+      "handoff": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/FACTORY-HANDOFF.json",
+        "sha256": "62dd346e2b3727b5fda51f73ebab0f3533201535f178bb0394b9f4555f3d2c73",
+        "bytes": 21226
+      },
+      "status": "CURRENT_USABLE_DELIVERY",
+      "factory_status": "EVIDENCE_PACKAGE_COMPLETE_NOT_QUALITY_APPROVAL",
+      "factory_blockers": [],
+      "factory_verified_files": 32,
+      "current_typed_report_count": 11,
+      "usable_exact_delivery_file_count": 4,
+      "source_and_parts_and_pose_process_reference": "Detailed frozen readback package entry at bound readback path",
+      "editable_mesh_and_native_gcode_presence": "Actual ZIP records streamed and counted; exact model member SHA256 retained in detailed readback",
+      "execution_scope": "legacy_unbound",
+      "new_production_intake_current": false
+    },
+    {
+      "design_id": "cushion-cartouche",
+      "revision": "r64-native-owned-g1-short-foot-r01",
+      "handoff": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-native-project-storage-migration-2026-12-01/r01-collected/FACTORY-HANDOFF.json",
+        "sha256": "bd41806898f80877cac394e2d700b1d9eb575cccc69891e37cff9103272ca28b",
+        "bytes": 24457
+      },
+      "status": "CURRENT_USABLE_DELIVERY",
+      "factory_status": "EVIDENCE_PACKAGE_COMPLETE_NOT_QUALITY_APPROVAL",
+      "factory_blockers": [],
+      "factory_verified_files": 28,
+      "current_typed_report_count": 11,
+      "usable_exact_delivery_file_count": 4,
+      "source_and_parts_and_pose_process_reference": "Detailed frozen readback package entry at bound readback path",
+      "editable_mesh_and_native_gcode_presence": "Actual ZIP records streamed and counted; exact model member SHA256 retained in detailed readback",
+      "execution_scope": "legacy_unbound",
+      "new_production_intake_current": false
+    },
+    {
+      "design_id": "portrait-oval",
+      "revision": "current-r06-ten-front-327-back-digital-draft-r01",
+      "handoff": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/portrait-oval/FACTORY-HANDOFF.json",
+        "sha256": "1ddb2ff63ec0ed037e8a00e3ed5d9f8ebddf964eb28f8eadad1fb628491957e2",
+        "bytes": 24895
+      },
+      "status": "CURRENT_USABLE_DELIVERY",
+      "factory_status": "EVIDENCE_PACKAGE_COMPLETE_NOT_QUALITY_APPROVAL",
+      "factory_blockers": [],
+      "factory_verified_files": 38,
+      "current_typed_report_count": 11,
+      "usable_exact_delivery_file_count": 4,
+      "source_and_parts_and_pose_process_reference": "Detailed frozen readback package entry at bound readback path",
+      "editable_mesh_and_native_gcode_presence": "Actual ZIP records streamed and counted; exact model member SHA256 retained in detailed readback",
+      "execution_scope": "legacy_unbound",
+      "new_production_intake_current": false
+    }
+  ],
+  "missing_intermediate_resolutions": [
+    {
+      "design_id": "acanthus-gallery",
+      "status": "CURRENT_USABLE_DELIVERY_UNAFFECTED",
+      "missing_intermediates": [
+        {
+          "config_pointer": "/front_parts/Front-Gray",
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/one-actual-bed-spine-batch-r01/Front-Gray.npz",
+          "sha256": "1089f9fba99735185b3c8b85b423b22e84f6eb21c3bcb1f6cfcc9dde366bae3a",
+          "current_byte_presence": false,
+          "classification": "MISSING_DERIVED_SPLIT_COLOR_INTERMEDIATE_NOT_CURRENT_CANONICAL_FULL_FRONT"
+        },
+        {
+          "config_pointer": "/front_parts/Front-Black",
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/one-actual-bed-spine-batch-r01/Front-Black.npz",
+          "sha256": "1ddb4091c237a2e8b8e8e8d97ee4751cd7346b8536babee59ce1d3709fafd381",
+          "current_byte_presence": false,
+          "classification": "MISSING_DERIVED_SPLIT_COLOR_INTERMEDIATE_NOT_CURRENT_CANONICAL_FULL_FRONT"
+        }
+      ],
+      "current_canonical_full_front": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/Production-Gray-Black-Literal-All-Faces.npz",
+        "sha256": "faaf86b3c94c6b5c8903dafc86fe35bfd655216deb78afd30661c3c3e7785cbf"
+      },
+      "current_editable": {
+        "alias": "/Users/os/repos/baroque-instax-frames/deliverables/current/acanthus-gallery/Front-Editable.3mf",
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/native-one-trial-r01/Process-Trial-Sliced-UNAPPROVED.3mf",
+        "sha256": "b8f41f85761e1ffd025a1501d2f3a06dee0a089744b669858ea928cd21794b00",
+        "model_members": [
+          {
+            "member": "3D/3dmodel.model",
+            "bytes": 1677,
+            "sha256": "0e1e600b9ad297723fac7d753929d7a2ff2bee937e9b39fe854b614a9495405a",
+            "vertex_records": 0,
+            "triangle_records": 0
+          },
+          {
+            "member": "3D/Objects/object_1.model",
+            "bytes": 96250902,
+            "sha256": "90c1fca4fdb4bf78f99c8e2173346311ea1cc1568874540104f98380419d1ae1",
+            "vertex_records": 581136,
+            "triangle_records": 1162204
+          }
+        ]
+      },
+      "saved_exact_model_recovery": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-native-project-storage-migration-2026-12-01/r01-collected/EXACT-HIGHPRECISION-INPUT-RECOVERY.json",
+        "sha256": "0b758476757aba4b60237156e5607f294da48c12bb9661bba11cafd2832d5566",
+        "bytes": 10280
+      },
+      "saved_independent_full_native_continuity": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-native-project-storage-migration-2026-12-01/r01-collected/INDEPENDENT-PROJECT-NATIVE-CONTINUITY.json",
+        "sha256": "411837da1a43c1d05bb3fc2946a7ae6ccff76aa1996c9fb690789d16abe54e1a",
+        "bytes": 12234
+      },
+      "saved_migration_handoff": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-native-project-storage-migration-2026-12-01/r01-collected/FROZEN-MIGRATION-HANDOFF.json",
+        "sha256": "4ebae1b2a39228ed144a1cd604df0e71882d83c767d9ee04f88d4ed576ebb448",
+        "bytes": 4296
+      },
+      "recovery_scope": "Split actualProductionfloat64NPZby savedvertex/faceoffsets; subtractpartvertexoffset fromfacesslice. All orderedpartvertices/indices provedexact in own retainedcomparison, current masterandinputhashes reverified. Preserve bothpositive normalpartmetadata/extruders; never substitute differentcanonicalFront.",
+      "source_to_input_resource_translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "normal_part_count_in_current_native": 2,
+      "actual_current_resource_object_counts": [
+        {
+          "member": "3D/Objects/object_1.model",
+          "id": "1",
+          "vertices": 90614,
+          "triangles": 181076
+        },
+        {
+          "member": "3D/Objects/object_1.model",
+          "id": "2",
+          "vertices": 490522,
+          "triangles": 981128
+        }
+      ],
+      "part_offsets_and_counts": [
+        {
+          "id": "1",
+          "vertex_offset": 0,
+          "face_offset": 0,
+          "vertices": 90614,
+          "faces": 181076,
+          "vertex_rows_exact": true,
+          "face_rows_exact": true
+        },
+        {
+          "id": "2",
+          "vertex_offset": 90614,
+          "face_offset": 181076,
+          "vertices": 490522,
+          "faces": 981128,
+          "vertex_rows_exact": true,
+          "face_rows_exact": true
+        }
+      ],
+      "recipe_pointer": {
+        "exact_current_config": {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/digital-handoff-draft-r01/EXACT-PAIR-CONFIG.json",
+          "sha256": "4a29ccdcd121c4df5fc1407730f99271cf06a301fa7c2f9343e4a3ae8c30e00f"
+        },
+        "height_event_fields": {
+          "process": {
+            "printer": "Bambu Lab P2S",
+            "nozzle_mm": 0.4,
+            "first_layer_mm": 0.2,
+            "detail_layer_mm": 0.08,
+            "filaments": [
+              "Gray PLA",
+              "Black PLA"
+            ],
+            "gray_through_TOP_mm": 0.36,
+            "first_black_TOP_mm": 0.44,
+            "one_height_transition": true,
+            "back": "Black PLA",
+            "supports": false,
+            "PETG": false,
+            "tower": false,
+            "raft": false,
+            "brim": false,
+            "nozzle_print_C": 220,
+            "bed_print_C": 55,
+            "front_sparse_infill_percent": 15,
+            "back_sparse_infill_percent": 100,
+            "front_process": {
+              "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/native-one-trial-r01/PROCESS-TRIAL.json",
+              "sha256": "94a7188c5fdc8dcce5694573daeaee9c7a7d5c5aea4b146f1d248312eb9595b1"
+            },
+            "front_source_readback": {
+              "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/native-one-trial-r01/SOURCE-READBACK.json",
+              "sha256": "7ab398f53e74ba1d8ba6fd089b1af08ebd6e09187a60cd172e5b09552cbc552a"
+            },
+            "back_native_handoff": {
+              "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/AUTHOR-CURRENT-BACK-NATIVE-HANDOFF.json",
+              "sha256": "a7270d6a0b8e2bf1a094d8c3d9d9932fe5c0d6301acbd216f89cfabf537dc29c"
+            }
+          },
+          "front_source_to_native_translation_mm": [
+            128,
+            128,
+            0
+          ],
+          "back_native_to_installed_translation_mm": [
+            -128,
+            -128,
+            -3.64
+          ]
+        },
+        "literal_original_model_metadata_and_transforms": "Saved exact recovery report rows[0], including normal_part_metadata, literal_input_metadata_preserved, source translations; current editable ZIP model members and hashes above.",
+        "old_split_parser_byte_presence": "Not asserted. No old parser is required to open/edit the current complete retained model. Missing split NPZ bytes are not silently treated as present or exact regenerated outputs."
+      },
+      "reproducibility_caveat": "The four derived split NPZ files across these two designs remain absent. Current complete models, source masters, native archives and saved explicit reconstruction metadata are retained. This resolution establishes usable digital delivery, not fresh code/recipe qualification or byte-identical regeneration of the missing split files."
+    },
+    {
+      "design_id": "cushion-cartouche",
+      "status": "CURRENT_USABLE_DELIVERY_UNAFFECTED",
+      "missing_intermediates": [
+        {
+          "config_pointer": "/front_parts/Front-Gray",
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/Gray-R64-UNAPPROVED.npz",
+          "sha256": "67d299af83b244fcef52708abf7e06c8ba169d5266829230053f2818aa7e5fa5",
+          "current_byte_presence": false,
+          "classification": "MISSING_DERIVED_SPLIT_COLOR_INTERMEDIATE_NOT_CURRENT_CANONICAL_FULL_FRONT"
+        },
+        {
+          "config_pointer": "/front_parts/Front-Black",
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/Black-R64-UNAPPROVED.npz",
+          "sha256": "4fc66b1e5728f6eed6352744c951fda3fcca63691a5cffa4b633528e448a580f",
+          "current_byte_presence": false,
+          "classification": "MISSING_DERIVED_SPLIT_COLOR_INTERMEDIATE_NOT_CURRENT_CANONICAL_FULL_FRONT"
+        }
+      ],
+      "current_canonical_full_front": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/Full-Front-R64-UNAPPROVED.npz",
+        "sha256": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57"
+      },
+      "current_editable": {
+        "alias": "/Users/os/repos/baroque-instax-frames/deliverables/current/cushion-cartouche/Front-Editable.3mf",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/native/Process-Trial-Sliced-UNAPPROVED.3mf",
+        "sha256": "7d57264f793e06aa76461909717edc2eb624cdf956243354455f80eb83d7c17a",
+        "model_members": [
+          {
+            "member": "3D/3dmodel.model",
+            "bytes": 1508,
+            "sha256": "c4baa2413d0bbcb88e247f889e847f762b7264482195cdbfdb992f25ab1d7177",
+            "vertex_records": 0,
+            "triangle_records": 0
+          },
+          {
+            "member": "3D/Objects/object_1.model",
+            "bytes": 175445906,
+            "sha256": "6454df2e049541088ec1d103c7f209ae701bfc3a6db6eeebf77b66aceeb3ff20",
+            "vertex_records": 1048157,
+            "triangle_records": 2096730
+          }
+        ]
+      },
+      "saved_exact_model_recovery": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-native-project-storage-migration-2026-12-01/r01-collected/EXACT-HIGHPRECISION-INPUT-RECOVERY.json",
+        "sha256": "de8345f28e756ffbe23fadfbe5e008c8e5172cfff03cdfcc77a2735bbf0d1a23",
+        "bytes": 10572
+      },
+      "saved_independent_full_native_continuity": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-native-project-storage-migration-2026-12-01/r01-collected/INDEPENDENT-PROJECT-NATIVE-CONTINUITY.json",
+        "sha256": "643b90a99e044a05202064d4a0deeaac8b0036e8e7413a2d237aeb700de63944",
+        "bytes": 11349
+      },
+      "saved_migration_handoff": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-native-project-storage-migration-2026-12-01/r01-collected/FROZEN-MIGRATION-HANDOFF.json",
+        "sha256": "05dda3259692f74d8068d497253319bd886b46d9b514cf48b6a3785181bff532",
+        "bytes": 4254
+      },
+      "recovery_scope": "17g serialization of retainedfloat64masters; backresource applies+3.6Z, savedidentitycomponent and+128XYbuild. Fullfaceindices unchanged; literal637settings/event/modelmetadata/application preserved. NPZ/ZIPbyteidentitynotclaimed.",
+      "source_to_input_resource_translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "normal_part_count_in_current_native": 1,
+      "actual_current_resource_object_counts": [
+        {
+          "member": "3D/Objects/object_1.model",
+          "id": "1",
+          "vertices": 1048157,
+          "triangles": 2096730
+        }
+      ],
+      "part_offsets_and_counts": null,
+      "recipe_pointer": {
+        "exact_current_config": {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/EXACT-PAIR-CONFIG.json",
+          "sha256": "1e14808fd16290cecc2fdc0100ec5a4f40daf3d305d466e3ecea1c23b8aa9bb3"
+        },
+        "height_event_fields": {
+          "process": {
+            "printer": "Bambu Lab P2S",
+            "nozzle_mm": 0.4,
+            "first_layer_mm": 0.2,
+            "detail_layer_mm": 0.08,
+            "filaments": [
+              "Gray PLA",
+              "Black PLA"
+            ],
+            "gray_through_TOP_mm": 0.36,
+            "first_black_TOP_mm": 0.44,
+            "one_height_transition": true,
+            "back": "Black PLA",
+            "supports": false,
+            "PETG": false,
+            "tower": false,
+            "raft": false,
+            "brim": false,
+            "nozzle_print_C": 220,
+            "bed_print_C": 55,
+            "front_sparse_infill_percent": 100,
+            "front_sparse_infill_pattern": "zig-zag",
+            "back_sparse_infill_percent": 100,
+            "front_process": {
+              "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/native/PROCESS-TRIAL.json",
+              "sha256": "6b8349c42eb4f4a4171cd4f020454ecc8105e1534ca51d240919c0b0a79e41f1"
+            },
+            "front_source_readback": {
+              "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/saved-native-continuation-r03/SOURCE-HEIGHT-READBACK.json",
+              "sha256": "f54666f8005b0b9bf09e4b863bace27b82ffcec113d96387ddb909a3137fae7f"
+            },
+            "back_process": {
+              "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/PROCESS-TRIAL.json",
+              "sha256": "c9c671a61e34f0f9006bc9d67631ea79e6fff9c944d1a71e19cd162c9052fceb"
+            },
+            "back_readback": {
+              "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/SOURCE-READBACK.json",
+              "sha256": "6c442ba7175c35e0b5bb809fadce7833d40225927e4dc783f03b79b9bb86d0ff"
+            }
+          },
+          "front_source_to_native_translation_mm": [
+            128,
+            128,
+            0
+          ],
+          "back_native_to_installed_translation_mm": [
+            -128,
+            -128,
+            -3.64
+          ]
+        },
+        "literal_original_model_metadata_and_transforms": "Saved exact recovery report rows[0], including normal_part_metadata, literal_input_metadata_preserved, source translations; current editable ZIP model members and hashes above.",
+        "old_split_parser_byte_presence": "Not asserted. No old parser is required to open/edit the current complete retained model. Missing split NPZ bytes are not silently treated as present or exact regenerated outputs."
+      },
+      "reproducibility_caveat": "The four derived split NPZ files across these two designs remain absent. Current complete models, source masters, native archives and saved explicit reconstruction metadata are retained. This resolution establishes usable digital delivery, not fresh code/recipe qualification or byte-identical regeneration of the missing split files.",
+      "historical_derivation_recipe": {
+        "saved_report": {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/REPORT.json",
+          "sha256": "66d52e3d62766a0573226cc9dcfd205c0c811f9c94de7e3070a7685542745f73",
+          "bytes": 13516
+        },
+        "original_config_reference": {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/BODY-CONFIG.json",
+          "sha256": "efd756a8d6025660568070eca586a15da9b7641dcdfc9d5fadbe2b1b2bd497d7"
+        },
+        "original_producer_reference": {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/build_one_body.py",
+          "sha256": "a97d1cf12637cbf5dea1e40529a229dcb6aa59b48718e82125204918145427d7"
+        },
+        "material_seam_mm": 0.360009,
+        "original_config_current_presence": false,
+        "original_producer_current_presence": false,
+        "meaning": "Historical pointers only; missing original producer/config bytes receive no code reproducibility PASS. Current native uses complete one-body normal mesh, not these older split parts."
+      }
+    }
+  ],
+  "portrait_final_delivery_manifest": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/portrait-oval/FINAL-DELIVERY-MANIFEST.json",
+    "sha256": "43237cc1401d9bc85658e35234ba5b934b6174eb965130f1b15399b288afa2a1",
+    "bytes": 4817
+  },
+  "process_readiness_report": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/any-style-process-readiness-closeout-2026-12-01/FROZEN-PROCESS-READINESS-REPORT-r02.json",
+    "sha256": "c992fd7171d600e469ab379f759afe93b071904a1047c7c69ed76e21f78f252b",
+    "bytes": 28783
+  },
+  "scope_limits": {
+    "package_assembly": "Exact saved digital delivery artifacts and bounded current typed reports verified.",
+    "formal_quality": "This aggregate performs completeness/identity screening. Individual bounded visual/manufacturing judgments remain in their exact typed reports. It grants no formal prototype or whole-framework/universal CAD qualification.",
+    "prototype_and_physical": "Physical fit, surface/heat/material behavior and prototype validation remain outside this digital audit.",
+    "new_production_intake": "All handoff execution_scope results are retained. Legacy-unbound packages are not promoted to current schema-v2 production intake.",
+    "historical_process_metadata": "Unavailable old lineage/process metadata is not inherited as new reproducibility evidence. Current source/config/native files and typed reports are bound.",
+    "authorization": "No printing, publication, customer/user acceptance or physical approval granted."
+  },
+  "formal_quality_or_prototype_gate_granted": false,
+  "physical_approval_granted": false,
+  "print_authorized": false,
+  "publication_authorized": false,
+  "new_universal_style_or_CAD_qualification": false
+}

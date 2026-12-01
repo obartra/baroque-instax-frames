@@ -1,0 +1,185 @@
+{
+  "status": "EXACT_CURRENT_ALL6_FRONT_AND_MATCHING6F_BACK_VERTEX_ENVELOPES",
+  "config": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/canted-octagon/EXACT-PAIR-CONFIG.json",
+    "sha256": "c5a6ee09c486d1b61c43d174317685235c8565fb963866626fd8f8f34edb8344"
+  },
+  "source_poses": "Installedidentity, nohistorictransformreapplied",
+  "parts": [
+    {
+      "kind": "front",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/body/RAW-ONE-MICRON-REGULARIZED-FRONT.npz",
+        "sha256": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307"
+      },
+      "bounds_mm": [
+        [
+          -59.943710858636344,
+          -46.81600535583497,
+          0.0
+        ],
+        [
+          61.79063962879506,
+          60.3556545328815,
+          11.237065646582993
+        ]
+      ]
+    },
+    {
+      "kind": "front",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/two-local-bedward-closure-trial/output/UR-leaf-ACTUAL-NEW-LOCAL-STOCK-UNAPPROVED.npz",
+        "sha256": "7775922ac53a818091b264cfb83a1b9a7b00dc334d2c942af8a595358586841d"
+      },
+      "bounds_mm": [
+        [
+          44.512703164352715,
+          14.6,
+          0.0
+        ],
+        [
+          58.575783212344525,
+          26.919487514886807,
+          1.6
+        ]
+      ]
+    },
+    {
+      "kind": "front",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/two-local-bedward-closure-trial/output/UL-spray-ACTUAL-NEW-LOCAL-STOCK-UNAPPROVED.npz",
+        "sha256": "9970f68a59edae3ae494f532455c098954ea351ed19ae1e8844e92d2ddea6457"
+      },
+      "bounds_mm": [
+        [
+          -43.57366925188406,
+          33.01805091794101,
+          0.0
+        ],
+        [
+          -30.528639812473322,
+          51.806823897973835,
+          1.6
+        ]
+      ]
+    },
+    {
+      "kind": "front",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/unjoined-stock-maquette/BOTTOM-volute-ACTUAL-UNJOINED-UNDERLEAF-STOCK.npz",
+        "sha256": "f011e4e0fdabd4671dadc4e98f637ddbc0b029486a3392365413ebcf69662a02"
+      },
+      "bounds_mm": [
+        [
+          -11.513085922871019,
+          -46.816002045631414,
+          0.0
+        ],
+        [
+          7.0980970252138285,
+          -31.06952724533233,
+          1.6
+        ]
+      ]
+    },
+    {
+      "kind": "front",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/unjoined-stock-maquette/LR-leaf-ACTUAL-UNJOINED-UNDERLEAF-STOCK.npz",
+        "sha256": "819470871f7b92351806e84972d8e79d2d1bcb4d934125080c32ffdcf2b342fd"
+      },
+      "bounds_mm": [
+        [
+          44.05747311380483,
+          -24.95479543008949,
+          0.0
+        ],
+        [
+          51.858828076309734,
+          -15.300039712416737,
+          1.6
+        ]
+      ]
+    },
+    {
+      "kind": "front",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/saved-body-guard-stage/output/ACTUAL-CANONICAL-WALL-1.npz",
+        "sha256": "99ba8383881f0162763927ce726178b9a441bbc4fc4fbd158c898b0b8b80c0d6"
+      },
+      "bounds_mm": [
+        [
+          -53.066205583187184,
+          2.604884291860215,
+          0.0
+        ],
+        [
+          -47.96620558318719,
+          5.8048842918602155,
+          4.7
+        ]
+      ]
+    },
+    {
+      "kind": "back",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-corrected-taper-primary0-one-back-2026-12-01/BACK-CANTED-CORRECTED-TAPER-EXACT-PRIMARY0-UNQUALIFIED.npz",
+        "sha256": "6f06009484a44615dbeb419833fa3f3811ed3f96af123c46b30ce300830364f6"
+      },
+      "bounds_mm": [
+        [
+          -54.11620558318719,
+          -41.642256070795426,
+          -3.6
+        ],
+        [
+          40.864391304552555,
+          45.250345045200255,
+          4.4
+        ]
+      ]
+    }
+  ],
+  "front_bounds_mm": [
+    [
+      -59.943710858636344,
+      -46.81600535583497,
+      0.0
+    ],
+    [
+      61.79063962879506,
+      60.3556545328815,
+      11.237065646582993
+    ]
+  ],
+  "front_dimensions_mm": [
+    121.73435048743141,
+    107.17165988871648,
+    11.237065646582993
+  ],
+  "back_dimensions_mm": [
+    94.98059688773975,
+    86.89260111599569,
+    8.0
+  ],
+  "installed_bounds_mm": [
+    [
+      -59.943710858636344,
+      -46.81600535583497,
+      -3.6
+    ],
+    [
+      61.79063962879506,
+      60.3556545328815,
+      11.237065646582993
+    ]
+  ],
+  "installed_dimensions_mm": [
+    121.73435048743141,
+    107.17165988871648,
+    14.837065646582992
+  ],
+  "scope": "Actualallpartsgeometryenvelope, not universalminimum/physicalfitcertificate",
+  "print_authorized": false,
+  "publication_authorized": false
+}

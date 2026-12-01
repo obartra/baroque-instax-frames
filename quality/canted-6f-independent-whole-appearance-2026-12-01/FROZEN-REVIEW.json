@@ -1,0 +1,186 @@
+{
+  "status": "FROZEN_INDEPENDENT_CURRENT_INSTALLED_PAIR_APPEARANCE_REVIEW",
+  "design_id": "canted-octagon",
+  "revision": "unchanged-six-fronts-with-6f060094-corrected-taper-back",
+  "criterion": "installed_pair_appearance",
+  "decision": "PASS",
+  "blockers": [],
+  "scope": "Boundedcurrentactual10wholeviews of sixpositivefronts+new6fback in declaredinstalledidentity; visiblearchitecture/upperform, outsidebays and classifiedlowerbackoutline. Not formalfullfactoryquality/native/fit/historian/physicalapproval.",
+  "reviewer": "segmental_final_appearance_and_mat",
+  "role": "independent geometry-transfer/composition reviewer",
+  "qualification": {
+    "blind_answers": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-independent-appearance-mat-2026-12-01/BLIND-CALIBRATION-V4-FROZEN.json",
+      "sha256": "5c12f9e6de022a13e0a87881e17339b6e774bd5e5e88e0c4beaa32ae11bb4321"
+    },
+    "grading": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/fresh-sculpture-category-calibration-v4-2026-12-01/private/SEGMENTAL-REVIEWER-BLIND-GRADE.json",
+      "sha256": "e53464995c582208d7b01c4517c5ac2e70a7adfa3d9b4ffccf6e7c1800178114"
+    },
+    "scope": "8/8boundedprimarygeometrytransfer/compositionsensitivity; no period/authenticity/native/physicalauthority."
+  },
+  "exact_subject_manifest": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/current-goal-progress-2026-11-28/current-trial-subjects-r04/canted-octagon.json",
+    "sha256": "20a25e5b4144537a410af887beb00be386be19ee50f97a9426baf9a441c0ee73"
+  },
+  "front_assembly": [
+    {
+      "name": "CURRENT-bccbf-UNCHANGED",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/body/RAW-ONE-MICRON-REGULARIZED-FRONT.npz",
+        "sha256": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307"
+      },
+      "pose": "installed identity"
+    },
+    {
+      "name": "UR-leaf",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/two-local-bedward-closure-trial/output/UR-leaf-ACTUAL-NEW-LOCAL-STOCK-UNAPPROVED.npz",
+        "sha256": "7775922ac53a818091b264cfb83a1b9a7b00dc334d2c942af8a595358586841d"
+      },
+      "pose": "installed identity"
+    },
+    {
+      "name": "UL-spray",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/two-local-bedward-closure-trial/output/UL-spray-ACTUAL-NEW-LOCAL-STOCK-UNAPPROVED.npz",
+        "sha256": "9970f68a59edae3ae494f532455c098954ea351ed19ae1e8844e92d2ddea6457"
+      },
+      "pose": "installed identity"
+    },
+    {
+      "name": "BOTTOM-volute",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/unjoined-stock-maquette/BOTTOM-volute-ACTUAL-UNJOINED-UNDERLEAF-STOCK.npz",
+        "sha256": "f011e4e0fdabd4671dadc4e98f637ddbc0b029486a3392365413ebcf69662a02"
+      },
+      "pose": "installed identity"
+    },
+    {
+      "name": "LR-leaf",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/unjoined-stock-maquette/LR-leaf-ACTUAL-UNJOINED-UNDERLEAF-STOCK.npz",
+        "sha256": "819470871f7b92351806e84972d8e79d2d1bcb4d934125080c32ffdcf2b342fd"
+      },
+      "pose": "installed identity"
+    },
+    {
+      "name": "COMPLETE-CANONICAL-WALL1",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/saved-body-guard-stage/output/ACTUAL-CANONICAL-WALL-1.npz",
+        "sha256": "99ba8383881f0162763927ce726178b9a441bbc4fc4fbd158c898b0b8b80c0d6"
+      },
+      "pose": "installed identity"
+    }
+  ],
+  "back": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-corrected-taper-primary0-one-back-2026-12-01/BACK-CANTED-CORRECTED-TAPER-EXACT-PRIMARY0-UNQUALIFIED.npz",
+    "sha256": "6f06009484a44615dbeb419833fa3f3811ed3f96af123c46b30ce300830364f6"
+  },
+  "coordinate_contract": "NPZsources_already_installed_identity__native_adds_only_buildXY128__do_not_apply_historical_resource_transforms",
+  "whole_first": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-6f-independent-whole-appearance-2026-12-01/WHOLE-FIRST-RESPONSE.json",
+    "sha256": "8e6e0b0db527bf9f425918c67dcdbe5713f5d877ef71e251e6c8b1689f22bcf6"
+  },
+  "binding_audit": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-6f-independent-whole-appearance-2026-12-01/BINDING-AUDIT.json",
+    "sha256": "ad4253b5c187f11da1d3dc240b602e1c8b9ff21371d2abe51e259fb125af57b1"
+  },
+  "view_bindings": {
+    "intended": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-corrected-taper-primary0-one-back-2026-12-01/intended-installed-pair/PREVIEW-BINDINGS.json",
+      "sha256": "2cd237ab0c4954e1f9cd14f692f16abd40e4a63a76388f29ca7fec00ef237130"
+    },
+    "same_black": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-corrected-taper-primary0-one-back-2026-12-01/same-black-installed-pair/PREVIEW-BINDINGS.json",
+      "sha256": "b10c734cb2af9edb7625aacde6137f13addf61a3b8e3bf6b115cb913afd3040c"
+    },
+    "old322_perimeter_comparison": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-lower-contour-v3-one-back-2026-12-01/intended-same-black-views/PREVIEW-BINDINGS.json",
+      "sha256": "ec52e8f96494102b1c2d0be49ff7f62fd125277f87c6ede8fa87b9bfe127a4d9"
+    }
+  },
+  "findings": [
+    {
+      "criterion": "C1-whole-architecture-and-primary-carving",
+      "decision": "PASS_WITHIN_VISIBLE_DIGITAL_SCOPE",
+      "observation": "Complete cantedoctagonalsteppedmoulding remains recognizable around the mat/photo. Crest shell with centralribs/flaredrim, paired scrollreturns, threeprincipalflowercups and outwardstem/leafsprays establish coherent hierarchy. Opposedlows show genuinecupconcavity, turnedlips, centres and changed leaf curvature. Negativebays between outerleaf/scrolls remain open. No locatednewcrop, buriedmajorflower, wholefrontplaque or severedrail.",
+      "evidence": [
+        "Both FRONT",
+        "Both LOW-LEFT/LOW-RIGHT",
+        "Both LOW-BOTTOM"
+      ],
+      "counterexample_search": "Checked lowerflower/centralvolute, sidebuds and crestroot beyond the changed back. Shortbasalcuts beneathfullupperforms remain visible and acceptedalone. Fine anatomy in darkmaterial is not individuallycertified; a recognizablemotif alone is not periodauthentication."
+    },
+    {
+      "criterion": "C2-prominent-lower-strip-surface-kind",
+      "decision": "PASS_WITH_MEASURED_VISIBLE_EDGE_CAUTION",
+      "observation": "Exactpixels on prominentlowerstrips hit newback downwardbevels or verticalwalls, not a horizontalupwardpad. LB780/820/870,300 hitsnormal[0,-.754605522,-.656178715] atZ\u22122.80440003. LR620,395 andLL500,446 hit correspondingdiagonal/sidebevel. The ordinarybevel goes fromZ\u22123.6 atY\u221225.62 toZ\u22121.3 atY\u221227.62:2mmhorizontalrun/2.3mmrise,48.9909degrees aboveXY.",
+      "evidence": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-6f-independent-whole-appearance-2026-12-01/VISIBLE-LOWER-STRIPS-EXACT-FIRST-HITS.json",
+          "sha256": "9bf3108683103b4d72c90cbc73953c2d0ed5a50288ed0dce9869cb6f9fd28d86"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-6f-independent-whole-appearance-2026-12-01/ACTUAL-STRIP-PROFILES-AND-OLD-SURFACE-CONTACTS.json",
+          "sha256": "86eacddad36811266cb3bdf84e8a535965cdad70d69c7aca33db230fcbf57b33"
+        }
+      ],
+      "reason": "The actual2mmrun slopingunderside and lowedgeprofile alignedunder the existingrail explain the projectedblackwedge. It is not a broadhorizontalapron, addedstand or tallcopiedornamentcurtain. Sameblack didnotclose thisfinding by camouflage: actualnormal/extent plus bothintended/sameblackwholeviews supply the reason. No universal acceptablethicknessnumber is invented.",
+      "counterexample": "The newbevel is still plainlyvisible in verylowviews and the usercoulddislike it. A negativeZnormal alone would notapprove a broadplaque; the measurednarrowrun and wholearchitecture/context are essential. Sameplane-familybounds may span disconnectedpieces and are not filledmaterialboxes."
+    },
+    {
+      "criterion": "C3-working-back-wall-ownership-observed-separately",
+      "decision": "OBSERVED_WITHOUT_FUNCTIONAL_PASS",
+      "observation": "Otherprominenthits are verticalsourceprofileedges: LB740,307 on springedge atY\u221228.375 withZ\u22123.6..\u2212.2familyheight3.4mm; LB500,320 on magnetODwall; LL260,411 on leftsnaplandedge; LR360,350 on lowerlandedge. Own3Dpoint+orientednormal query locates corresponding old322surfacefacets26013/26107/7341/28693 for those fourwitnesses. LR520,385 lies at fullfixedattachmentedgeY\u221229.9, with no matchingoldcoplanarboundaryhit; it is not asserted literalsourceboundarypreservation.",
+      "evidence": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-6f-independent-whole-appearance-2026-12-01/ACTUAL-STRIP-PROFILES-AND-OLD-SURFACE-CONTACTS.json",
+          "sha256": "86eacddad36811266cb3bdf84e8a535965cdad70d69c7aca33db230fcbf57b33"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-source-band-offset-wavefront-one-back-2026-12-01/functional-ownership-screen/saved-query-runtime-fixed/REPORT.json",
+          "sha256": "6c2a75571df800d18f17913f1785659dfef305b9f8e868e0c68445e251f1fc7d"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-corrected-taper-primary0-one-back-2026-12-01/SOURCE-SELECTION-REPORT.json",
+          "sha256": "94eb482d291d7e669475f3c045af184c476bbd2a8692f43e85038499da4b049d"
+        }
+      ],
+      "reason": "The visibleedges have specificspring/cup/land/attachmentlocations, not arbitrarynewbottomappendages. Actualpointcoincidence and sourcequerydefinitions support ownership; bbox membership alone doesnot. Functionalnecessity or oldidentity alone doesnotapprove appearance; currentwholelowoutline remains low/recessed relativeto the carvedrail and no broadouterpad waslocated.",
+      "limits": "Source\u2194primary37profileevidence retainsnonemptyresiduals. Thisreview doesnot relabel thoseEMPTY, waive them, or inherit a fullfunctional/nativePASS. Complete8mmpegs, slotopenness, insertion, springflex/magnetfit are otherreviews."
+    },
+    {
+      "criterion": "C4-before-after-outer-profile-and-rear",
+      "decision": "FAVOURABLE_BOUNDED_CHANGE",
+      "observation": "Comparedactualold322LOW-LEFT/RIGHT/BOTTOM with current6f in literalmatchingcamera/limits/width. The oldlowstraight/diagonalcarrieroutline is more slab-like; currentordinaryperimeter retreatsbedward through the measuredbevel while localworkingfeatures remain. REAR shows an openrectangularcarrier with distinctslotted/roundfeatures and taperedordinaryedges, not a completeornament-envelopefill.",
+      "evidence": [
+        "Old3223lows",
+        "Currentintended/sameblack3lows",
+        "Current2REARs"
+      ],
+      "limits": "Oldviews have an emptyaperture/currentviews havevirtualfilm/photo; comparison is restrictedtoouterprofile, not optic improvement or currentfilmfit. Currentrearview is a lowrearoblique, not a universalbacksurface/sectioncertificate."
+    },
+    {
+      "criterion": "C5-photo-mat-and-colour-phenotype",
+      "decision": "OBSERVED_ONLY",
+      "observation": "IntendedFRONT shows Graymat aroundcantedbluephoto-reference with blackmoulding/flowers; no obviouswhitefilmleakpatch located in those fixedfront/lows. Sameblackchangespresentationonly and wasusedto checkoutline, not approve a manufacturingcolourchange.",
+      "limits": "Virtualphoto/film are displaygeometry. No all-angle/100casephysicalfilmmask, actualvisiblefraction, constantnormalmatwidth/proportion,userapproval, nativecolour/opacity or thicknessfit is certified here. Existingwidthpreferences are not overridden by thisreview."
+    }
+  ],
+  "strongest_reason_to_withhold_whole_factory_or_physical_approval": "The carrierstillhasconspicuouslowedges and declaredfunctionalresiduals. Exactnativegrowth/starts, fullmask/hardware/profileclearances, realfit and uservisibleacceptance remain separate. Neither actualbevelnormal nor sourcebearingdata establishes realprintquality.",
+  "least_certain_region": "Smallundersidejoins, internalcarrier/springcontacts and edgeprominence under realPLAreflectance. Finitepixelwitnesses classify the mostvisiblelowerstrips, not everyfacet or allpossibleviewingangles.",
+  "execution": {
+    "read_only_strip_rays_seconds": 0.6926417919894448,
+    "read_only_strip_rays_RSS_bytes": 329891840,
+    "read_only_profile_seconds": 0.033902084003784694,
+    "read_only_profile_RSS_bytes": 51740672,
+    "new_meshes": 0,
+    "new_renders": 0,
+    "native_runs": 0,
+    "collection_edits": 0
+  },
+  "print_authorized": false,
+  "publication_authorized": false,
+  "physical_acceptance": false
+}

@@ -1,0 +1,104 @@
+{
+  "design_id": "canted-octagon",
+  "revision": "current-six-front-6f-back-digital-r01",
+  "front_normal_parts": [
+    {
+      "name": "CURRENT-bccbf-UNCHANGED",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/body/RAW-ONE-MICRON-REGULARIZED-FRONT.npz",
+        "sha256": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307"
+      },
+      "pose": "installed identity"
+    },
+    {
+      "name": "UR-leaf",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/two-local-bedward-closure-trial/output/UR-leaf-ACTUAL-NEW-LOCAL-STOCK-UNAPPROVED.npz",
+        "sha256": "7775922ac53a818091b264cfb83a1b9a7b00dc334d2c942af8a595358586841d"
+      },
+      "pose": "installed identity"
+    },
+    {
+      "name": "UL-spray",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/two-local-bedward-closure-trial/output/UL-spray-ACTUAL-NEW-LOCAL-STOCK-UNAPPROVED.npz",
+        "sha256": "9970f68a59edae3ae494f532455c098954ea351ed19ae1e8844e92d2ddea6457"
+      },
+      "pose": "installed identity"
+    },
+    {
+      "name": "BOTTOM-volute",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/unjoined-stock-maquette/BOTTOM-volute-ACTUAL-UNJOINED-UNDERLEAF-STOCK.npz",
+        "sha256": "f011e4e0fdabd4671dadc4e98f637ddbc0b029486a3392365413ebcf69662a02"
+      },
+      "pose": "installed identity"
+    },
+    {
+      "name": "LR-leaf",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/unjoined-stock-maquette/LR-leaf-ACTUAL-UNJOINED-UNDERLEAF-STOCK.npz",
+        "sha256": "819470871f7b92351806e84972d8e79d2d1bcb4d934125080c32ffdcf2b342fd"
+      },
+      "pose": "installed identity"
+    },
+    {
+      "name": "COMPLETE-CANONICAL-WALL1",
+      "source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/saved-body-guard-stage/output/ACTUAL-CANONICAL-WALL-1.npz",
+        "sha256": "99ba8383881f0162763927ce726178b9a441bbc4fc4fbd158c898b0b8b80c0d6"
+      },
+      "pose": "installed identity"
+    }
+  ],
+  "matching_back": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-corrected-taper-primary0-one-back-2026-12-01/BACK-CANTED-CORRECTED-TAPER-EXACT-PRIMARY0-UNQUALIFIED.npz",
+    "sha256": "6f06009484a44615dbeb419833fa3f3811ed3f96af123c46b30ce300830364f6"
+  },
+  "coordinate_contract": "AllNPZalreadyinstalledidentity. FrontnativeXYminus128,Zunchanged; backnativeXYminus128,Zminus3.6. Sourceprofilesfulloriginal8mm.",
+  "front_editable": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-normal-compact-editable-reconstruction-2026-12-01/preparation/Exact-Positive-Volumes-Editable-UNAPPROVED.3mf",
+    "sha256": "8adfc51dd753e87d0875708a609cf59e2bb142ce169932bb6a1666f8cc8be7a3"
+  },
+  "back_editable": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-corrected-taper-primary0-one-back-2026-12-01/native-back-only/editable/Canted-6f-Corrected-Taper-Back-Editable-UNAPPROVED.3mf",
+    "sha256": "af9d98ae11ae6529c54c60ddc73a602904f4a4ec87073eff3920dea0d7a81380"
+  },
+  "front_native": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-exact-six-normal-min-save-native-ram-result-2026-12-01/engine-output/Canted-Exact-Current-Six-Normal-Minimum-Sliced-UNAPPROVED.3mf",
+    "sha256": "13b099526cb10700db9fb89a245d01b7776aec90559735863275dbb1fbe1dd4f"
+  },
+  "back_native": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-corrected-taper-primary0-one-back-2026-12-01/native-back-only/native/Canted-6f-Corrected-Taper-Back-Sliced-UNAPPROVED.3mf",
+    "sha256": "407f7c299403acf85e283479a01dc949cdc680fdc541db17c3c6f355cd251423"
+  },
+  "front_input_identity": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-exact-six-normal-min-save-native-ram-result-2026-12-01/DURABLE-NATIVE-IDENTITY-AND-COPY-MANIFEST.json",
+    "sha256": "94fae942591422c5bd8c258bcc801b0d63a11d0f599511449d0be90530ee7fc5"
+  },
+  "back_native_handoff": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-corrected-taper-primary0-one-back-2026-12-01/native-back-only/FROZEN-EXACT-BACK-NATIVE-AUTHOR-HANDOFF.json",
+    "sha256": "98742be0282d93bb30e0f26c1ca28c463b08654d47a34bf71c9bf9258572a270"
+  },
+  "front_process": {
+    "printer": "P2S0.4",
+    "first_layer_mm": 0.2,
+    "detail_mm": 0.08,
+    "color_sequence": "GraythroughTOP0.36;oneBlacktransitionat0.44",
+    "supports": false,
+    "tower": false,
+    "brim": false
+  },
+  "back_process": {
+    "printer": "P2S0.4",
+    "first_layer_mm": 0.2,
+    "detail_mm": 0.1,
+    "color": "Black",
+    "supports": false,
+    "tower": false,
+    "brim": false
+  },
+  "print_authorized": false,
+  "publication_authorized": false,
+  "source_role": "Current engineered sculptural master is first positive NPZ plus five other positives; untouched rawMeshy posedsource is archived and remains a separate historical origin, not newly reread master-intake certification."
+}

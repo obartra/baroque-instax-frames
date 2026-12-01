@@ -1,0 +1,31 @@
+"""One saved-only 2D full bank minus exact excluded AIR/negative hit union. No stock/native."""
+from pathlib import Path
+from fractions import Fraction as Q
+import json,argparse,hashlib,time,resource,math
+import shapely
+from shapely.geometry import Point
+import frame_native_saved_full_bud_bank_preflight_v1 as prior
+
+def save(p,d):Path(p).write_text(json.dumps(d,indent=2)+'\n')
+def clearance(g,xy):
+ if g.is_empty:return dict(excluded_empty=True,exact_squared_boundary_clearance=None)
+ p=[Q(float(x))for x in xy];segments=[]
+ for part in shapely.get_parts(g):
+  rings=[part.exterior,*part.interiors]if part.geom_type=='Polygon'else([part]if part.geom_type in ['LineString','LinearRing']else [])
+  if part.geom_type=='Point':
+   q=[Q(float(x))for x in part.coords[0]];segments.append((sum((p[i]-q[i])**2 for i in [0,1]),'POINT'))
+  for ring in rings:
+   pts=list(ring.coords)
+   for a,b in zip(pts,pts[1:]):
+    u=[Q(float(x))for x in a];v=[Q(float(x))for x in b];d=[v[i]-u[i]for i in [0,1]];q=[p[i]-u[i]for i in [0,1]];den=sum(x*x for x in d);t=sum(q[i]*d[i]for i in [0,1])/den if den else Q(0);t=max(Q(0),min(Q(1),t));segments.append((sum((q[i]-t*d[i])**2 for i in [0,1]),[a,b]))
+ if not segments:return dict(excluded_empty=False,unsupported_geometry=g.geom_type)
+ sq,w=min(segments,key=lambda x:x[0]);return dict(excluded_empty=False,excluded_covers_point=bool(g.covers(Point(xy))),exact_squared_boundary_clearance=[str(sq.numerator),str(sq.denominator)],approx_boundary_clearance_mm=math.sqrt(float(sq)),nearest_boundary=w,meaning='Exact binary-rational distance to represented excluded boundary. It is set clearance only when the point is outside excluded geometry; no physical tolerance.')
+def run(config):
+ T=time.monotonic();k=json.loads(Path(config).read_text());[None if prior.binding(r['path'])==r else (_ for _ in ()).throw(ValueError('Changed saved input'))for r in k['bindings']];O=Path(k['output']);assert not O.exists();O.mkdir();save(O/'RAW-ENTRY-BEFORE-ASSERTIONS.json',dict(config=prior.binding(config),producer=prior.binding(__file__),inputs=k));raw=json.loads(Path(k['prior_raw']['path']).read_text());load=lambda r:shapely.from_wkb(Path(r['raw']['path']).read_bytes());B=load(raw['footprints']['PROSPECTIVE-FULL-CURRENT1401-BANK']);D=load(raw['footprints']['OLD-TARGET-UNION-D-NOT-ANATOMY']);root=load(raw['footprints']['ACTUAL-OLD-ROOT-PATCH']);AIR=[load(r['full_candidate'])for r in raw['retained_upper_source_AIR']];hard=[load(r['intersection'])for r in raw['protected_guards']];excluded=shapely.union_all([*AIR,*hard]);F=B.difference(excluded)
+ def out(n,g):p=O/(n+'.wkb');p.write_bytes(g.wkb);return dict(raw=prior.binding(p),empty=g.is_empty,type=g.geom_type,area_mm2=g.area,length_mm=g.length,bounds=list(g.bounds))
+ r=dict(fullbank=out('SAVED-FULL-CURRENT1401',B),excluded_union=out('UNION-ALL-EXACT-SAVED-AIR-AND-HARD-HITS',excluded),maximal_constant_closed_footprint=out('MAXIMAL-F-CLOSED-POLYGON-REPRESENTATION',F),old_root_not_in_F=out('ALL-OLD-ROOT-NOT-IN-F',root.difference(F)),F_outside_oldD=out('ALL-F-OUTSIDE-OLD-D-PROSPECTIVE-CHANGE',F.difference(D)),F_excluded_boundary_incidence=out('ALL-F-EXCLUDED-INCIDENCE',F.intersection(excluded)));pieces=[]
+ for i,g in enumerate(shapely.get_parts(F)):pieces.append(dict(id=i,raw=out('F-EVERY-PIECE-'+str(i),g),all_coordinates=shapely.get_coordinates(g).tolist()))
+ certdata=json.loads(Path(k['certificates']['path']).read_text());centers=certdata['candidates'];first=[49.15700000000001,-43.557];certificates=[dict(candidate_id=i,XY=xy,F_certificate=prior.exact_cert(F,xy),excluded_clearance=clearance(excluded,xy))for i,xy in enumerate(centers)];firstrec=dict(XY=first,numeric_F_covers=bool(F.covers(Point(first))),numeric_F_strictly_contains=bool(F.contains(Point(first))),F_certificate=prior.exact_cert(F,first),excluded_clearance=clearance(excluded,first));save(O/'RAW-ALL-F-PIECES-CONTAINMENTS-AND-CERTIFICATES-BEFORE-DISPOSITION.json',dict(geometries=r,pieces=pieces,old_root_whole_contained_literal=root.difference(F).is_empty,first_actual1446start=firstrec,all_frozen_existing_candidates=certificates))
+ diam=[q['F_certificate']['diameter_float_mm']for q in certificates if q['F_certificate'].get('strictly_inside')];settings=raw['actual_effective_settings'];conditional=.85*.42;report=dict(status='MAXIMAL_SAVED_2D_SAFE_WIDTH_FEASIBILITY_NOT_STOCK_OR_NATIVE',producer=prior.binding(__file__),config=prior.binding(config),prior_preflight=k['prior_raw'],all_raw=prior.binding(O/'RAW-ALL-F-PIECES-CONTAINMENTS-AND-CERTIFICATES-BEFORE-DISPOSITION.json'),geometries=r,all_F_piece_count=len(pieces),all_F_pieces=pieces,contains_whole_old_root_literal=root.difference(F).is_empty,first1446start=firstrec,maximum_declared_certified_disk_diameter_mm=max(diam,default=0),all_existing_candidates=certificates,actual_effective_settings=settings,conditional_min_bead=dict(arithmetic='.85*.42',mm=conditional,percentage_base_verified=False,meaning='Actual dictionaries show min_bead_width85% and line_width.42. This saved-only calculation does not establish the engine reference/heuristic; .357mm is a conditional comparator, not an acceptance threshold.'),declared_disk_diameters_above_conditional_comparator=[q['candidate_id']for q in certificates if q['F_certificate'].get('diameter_float_mm',0)>conditional],boundary_semantics='Closed polygon difference retains closure/shared excluded boundaries. All resulting incidence is saved literally; no epsilon inset or empty-guard waiver. Certified interior disks/clearances concern represented2Dgeometry only; no Bambu emission, manufacturing or anatomy claim.',scope='F is full current rooted1401 bank minus union of all exact saved retainedAIR and protected hits; no piece or lower-dimensional geometry is dropped by size. Every outside-oldD part remains a prospective design change requiring ownform review. OldD is not anatomical ownership. Source and PL unchanged.',no_newstock=True,no_newnative=True,no_source_operation=True,no_threshold_waiver=True,seconds=time.monotonic()-T,RSS_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss);save(O/'REPORT.json',report);print(json.dumps(prior.binding(O/'REPORT.json')))
+if __name__=='__main__':
+ p=argparse.ArgumentParser();p.add_argument('--config',required=True);run(p.parse_args().config)

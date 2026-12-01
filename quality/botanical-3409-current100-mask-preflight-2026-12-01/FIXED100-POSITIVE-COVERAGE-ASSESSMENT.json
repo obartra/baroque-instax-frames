@@ -1,0 +1,48 @@
+{
+  "status": "ALL100_FIXED_PHYSICAL_CASES_HAVE_BOUND_POSITIVE_COVERAGE_CERTIFICATES__NOT_ALL_RESIDUALS_EMPTY",
+  "updated_utc": "2026-12-01T09:33:24.965531+00:00",
+  "source_campaign": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-current100-mask-preflight-2026-12-01/FROZEN-100-CASE-RESULTS-AND-ARCHIVE-STOP.json",
+    "sha256": "7d4548c92358e12a06b0d49be4ce8602adc5898ec9fda5b1c75885532ccab146",
+    "bytes": 12393
+  },
+  "all100_results": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-current100-mask-preflight-2026-12-01/ALL100-PHYSICAL-AND330-CASE-READBACK.json.gz",
+    "sha256": "0b4a2a7805abc5e319d96026d73c43c1044bcb7aa902dcfb7734d6bdec8536cc",
+    "bytes": 89029
+  },
+  "positive_exact_core_proof": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-current100-mask-preflight-2026-12-01/two-boundary-positive-proof/DURABLE-EXACT-PROOF-HANDOFF.json",
+    "sha256": "ccd85303a43b613ffd10dcb315082b4fd9c2eb5b8b12195c7950c4588d77ad32",
+    "bytes": 14244
+  },
+  "final_raw_retention": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-current100-mask-preflight-2026-12-01/FINAL-MASK-RAW-DURABLE-RETENTION-READBACK.json",
+    "sha256": "f57ca293d136360ab0865c1b7848bba5d464a95e1f1d72ab990b269db660d811",
+    "bytes": 1592
+  },
+  "fixed_case_contract": "10 declared views x10 declared poses, physical1.16mm sheet; samefullWHITE; source/current5native and matchingback unchanged. Other200thinner and30controls remain separatelynamed. No allangle or calibratedphysicalopacityclaim.",
+  "sufficiency_partition": {
+    "original_strict_empty": 98,
+    "original_nonempty_with_additional_exact_actual_positive_core_proof": 2,
+    "unresolved_fixed_physical_cases": 0
+  },
+  "root_method_assessment": "Exact rational projection uses an inward homothetic subset of one convex complete actual Q12 straight-command capsule extruded only through its actual inwardHEIGHT. Existing forwardX qualification and emitted group/selected/affine/prism fingerprints match. A convex projection strictly containing all vertices contains each entire saved residual component. Each prism lies strictly forward of the literal stockleftface. No original residual area is rounded, ignored, or calledEMPTY.",
+  "strict_projected_clearance_lowerbounds_mm": [
+    0.038003828445794564,
+    0.03792394361830126,
+    0.038309271107945596
+  ],
+  "strict_depth_lowerbounds_mm": [
+    0.1332036234554767,
+    0.1332036234554767,
+    0.1332036234554767
+  ],
+  "all10_negative_enclosure_controls_detect_exposure": true,
+  "original_residuals_unchanged": true,
+  "independent_whole_pair_manufacturing_approval": false,
+  "adopted": false,
+  "print_authorized": false,
+  "publication_authorized": false,
+  "remaining": "Current57family/138parent consequence review including changed6556onset; currentpairHEIGHT/socket/snap/sourcepose/fit binding; final independent wholepair roles and typed package."
+}

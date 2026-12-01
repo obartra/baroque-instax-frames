@@ -1,0 +1,161 @@
+{
+  "status": "AUTHOR_COLLECTOR_EXACT_FROZEN_BINDINGS_NOT_APPROVAL",
+  "source": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-d14d-6468-unified-positive-basal-plan-2026-11-30/qualification-a091/circumscribed-coherent-return-preflight/one-body-CONTINUATION-RAW-UNAPPROVED/ACTUAL-SEGMENTAL-CIRCUMSCRIBED-RETURN-UNQUALIFIED.npz",
+    "sha256": "63533b747b22e315611c1834e7085114e9375f96bb2ac136ebbec87231e5e86f"
+  },
+  "config": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/r02-owner-and-image-label-correction/EXACT-PAIR-CONFIG.json",
+    "sha256": "68dcafa98364cffe55d4e5179719455db31e4739a0a24064774848dc623cf21a"
+  },
+  "artifacts": {
+    "front_mesh": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/FRONT-ASSEMBLY.json",
+      "sha256": "0ade7733989b3d7016b75c3f1bcfc2a52740b970fdcb41568c1aff8a7ede7313"
+    },
+    "back_mesh": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/segmental-arch/r27-even-mat-ray-derived-inset-r01/one-actual-current-pair-r01/Matching-Back-Assembled-UNAPPROVED.npz",
+      "sha256": "6468227a48b750a4b75956a0a43c590e71a24dc65d662b13c351a84ea64a9180"
+    },
+    "front_project": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/editable-corrected/Segmental-Arch-Exact-N3-Editable-CORRECTED-UNAPPROVED.3mf",
+      "sha256": "4117053338ff5b262f0c7e8374b5138001e672d02192b7c2ded1c8d5d70ff094",
+      "bytes": 35032166
+    },
+    "back_project": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-matching-back-reconstruction-2026-12-01/editable/Segmental-6468-Matching-Back-Editable-RECONSTRUCTED-UNAPPROVED.3mf",
+      "sha256": "7d830db322e363225ccea3161b69ee54ac7ada865ccdd4a1127782c995d01884"
+    },
+    "front_slice": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/native-corrected/Segmental-Arch-Exact-N3-Sliced-CORRECTED-UNAPPROVED.3mf",
+      "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+      "bytes": 38270454
+    },
+    "back_slice": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-matching-back-reconstruction-2026-12-01/native/Segmental-6468-Matching-Back-Sliced-RECONSTRUCTED-UNAPPROVED.3mf",
+      "sha256": "1413e0e7b4d376bfb5a407a4bad8e0abce9afbea6eb43f53bb5137d369ee71fc"
+    },
+    "front_gcode": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/native-corrected/Segmental-Arch-Exact-N3-Sliced-CORRECTED-UNAPPROVED.3mf",
+      "zip_member": "Metadata/plate_1.gcode",
+      "container_sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+      "sha256": "9e2d74a2d1dc96b3c3df99cd06e376ba1410b30e515d8f86d3e606e1cd230198"
+    },
+    "back_gcode": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-matching-back-reconstruction-2026-12-01/native/Segmental-6468-Matching-Back-Sliced-RECONSTRUCTED-UNAPPROVED.3mf",
+      "zip_member": "Metadata/plate_1.gcode",
+      "container_sha256": "1413e0e7b4d376bfb5a407a4bad8e0abce9afbea6eb43f53bb5137d369ee71fc",
+      "sha256": "470ea4a470cd5a57a7277ed904b54ef0d4e6e3b4fa109963fa725b8b40a161a1"
+    },
+    "front_material": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/FRONT.png",
+      "sha256": "caf91c09a76b9af7aca78341101e31c5b94bbd0a05eed62d33c985e6e3e89b58"
+    },
+    "installed": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/FRONT.png",
+      "sha256": "caf91c09a76b9af7aca78341101e31c5b94bbd0a05eed62d33c985e6e3e89b58"
+    },
+    "oblique_left": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/LOW-LEFT.png",
+      "sha256": "af2e2fcfacdf9f748522847de50967892ff52f59771fbd2e48abaab84aee6ac2"
+    },
+    "oblique_right": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/LOW-RIGHT.png",
+      "sha256": "0b6ac7d8f2e9c93b951fb7b8dc65439b0d92f9b0ae7da4a26c356eba06a35d35"
+    },
+    "bottom_edges": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/LOW-BOTTOM.png",
+      "sha256": "9552afc959f8cdcef976a133e5bbd5c5d74d3b5869f83ea362aa00a2f0fd957e"
+    },
+    "critical_sections": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/r02-owner-and-image-label-correction/CRITICAL-SECTIONS.json",
+      "sha256": "51b1d4f0900fe1c3ef6f1cee3bdd4d5a7585fc2a6ec736924ea4aab6e14a4d8a"
+    },
+    "toolpath_critical": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/CRITICAL-NATIVE-PATHS.json",
+      "sha256": "32902da3a057734953d53793269aafdc8bc36eee53defb2e62eccd753465bb3d"
+    }
+  },
+  "neutral_views": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/FRONT.png",
+      "sha256": "50c107ed286efbbf546501d2fb339adf87e5fb0b3d6b7cd06813f7c1760d2291"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/LOW-RIGHT.png",
+      "sha256": "ed5e4d8849f694ee1d71d887764dc129ccf67bc58db5b224ab71955e2dc92918"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/LOW-LEFT.png",
+      "sha256": "44b4cde72593a17357a203b38afa31c6806e4f8f5a6230e5db086b12a1988e4a"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/LOW-BOTTOM.png",
+      "sha256": "859559a8f24bd401e0afaf8dde9c7f20be3f98af900733cb4a7c47e052f54f0a"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/REAR.png",
+      "sha256": "2bd92c810f99f623e0f9ed2745f0e0e7614ece01ac94b618a4c2e5bff8f06aa9"
+    }
+  ],
+  "intended_views": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/FRONT.png",
+      "sha256": "caf91c09a76b9af7aca78341101e31c5b94bbd0a05eed62d33c985e6e3e89b58"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/LOW-RIGHT.png",
+      "sha256": "0b6ac7d8f2e9c93b951fb7b8dc65439b0d92f9b0ae7da4a26c356eba06a35d35"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/LOW-LEFT.png",
+      "sha256": "af2e2fcfacdf9f748522847de50967892ff52f59771fbd2e48abaab84aee6ac2"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/LOW-BOTTOM.png",
+      "sha256": "9552afc959f8cdcef976a133e5bbd5c5d74d3b5869f83ea362aa00a2f0fd957e"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/intended-material-views-v2/REAR.png",
+      "sha256": "9ebb909cbc530460cdeb142f36d77156cb8f83f7dc7df91f2d9b31c29613edfe"
+    }
+  ],
+  "scoped_review_evidence": {
+    "historian": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-pair-independent-historian-2026-12-01/FROZEN-REVIEW.json",
+      "sha256": "9c148c9bdd84a5ba238cf094b166e9be78ef28b8205a45df56d3e985c184792b"
+    },
+    "sculpture": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-pair-independent-sculpture-2026-12-01/FROZEN-REVIEW.json",
+      "sha256": "fc8f88889bf20d3558dd98d55ade34d9b6a789d477276df734f11f45c90f64c8"
+    },
+    "sculpture_sections": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-pair-independent-sculpture-2026-12-01/SECTION-ADDENDUM.json",
+      "sha256": "a6a1cb082d786f989ec91fec2bea5c593e2dbdcdaa81d4662f93b470050b3ffe"
+    },
+    "sculpture_material": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-pair-material-independent-2026-12-01/MATERIAL-ADDENDUM.json",
+      "sha256": "be4502c7138f07c70ee533e8751907939cff0cc3d84a25aa0589ec6ecc3bc446"
+    },
+    "manufacturing": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/INDEPENDENT-CURRENT-PAIR-MANUFACTURING-REVIEW.json",
+      "sha256": "78dffe945845a475e7d98d11954941686b433721c51958f92a3368bd1af57e56"
+    }
+  },
+  "current_source_identity_descriptor": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/current-goal-progress-2026-11-28/current-trial-subjects-r01/segmental-arch.json",
+    "sha256": "5cd176b5f867f84fa2143f4153d83a0726d0fdeb553633a0a13b6d43f1231c14"
+  },
+  "author_front_handoff": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-N3-package-reconstruction-2026-12-01/FRONT-RECONSTRUCTION-AUTHOR-HANDOFF.json",
+    "sha256": "6123a6f0b61c6c015ef29ebb4ecdc3c19d66e191d494628c5b8ab6f3b09cd0ec"
+  },
+  "author_back_handoff": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-matching-back-reconstruction-2026-12-01/BACK-RECONSTRUCTION-AUTHOR-HANDOFF.json",
+    "sha256": "3d8822aaa2c7b066803249c9b44bcb67a9ad28696a49e2383657c3b103afa8dc"
+  },
+  "owner_and_image_correction": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/r02-owner-and-image-label-correction/LAYOUT-OWNER-AND-IMAGE-CORRECTION.json",
+    "sha256": "0c6dcf5b1c19959f229648231103bf0b14e2034d1927bb209c6d74f3c63bfe97"
+  }
+}

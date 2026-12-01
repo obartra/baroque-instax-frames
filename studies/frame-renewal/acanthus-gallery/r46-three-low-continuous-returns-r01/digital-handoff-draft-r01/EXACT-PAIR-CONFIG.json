@@ -1,0 +1,241 @@
+{
+  "design_id": "acanthus-gallery",
+  "revision": "r46-three-low-continuous-returns-r01",
+  "scope": "Exact current digital production pair; decisions require independent current reports.",
+  "source": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/one-approved-connected-reverse-r01/Master-Complete-Collar-Reverse-DIAGNOSTIC-UNAPPROVED.npz",
+    "sha256": "67b1d12052ecc667a30f0be9160325c1ef3d6a813630e18dc07b8988594bd9a2"
+  },
+  "source_role": "R37 reviewed sculptural master derived from AI source; not an untouched period object or raw Meshy identity.",
+  "raw_source_index": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r22-film-sized-moulded-rail-concept-r01/RAW-SOURCE-INDEX.json",
+    "sha256": "8b5e2cd1f097a96afee628d5bc03299b93b4c6a70298cc7e12b72fca5c771d8a"
+  },
+  "front": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/Production-Gray-Black-Literal-All-Faces.npz",
+    "sha256": "faaf86b3c94c6b5c8903dafc86fe35bfd655216deb78afd30661c3c3e7785cbf"
+  },
+  "canonical_reference_only": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/one-actual-bed-spine-batch-r01/Front.npz",
+    "sha256": "d6cb99d9c7b0d4dc407e6a9dd837aa6802fe30716b01cec3b99caf17e47726bd"
+  },
+  "front_parts": {
+    "Front-Gray": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/one-actual-bed-spine-batch-r01/Front-Gray.npz",
+      "sha256": "1089f9fba99735185b3c8b85b423b22e84f6eb21c3bcb1f6cfcc9dde366bae3a"
+    },
+    "Front-Black": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/one-actual-bed-spine-batch-r01/Front-Black.npz",
+      "sha256": "1ddb4091c237a2e8b8e8e8d97ee4751cd7346b8536babee59ce1d3709fafd381"
+    }
+  },
+  "back": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/one-matched-pair-r01/carrier-remnant-retirement-r01/Matching-Back-Assembled.npz",
+    "sha256": "3c57e99eeb30d4a544a40ff331248928fd5f5a44e8092c9e68e909e6c6ce13de"
+  },
+  "back_print_pose": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/one-matched-pair-r01/carrier-remnant-retirement-r01/Matching-Back-PrintPose.npz",
+    "sha256": "f5b2aa0f9b1c3f10b82e9617fcbbf8c1aa03a6a5359979255ab4971d6639a1e3"
+  },
+  "source_to_installed_4x4": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "front_source_to_native_translation_mm": [
+    128,
+    128,
+    0
+  ],
+  "back_source_to_installed_translation_mm": [
+    0,
+    0,
+    -0.04
+  ],
+  "back_native_to_installed_translation_mm": [
+    -128,
+    -128,
+    -3.64
+  ],
+  "back_seat_derivation": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/CURRENT-NATIVE-SEATING-PROSPECT-r02.json",
+    "sha256": "18426ceeea3db5bb5033ba89fa5195a5d850b2599592b7c724cd504f01a6850f"
+  },
+  "photo_room_mm": [
+    86.3,
+    54.3,
+    1.2
+  ],
+  "photo_room_xy_wkt": "POLYGON ((40.3329427572087 -29.855272425062978, 40.3329427572087 24.44472757493702, -45.9670572427913 24.44472757493702, -45.9670572427913 -29.855272425062978, 40.3329427572087 -29.855272425062978))",
+  "sheet_mm": [
+    86,
+    54
+  ],
+  "sheet_center_xy_mm": [
+    -2.8170572427912965,
+    -2.705272425062981
+  ],
+  "image_mm": [
+    62,
+    46
+  ],
+  "image_center_xy_mm": [
+    1.1829427572087035,
+    -2.705272425062981
+  ],
+  "socket_sites": [
+    {
+      "name": "left_scroll_root",
+      "xy": [
+        -49.5,
+        -4.3787956922518205
+      ],
+      "rotation_deg": 0
+    },
+    {
+      "name": "right_running_rail_root",
+      "xy": [
+        46.5,
+        10.62120430774818
+      ],
+      "rotation_deg": 0
+    },
+    {
+      "name": "bottom_running_rail_root",
+      "xy": [
+        3.5,
+        -34.37879569225182
+      ],
+      "rotation_deg": 0
+    }
+  ],
+  "original_profile_helpers": [
+    {
+      "path": "source/build_catalog.py",
+      "sha256": "4b6dca97002663f3aeec39c80560c16f9cd4a677ad4b0287d25c59dd5821c3c4"
+    },
+    {
+      "path": "studies/frame-renewal/author-toolkit-r06/pair_geometry.py",
+      "sha256": "d0038f2e1477a563ed5d900b5b3d34840566f511ef2e10612b5efcc66ff8da86"
+    }
+  ],
+  "back_geometry_unchanged": true,
+  "assembly_and_actual_path_check": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-r46-independent-current-manufacturing-2026-11-28/CURRENT-EXACT-NATIVE-PAIR-INTERFACE.json",
+    "sha256": "d545aa28d73e1de341292e062d4e992b8885c1c1d12102b8ee3713f817d771b3"
+  },
+  "nominal_mat": {
+    "borders_mm": [
+      6.820781905501875,
+      6.820781905501875,
+      6.820781905501875,
+      6.820781905501875
+    ],
+    "tolerance_mm": 0,
+    "basis": "Quiet architectural rectangular opening minus aperture, equal nominal inset; actual ornamental overlap is separate.",
+    "quiet_xy_bounds_mm": [
+      -35.93521120413029,
+      -26.743004603935304,
+      35.3010967185477,
+      21.332459753809342
+    ],
+    "aperture_xy_bounds_mm": [
+      -29.114429298628416,
+      -19.92222269843343,
+      28.480314813045823,
+      14.511677848307468
+    ],
+    "height_mm": 0.36,
+    "construction_contract": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/matched-pair-preflight-r02/CORRECTED-CONSTRUCTION-CONTRACT.json",
+      "sha256": "06f39724b23e556f397c29fad2671f4e287ebca9e4346eb75a2b56a8e5973e99"
+    }
+  },
+  "process": {
+    "printer": "Bambu Lab P2S",
+    "nozzle_mm": 0.4,
+    "first_layer_mm": 0.2,
+    "detail_layer_mm": 0.08,
+    "filaments": [
+      "Gray PLA",
+      "Black PLA"
+    ],
+    "gray_through_TOP_mm": 0.36,
+    "first_black_TOP_mm": 0.44,
+    "one_height_transition": true,
+    "back": "Black PLA",
+    "supports": false,
+    "PETG": false,
+    "tower": false,
+    "raft": false,
+    "brim": false,
+    "nozzle_print_C": 220,
+    "bed_print_C": 55,
+    "front_sparse_infill_percent": 15,
+    "back_sparse_infill_percent": 100,
+    "front_process": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/native-one-trial-r01/PROCESS-TRIAL.json",
+      "sha256": "94a7188c5fdc8dcce5694573daeaee9c7a7d5c5aea4b146f1d248312eb9595b1"
+    },
+    "front_source_readback": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/native-one-trial-r01/SOURCE-READBACK.json",
+      "sha256": "7ab398f53e74ba1d8ba6fd089b1af08ebd6e09187a60cd172e5b09552cbc552a"
+    },
+    "back_native_handoff": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/AUTHOR-CURRENT-BACK-NATIVE-HANDOFF.json",
+      "sha256": "a7270d6a0b8e2bf1a094d8c3d9d9932fe5c0d6301acbd216f89cfabf537dc29c"
+    }
+  },
+  "current_geometry_handoff": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/CURRENT-HANDOFF.json",
+    "sha256": "1a82f23ad4d2661c898bf7066ca4752300342045089b12372940b773b8c39b0e"
+  },
+  "production_literal_accounting": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/PRODUCTION-LITERAL-ARRAY-ACCOUNTING.json",
+    "sha256": "579e261a6854c7dda7805c7ab70ab2e51cad7a67dfd6ae02b678b1734331d94a"
+  },
+  "actual_production_supplement": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/ACTUAL-PRODUCTION-PAIR-EVIDENCE-SUPPLEMENT.json",
+    "sha256": "1b7535839d2b7214a7b0599c98ef0659087051df72f76e75db303784f2671430"
+  },
+  "installed_views": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-installed-pair-views-r01/MANIFEST.json",
+    "sha256": "bad31b8c1744301f2432b7119239e151c9632b3461656002c262cec2030ecc4c"
+  },
+  "finite_optical_domain": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/ACTUAL-PRODUCTION-SEATED-OPTICAL-CONFIG-r02.json",
+    "sha256": "674eafdb5a79085274566fdb6deeb9e603cf4947ae562281258736774a77060f"
+  },
+  "finite_optical_result": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-production-seated-optical-r02/result/REPORT.json",
+    "sha256": "87e902ea36b119420cef41a0d7cbf2560ae0b09adb8ab33dcd07e011e68d5462"
+  },
+  "size_selection_scope": "Selected 120mm source width; approximately69.54% frontal photograph. No global minimum proven; not a strict70% claim.",
+  "producer": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/build_current_factory_inventory.py",
+    "sha256": "f02cfa3959e34b16ce8f0ad0b2af134649c19c95c81efb617f0442f3502acba2"
+  },
+  "print_authorized": false,
+  "publication_authorized": false
+}

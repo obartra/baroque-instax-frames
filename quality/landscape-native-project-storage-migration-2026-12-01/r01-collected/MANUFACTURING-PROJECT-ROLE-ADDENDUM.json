@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "design_id": "landscape-oval",
+  "revision": "r46-two-continuing-form-underside-returns-r01",
+  "claim": "period_inspired",
+  "criterion": "manufacturing",
+  "role": "manufacturing",
+  "decision": "PASS",
+  "blockers": [],
+  "subjects": {
+    "source": "36e132a2775cc6c62d769ba603242f38b482a1b3b08cae2ec6b64b98d21e2745",
+    "config": "da98b437b6a440ad79b4bd3efea762a741282b9ecadb8311255d258ac3511ff6",
+    "front_mesh": "aa166f89556a931c66a2db84b59db3f1abd450152f1ddb9389225225585fbb4d",
+    "back_mesh": "4c5980752c459875b773539a80a411feb370d6cec978fa07dcbc2461745c56d8",
+    "front_material": "266e57ba72a2a367c279f13b5dd43c867108c06a2c708dab327730cb7ec42a30",
+    "oblique_left": "771561d303042e1c715116f739726589d54a91e85a9e6eacb6a9677014539eba",
+    "oblique_right": "7b68320c86ce25d10bbcc04de2cf8b4eeed127f1be34fca658e99f31fa3213a6",
+    "bottom_edges": "275daf11972ca6cbcfcae064f02a5e3bc12d69891e8af12712acacac7d1b385f",
+    "installed": "266e57ba72a2a367c279f13b5dd43c867108c06a2c708dab327730cb7ec42a30",
+    "critical_sections": "e13cde8d3ace8178bf99012e9e7fdfdc77a0a5de31ed86a0a3e440aef4138cd8",
+    "front_project": "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360",
+    "back_project": "8444cbc6742c23c61e47bd23f32aedcca21ef0e3e541f08b8909a816f150a6cc",
+    "front_slice": "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360",
+    "back_slice": "8444cbc6742c23c61e47bd23f32aedcca21ef0e3e541f08b8909a816f150a6cc",
+    "front_gcode": "bf69d418a8fed085538461372a19f801a69f7b45e8667a917aa04cafa30b6a93",
+    "back_gcode": "a0e015abe5ebfb7f9869d5d08096140c39f566143d77883d287b2725a5994055",
+    "toolpath_critical": "43101b83b7b2e7b75d04917b8d8ec09eb794160483085bfaa9e631f5c0fbc4ee"
+  },
+  "reviewer": "/root/segmental_final_appearance_and_mat; independent project/native role-continuity reviewer, not original Landscape geometry/native author",
+  "addendum_kind": "Exactunchangednative project-role identity adoption only",
+  "scope": "PASS solely for adopting the exact existing fullnative as currenteditableproject as well as current slice. Original exactdigital manufacturing review remains adopted unchanged at its own bounded scope/limits. No newgeometry/nativepath/physical approval.",
+  "adopted_original_criterion_report": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-r46-independent-current-native-manufacturing-2026-11-27/factory-attestations-r02/manufacturing.json",
+    "sha256": "e0c6c801dc45449ab170463bf21c8a5274fbc81a0d6a358f84743db6bf2144d2",
+    "bytes": 7481
+  },
+  "independent_continuity_readback": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-native-project-storage-migration-2026-12-01/r01-collected/INDEPENDENT-PROJECT-NATIVE-CONTINUITY.json",
+    "sha256": "f8536c9224590e8558e9c7429217c3ed77d91e08ae11d186f1dd9ccc057c401a",
+    "bytes": 11097
+  },
+  "changed_subjects": {
+    "front_project": [
+      "c83cb83656cce65b4dfb40120bea6eab8de1b0d0c98f088963f452dc389d2a07",
+      "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360"
+    ],
+    "back_project": [
+      "f18c038f316267f82036f15c7cd9238eebe8ffec75e8a1d9590cc25e0f53ec79",
+      "8444cbc6742c23c61e47bd23f32aedcca21ef0e3e541f08b8909a816f150a6cc"
+    ]
+  },
+  "findings": [
+    "Both originalunsliced inputvertices andfaceindices reproduceexactly from retained float64masters, with explicitback+3.6Z resource pose and literalcomponent/build metadata. No exact geometryrecord lost.",
+    "Native fullarchivesunchanged, eachretainsone normalpart/fullmodel, actualpose,643settings, matchingevents and exactembeddedGcode. Newprojectrolespointto thesealreadyreviewed nativehashes; all othercurrentsubjects unchanged.",
+    "Original637inputsettings/metadata/skeleton remain outside stagingcontainers. Nativefloat32 is not master; all original collapse/finish/physical limits persist.",
+    "No fresh fullrender orsource/nativeconstruction is needed for an identity role adoption."
+  ],
+  "original_scoped_findings_and_risks_unchanged": {
+    "scope": "Bounded exact digital manufacturing review and seven scoped checks. No historian/sculpture-role approval, universal zero-start guarantee, calibrated print or publication approval.",
+    "findings": [
+      "Two actionable continuing-source voids are resolved by useful finite lower-stock routes and anchored actual current complete walls. Remaining source-present internal/crest/edge starts and bridge exceptions receive individual complete-parent/source/ancestry dispositions in the frozen report. No additional source filler, wholefill or settings grid is indicated by this review.",
+      "Current bound whole front/installed material/left and right low views/bottom edges and complete local source/native features were examined. Full intended upper forms and outside voids remain visible within this manufacturing evidence; this is not a replacement for independent current sculpture/history gates.",
+      "Current source\u2192native float32 face collapses remain explicitly inventoried; literal source equality is not blanket native fidelity. Current nominal roof/slot/room checks and finite masking results have the scopes stated in the seven reports."
+    ],
+    "strongest_counterexample": "Parent 1733 TOP .92 is an actual 8.01559 mm floating shell; nearest whole-parent preceding gap .1446266 mm. Whole older ink is at TOP .68, not .76/.84. Source lower stock and later same-course join/next-course growth make this a bounded buried native-omission/adhesion/droop risk, not an erased warning.",
+    "native_warning_exact": "It seems object Landscape R46 two finite root returns Gray then Black UNAPPROVED has floating regions. Please re-orient the object or enable support generation.",
+    "remaining_whole_no_prior_components": 3,
+    "remaining_start_flags": 246,
+    "residual_physical_risks": [
+      "Buried .92 native shell adhesion/droop; bounded internal infill/gap omissions and bridge termination finish; terminal crest finish.",
+      "Uncalibrated nominal bead/bridge contact, printed dimensional/thermal variability, roof integrity, spring force/fatigue and film-stock variation."
+    ],
+    "size_scope": "Fixed current 140.79868 mm width and ~70.1876% declared image area exercised; smallest_proven_feasible false.",
+    "authorization": {
+      "physical_print_approved": false,
+      "print_authorized": false,
+      "publication_authorized": false
+    }
+  },
+  "limits": [
+    "This addendum does not rerun or expand original quality conclusions. It independently establishes exactartifact/model/settings/sourcecontinuity for the storage role change.",
+    "Supports-off, nominalbead/bridge assumptions, 3whole no-prior components and246startflags, buried.92shell, terminalfinish, printedfit/spring/roof/thermal/film risks remain as originally reported. No zeroisland/allbead/physicalsuccess claim.",
+    "Historical reports remain unchanged; retiredstagingfilepresenceaudit will not bereplayable from itsformerfile path. Current successor audit uses fullnative as bothcurrentproject/slice."
+  ],
+  "print_authorized": false,
+  "publication_authorized": false,
+  "physical_acceptance": false
+}

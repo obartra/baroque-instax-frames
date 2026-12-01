@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "design_id": "cushion-cartouche",
+  "revision": "r64-native-owned-g1-short-foot-r01",
+  "claim": "period_inspired",
+  "criterion": "concealed_front_sockets",
+  "role": "independent_engineering",
+  "reviewer": "/root/cushion_r64_current_manufacturing",
+  "reviewer_independent_of_geometry_and_native_project_author": true,
+  "decision": "PASS",
+  "blockers": [],
+  "subjects": {
+    "front_mesh": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57",
+    "front_gcode": "a03d50401bfb792b48a4adbf60726dfc86f61753850013c8e4c678a34194544d",
+    "critical_sections": "8b0637844a7732c2526989d22e6f153cd89130358203670184d77c7f6733040f",
+    "toolpath_critical": "7e21dd93ac7a2a01917a7cd7b821cf48cb0d23a03c8f77b04d31e3005bee51a4"
+  },
+  "scope": "Currentexactconfigured digitalplanninghandoff, boundedcriterion describedbelow; notprototype/physical/printorpublicationapproval.",
+  "utc": "2026-11-29T08:05:32.165160+00:00",
+  "observation": "All3original rear-entrysocket sites areexact(-2,42),(-42.5,-33),(37,-31); fullclosedsource roofs remain belowvisibleface. Selectednativecentersremainopen belowroof through4.60; all3full4.3x2.4mmroofrectangles have0missingnativeinkatTOP4.76. Selected318actualheightfront/backmatingprisms atfull6x4mm envelopes show0nominalintersection ineachsite.",
+  "comparison_to_target": "Originalblindholes/closedroofs retained; noT/keyhole design or support/modelrefill substituted. Fullsourcewall residuals retained; no signed-volume blanketemptyclaim.",
+  "reason": "Source/currentnative/actualheightmating evidence jointlyestablish bounded digitalcavityandroof function. SourceBoolean/nonaffine residues andnativefringes remainraw ratherthan beingdeleted.",
+  "counterexample": "Nominalcavityfringe ingress existsinrawmeasurement; sourcecavityBoolean isnotdeclaredexactlyempty. Matedprism clearance andopen-center/roofchecks controlthisboundedpass.",
+  "remaining_action": "Inspectactualsocketroof finish and insertion/removal afterauthorizedprint; no force/retentionclaim.",
+  "evidence": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/NATIVE-PAIR-REPLAY-TERMINAL.json",
+      "sha256": "ce4ac425af4fc69f29be42798f0141600a4d9b56939f50e48605919d55ef4f47"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/ALL318-DIAGNOSTIC-MATED-SNAP-PRISMS.json.gz",
+      "sha256": "03f0d79695e0bf9cd7963562122c4e72501f6dc2b40b0a5b45dcde1c69a7ee0a"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/ALL192-DIAGNOSTIC-SOCKET-CENTER-AND-ROOF-COURSES.json",
+      "sha256": "5dea1a0fbcabd7c53eb8635142c312a21c936f57e8aa7d49789c4eef9a1c3343"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-assays-r01/SOURCE-WALL-ROOF-PREFIX.json",
+      "sha256": "e23879cce4cf7e3939acb59cb4591481589ef8714eb7707c40786e9eba9d3d01"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/SAVED-RESIDUAL-ALL-COMPONENT-COORDINATES.json",
+      "sha256": "4f44a879440b67f96eb030abcb4dbd82cb70a3ab933d9cd685cfc23bd5a77f7b"
+    }
+  ],
+  "draft": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/FACTORY-HANDOFF-DRAFT.json",
+    "sha256": "8bcce6a69530e2fe0bc43d13318d314fda6a5049f851e2b0ff56caab4d12ae26"
+  },
+  "config": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/EXACT-PAIR-CONFIG.json",
+    "sha256": "1e14808fd16290cecc2fdc0100ec5a4f40daf3d305d466e3ecea1c23b8aa9bb3"
+  },
+  "prior_current_review": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/GAIN-AND-RISK-REVIEW.json",
+    "sha256": "5ef7951f0d12fe0d602529a01642491bd63b56143c0125f78660a76df20f9166"
+  },
+  "baseline_REVISE": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-current-manufacturing-2026-11-28/REVIEW.json",
+    "sha256": "22616a1a62c14a7a014e7fc8be8ea9c91f2ba16fc8d57068a72e1004088f82a5"
+  },
+  "least_certain_region": "Actualphysicaladhesion/finefinishandforces; nominal1.16mmfilmstockmeasurement; these arenotassertedbythisdigitalcriterion.",
+  "limits": [
+    "Boundeddigitalengineeringonly; physicaladhesion/finefinish/bridging/snapforces/filmthickness/userpermission remainINSUFFICIENT EVIDENCE.",
+    "Baseline15%gyroid native70b32f67\u20269f0b remainsREVISE; thisselection binds differentnativea74cf0fe\u202667bb.",
+    "NominalfilmPASSislimitedto100finite1.16mmcases; thin-stresscounterexamples remain.",
+    "Nominalmatpass doesnotcertify continuousactualcarvedwidthorzerophysicalerror.",
+    "No geometry/projectedit,reslice,printeractionorpublication performed fortheseattestations."
+  ],
+  "print_authorized": false,
+  "publication_authorized": false,
+  "physical_acceptance": "INSUFFICIENT EVIDENCE",
+  "user_permission": "INSUFFICIENT EVIDENCE"
+}

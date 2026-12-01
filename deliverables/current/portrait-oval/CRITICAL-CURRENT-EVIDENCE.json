@@ -1,0 +1,40 @@
+{
+  "status": "CURRENT_REFERENCE_BUNDLE_NOT_AN_APPROVAL",
+  "mat_provenance": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-delivery-metadata-2026-12-01/SAVED-MAT-AND-APERTURE-PROVENANCE.json",
+    "sha256": "4870bb700f5e60fc3f0208b70df04fb70702e01bd000c79b53b937187eb60f8f",
+    "bytes": 6517
+  },
+  "current_pair_functional_and_mask": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-current-pair-qualification-plan-2026-12-01/FROZEN-CURRENT-PAIR-FUNCTIONAL-AND-MASK-HANDOFF.json",
+    "sha256": "984e30f3b4e655b181436df92aeb65dea259564eb9451eed0e0f6cc41145e20f",
+    "bytes": 14320
+  },
+  "front_native_handoff": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/FROZEN-EXACT-R06-TEN-NORMAL-FVSOFF-NATIVE-HANDOFF.json",
+    "sha256": "e33a84253842a372371294c1b031483b700727e361de195ae877c8512d4f135b",
+    "bytes": 20117
+  },
+  "back_native_handoff": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-unchanged-r02-back-current-native-2026-12-01/FROZEN-CURRENT-R02-BACK-NATIVE-HANDOFF.json",
+    "sha256": "f5ac0bc388db5f9dbc86e8d3c41cb76c80049ddd42f99b2670812689f2383797",
+    "bytes": 18882
+  },
+  "front_raw_record_map": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/CURRENT-RAW-RECORD-ARCHIVE-MAP.json",
+    "sha256": "f039d295b2cb2b4e42046fdc9f4d2c2333ac4c5e75ad94de7d0182b3cf9145f1",
+    "bytes": 19262
+  },
+  "photo_visibility": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-current-whole-photo-projective-area-2026-12-01/SUMMARY.json",
+    "sha256": "16b3b1b38cfc2322c02709028549f024a7d7679b2cb105b947b66c58130f380f",
+    "bytes": 6599
+  },
+  "photo_report_cap_correction": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-current-whole-photo-projective-area-2026-12-01/SAVED-RESULT-CAP-CORRECTION.json",
+    "sha256": "f1aa1ee4f7a18fa5ef10b1bb0778ca34c26ff6b707a336c71c4a74d735cee204",
+    "bytes": 1422
+  },
+  "manufacturing_status": "PENDING14orderedbridgebank proof and final independent manufacturing reconciliation. Mask/pair evidence does not erase front41family/87parent conditional risks.",
+  "scope": "Native187pairs/hardware/180mask are exact scoped records, not global/physical acceptance. No print/publication."
+}

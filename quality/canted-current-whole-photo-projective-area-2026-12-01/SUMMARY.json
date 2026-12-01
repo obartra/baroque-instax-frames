@@ -1,0 +1,86 @@
+{
+  "status": "CURRENT_F64_ACTUAL_SOURCE_FULL_ORTHOGRAPHIC_POSITIVE_PROJECTION_MEASUREMENT_NOT_PHYSICAL_OR_ALL_VIEW_CERTIFICATE",
+  "coordinate_contract": "Allsixfront+6fbackalreadyinstalledidentity; projectedallpositiveareafacetsaboveactualreferenceimageplane; no backfaceculling or source tolerance",
+  "image_source": {
+    "id": "virtual-image",
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-corrected-taper-primary0-one-back-2026-12-01/DISPLAY-ONLY-VIRTUAL-IMAGE.npz",
+    "sha256": "71d06519e9a5a1705ed1add04d66eba6ac255482ee546e500f4ebc109b7d359d",
+    "color": [
+      0.37,
+      0.5,
+      0.54
+    ]
+  },
+  "image_top_plane_mm": -0.03899000000000014,
+  "photo_bounds": [
+    -31.0,
+    -23.0,
+    31.0,
+    23.0
+  ],
+  "full_photo_area_mm2": 2852.0,
+  "visible_photo_area_mm2": 2258.1687302484465,
+  "visible_photo_percent": 79.17842672680388,
+  "positive_opaque_cover_mm2": 593.8312697515539,
+  "seconds": 0.35956245800480247,
+  "no_area_threshold": true,
+  "geometry_unchanged": true,
+  "limits": [
+    "Float64 GEOS overlay of exactsourcecoords, not exact rational arithmetic or physical deposited silhouette",
+    "Nominal fullsource surface visibility, not native toolpath or lowview film masking",
+    "No global matwidth certificate or user proportion approval"
+  ],
+  "print_authorized": false,
+  "publication_authorized": false,
+  "part_counts": [
+    {
+      "id": "front0",
+      "faces": 1125154,
+      "all_positive_projected_facets_participated": 7107,
+      "projection_WKB_SHA256": "a2e8736554b8f7fa52b97815fd1aea7383f063a25cc41cc85ced985797a049e3",
+      "projection_area_mm2": 593.8312697515539
+    },
+    {
+      "id": "front1",
+      "faces": 9258,
+      "all_positive_projected_facets_participated": 0,
+      "projection_WKB_SHA256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "projection_area_mm2": 0.0
+    },
+    {
+      "id": "front2",
+      "faces": 21850,
+      "all_positive_projected_facets_participated": 0,
+      "projection_WKB_SHA256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "projection_area_mm2": 0.0
+    },
+    {
+      "id": "front3",
+      "faces": 27374,
+      "all_positive_projected_facets_participated": 0,
+      "projection_WKB_SHA256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "projection_area_mm2": 0.0
+    },
+    {
+      "id": "front4",
+      "faces": 11986,
+      "all_positive_projected_facets_participated": 0,
+      "projection_WKB_SHA256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "projection_area_mm2": 0.0
+    },
+    {
+      "id": "front5",
+      "faces": 96,
+      "all_positive_projected_facets_participated": 0,
+      "projection_WKB_SHA256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "projection_area_mm2": 0.0
+    },
+    {
+      "id": "newback",
+      "faces": 66954,
+      "all_positive_projected_facets_participated": 0,
+      "projection_WKB_SHA256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "projection_area_mm2": 0.0
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "status": "SUPPORTED_UNCHANGED_FULL_NATIVE_AS_EDITABLE_PROJECT_AND_SLICE",
+  "design_id": "cushion-cartouche",
+  "reviewer": "/root/segmental_final_appearance_and_mat",
+  "independent_of_original_geometry_and_native_author": true,
+  "scope": "Storage/project-role continuity only, no new geometry/path/fit/history/sculpture/physical decision.",
+  "original_handoff": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-r01-current-collector/FACTORY-HANDOFF-EMBEDDED-OUTPUTS.json",
+    "sha256": "435469ffb5ccc8b211fa93970954846889bdbc5aa2ecf0e3556df9d4d0dab842",
+    "bytes": 20424
+  },
+  "master_recovery": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-native-project-storage-migration-2026-12-01/r01-collected/EXACT-HIGHPRECISION-INPUT-RECOVERY.json",
+    "sha256": "de8345f28e756ffbe23fadfbe5e008c8e5172cfff03cdfcc77a2735bbf0d1a23",
+    "bytes": 10572
+  },
+  "natives": [
+    {
+      "side": "front",
+      "archive": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/native/Process-Trial-Sliced-UNAPPROVED.3mf",
+        "sha256": "7d57264f793e06aa76461909717edc2eb624cdf956243354455f80eb83d7c17a",
+        "bytes": 44956593
+      },
+      "normal_part_count": 1,
+      "actual_full_model_counts": [
+        {
+          "member": "3D/Objects/object_1.model",
+          "id": "1",
+          "vertices": 1048157,
+          "triangles": 2096730
+        }
+      ],
+      "normal_part_metadata": [
+        {
+          "object_id": "2",
+          "object_metadata": {
+            "name": "Cushion R64 short native-owned foot Gray through mat then Black UNAPPROVED",
+            "extruder": "1",
+            "null": null
+          },
+          "parts": [
+            {
+              "attributes": {
+                "id": "1",
+                "subtype": "normal_part",
+                "uuid": "5d63b08d-7e50-42ad-9b63-325bcb111f2c"
+              },
+              "metadata": {
+                "name": "Cushion R64 short native-owned foot Gray through mat then Black UNAPPROVED",
+                "matrix": "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1",
+                "source_file": "Full-Front-R64-UNAPPROVED.npz",
+                "source_object_id": "-1",
+                "source_volume_id": "-1",
+                "source_offset_x": "0.020160675048828125",
+                "source_offset_y": "2.0450916290283203",
+                "source_offset_z": "6.1395077705383301"
+              }
+            }
+          ]
+        }
+      ],
+      "build_items": [
+        {
+          "objectid": "2",
+          "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00000002-b1ec-4553-aec9-835e5b724bb4",
+          "transform": "1 0 0 0 1 0 0 0 1 128.020161 130.045092 6.13950777",
+          "printable": "1"
+        }
+      ],
+      "component_resources": [
+        {
+          "object_id": "2",
+          "components": [
+            {
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+              "objectid": "1",
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010000-b206-40ff-9872-83e8017abed1",
+              "transform": "1 0 0 0 1 0 0 0 1 0 0 0"
+            }
+          ]
+        }
+      ],
+      "settings_count": 643,
+      "settings_member_sha256": "da98c3e256f448d0a9344717af4fbb554e8ec1acc141aece983fdcb9865d896f",
+      "native_settings_delta_from_input": {
+        "inherits_group": [
+          null,
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "cross_part_color_penetration": [
+          null,
+          "1"
+        ],
+        "seam_embedded_headroom": [
+          null,
+          "0"
+        ],
+        "effect_plate_temp": [
+          null,
+          [
+            "45"
+          ]
+        ],
+        "effect_plate_temp_initial_layer": [
+          null,
+          [
+            "45"
+          ]
+        ],
+        "filament_dev_chamber_drying_time": [
+          [
+            "12.0",
+            "12.0"
+          ],
+          [
+            "12",
+            "12"
+          ]
+        ],
+        "version": [
+          "02.09.01.70",
+          "02.09.02.62"
+        ],
+        "filament_map_2": [
+          null,
+          [
+            "1"
+          ]
+        ]
+      },
+      "input_and_native_events_equal": true,
+      "exact_gcode": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/native/Process-Trial-Sliced-UNAPPROVED.3mf",
+        "sha256": "a03d50401bfb792b48a4adbf60726dfc86f61753850013c8e4c678a34194544d",
+        "zip_member": "Metadata/plate_1.gcode",
+        "container_sha256": "7d57264f793e06aa76461909717edc2eb624cdf956243354455f80eb83d7c17a"
+      },
+      "all_crc_valid": true,
+      "scope": "Existingcurrentnative bytes/poses/settings/Gcode readback. Sourceindices/collapse/normalreadback retained inexistingCushioncurrentheight-source report archived without newcomputation; nativefloat32 notlosslessmaster."
+    },
+    {
+      "side": "back",
+      "archive": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/Process-Trial-Sliced-UNAPPROVED.3mf",
+        "sha256": "b57705ceb7379295152e17448e2ca2f82a844aeff4dd92ca352a9bbba72ca3fd",
+        "bytes": 1622709
+      },
+      "normal_part_count": 1,
+      "actual_full_model_counts": [
+        {
+          "member": "3D/Objects/object_1.model",
+          "id": "1",
+          "vertices": 39488,
+          "triangles": 79012
+        }
+      ],
+      "normal_part_metadata": [
+        {
+          "object_id": "2",
+          "object_metadata": {
+            "name": "Cushion-R21-Back UNAPPROVED LOCAL DIAGNOSTIC",
+            "extruder": "1",
+            "null": null
+          },
+          "parts": [
+            {
+              "attributes": {
+                "id": "1",
+                "subtype": "normal_part",
+                "uuid": "16cc76b2-68db-4984-8947-95f1211a8e43"
+              },
+              "metadata": {
+                "name": "Matching-Back-Legacy-Snaps.npz",
+                "matrix": "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1",
+                "source_file": "Matching-Back-Legacy-Snaps.npz",
+                "source_object_id": "-1",
+                "source_volume_id": "-1",
+                "source_offset_x": "-2",
+                "source_offset_y": "3.5749988555908203",
+                "source_offset_z": "4"
+              }
+            }
+          ]
+        }
+      ],
+      "build_items": [
+        {
+          "objectid": "2",
+          "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00000002-b1ec-4553-aec9-835e5b724bb4",
+          "transform": "1 0 0 0 1 0 0 0 1 126 131.574999 4",
+          "printable": "1"
+        }
+      ],
+      "component_resources": [
+        {
+          "object_id": "2",
+          "components": [
+            {
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+              "objectid": "1",
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010000-b206-40ff-9872-83e8017abed1",
+              "transform": "1 0 0 0 1 0 0 0 1 0 0 0"
+            }
+          ]
+        }
+      ],
+      "settings_count": 643,
+      "settings_member_sha256": "91dc21d592a6a18937c7c6a1720a8352ded23561cc8abe21781a1f4738d928c6",
+      "native_settings_delta_from_input": {
+        "inherits_group": [
+          null,
+          [
+            "",
+            "",
+            ""
+          ]
+        ],
+        "cross_part_color_penetration": [
+          null,
+          "1"
+        ],
+        "seam_embedded_headroom": [
+          null,
+          "0"
+        ],
+        "effect_plate_temp": [
+          null,
+          [
+            "45"
+          ]
+        ],
+        "effect_plate_temp_initial_layer": [
+          null,
+          [
+            "45"
+          ]
+        ],
+        "filament_dev_chamber_drying_time": [
+          [
+            "12.0"
+          ],
+          [
+            "12"
+          ]
+        ],
+        "version": [
+          "02.09.01.70",
+          "02.09.02.62"
+        ],
+        "filament_map_2": [
+          null,
+          [
+            "1"
+          ]
+        ]
+      },
+      "input_and_native_events_equal": true,
+      "exact_gcode": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/Process-Trial-Sliced-UNAPPROVED.3mf",
+        "sha256": "9b8dba3ac6addfb262f9893f2c02f034791a6e8f156ed39786e19884d0b18d76",
+        "zip_member": "Metadata/plate_1.gcode",
+        "container_sha256": "b57705ceb7379295152e17448e2ca2f82a844aeff4dd92ca352a9bbba72ca3fd"
+      },
+      "all_crc_valid": true,
+      "scope": "Existingcurrentnative bytes/poses/settings/Gcode readback. Sourceindices/collapse/normalreadback retained inexistingCushioncurrentheight-source report archived without newcomputation; nativefloat32 notlosslessmaster."
+    }
+  ],
+  "input637metadata_stays_preserved": true,
+  "native643settings_stays_preserved": true,
+  "installed_front_cli_load_evidence": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/INSTALLED-CLI-INFO-OTHER-FOUR.json",
+    "sha256": "26b8cc1b9485895bef3da7693394b3c16f4098177f701865d411c4751107c2b6",
+    "bytes": 4157
+  },
+  "read_only_all_full_model_evidence": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/ALL-FIVE-NATIVE-PROJECT-READBACK.json",
+    "sha256": "071523e40d69f616ee20a9858bd7761e87ad662438a7116e310d6b71c9782bf7",
+    "bytes": 95027
+  },
+  "retained_existing_source_fidelity_evidence": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/EXISTING-SOURCE-FIDELITY-CONTINUITY.json",
+    "sha256": "6d6bf2e88d8561d29a1976be2f81d53866989d61fe9b3bbfb71070ce071c5ea2",
+    "bytes": 48074
+  },
+  "retirement_targets_only": [
+    {
+      "side": "front",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/native/Process-Trial-Editable-UNAPPROVED.3mf",
+      "sha256": "41bd342d20cc7e28196f80817d36eb3671a0fea3bb9a24245b65f53c3200f011",
+      "bytes": 39654971,
+      "allocated_bytes": 39657472,
+      "nlink": 1
+    },
+    {
+      "side": "back",
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/Process-Trial-Editable-UNAPPROVED.3mf",
+      "sha256": "edcf88f1997f5b2e6b9319d84872f3a15533c3104ab31c53fd5a44860f72ca70",
+      "bytes": 800255,
+      "allocated_bytes": 802816,
+      "nlink": 1
+    }
+  ],
+  "prior_original_review_risks_retained": true,
+  "no_reslice_save_export_geometry_or_original_report_changes": true,
+  "no_byteidentical_zip_replay_claim": true,
+  "print_authorized": false,
+  "publication_authorized": false
+}

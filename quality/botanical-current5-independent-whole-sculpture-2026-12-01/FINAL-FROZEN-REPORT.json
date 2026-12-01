@@ -1,0 +1,230 @@
+{
+  "schema": "independent-current-whole-sculpture-final/v1",
+  "frozen_utc": "2026-12-01T11:08:24.264722+00:00",
+  "status": "PASS_BOUNDED_CURRENT_WHOLE_VISIBLE_SCULPTURE_AND_ARCHITECTURE",
+  "decision": "The exact assembled current Botanical5+b55 scene has convincing complete volumetric flowers, an articulated moulded rail with outside foliage/voids, accepted subordinate basal cuts, and a visibly open shallow rear carrier. No current visible sculpture category veto was located across whole front, opposed low cameras, low bottom, informative rear, flower/seedhead detail and opposed raking lights.",
+  "scope": "Digital visible sculpture/composition only. This is not a complete transfer, hidden-material-route, fit/native, material/physical, prototype-release, user-approval or publication gate PASS.",
+  "exact_sources": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical0583-plus62fc-one-pure-union-2026-11-30/output/ACTUAL-BOTANICAL-0583-PLUS62FC-FOUR-FINITE-LOWER-JOINS-DIAGNOSTIC.npz",
+      "sha256": "5edb3e46b96c7abd72005929a2bbbdc0fb603a55364142ae5e4ae30b2a2056cc",
+      "bytes": 48750499,
+      "id": "CURRENT0",
+      "matches_frozen": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-5edb-one-fullnormal-native-2026-11-30/one-local-bud-stock-maquette/output-v02/ACTUAL-BUD-PL-UNDERSIDE-STOCK-UNAPPROVED.npz",
+      "sha256": "49a665e16637a9cf09555ac676b2774f7995b1a213a67477c28d4208844dc06f",
+      "bytes": 3596,
+      "id": "CURRENT1",
+      "matches_frozen": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-5edb-one-fullnormal-native-2026-11-30/one-full-current1401-bank-column-maquette/output/ACTUAL-FULL-CURRENT1401-BANK-COLUMN-UNAPPROVED.npz",
+      "sha256": "2fde7de762d7502dcc80066c83e0391f487e3da318c92490862c6795c6a56966",
+      "bytes": 1993,
+      "id": "CURRENT2",
+      "matches_frozen": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-seven-basal-mask-correction-r01-2026-11-30/build-v2/output/ACTUAL-SEVEN-BASAL-PATCHES-SEPARATE-NORMAL-UNAPPROVED.npz",
+      "sha256": "4635d4afc07d67e2f53e6e10b25637bdfbd500bbaa535d05247580c59a8fc0c0",
+      "bytes": 39010,
+      "id": "CURRENT3",
+      "matches_frozen": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-366e-carrier-only-perside0p10-plan-2026-11-30/one-candidate-raw/BACK.npz",
+      "sha256": "b55e493c02e1f634c75ad3d8013e24a01dddb1fb910b3b01ade5ba59dba7f728",
+      "bytes": 626706,
+      "id": "CURRENT4",
+      "matches_frozen": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-coherent-wholeform-root-preflight-2026-12-01/STANDALONE-3409-30DEG-BROADER-RIBBON-UNAPPROVED.npz",
+      "sha256": "6e5b142eab5af8a01a3ed182190d83a516416abe08ab0229626f250c0ceb1e41",
+      "bytes": 3358,
+      "id": "STOCK3409",
+      "matches_frozen": true
+    }
+  ],
+  "frozen_whole_first": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-independent-whole-sculpture-2026-12-01/WHOLE-FIRST-FROZEN.json",
+    "sha256": "7cd64d04eb3b590ead0078982e2df58ce92db5d77c5bd96b7a09071bbc1e0302",
+    "bytes": 2835
+  },
+  "initial_coverage_report": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-independent-whole-sculpture-2026-12-01/FROZEN-REPORT.json",
+    "sha256": "b9f75366f1aa2e25b59df03295d2c4c8b32db1a7d736e8a98c4618c414fe856b",
+    "bytes": 13688
+  },
+  "final_bindings": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-independent-whole-sculpture-2026-12-01/FINAL-BINDINGS.json",
+    "sha256": "7b229aca486030f6b319f51e6eafa11d66a734d4bbbef586142399c8a92e49cc",
+    "bytes": 11490
+  },
+  "calibration": {
+    "response": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-independent-whole-sculpture-2026-12-01/CONTROL-CLASSIFICATIONS-FROZEN.json",
+      "sha256": "07e78ceb9c4677894f4cb3c9c17af45c6399df3be0c6670ef79664b51fcdd5e9",
+      "bytes": 14228
+    },
+    "root_grade": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-independent-whole-sculpture-2026-12-01/ROOT-CONTROL-GRADE.json",
+      "sha256": "88942d6b61cc6917f5cfc48c7d31a30b5b2b9a712a04a7985a77ce2681e26c95",
+      "bytes": 5435
+    },
+    "result": "8/8 semantic categories; visible-geometry category eligibility only",
+    "private_answers_read_by_reviewer": false
+  },
+  "criteria": [
+    {
+      "id": "whole_composition_rail_and_outward_ornament",
+      "decision": "PASS",
+      "scope": "Exact current whole-object visible morphology, calibrated for visible sculpture categories",
+      "observation": "A rectangular moulded sight rail is legible on all four sides; diagonally weighted flowers and swept leaves extend outward with several open C-scrolls. Whole lows preserve a clear raised ornament/rail hierarchy.",
+      "evidence": "FRONT intended black; new LOWBOTTOM/LOWRIGHT; LOWLEFT cyan; new neutral FRONT opposed rakes",
+      "target": "Recognizable real frame rail with overflow, avoiding whole-envelope plaque.",
+      "reason": "The flowers sit across an architectural frame; a continuous plain backing does not occupy every exterior opening. The new opposed rakes reveal fine parallel moulding and flowing leaf spines consistently, rather than a graphic contour dependent on one light.",
+      "strongest_counterexample": "Broad gray interior visually competes with rail and picture opening; this is separately limited below.",
+      "least_certain_region": "Occluded architecture under major flower roots."
+    },
+    {
+      "id": "principal_flower_cups_lips_and_leaf_anatomy",
+      "decision": "PASS",
+      "scope": "Exact current visible primary and secondary anatomy, not full original-master transfer",
+      "observation": "UL main and satellite flowers have open concave cups, raised seedheads, waved and returned petal edges. LR main flower retains a deep bowl and folded lip in both whole low directions. Leaf spines and curled outward tips are distinct from their basal cut skins.",
+      "evidence": "FLOWER-FRONT/LOWLEFT/LOWRIGHT cyan; whole FRONT/LOWBOTTOM/LOWRIGHT/LOWLEFT; new neutral FRONT opposed rakes and intended LOWLEFT",
+      "target": "Complete volumetric flowers; preserve cup/fold/lip hierarchy and overflowing petals.",
+      "reason": "Opposed actual camera projections establish real bowl depth and overlapping petals rather than a shaded flat applique. No located upper flower crop or burial. Both rake directions reveal differentiated leaf veins and folds, full petal margins and seedhead relief; raised primary bowls remain convincing across the opposed cameras.",
+      "strongest_counterexample": "Broad smooth petal interiors are less articulated than seedheads; darkness can conceal weak local contours.",
+      "least_certain_region": "LR flower underside/root has no current dedicated intended-material macro; whole images resolve gross form only."
+    },
+    {
+      "id": "new_6e5_seedhead_gap_closure",
+      "decision": "PASS",
+      "scope": "Exact local exposed-stock visible anatomy only",
+      "observation": "Cyan identifies a narrow gap closure at the upper-right shoulder of the UL main seedhead. In intended Black the stock leaves the neighbouring lobe crowns rounded and individually readable, while making a small intervening cleft shallower and slightly faceted.",
+      "evidence": "MACRO-FRONT intended Black; MACRO-LOWRIGHT intended Black/cyan; OLD matching macros; FLOWER-FRONT",
+      "target": "Allowed local stock must leave convincing full forms; exposed stock is not automatically rejected or waived.",
+      "reason": "This is a local concavity reduction, with no flattened lobe crown, buried petal lip or replacement slab demonstrated. Decision rests on visible shape, not volume or source retention.",
+      "strongest_counterexample": "A small planar facet interrupts the organic cleft; at macro scale it is the clearest new sculptural cost.",
+      "least_certain_region": "MACRO-LOWLEFT is screened by original petals, so it supplies cup context but no direct local closure proof."
+    },
+    {
+      "id": "thin_basal_edges_no_tall_curtain_or_arbitrary_shelf",
+      "decision": "PASS",
+      "scope": "Whole current visible architecture only",
+      "observation": "New LOWBOTTOM and opposed whole lows show short flat basal cut skins and stepped local underside stock beneath articulated leaves. They do not form a tall continuous wall replacing upper carving or an arbitrary projecting bottom band.",
+      "evidence": "New LOWBOTTOM/LOWRIGHT; LOWLEFT cyan; FLOWER-LOWLEFT; new intended LOWLEFT and neutral REAR",
+      "target": "User accepts thin basal cuts and local underside ramps; tall curtains, plaques and arbitrary shelves remain unacceptable.",
+      "reason": "The most conspicuous straight lower edges remain subordinate in height/read to the actual raised sculpture. Their angularity alone is not a veto.",
+      "strongest_counterexample": "LOWLEFT foreground lower stretch is plain and flat-sided; LOWBOTTOM lower-middle tabs are least sculptural parts.",
+      "least_certain_region": "Small underside attachment surfaces and microfinish remain partly self-occluded; no whole-envelope curtain is located. Rear depth is assessed visually, not measured or manufactured."
+    },
+    {
+      "id": "visible_rail_entry_exit_beneath_flowers",
+      "decision": "PASS",
+      "scope": "Visible emergence and composition only",
+      "observation": "Top/left rail enters and re-emerges around the UL flower; bottom/right rail does the same around LR flower/bud. Visible grooves return without an exposed squared stub, duplicated profile or broad shelf.",
+      "evidence": "Whole FRONT, new LOWRIGHT/LOWBOTTOM, LOWLEFT and FLOWER low images",
+      "target": "Fully implemented architecture beneath ornament with convincing transitions.",
+      "reason": "Visible architecture is convincing; no actual cutoff is located at the supplied emergence points.",
+      "strongest_counterexample": "The actual middle of either crossing is occluded; continuity inferred solely from appearances would overclaim.",
+      "least_certain_region": "Hidden raised route and complete mat path under each flower."
+    },
+    {
+      "id": "hidden_raised_frame_and_full_mat_paths",
+      "decision": "INSUFFICIENT EVIDENCE",
+      "scope": "Current exact whole assembled five-front+b55 qualification",
+      "observation": "Current images show entry/exit only. Prior finite UL source0583 section review is useful scoped history; it does not certify every hidden crossing of the new six-source assembly.",
+      "evidence": "Current whole/flower images; prior finite UL addendum exposed only after frozen whole-first",
+      "target": "Both complete architectural paths must survive under flowers; a mere low mat connection does not establish raised frame continuity.",
+      "reason": "No current section/path evidence was independently inspected that covers the whole pair/other occluded crossing. This is not a located cutoff and is not a request for a redundant separate buried rail.",
+      "strongest_counterexample": "Older finite UL evidence shows an integrated raised course over its original socket roof, which argues against blindly declaring that crossing cut off.",
+      "least_certain_region": "LR hidden root/raised-course route and lateral margins beyond that finite UL scope."
+    },
+    {
+      "id": "visible_nominal_mat_composition",
+      "decision": "PASS",
+      "scope": "Current visible nominal mat architecture/proportion only, excluding installed-photo/user final acceptance",
+      "observation": "Gray mat reads nominally even in FRONT and both new low images. It is still a substantial broad visual band around the empty aperture, and upper/lower diagonal petals encroach on its corners. The old scoped record identifies current9.465mm nominal layout, not the rejected14.58mm baseline.",
+      "evidence": "FRONT intended Black; new LOWBOTTOM/LOWRIGHT",
+      "target": "Even nominal mat, narrowed composition matching user preference, retained photograph share and intentional ornament overlap.",
+      "reason": "At true whole-frame proportions the even band remains visually substantial but does not erase the recognizable rail, dominate the outside carved envelope or force an incoherent diagonal flower balance. I find no current-image category veto. This finding does not substitute for the user judging a registered actual image or adopt earlier rejected widths.",
+      "strongest_counterexample": "The strongest composition concern is that the broad gray band visually separates the fixed picture from the rail. This is a concern to show with photo, not proof that the old rejected width remains.",
+      "least_certain_region": "Registered photograph balance, crop/visible share and final user preference remain outside this empty-opening visual finding."
+    },
+    {
+      "id": "current_open_back_visible_architecture",
+      "decision": "PASS",
+      "scope": "Exact current installed rear visible architecture, not removal/fit/connector function or measured thickness",
+      "observation": "New REAR-NEUTRAL contains all five current front sources plus installed b55. The rear has a large central open rectangle, a comparatively shallow continuous carrier edge, edge slots and localized rear connector envelopes. Outside leaf/scroll bays remain articulated; it does not read as a filled solid block.",
+      "evidence": "New REAR-NEUTRAL at elev-30/azim-90, new intended LOWLEFT and existing new LOWRIGHT/LOWBOTTOM; all6 hashes verified.",
+      "target": "Separate thin open back; complete whole-object edge/rear inspection.",
+      "reason": "The missing current rear is now supplied. Across rear and opposed lows no tall broad backing replaces the upper ornament, and the empty central opening remains visible. This visual conclusion makes no mechanical separation or assembly-disassembly assertion.",
+      "strongest_counterexample": "The rear carrier is broad in plan and the image has dark backfacing surfaces; plan breadth alone does not demonstrate a thick plaque. Local sockets/pegs remain functional questions.",
+      "least_certain_region": "Small self-occluded contacts, insertion/removal and exact depth separation remain outside visual qualification."
+    },
+    {
+      "id": "opposed_light_and_reviewer_visible_category_qualification",
+      "decision": "PASS",
+      "scope": "Bounded current digital morphology and geometry-category review sensitivity; not original-master fidelity, period authentication or calibrated material",
+      "observation": "Two exact-current neutral FRONT rakes with fixed light_direction[1,0,.2] and[-1,0,.2] complement intended FRONT, current whole opposed lows, bottom/rear and named flower/seedhead macros. Public-only frozen8-case response was graded semantic8/8 by root against its unchanged private key.",
+      "evidence": "FRONT-RAKE-POS/NEG; CONTROL-CLASSIFICATIONS-FROZEN.json; ROOT-CONTROL-GRADE.json",
+      "target": "Avoid lighting-dependent form claims and qualify sensitivity to loss/burial/plain mass/void fill/repetition/incompatible geometry.",
+      "reason": "Opposed lights/cameras consistently retain complete cups, lips, leaf folds and rail. Qualified fixed renderer uses .23+.77 Lambert diffuse plus legacy specular approximation. That exercised model is sufficient for these bounded visible-shape judgments; it is not diffuse-area/PBR/physical PLA calibration. Controls qualify visible category sensitivity only and do not automatically pass Botanical.",
+      "strongest_counterexample": "The N36 control required medium-high rather than absolute confidence because extreme lighting obscured detail; T63 LOW-B was blank. These limits are retained in the frozen response and grade.",
+      "least_certain_region": "Original-master transfer and physical material appearance remain independently unqualified."
+    },
+    {
+      "id": "installed_photo_balance_crop_and_user_acceptance",
+      "decision": "INSUFFICIENT EVIDENCE",
+      "scope": "Separate final photo/layout/user gate, not a located current morphology defect",
+      "observation": "All reviewed current views have an empty opening. Registered photo, current numeric image-share/film-mask proof and user acceptance were explicitly outside this visual reviewer role.",
+      "evidence": "Current six-source configs contain meshes only, no installed photograph.",
+      "reason": "Cannot infer photograph crop/white-border masking or final preference from empty aperture; visible rear through it is not a photo defect."
+    },
+    {
+      "id": "exact_original_master_transfer",
+      "decision": "INSUFFICIENT EVIDENCE",
+      "scope": "Separate exact transfer qualification",
+      "observation": "No matching-camera complete reference/concept/master/current triangle comparison was personally inspected for this review. Prior scoped verdicts were read after whole-first and remain limited to their exact subject.",
+      "reason": "Good current morphology and source hashes do not establish original-master preservation, slice transfer or fine-detail equality."
+    }
+  ],
+  "strongest_counterexample": "Plain flat-sided lower underside stretches and the small faceted shallower seedhead cleft are the least sculptural parts. I searched their whole low/rear context for upper-form burial or a tall copied-outline wall and found neither. The basal straightness is accepted by the user; the seedhead lobe crowns remain individually rounded. The substantial gray mat remains a final registered-photo/user-proportion issue, even though its current visible geometry is coherent.",
+  "least_certain_regions": [
+    "Hidden LR raised-course/root route and margins beyond prior finite UL scope",
+    "Small self-occluded underside/connector contacts",
+    "Actual photograph balance and exact original-master transfer"
+  ],
+  "independence": {
+    "before_frozen_whole_first": "No author or peer verdict; only rendering facts, instructions, gates and4whole images.",
+    "after_freeze_exposures": [
+      "INDEPENDENT-SCULPTURE-EXACT3409-REVIEW.json local diagnostic-only verdict and exposure limits",
+      "CURRENT-JOINED-SCULPTURE-ARCHITECTURE-REVIEW.json prior bounded joined5edb verdict/control scope",
+      "ARCHITECTURE-UL-FINITE-RAISED-COURSE-ADDENDUM.json finite source0583 context",
+      "COMPLETE-FOUR-WHOLE-VIEW-ROOT-READBACK.json author observation and older image paths",
+      "FROZEN-AUTHOR-HANDOFF-r02-WITH-INTENDED-BLACK.json author raw/provenance and anatomy narrative",
+      "FROZEN-EXACT-REPRESENTATION.json editable-input strict-readback status"
+    ],
+    "effect": "Whole-first remains blind to these verdicts; subsequent reconciliation is disclosed and is not newly blinded control qualification. No peer success is adopted as a current full-sculpture verdict."
+  },
+  "coverage_resolution": "Initial IE for current rear and reviewer/light qualification was resolved by exactly4new fixed views and bound8/8controls. Initialwholefirst unchanged. Hidden full routes, actual photo/user and exact master-transfer limitations remain explicit; they are not turned into image-derived proof.",
+  "lighting_scope": "Fixed Lambert plus legacy specular, exact actual triangles, no cast shadows/PLA reflectance certification, smoothing or retouching. No diffuse-area/PBR prerequisite was invented.",
+  "actions": "Four fixed actual-mesh render calls under4GiB/120sperview using existing qualified adapter and installed exact6sources. One earlier missing-numpy pre-import failure preserved; documented launcher corrected runtime. No source array/geometry/engine/native/generation/printer/publication/COLLECTION edits.",
+  "source_bytes_unchanged_after_render": true,
+  "no_physical_approval": true,
+  "no_print_authorization": true,
+  "no_publication_authorization": true,
+  "resource_record": {
+    "fresh_storage_check_reserve_MB": 1,
+    "allocated_at_check_bytes": 2475683840,
+    "projected_at_check_bytes": 2476732416,
+    "limit_bytes": 2500000000,
+    "max_peak_render_RSS_bytes": 3476275200,
+    "max_elapsed_seconds": 7.784125457983464,
+    "branch_limit_bytes": 1000000
+  }
+}

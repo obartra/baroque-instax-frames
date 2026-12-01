@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "design_id": "floral-corners",
+  "revision": "native-factory-r01",
+  "stage1": {
+    "style": "Exact native process diagnostic; style review is external",
+    "claim": "period_inspired",
+    "region": "",
+    "date_range": "",
+    "architecture": "",
+    "references": [],
+    "features": [],
+    "concept_images": [],
+    "historical_review": null
+  },
+  "stage2": {
+    "photo_room_mm": [
+      86.3,
+      54.3,
+      1.2
+    ],
+    "uniform_carving_scale": true,
+    "mat": "even_nominal_border",
+    "coherent_low_body": true,
+    "preserve_volumetric_ornament": true,
+    "connector": "original_full_split_pegs_and_rear_blind_sockets",
+    "printer": "Bambu Lab P2S",
+    "nozzle_mm": 0.4,
+    "first_layer_mm": 0.2,
+    "detail_layer_mm": 0.08,
+    "material": "PLA",
+    "supports": false,
+    "petg": false,
+    "tower": false,
+    "raft": false,
+    "brim": false,
+    "color_sequence": [
+      "gray_until_mat_complete",
+      "black"
+    ],
+    "bounded_size_cohort": [],
+    "stock_assumptions": null
+  },
+  "source": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/pair/Front.npz",
+    "sha256": "c648966083754188806077435b46e41d3dc0184f86cad8cd69258be806dfcbdd"
+  },
+  "stages": [
+    {
+      "id": "native-process",
+      "kind": "local_processing",
+      "script": {
+        "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_mesh_trial.py",
+        "sha256": "6bdfbd5e09a7ec1b11d6902c960e98a6fa88d1fdc1b7ba029d4104de770445ad"
+      },
+      "argv": [
+        "/Users/os/repos/baroque-instax-frames/quality/manufacturing-retained-ful-fringe-v11-2026-11-22/.venv/bin/python",
+        "/Users/os/repos/baroque-instax-frames/source/frame_native_mesh_trial.py",
+        "--config",
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/PROCESS-CONFIG.json",
+        "--output",
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native"
+      ],
+      "cwd": "/Users/os/repos/baroque-instax-frames",
+      "inputs": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/PROCESS-CONFIG.json",
+          "sha256": "785d995228643b60e9d8c8da7092a936e191c046e847d70f26b89ee10abce453"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r40-cap-aware-matching-pair-r01/solid-source-underlay-r01/front-factory/native/Process-Trial-Editable-UNAPPROVED.3mf",
+          "sha256": "4156a327f6cdcf0d2edcb57c46a3471fd8b32ae98957a9a373be4be454797470"
+        },
+        {
+          "path": "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+          "sha256": "59780ff88b955a2aa05cc623f3d9a90a802943934f5324ffe932f9f55ffe9fc0"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/BUILD-HANDOFF.json",
+          "sha256": "00fb420db85d138350f68badbd316a941961b0013db573f7e0474c57f571fbbb"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/pair/Front.npz",
+          "sha256": "c648966083754188806077435b46e41d3dc0184f86cad8cd69258be806dfcbdd"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/pair/Front-Gray.npz",
+          "sha256": "fbbf2a1e9a5bb01ee0967308a8c671e805ae9e5b3935599eb3d4206c52e9367e"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/pair/Matching-Back.npz",
+          "sha256": "7bb0eed3f3f2979c63d993a1b821fcfb95ffda913b6c6d2e21b880d04240ad33"
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/pair/Front-Black.npz",
+          "sha256": "3b486f146499275594afcc6b785f52bd57f4c58b0a98cccf52965651148f24a6"
+        }
+      ],
+      "outputs": [
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/Process-Trial-Editable-UNAPPROVED.3mf",
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/Process-Trial-Sliced-UNAPPROVED.3mf",
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/plate_1.gcode",
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/result.json",
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/PROCESS-TRIAL.json",
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/slice.log"
+      ],
+      "code_dependencies": [],
+      "packages": [
+        "numpy"
+      ],
+      "no_printer_or_network_actions": true,
+      "depends_on": []
+    },
+    {
+      "id": "parse-native",
+      "kind": "local_processing",
+      "script": {
+        "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_parse.py",
+        "sha256": "4dc550649dcdd5a0157bede1780803aef7c9b342b705a9e4e17f62c916191e96"
+      },
+      "argv": [
+        "/Users/os/repos/baroque-instax-frames/quality/manufacturing-retained-ful-fringe-v11-2026-11-22/.venv/bin/python",
+        "/Users/os/repos/baroque-instax-frames/source/frame_native_parse.py",
+        "--project",
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/Process-Trial-Editable-UNAPPROVED.3mf",
+        "--sliced",
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/Process-Trial-Sliced-UNAPPROVED.3mf",
+        "--gcode",
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/plate_1.gcode",
+        "--output",
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/paths"
+      ],
+      "cwd": "/Users/os/repos/baroque-instax-frames",
+      "inputs": [],
+      "outputs": [
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/paths/ACTUAL-PATHS.npz",
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/paths/PARSE-AUDIT.json"
+      ],
+      "code_dependencies": [],
+      "packages": [
+        "numpy",
+        "shapely"
+      ],
+      "no_printer_or_network_actions": true,
+      "depends_on": [
+        "native-process"
+      ]
+    },
+    {
+      "id": "ordered-screen",
+      "kind": "local_processing",
+      "script": {
+        "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_layers.py",
+        "sha256": "7bb9ff347fb39b3e7eaf72f73c75e97417b0246ef3bd8475a12dafe90678cc8c"
+      },
+      "argv": [
+        "/Users/os/repos/baroque-instax-frames/quality/manufacturing-retained-ful-fringe-v11-2026-11-22/.venv/bin/python",
+        "/Users/os/repos/baroque-instax-frames/source/frame_native_layers.py",
+        "--paths-directory",
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/paths",
+        "--label",
+        "floral-corners"
+      ],
+      "cwd": "/Users/os/repos/baroque-instax-frames",
+      "inputs": [],
+      "outputs": [
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/paths/ALL-LAYER-CHECKPOINT.json",
+        "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/paths/ALL-LAYER-SCREEN.json"
+      ],
+      "code_dependencies": [],
+      "packages": [
+        "numpy",
+        "shapely"
+      ],
+      "no_printer_or_network_actions": true,
+      "depends_on": [
+        "parse-native"
+      ]
+    }
+  ],
+  "handoff": null,
+  "print_authorized": false,
+  "publication_authorized": false,
+  "origin_config": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/NATIVE-TRIAL-CONFIG-FROZEN.json",
+    "sha256": "785d995228643b60e9d8c8da7092a936e191c046e847d70f26b89ee10abce453"
+  },
+  "scope": "New exactR44normalBlackgeometry; dense100%zigzagArachnebase unchanged; three.16leafbands; H3normal.08. Unapproved diagnostic, no print."
+}

@@ -1,0 +1,48 @@
+{
+  "scope": "Adversarial code/diagnostic integration only; no frame or manufacturing approval",
+  "author_approval": null,
+  "inputs": {
+    "producer": {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_probe_planes.py",
+      "sha256": "0c2d6bc08284bca87032450062b1cdf9c256e334186723acb194922057575f06"
+    },
+    "tests": {
+      "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_native_probe_planes.py",
+      "sha256": "44a6761254223b9fd7857c0401653ba9fed815625ac054e140a48bef67fff7e6"
+    },
+    "all75_tests": {
+      "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/UNIT-CHECK-R09.json",
+      "sha256": "8073f4f8ce3998f8beb5e3038d2dfb3a25a8a180c3a65b944e4511f79ec1a50a"
+    },
+    "canted_derived": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r06-mask-native/lip-apex-polish-r01/native-arachne75-r01/factory-native-planes-r01/DERIVED-QUERIES.json",
+      "sha256": "cfcd284be86ed8adbdeb49906a3f1a9bfef28b4b2173544bad6451cd958ac318"
+    },
+    "canted_new_probe": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r06-mask-native/lip-apex-polish-r01/native-arachne75-r01/factory-native-planes-r01/source-probe/OBSERVATIONS.json",
+      "sha256": "ef88e1e9af43843d11667cdb769e09dfb1646fff2a7119e10ca1d5ca306877b4"
+    },
+    "cushion_derived": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r10-full-reviewed-source-pair/factory-native-planes-r01/DERIVED-QUERIES.json",
+      "sha256": "394d3aca08a8940aa234c2fc694ce3ec0c5ec223d7e00205ae064f156c88fd93"
+    },
+    "cushion_new_probe": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r10-full-reviewed-source-pair/factory-native-planes-r01/source-probe/OBSERVATIONS.json",
+      "sha256": "fff783106c86a80b29b4b602c77cc93d828116f88c03da38fc4a2f3bdc3c93c3"
+    }
+  },
+  "integration": {
+    "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/NATIVE-PLANE-PREFLIGHT-INTEGRATION-R01.json",
+    "sha256": "3dd04762218236a0bbf3acc8a2cc407c62eb2ceb1b3bd6d9bd87c36cc664716b"
+  },
+  "review_tasks": [
+    "Whole code first: validate printed-top vs logicalmid derivation without using bead HEIGHT.",
+    "Attack missing/reset/duplicate/misplaced layer metadata, layer count and positive-command disagreement; targets spanning two layers, stale payload and unknown floor.",
+    "Check firstlayer contract and explicit nonsequential no-support/no-raft limitation; do not treat caller contract as independent placement evidence.",
+    "Run own controls including an empty logical model layer and ordinary HEIGHT.0799999 versus .4 bridge.",
+    "Confirm current actual Canted cases exact unchanged and Cushion adds actual priorMID without hiding sourcevoids.",
+    "Unknown metadata/layout should fail, not infer midplane from predecessor positive deposits."
+  ],
+  "print_authorized": false,
+  "publication_authorized": false
+}

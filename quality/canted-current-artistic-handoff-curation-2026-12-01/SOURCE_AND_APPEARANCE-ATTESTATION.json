@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "kind": "current criterion attestation by evidence curation",
+  "design_id": "canted-octagon",
+  "revision": "current-six-front-6f-back-digital-r01",
+  "claim": "period_inspired",
+  "reviewer": "canted_artistic_handoff_curation",
+  "reviewer_status": "Independent attestation curator; not geometry creator or maker. No new blind expert calibration claimed. Existing independent calibrated decisions are reused only within their exact artifact/criterion scope.",
+  "whole_first": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-artistic-handoff-curation-2026-12-01/FIRST-RESPONSE.json",
+    "sha256": "5f9ffb928c74706fe154a929c0d2141e45665381d50e9314c53a44d1ebe29957"
+  },
+  "first_response_preceded_peer_verdicts": true,
+  "decision": "PASS",
+  "blockers": [],
+  "print_authorized": false,
+  "publication_authorized": false,
+  "user_acceptance": false,
+  "physical_acceptance": false,
+  "criterion": "source_and_appearance",
+  "subjects": {
+    "source": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307",
+    "config": "c5a6ee09c486d1b61c43d174317685235c8565fb963866626fd8f8f34edb8344",
+    "front_mesh": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307",
+    "back_mesh": "6f06009484a44615dbeb419833fa3f3811ed3f96af123c46b30ce300830364f6",
+    "front_material": "69157fd5e722a1cb124a04cc12d66d8ab5c964b11fea82597df435ea10bdec97",
+    "oblique_left": "81ae2eea2669448982e8109e5294562f01ef1bdcc433e8045aec5a6ded9edfad",
+    "oblique_right": "3d36e9456802a36f9d3a02d314d70b94d3e19f80e5faaafc32bdb2437be26bf8",
+    "bottom_edges": "3b97274e92d53d305303206daf7320a52862841fb7b161c0826295bfb2db2906",
+    "installed": "2cd237ab0c4954e1f9cd14f692f16abd40e4a63a76388f29ca7fec00ef237130",
+    "critical_sections": "e039f50595d9bd4aff4743cf8ed2622670076b3a33012839d452f68333a41177"
+  },
+  "curation_basis": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-artistic-handoff-curation-2026-12-01/CURATION-BASIS.json",
+    "sha256": "0640b33affc1e4a0af64071b2dcad8ff7575fb6d333bd1043a9149667189f161"
+  },
+  "scope": "Exact current engineered six-positive front and6f back, current intended five whole views; convincing visible moulded rail, preserved principal upper forms, local lower adaptations and finite principal architecture only. Not archived raw master intake/whole raw-source equality.",
+  "reasoning": [
+    "Current f18b13 binds all six current operands; e43ed58 binds current six+6f and calibrated complete whole-view appearance. Current strict input-readback identifies those same six source operands, not an identical archive container.",
+    "Unchanged bccbf source cups/turned lips and three principal underflower source sections retain46c6cc scoped evidence. Its older812f8c changed UR/UL are explicitly excluded from unchanged-assembly inference. Current whole review and directly inspected current views cover current visible additions.",
+    "Whole current views show distinct shell crest, cupped flowers, moulded rail and open exterior bays. Thin cut basal edges alone are accepted. Old substantial-back appearance veto is resolved within e43ed58 affected-view scope by a narrow2mm run bevel plus full context, not color camouflage or source ownership alone."
+  ],
+  "independent_prior_decisions": {
+    "historian_front": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-front-independent-historian-2026-12-01/FROZEN-REVIEW.json",
+      "sha256": "f18b13fb3c5a36f7201f21a5d558b84a2ff43da73625435d84b0729b716baf19"
+    },
+    "sculpture_front": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted812f8c-independent-sculpture-architecture-2026-11-30/SCOPED-VERDICT.json",
+      "sha256": "46c6ccda9a01dd8fc07aeb260c00667a8a4e49ef5b554d88ef321f217cd44615"
+    },
+    "current_pair_appearance": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-6f-independent-whole-appearance-2026-12-01/FROZEN-REVIEW.json",
+      "sha256": "e43ed58ae032f21dd33d4fcc815946c6172ee041331686bf5833a5294a3349cd"
+    }
+  },
+  "role_controls": {
+    "historian": {
+      "grading": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/historian-fresh-style-calibration-2026-12-01/ROOT-GRADING.json",
+        "sha256": "1a49e941de12dcc3c6d165fb6efb8f44ae95a5fca79da666ed11180e648ce1ce"
+      },
+      "response": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/historian-fresh-style-calibration-2026-12-01/FROZEN-RESPONSE.json",
+        "sha256": "9aa72c8414ed9799a4caa2ec918bdae467eed798ad76e5521ca4157179c6a83e"
+      },
+      "scope": "Finite whole-style sensitivity, not physical proof, dating authentication, generic calibrated sculpture approval, or approval of any active frame.",
+      "applies_to": "Prior historian reviewer, not this curator"
+    },
+    "sculpture_prior": {
+      "grading": {
+        "archive": "/Users/os/repos/baroque-instax-frames/archive/Development-records.tar.xz",
+        "member": "quality/segmental423-independent-sculpture-architecture-2026-11-30/CURATOR-CONTROL-GRADING.json",
+        "member_sha256": "1736a2f6fa15d2f86a94692710f56a24aaa1e01d733234ba1bfb9f15acc6259a",
+        "read_in_memory_no_restoration": true
+      },
+      "response_referenced_only": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental423-independent-sculpture-architecture-2026-11-30/BLIND-CALIBRATION-FROZEN.json",
+        "sha256": "3c14dd31adcaac8174d500b2e9c23e13d35485f253d5368dfe7e6e2fd8c0c3a2"
+      },
+      "scope": "8/8 bounded source-relative sensitivity. Response not restored/regraded; exact archived grader read. Applies only to prior reviewer."
+    },
+    "current_pair_appearance": {
+      "blind_answers": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-independent-appearance-mat-2026-12-01/BLIND-CALIBRATION-V4-FROZEN.json",
+        "sha256": "5c12f9e6de022a13e0a87881e17339b6e774bd5e5e88e0c4beaa32ae11bb4321"
+      },
+      "grading": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/fresh-sculpture-category-calibration-v4-2026-12-01/private/SEGMENTAL-REVIEWER-BLIND-GRADE.json",
+        "sha256": "e53464995c582208d7b01c4517c5ac2e70a7adfa3d9b4ffccf6e7c1800178114"
+      },
+      "scope": "8/8boundedprimarygeometrytransfer/compositionsensitivity; no period/authenticity/native/physicalauthority.",
+      "applies_to": "Prior current-pair reviewer; no qualification inherited personally"
+    }
+  },
+  "risks": [
+    "Fixed digital views and finite sections do not certify every point, azimuth, hidden junction, physical finish or actual PLA reflectance.",
+    "Exact proportion remains on user review; visible low back bevel may still be disliked. No user/physical/print/publication approval.",
+    "Photo visibility79.1784267% is orthographic actual-source all-positive-facet evidence, not native silhouette/all-view film masking or global mat ownership.",
+    "No claim that legacy expert controls qualify the curator personally; no new expert calibration or formal full-quality gate performed."
+  ]
+}

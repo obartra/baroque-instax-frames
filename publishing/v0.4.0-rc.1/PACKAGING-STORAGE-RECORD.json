@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "release": "v0.4.0-rc.1",
+  "date": "2026-12-01",
+  "purpose": "Temporary portable release ZIP assembly; upload then remove output sequentially.",
+  "persistent_preflight": {
+    "status": "WITHIN_STORAGE_BUDGET",
+    "allocated_bytes": 2471047168,
+    "reserve_bytes": 524288,
+    "projected_bytes": 2471571456,
+    "limit_bytes": 2500000000
+  },
+  "transient_ram_lease": {
+    "mount": "/Volumes/FrameFactoryPilotRAM",
+    "device": "/dev/disk10",
+    "hdiutil_image_path": "ram://1048576",
+    "capacity_bytes": 536870912,
+    "reserved_maximum_output_bytes": 335544320,
+    "minimum_remaining_free_bytes": 16777216,
+    "diskutil_free_at_start_bytes": 491515904,
+    "persistent_output_bytes": 0,
+    "split_upload_extension": {
+      "authorization": "Root user-authorized community-site and GitHub asset upload task; retain full community ZIP plus at most176MiB additional RAM output,16MiB free floor.",
+      "additional_output_maximum_bytes": 184549376
+    }
+  },
+  "interpretation": "Existing RAM-only lease; no increase to persistent hard-drive cap and no restoration of caches. Exact source projects remain unchanged.",
+  "verification": {
+    "source_projects": 16,
+    "source_project_sha256": "PASS",
+    "project_zip_crc": "PASS",
+    "complete_model_and_project_settings_member_sha256": "PASS",
+    "portable_aggregate_exact_member_set_regular_files_and_project_sha256": "PASS",
+    "scope": "Digital byte integrity only; no physical validation or formal quality gate granted.",
+    "opc_container_millimetre_build_and_contained_component_resources": "PASS all sixteen projects"
+  },
+  "aggregate_output": {
+    "path": "/Volumes/FrameFactoryPilotRAM/Release-v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-Editable-3MF.zip",
+    "bytes": 290203909,
+    "sha256": "261feadff646ea4f4c3426ab03220df497f300f6d2cfca375ab2bbd3b8793b55",
+    "lifecycle": "Root reported successful GitHub draft release upload (command exit0); temporary RAM archive and sidecar removed before community-variant assembly."
+  },
+  "community_output": {
+    "path": "/Volumes/FrameFactoryPilotRAM/Release-v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-Community-3MF.zip",
+    "bytes": 290214304,
+    "sha256": "7e2d2b912741f5383acff4c772103c39cc19718045156a6a20f994921d457ae2",
+    "lifecycle": "Root confirmed MakerWorld editor upload complete; not yet published. RAM output retained pending root confirmation.",
+    "verification": "PASS exact sixteen project hashes, regular file members, CRC, exact entry set, TXT instructions/manifests/license, no Markdown/JSON/extensionless member names."
+  },
+  "individual_output_smoke_check": {
+    "design_id": "floral-corners",
+    "path": "/Volumes/FrameFactoryPilotRAM/Release-v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-floral-corners.zip",
+    "bytes": 27990174,
+    "sha256": "996450ca5c9931925958c85730d761c348a3e8e550f6c188667e606b0ac439df",
+    "lifecycle": "Initial smoke-test archive removed to free RAM. All eight final individual archives are being rebuilt/uploaded sequentially with server SHA256 verification."
+  },
+  "community_parts": [
+    {
+      "part": 1,
+      "path": "/Volumes/FrameFactoryPilotRAM/Release-v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-Community-Part-1.zip",
+      "bytes": 147679248,
+      "sha256": "261b928fbe4385ac558286fc69c06ce47567d037cefb867086733e2d5c2a6b79",
+      "status": "Root confirmed Printables editor upload complete and GitHub asset server digest matched; root removed temporary RAM ZIP and sidecar. Public publication not asserted."
+    },
+    {
+      "part": 2,
+      "path": "/Volumes/FrameFactoryPilotRAM/Release-v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-Community-Part-2.zip",
+      "bytes": 142595884,
+      "sha256": "48e96acb37932ae386937b000a12662222b86a4ba74c657a89dd0946dfeb2a95",
+      "status": "Prepared/readbackPASS. Four design pairs; root handling Printables editor upload.",
+      "github_upload": "PASS server state uploaded,size142595884 and SHA25648e96acb37932ae386937b000a12662222b86a4ba74c657a89dd0946dfeb2a95 verified; RAM retained pending root Printables editor proof."
+    }
+  ]
+}

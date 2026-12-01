@@ -1,0 +1,133 @@
+{
+  "schema": "saved-portrait-mat-aperture-construction-provenance/v1",
+  "status": "SAVED_METADATA_TRACE_NO_NEW_GEOMETRY_ASSAY_NO_ENGINEERING_APPROVAL",
+  "utc": "2026-12-01T11:38:20.158791+00:00",
+  "exact_scope": "Current cfd2d050R04 main plus eight unchanged stocks plus c651c7a7R06skin and32705592back.",
+  "nominal_mat_mm": 10.2,
+  "actual_aperture_record": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-N9-actual-aperture-and-mat-readback-2026-11-30/output/REPORT.json",
+    "sha256": "9234fd452a63202747e0f682f0aac72a6505ba88ec38bd924169b76e3b537f63",
+    "bytes": 2213
+  },
+  "saved_actual_aperture": {
+    "source": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-eea213-ap030-local-basal-return-one-front-plan-2026-11-30/one-body/output/PORTRAIT-AP030-LOCAL-BASAL-RETURN-FRONT-UNQUALIFIED.npz",
+      "sha256": "72eaaf1c1516407bf7032c9329b7168d7bf1467f282c5f1e97403b27e924f22f"
+    },
+    "section_z_mm": 0.18,
+    "actual_innermost_contour_area_mm2": 2037.3865863563983,
+    "expected_8192_vertex_ellipse_area_mm2": 2037.3865863560072,
+    "symmetric_difference_area_mm2": 3.17441096459193e-08,
+    "hausdorff_mm": 6.904500742858842e-10,
+    "fixed_predeclared_deviation_limit_mm": 0.001,
+    "within_predeclared_deviation_limit": true
+  },
+  "current_declared_nominal_contours": {
+    "candidate_inner_semiaxes_mm": [
+      21.846,
+      29.686
+    ],
+    "fixed_outer_semiaxes_mm": [
+      32.046,
+      39.886
+    ],
+    "cardinal_semiaxis_difference_mm": [
+      10.2,
+      10.200000000000003
+    ],
+    "analytic_normal_width_range_mm": [
+      10.115079070106605,
+      10.2
+    ],
+    "center_mm": [
+      5.4001808166503906e-05,
+      0.001959078013896942
+    ],
+    "basis": "Frozen analytic architectural contours; not a claim that upper ornament produces an unobstructed elliptical silhouette. Actual source section above verifies aperture only; outer mat/carved-rail overlaps remain independently reviewed actual views/sections."
+  },
+  "normal_width_variation_mm": 0.084920929893395,
+  "construction_lineage": [
+    {
+      "input_sha256": "72eaaf1c1516407bf7032c9329b7168d7bf1467f282c5f1e97403b27e924f22f",
+      "output_sha256": "4305f24831e0ced6237be02c4a8050e0e99095f809f89f990e55da646e3660b3",
+      "operation": "local finite subtraction only; no positive stock",
+      "removed_Z_bounds_mm": [
+        0.36,
+        2.1400647093320253
+      ],
+      "record": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-local-return-finite-overlap-r02-2026-12-01/FROZEN-AUTHOR-HANDOFF.json",
+        "sha256": "4370778f52ba00a622cefcd8591ae58d89e07959ce9f95ce41816dd61870ae9f",
+        "bytes": 69659
+      }
+    },
+    {
+      "input_sha256": "4305f24831e0ced6237be02c4a8050e0e99095f809f89f990e55da646e3660b3",
+      "output_sha256": "53d97526b07e544e3d0a1cd3c7b8dd6b5484c1d804344eaa2579db2027fde002",
+      "operation": "filled pocket subtraction only; no positive stock",
+      "removed_Z_bounds_mm": [
+        0.36,
+        2.140064709332026
+      ],
+      "record": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-coherent-filled-pocket-r03-2026-12-01/FROZEN-AUTHOR-HANDOFF.json",
+        "sha256": "643e39410388c34d9ba5f3b12d2d3c13476443036a23857077d90b393378f66d",
+        "bytes": 66063
+      }
+    },
+    {
+      "input_sha256": "53d97526b07e544e3d0a1cd3c7b8dd6b5484c1d804344eaa2579db2027fde002",
+      "output_sha256": "cfd2d050941f0a7cec2e6827da7cdad9bd7d18a613ee97ada63479b5c1ef5ee0",
+      "operation": "whole annular course subtraction only",
+      "removed_Z_bounds_mm": [
+        0.36,
+        0.84
+      ],
+      "record": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-whole-annular-course-r04-2026-12-01/FROZEN-AUTHOR-HANDOFF.json",
+        "sha256": "0c80e0e7617b41aef63ea3340a23d95ced9e361303df4f55be2537650c3032c2",
+        "bytes": 17732
+      }
+    },
+    {
+      "input_sha256": "cfd2d050941f0a7cec2e6827da7cdad9bd7d18a613ee97ada63479b5c1ef5ee0",
+      "output": "same cfd2 main and unchanged8sources; separate c651skin appended",
+      "operation": "One separate closed positive over exactH intersect actualR04source-surfaceXYshadow strictlyabove.44, correctlyheightclipped; same .30drop/.02embed/p30degrees/.36floor. All9sourcearrays remain unchanged. No mainbodyunion/remesh.",
+      "skin_Z_bounds_mm": [
+        0.36,
+        2.162951419321117
+      ],
+      "source_arrays_unchanged": true,
+      "record": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/FROZEN-AUTHOR-HANDOFF.json",
+        "sha256": "a839b6cf43c93246327a93985fb0162a7b8dd1f1fff5d3d8de863e2157e515b3",
+        "bytes": 16720
+      }
+    }
+  ],
+  "trace_conclusion": "All recorded changes begin atZ.36; no material below.36 changes by these operations. Therefore the measured Z.18 aperture on72eaaf carries to the exact current assembly by construction lineage, not inherited wholebodyPASS. The declared nominal architectural contours are retained; they are two ellipses with equal cardinal semiaxis changes, not exact constant-normal-distance offsets. No current whole outer source-profile assay was performed.",
+  "old_overlay_historical_only": {
+    "archive": "/Users/os/repos/baroque-instax-frames/archive/Development-records.tar.xz",
+    "member": "quality/portrait-even-ellipse-user-overlay-2026-11-29/REPORT.json",
+    "member_sha256": "bfc9f9c8426969714a431f2fbfb63ebe2d8c40a1c93f40c16fa3cc7834c9df21",
+    "source_body_sha256": "1a71020189226f0f5a4bccb78eaecf394f994092764190df75b1281cd0a6c20c",
+    "inner_semiaxes_mm": [
+      20.6,
+      28.6
+    ],
+    "old_outer_true_ellipse_semiaxes_mm": [
+      32.7,
+      40.7
+    ],
+    "old_normal_offset_mm": 12.1,
+    "old_offset_to_same_extents_ellipse_radial_deviation_mm": 0.11026412918132447,
+    "disposition": "OLD layout, not bound as current overlay or evidence of current10.2mat. Archived report inspected read-only in memory; no restoration/output image."
+  },
+  "limitations": [
+    "Current nominal normal width10.1150790701\u201310.2mm, variation~0.084921mm, is disclosed; not called exact constant width.",
+    "Visible evenness, full upper flower/rail/mat continuity and acceptance require separate exact current sculpture/user review.",
+    "No geometry/native assay, whole current outer fit, physical width/masking/fit or user proportion approval established."
+  ],
+  "print_authorized": false,
+  "publication_authorized": false
+}

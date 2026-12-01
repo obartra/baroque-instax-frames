@@ -1,0 +1,124 @@
+{
+  "schema": "independent-current-canted-full-snap-scoped-disposition/v1",
+  "reviewer": "/root/segmental_rebuilt_package_independent_review",
+  "maker": false,
+  "exact_subject": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/current-goal-progress-2026-11-28/current-trial-subjects-r04/canted-octagon.json",
+    "sha256": "20a25e5b4144537a410af887beb00be386be19ee50f97a9426baf9a441c0ee73"
+  },
+  "raw_complete_report": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-full-snap-boundary-interpretation-2026-12-01/COMPLETE-FULL-SNAP-RAW-INTERPRETATION.json.gz",
+    "sha256": "6629cfb7c387045038db9ed0c331d52caedde92f09fa8e9953e77064e52fb055"
+  },
+  "coordinate_order_and_insertion_controls": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-full-snap-boundary-interpretation-2026-12-01/COMPLETE-CONTROLS.json.gz",
+    "sha256": "f11498802e9969507a90eaa3f3dd4c3059d9bd2935c3d278ff89cd1ff8487f92"
+  },
+  "reference": {
+    "source_defined_peg": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canonical-original-snap-cache-recovery-2026-12-01/Regenerated-Original-Canonical-Peg.npz",
+      "sha256": "dae20fade2efcc49f818d5a725717d98a1b73be7e500b50a058f1d8ee22ff9be"
+    },
+    "source_defined_socket": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canonical-original-snap-cache-recovery-2026-12-01/Regenerated-Original-Canonical-Socket.npz",
+      "sha256": "7284bf019e79ee5be1f3f3380603e2470f774b4efb605110c1dc3828fa0efd03"
+    },
+    "original_helpers": [
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/author-toolkit-r06/pair_geometry.py",
+        "sha256": "d0038f2e1477a563ed5d900b5b3d34840566f511ef2e10612b5efcc66ff8da86"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/source/build_catalog.py",
+        "sha256": "4b6dca97002663f3aeec39c80560c16f9cd4a677ad4b0287d25c59dd5821c3c4"
+      }
+    ],
+    "recovery_provenance": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canonical-original-snap-cache-recovery-2026-12-01/RECOVERY-REPORT.json",
+      "sha256": "fe9dfd60621d8d9c9fef9b808a95b8c8b272ba41e215965829ba43e5fe33d27c"
+    },
+    "decision": "ACCEPT_GENUINE_FULL_ORIGINAL_PROCEDURAL_REFERENCE",
+    "old_opaque_NPZ_cache_bytes_recovered": false,
+    "old_cache_byte_identity_claimed": false,
+    "hardware_scale": 1
+  },
+  "criteria": [
+    {
+      "criterion": "all171_literal_front_source_boundary_incursions",
+      "decision": "PASS_SCOPED_NUMERICAL_CAUSE_CLASSIFIED",
+      "finding": "Every literal source incursion is a subset of the independently generated local-slice-then-translate versus translated-solid-slice ribbon. The full source-minus-control residual is exactly EMPTY for every row. No coordinate snapping, area cutoff, epsilon erosion or residue deletion. All original171 source incursions remain in the frozen front bank."
+    },
+    {
+      "criterion": "all171_native_finite_bead_wall_incursions_against_required_installed_positive_space",
+      "decision": "PASS_SCOPED_NOMINAL_FUNCTIONAL_CLEARANCE",
+      "finding": "All complete source-defined and current-source peg cross-sections, including both split prongs, fit in the one center-containing connected native cavity body. All whole-profile intersections with source/native boundary incursions are EMPTY.159 rows carry peg positive space;12 are above the full peg tip. Minimum expected-positive distance to native intrusion is0.0431131478886293mm, a measured descriptor, not a threshold. Other clear fragments and all wall-envelope incursions remain literal raw evidence."
+    },
+    {
+      "criterion": "full_installed_current_native_pair_barb_head_stem_clearance",
+      "decision": "PASS_SCOPED_NOMINAL_FULL_COMMANDED_SLABS",
+      "finding": "All185 full-pair positive-overlap HEIGHT intersections were independently rehashed and are EMPTY, including183 decimal-positive plus2 literal floating boundary pairs. This continuously covers the commanded slabs and includes whole installed heads/stems/backs, beyond sampled source MID sections. Current nominal back_dz0 and-0.15 evidence is retained. It does not prove every insertion step or physical tolerance.",
+      "evidence": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/COMPLETE-ALL185-LITERAL-AND183-NOMINAL-HEIGHT-HANDOFF.json",
+        "sha256": "e20d3c315323824743dc4bacf5e3461b6d1168299a24d9423717eecc74c450c0"
+      }
+    },
+    {
+      "criterion": "genuine_full8mm_original_peg_geometry_reference_against_current_source",
+      "decision": "PASS_SCOPED_FULL_FUNCTIONAL_PROFILE_WITH_LITERAL_ROOT_BOUNDARY_RESIDUALS",
+      "finding": "Three full8mm reference-minus-current-local-source3D tests retain all residual meshes. Upper stem, full split slot, barb/head and tip above installed Z-2.4 have EMPTY missing geometry at every site. Full reference missing residues at sites0/1/2 have0/8/4 triangles and signed volume descriptors0/0/5.551115123125783e-17mm3. Their entire domains are lower-root flare Z[-2.600001,-2.4], below the front entry atZ0; ordinary rooted back stock adds positive material there. No missing installed connector form is established by these root-boundary residues. All237 actual-course reference-minus-source section residues are entirely contained in independently calculated coordinate-order ribbons; no unexplained section residue. This accepts the full unscaled procedural hardware definition and functional morphology, not literal3D set equality or retired container identity. All raw root residues remain available for arithmetic review."
+    },
+    {
+      "criterion": "native_positive_profile_and_split_fork_fidelity",
+      "decision": "PASS_SCOPED_NOMINAL_FUNCTIONAL_MORPHOLOGY_WITH_RAW_DEFICITS",
+      "finding": "All237 full-reference source/native course queries are retained. All nonempty original positive components receive actual ink, including both prongs after the round slot opens.230 rows have literal expected-positive-minus-native deficits, retained without area waiver; perfect source fill is not claimed. Existing210 actual fork rows remain full-depth and centerline open, minimum saved center chord0.5169099061174904mm. Full native installed clearance is established separately by185 whole-pair intersections; partial native boundary deficits do not establish missing whole mechanical forms.",
+      "evidence": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-corrected-taper-primary0-one-back-2026-12-01/native-back-only/functional-roi-all79/SAVED-FUNCTIONAL-AND-ORDERED-READBACK.json",
+        "sha256": "13c851c32219768ef68a2d367e4cd2d481586dbb79145a59ceba40ba62f54eb9"
+      }
+    },
+    {
+      "criterion": "three_front_blind_roofs_and_open_photo_room",
+      "decision": "PASS_SCOPED_PREVIOUS_FINITE_CHECKPOINT",
+      "finding": "Unchanged frozen front assay retains full source negative ceilings without sky exposure and complete ascending native closure atTOP4.76/4.84/4.84 above source ceiling4.7. All three original site holes remain open below their roofs. Full86.3x54.3x1.2 room openZ[-1.2,0] has no positive front/source or commanded-slab intrusion. This interpretation adopts those exact passed finite results without recomputing them.",
+      "evidence": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-independent-manufacturing-2026-12-01/current-front-socket-roof-room-front-checkpoint-r05/FRONT-CHECKPOINT.json.gz",
+        "sha256": "da615c8f82fb54bf3a9178ca0ec3ef68e7381b81077a9b75ef283296bfbffc8c"
+      }
+    },
+    {
+      "criterion": "three_magnet_bores_roofs",
+      "decision": "PASS_SCOPED_PREVIOUS_SAVED_NOMINAL_OPENNESS",
+      "finding": "Retained all79 back functional readback records minimum center-to-native bore radius3.0772603680968356mm and all three cumulative roofs complete byTOP3.4. No new bore/roof geometry claim.",
+      "evidence": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-corrected-taper-primary0-one-back-2026-12-01/native-back-only/functional-roi-all79/SAVED-FUNCTIONAL-AND-ORDERED-READBACK.json",
+        "sha256": "13c851c32219768ef68a2d367e4cd2d481586dbb79145a59ceba40ba62f54eb9"
+      }
+    },
+    {
+      "criterion": "elastic_snap_insertion_force_and_every_insertion_position",
+      "decision": "INSUFFICIENT EVIDENCE_PHYSICAL_FUNCTION",
+      "finding": "The actual rigid native head fails the full neck-clear query at all three sites when translated axially through the neck. This is the intended widened retaining head crossing the narrower neck, consistent with the original split snap rather than an installed collision. Source head3.88 versus neck3.65mm implies0.23mm total nominal contraction. The slot is open but no elastic modulus/strain, bead adhesion, force, fatigue or physical insertion is proved. Original user-reported working profile is retained; no geometry change or new unsupported physical veto follows from intended interference alone.",
+      "finite_next_test": "If a physical prototype is later authorized, measure insertion/removal force and inspect fork/root damage and seated closure using this exact front/back pair. No print is authorized here. A predictive force claim instead needs a separately bounded material/strain model tied to printed PLA, not further static intersection counts."
+    },
+    {
+      "criterion": "front30_family57_start_printability_and_source_native_form_fidelity",
+      "decision": "SEPARATE_PENDING",
+      "finding": "This socket interpretation does not accept or waive the remaining unsupported native cohort or complete sculptural deposition fidelity."
+    }
+  ],
+  "literal_root_mesh_identity": "INSUFFICIENT_FOR_EXACT_SET_EQUALITY; explicitly unnecessary to the scoped installed-clearance conclusion, and not claimed as historical cache identity",
+  "overall_manufacturing_release": "INSUFFICIENT EVIDENCE_PENDING_SEPARATE_UNSUPPORTED_AND_OTHER_ROLES",
+  "no_area_threshold_or_blanket_waiver": true,
+  "no_native_slice_full_front_contours_manufactured_geometry_or_index_change": true,
+  "failed_storage_encoding_recovery": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-full-snap-boundary-interpretation-2026-12-01/FAILED-R01-LOSSLESS-ENCODING-RECOVERY.json",
+    "sha256": "b193c0f251cbfb63ab1f593e43bb810c34f578939f120754b958642d8eaa3cad"
+  },
+  "producer": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-full-snap-boundary-interpretation-2026-12-01/freeze_scoped_decisions.py",
+    "sha256": "17734fd40aa002b067342b44c593dd6d4cb9ce4181583fc170b79fef6fb49708"
+  },
+  "print_authorized": false,
+  "publication_authorized": false,
+  "physical_acceptance": false
+}

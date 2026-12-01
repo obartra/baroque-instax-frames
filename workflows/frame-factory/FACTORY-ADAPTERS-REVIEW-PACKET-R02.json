@@ -1,0 +1,77 @@
+{
+  "created_at": "2026-11-26T04:29:38.161824+00:00",
+  "scope": "Current optical registration/hardened screen plus parameterized native parser/ordered screen; no exact frame quality approval.",
+  "supersedes_for_current_code": [
+    "FACTORY-OPTICAL-ADAPTER-REVIEW-PACKET-R01.json",
+    "FACTORY-NATIVE-ADAPTER-REVIEW-PACKET-R01.json"
+  ],
+  "files": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_factory_optical_recipe.py",
+      "sha256": "d8a611ab83c344c87ef5449459886bb433811522ce8743205028df2f4be7d9da"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_factory_optical_recipe.py",
+      "sha256": "43ebcccf4ddec8c2606615e2aaacdc4670c76b55f4dc54bab1d1c6c580024cd7"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_film_screen.py",
+      "sha256": "2d4a915f90e9a8305768ca2d37001232a1522c730e039736cf0f280c272f7019"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_film_screen.py",
+      "sha256": "822995bdbec0501faa19b0858760c69e2d1df437eac5e07cb8bd436f1eca6f80"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_parse.py",
+      "sha256": "3494eb6b1c61cd76bc0e7fd5b7ed5444eb76973281535ac2f5dd708f0eadde35"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_layers.py",
+      "sha256": "7bb9ff347fb39b3e7eaf72f73c75e97417b0246ef3bd8475a12dafe90678cc8c"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_native_parse.py",
+      "sha256": "93a1b54380b612a85474858b456a0f0e422cf9970983516700a00ba4bec0a30b"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_factory.py",
+      "sha256": "3b7cdc71a98ed9dda8d7e35c153150720ddc3874f94f15219093659e828a43c6"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/critic_mesh_renderer.py",
+      "sha256": "3a194f41eca4dfa6c9ee3c49173e6939ce62863697db2e436bf409cd7753d842"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/render_utils.py",
+      "sha256": "a35cc6cad965304777d0e7ce6819eaa206909bd5ceb74cbf6fad62ea2cc747cf"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/paths.py",
+      "sha256": "4e86e1bba07439e88820bd6c123014411728178245191f570d9f2f5aa4c33857"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/docs/FRAME-FACTORY-ADAPTERS.md",
+      "sha256": "075667fe11ddece7da593f9ee106aabd70507decffed56b8ce00e326c6e90462"
+    }
+  ],
+  "validation": {
+    "optical_recipe_integration_test": "1PASS real mask/exposure/cache/input-tamper controls",
+    "native_parser_tests": "3PASS coordinate/E modes, embedded bytes, IJ arcs, real island and unsupported planes/centres/units",
+    "current_native_equivalence": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r06-mask-native/factory-native-front6-r01/GENERIC-NATIVE-EQUIVALENCE-R02.json",
+      "sha256": "112a859a5f31e9705766a69b47cf82d68a286f5343764b36bbe302e023d2ae29"
+    },
+    "actual_arch_optical": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/segmental-arch/r07-lowest-rear-ground/factory-optical-r01/result/REPORT.json",
+      "sha256": "7ea89ee44cf09c756817a2ab6c1441e789fc1ee1c9960c58f03e440adc8fc78e"
+    }
+  },
+  "limits": [
+    "Explicit helper dependency declarations, no sandbox or dynamic import discovery",
+    "Bounded stock/play/views not measured film or native assembly validation",
+    "Nominal footprints/conservative bridges require source and ordered interpretation",
+    "No historian/sculpture/MFG or user/physical approval from process completion"
+  ],
+  "print_authorized": false
+}

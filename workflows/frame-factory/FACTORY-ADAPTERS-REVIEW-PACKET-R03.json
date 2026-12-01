@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "scope": "New native recipe/compiler, immutable model-resource process experiment and fixed-target comparison. Earlier R04core unchanged and earlier optical code unchanged; current adapter docs updated separately and not covered by old doc hash. No design or physical/print approval.",
+  "review_request": "Adversarially check recipe preparation vs execution, hash/path/dependency binding, process-only resource identity and honest metadata changes, failed child propagation, unsupported archive/modes, no disappearing-feature false passes, explicit same-pose assumption, caching and no print/network actions. Inspect current code/tests and real integrations.",
+  "files": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_factory.py",
+      "sha256": "3b7cdc71a98ed9dda8d7e35c153150720ddc3874f94f15219093659e828a43c6"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_factory_native_recipe.py",
+      "sha256": "82e8315d91aa982dea37472bbe120dd38c116edd51cf4eb35f2ab57f0047bc78"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_process_trial.py",
+      "sha256": "21e56414cfc9c6d4fbc01f9705009abc666b39fba7177e94769f214fd3abe1c3"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_parse.py",
+      "sha256": "3494eb6b1c61cd76bc0e7fd5b7ed5444eb76973281535ac2f5dd708f0eadde35"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_layers.py",
+      "sha256": "7bb9ff347fb39b3e7eaf72f73c75e97417b0246ef3bd8475a12dafe90678cc8c"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_compare.py",
+      "sha256": "ce43b209e2b65246b4c937c8d005c4c3aa2c0d1f48bbff6ac3f62980f3609bda"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_factory_native_recipe.py",
+      "sha256": "b7c5f40392a0f7d9ff210311f9aa951a1a9058e636fe22e78c5cb61b5b2cfc44"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_native_process_trial.py",
+      "sha256": "1fd50b3fb6419f759ac0af957f372809134225b060cac8ad00057024ddd08f08"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_native_compare.py",
+      "sha256": "107aa74ea63d2f13dd767ea3ad534eda716638e4a6c27836c9470f56c726336e"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/test_frame_native_parse.py",
+      "sha256": "93a1b54380b612a85474858b456a0f0e422cf9970983516700a00ba4bec0a30b"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/docs/FRAME-FACTORY.md",
+      "sha256": "f8e535ba3e217f22767f70096d205c8fe2c40ae4804271b64c99fa398b3976ca"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/docs/FRAME-FACTORY-ADAPTERS.md",
+      "sha256": "ec1429e8b5d8207b9f01586c24ee3ba534ec7ec47adf194014f8ce86257dd99b"
+    },
+    {
+      "path": "/Users/os/.codex/skills/frame-renewal/SKILL.md",
+      "sha256": "2c86f026000d2d485520795093e992273516309a38d19249e3b25e8ee82bb764"
+    }
+  ],
+  "tests": {
+    "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/UNIT-CHECK-R03.json",
+    "sha256": "7aec6b6a397b4b4bbd1c37fa2b9f6a9f216e8e75ea6cec5efc7f1c505ffe150e"
+  },
+  "real_integrations": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r04-compact-standard/factory-native-r08-classic-r01/recipe.json",
+      "sha256": "fc154212a668902d4f4f8beb2ef0e1519d75f4a91b0f2bdaf2ed3fa49d7a43a9"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r04-compact-standard/factory-native-r08-classic-r01/native/PROCESS-TRIAL.json",
+      "sha256": "65072fa16414b025d301264d683c5da38e24bbf1bc9cfb7242ece254f39f71bf"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r04-compact-standard/factory-native-r08-classic-r01/paths/PARSE-AUDIT.json",
+      "sha256": "0d38399510f6234fd3aa460296d350fe214d0ac627ba5e4ab402acd07a37b449"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r04-compact-standard/factory-native-r08-classic-r01/paths/ALL-LAYER-SCREEN.json",
+      "sha256": "a250dcff560863717a29c5023ba8ff3c5f505aa3b7d9e2e2dd3dfbde6c369e7e"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r04-compact-standard/factory-native-r08-classic-r01/UNCHANGED-REPLAY.json",
+      "sha256": "32262973f9bedd0ea50ca85ad9cab2633192740224b534e3db25def97b5b1ae8"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r04-compact-standard/factory-native-r08-classic-r01/fixed-target-comparison-r01/recipe.json",
+      "sha256": "e91628f0688c16177b898cea2b4b72ca98a009ecc27f10e08facf5d05161b556"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r04-compact-standard/factory-native-r08-classic-r01/fixed-target-comparison-r01/COMPARISON.json",
+      "sha256": "971150aa5236201b13d0f22ceb185da83fe56e8bee37a5a7ec9ac15b0af87312"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r06-mask-native/factory-native-front6-classic-r01/fixed-target-comparison-r01/COMPARISON.json",
+      "sha256": "c0e0da9e24dc4bc1c6dad8784c6b6b2ae755a1fa461b220ee6eac61ed5540cbc"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r06-mask-native/factory-native-front6-min75-transition25-r01/fixed-target-comparison-r01/COMPARISON.json",
+      "sha256": "661b21a4ed54618a8059e572cb55054e2eca64d1c566f158d5fb8e04422f0e0b"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r06-mask-native/factory-native-front6-r01/GENERIC-NATIVE-EQUIVALENCE-R02.json",
+      "sha256": "112a859a5f31e9705766a69b47cf82d68a286f5343764b36bbe302e023d2ae29"
+    }
+  ],
+  "prior_scoped_reviews": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/collection-r05-sculpture-2026-11-25/process-review-r04/REVIEW.json",
+      "sha256": "7ba28bcd61d0ece7004cff8e004506821a69da25a62603523dba2f6c308c4c49"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/structural-native-specialist-2026-11-25/film-screen-adapter-review-r02/CURRENT-R02-BINDING-CLOSURE.json",
+      "sha256": "88a8c8be155beef29031494d311d547bb4f1a4472fded95c6c93f82601247c64"
+    }
+  ],
+  "former_adapter_doc": {
+    "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/frozen-adapters-r03-before-native-doc-update/FRAME-FACTORY-ADAPTERS.md",
+    "sha256": "075667fe11ddece7da593f9ee106aabd70507decffed56b8ce00e326c6e90462"
+  },
+  "known_limits": [
+    "Constructor/body adapters still being consolidated from frozen upstream source/body stages.",
+    "Native nominalbeads are not physics, sculpture or unmeasuredstock approval.",
+    "Same bedcoordinate assumption for fixed-target comparisons must be independently established.",
+    "Classic has current known Canted terminal regressions; no blanketpreset."
+  ],
+  "print_authorized": false,
+  "publication_authorized": false,
+  "created_at": "2026-11-26T05:13:09.959855+00:00"
+}

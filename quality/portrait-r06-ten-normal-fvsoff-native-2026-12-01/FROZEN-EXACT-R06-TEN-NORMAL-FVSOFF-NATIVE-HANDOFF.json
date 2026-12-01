@@ -1,0 +1,465 @@
+{
+  "status": "FROZEN_EXACT_R06_TEN_NORMAL_FVSOFF_NATIVE_PARTIAL_LOCAL_GAIN_WHOLE_PAIR_BLOCKED_NOT_ADOPTED",
+  "durable_native": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/native-resource-corrective/engine-output/Portrait-R06-Ten-Normal-FVSoff-Front-Native-UNAPPROVED.3mf",
+    "sha256": "c00015fd2f5ac986262a1c5295c11e72677de39b5d06074ad70dea4e0bb51662",
+    "bytes": 15822422
+  },
+  "actual_embedded_Gcode": {
+    "archive": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/native-resource-corrective/engine-output/Portrait-R06-Ten-Normal-FVSoff-Front-Native-UNAPPROVED.3mf",
+    "member": "Metadata/plate_1.gcode",
+    "sha256": "6aa2294f71fb866105d5c02504f1e78ee9a465936f88fe1b73da4cd2f5c87aa2"
+  },
+  "exact_subject": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/EXACT-TEN-NORMAL-CANDIDATE.json",
+    "sha256": "f5bf6b901d4097cf4c0a9e825fb7da2ec5df35627fb1e7d627e84015ae064397",
+    "bytes": 5052
+  },
+  "scoped_independent_appearance_handoff": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-independent-whole-appearance-2026-12-01/FROZEN-HANDOFF.json",
+    "sha256": "aff0b24809f9a2d58085128bf37121a2fb038f2007a44053d286d6603e17f75d",
+    "bytes": 2401
+  },
+  "matching_back_unchanged_source": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-carrier-thin-bearing-r02-2026-12-01/BACK-CARRIER-THIN-BEARING-R02-UNQUALIFIED.npz",
+    "sha256": "32705592424df7a6c3db3982de32468e430f14f7d6499b69b519426d93748b97"
+  },
+  "input_fidelity": {
+    "input_SHA256": "24c1e44da43c6cb782134a977efa4c4a8c1eef9639df62a3538e0a16a8988baf",
+    "input_bytes": 34970348,
+    "assembly_id": 10,
+    "normal_resource_order": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11
+    ],
+    "new_skin_resource11": {
+      "source_sha256": "c651c7a7f1475531f9fb0ce80b5738e161cc2562a5dc32c4219cca4b4ed22f80",
+      "vertices": 1478,
+      "faces": 2952
+    },
+    "original_resources1_to9": "OriginalresourceXMLbytes andallsourcebindings unchanged; streamedappend11beforeassembly10, originalcomponent/buildposes retained, normalmetadata11 appendedandtotalfaceinventoryupdated. No reserialization/sourcebodyunion/CSG.",
+    "strict_all10_ordered_native_float32_vertexbits_integerfaceindices_normalmetadata_and_poses": "PASS",
+    "strict_readback": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/strict-readback/output/STRICT-EDITABLE-READBACK.json",
+      "sha256": "67ab705d3ace4d6fa25b38415dd535f6c55a9031fe7e546f63128be5b26733c6",
+      "bytes": 9979
+    },
+    "independent_wholeZIP_reconstruction": "Twoindependentbuilds plus thirdretirementrebuild matchedwholeSHA/CRC; neversecondRAMvolumeeditablefile; no35MBSSDduplicate.",
+    "reconstruction_recipe": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/input/BYTE-EXACT-APPEND-RECONSTRUCTION.json",
+      "sha256": "db05b832f52683e9ea53b225181375e6e9d89afab7efe77622dbe5440621d8b0",
+      "bytes": 6080
+    },
+    "full_input_config": {
+      "archive": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/COMPLETE-RAW-RECORDS.tar.gz",
+      "archive_sha256": "f2c391f6a2b00daa7f0c00178c4a1f3cea576a09065f7564dfa2e8e3589b6ecc",
+      "member": "input/CONFIG.json",
+      "raw_sha256": "21c090bcfe14c3e18bbb9c4b64f9b819b55535104fb496d7eac7e9b3d0a5c6b0",
+      "raw_bytes": 71900
+    }
+  },
+  "process": {
+    "input_settings_count": 637,
+    "native_settings_count": 643,
+    "only_baseline_to_candidate_setting_delta": {
+      "detect_floating_vertical_shell": [
+        "1",
+        "0"
+      ]
+    },
+    "actual_FVS_detection_value": "0",
+    "actual_top_one_wall_type": "all top",
+    "known_eight_input_to_native_engine_normalizations_exact": true,
+    "one_Gray_to_Black_event_print_z": 0.44,
+    "native_CRC_and_embedded_plain_Gcode_SHA_and_event": "PASS",
+    "actual_positive_tools": {
+      "0": 22428,
+      "1": 1384701
+    },
+    "tool_TOP_ranges": {
+      "0": [
+        0.2,
+        0.36
+      ],
+      "1": [
+        0.44,
+        12.36
+      ]
+    },
+    "actual_heat_sequence_equal_to_baseline_ignoringlineIDs": true,
+    "actual_tool_commands_equal_ignoringlineIDs": true,
+    "actual_Floating_vertical_shell_label_commands": 291882,
+    "FVS_scope": "Effective detectionflag0 survived. Gcodefeaturelabel Floatingverticalshell remains; flagvalue doesnotestablishabsenceofalllabelledpaths orsource-enginecausality. No generalFVSoffrecommendation.",
+    "support_tower_brim_positive_roles": [],
+    "native_geometry_readback": "NOT_AVAILABLE_MIN_SAVE_OMITS_GEOMETRY; exactinputsourceproof+actualorderedpathsscope only."
+  },
+  "complete_actual_scopes": {
+    "old_new_positive_commands": [
+      1407137,
+      1407129
+    ],
+    "logical_TOP_groups": 153,
+    "old_new_no_prior_component_flags": [
+      43,
+      41
+    ],
+    "old_new_ordered_start_flags": [
+      90,
+      87
+    ],
+    "old_new_unrooted_components": [
+      87,
+      53
+    ],
+    "old_new_unrooted_families": [
+      42,
+      41
+    ],
+    "old_new_geometric_complete_parents": [
+      90,
+      87
+    ],
+    "all_old_new_unrooted_components_and_everyflaggedparent_measured": true,
+    "all_reconstructed_Q8_wholecourse_WKB_hashes_match_bound_v3": true,
+    "all_literal_components_contacts_overlap_and_missing_masks_retained_without_cutoff": true,
+    "geometric_material_report": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/saved-comparison/COMPLETE-GEOMETRIC-COHORT-COMPARISON.json.gz",
+      "sha256": "db5d493d5a92f14731415dca55fb3e41f3eea182220b1aa6a6eeb472d0210511",
+      "bytes": 29457
+    },
+    "literal_closed_geometry_bank": {
+      "archive": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/COMPLETE-RAW-RECORDS.tar.gz",
+      "archive_sha256": "f2c391f6a2b00daa7f0c00178c4a1f3cea576a09065f7564dfa2e8e3589b6ecc",
+      "member": "saved-comparison/ALL-LITERAL-COMPONENT-AND-PARENT-MASKS.wkb.gz",
+      "raw_sha256": "00ca016e01381c67a5c465359726254de06e1f00740cd7c7052fbd0a629e762d",
+      "raw_bytes": 170760
+    },
+    "all_old_new_actual_component_and_parent_geometry_fingerprints": {
+      "archive": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/COMPLETE-RAW-RECORDS.tar.gz",
+      "archive_sha256": "f2c391f6a2b00daa7f0c00178c4a1f3cea576a09065f7564dfa2e8e3589b6ecc",
+      "member": "ancestry-v3/output/COMPLETE-COHORT-PREFIX.json.gz",
+      "raw_sha256": "f3c54abd815bc08d9af09d07b16d665f36a15686bf0426cba9ee2cf6af156837",
+      "raw_bytes": 635127
+    },
+    "all_actual_unrooted_and_flagged_geometry": {
+      "archive": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/COMPLETE-RAW-RECORDS.tar.gz",
+      "archive_sha256": "f2c391f6a2b00daa7f0c00178c4a1f3cea576a09065f7564dfa2e8e3589b6ecc",
+      "member": "ancestry-v3/output/RETAINED-UNROOTED-AND-FLAGGED-GEOMETRY.wkb.gz",
+      "raw_sha256": "97753ac40c69bec829a8d4c464098f8529a3f62f771976e02abb2998e75c34a5",
+      "raw_bytes": 283175
+    },
+    "all90_old_and87new_parent_presence_masks": "Q12fullpolylines/WIDTH; separatelyidentifiedfromQ8componentancestry toavoidcap-resolutionfalseclaims."
+  },
+  "five_A_local_root_scope": {
+    "old_families": [
+      331,
+      508,
+      568,
+      862,
+      977
+    ],
+    "all_members_fixed_geometry_sums": [
+      {
+        "family": 331,
+        "first_TOP": 0.68,
+        "last_unrooted_TOP": 0.76,
+        "all_member_components": [
+          331,
+          390
+        ],
+        "other_rooted_intersection_total_mm2": 0.0,
+        "other_unrooted_intersection_total_mm2": 0.14372332762713674,
+        "other_absent_total_mm2": 0.14392164755579878
+      },
+      {
+        "family": 508,
+        "first_TOP": 0.92,
+        "last_unrooted_TOP": 0.92,
+        "all_member_components": [
+          508
+        ],
+        "other_rooted_intersection_total_mm2": 0.0,
+        "other_unrooted_intersection_total_mm2": 0.14367817227277888,
+        "other_absent_total_mm2": 0.0001548176980077283
+      },
+      {
+        "family": 568,
+        "first_TOP": 1.0,
+        "last_unrooted_TOP": 2.52,
+        "all_member_components": [
+          568,
+          626,
+          685,
+          746,
+          804,
+          863,
+          921,
+          976,
+          1031,
+          1086,
+          1140,
+          1200,
+          1265,
+          1343,
+          1408,
+          1476,
+          1544,
+          1606,
+          1668,
+          1728
+        ],
+        "other_rooted_intersection_total_mm2": 2.777991602125671,
+        "other_unrooted_intersection_total_mm2": 0.0,
+        "other_absent_total_mm2": 0.07404325858150188
+      },
+      {
+        "family": 862,
+        "first_TOP": 1.4,
+        "last_unrooted_TOP": 1.48,
+        "all_member_components": [
+          862,
+          920
+        ],
+        "other_rooted_intersection_total_mm2": 0.0,
+        "other_unrooted_intersection_total_mm2": 0.28766597994157334,
+        "other_absent_total_mm2": 0.0
+      },
+      {
+        "family": 977,
+        "first_TOP": 1.56,
+        "last_unrooted_TOP": 2.52,
+        "all_member_components": [
+          977,
+          1032,
+          1087,
+          1141,
+          1201,
+          1268,
+          1344,
+          1345,
+          1409,
+          1478,
+          1479,
+          1546,
+          1547,
+          1608,
+          1609,
+          1669,
+          1670,
+          1729,
+          1730
+        ],
+        "other_rooted_intersection_total_mm2": 2.8786309555465084,
+        "other_unrooted_intersection_total_mm2": 0.825772173786429,
+        "other_absent_total_mm2": 0.33828037185745485
+      }
+    ],
+    "interpretation": {
+      "331": "No oldmaterial became rooted; old.68space ispartlyabsent and .76unrootedmaterial remains. Omissionisnotrootinggain.",
+      "508": "Unrootedmaterial remains; no rootgain.",
+      "568": "Remainingoldtargetmaterial nowoverlapsrootedcurrentcomponents acrossall20oldcourses; zerooldtargetoverlapwithnewunrootedink, but.0740432586mm2summedtargetspaceisabsent/displaced, so notfullfeatureorprintapproval.",
+      "862": "Unrootedmaterial remains unchangedinthisscope.",
+      "977": "Partialrooting2.8786309555mm2 acrossoldmembers; .8257721738mm2stillunrooted and.3382803719mm2absent/displaced. Incomplete."
+    }
+  },
+  "far_omission_and_counterexamples": {
+    "2407": {
+      "positive_XY": [
+        54.656,
+        -22.0895
+      ],
+      "previous_TOP": 5.16,
+      "exact_previous_MID": 5.12000005,
+      "unchanged_serialized_source_parent_coverage_fraction": 0.9999999999999997,
+      "actual_prior_ink_overlap_old_new_mm2": [
+        0.0,
+        0.0
+      ],
+      "old_Q8_firstcomponent_overlap_current_unrooted_mm2": 0.19749676037595246,
+      "current_rooted_overlap": 0.0,
+      "current_absent_target_area": 0.0,
+      "result": "Farfromskin; omissionUNCHANGED. FVSoffplusR06doesnotresolveit."
+    },
+    "1538": {
+      "actual_prior_ink_overlap_old_new_mm2": [
+        0.0,
+        0.0
+      ],
+      "exact_previous_MID_source_fraction": 0.7750249468395279
+    },
+    "1870": {
+      "actual_prior_ink_overlap_old_new_mm2": [
+        0.0,
+        0.0
+      ],
+      "exact_previous_MID": 2.6399999000000003,
+      "exact_previous_MID_source_fraction": 0.0,
+      "result": "No previousMIDsource stock; notsame2407fullpriorMIDmaterialclass. FirstMIDpresence isnotpreviousMIDpresence."
+    },
+    "critical_raw_geometry_and_fullpolylinereadback": {
+      "archive": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/COMPLETE-RAW-RECORDS.tar.gz",
+      "archive_sha256": "f2c391f6a2b00daa7f0c00178c4a1f3cea576a09065f7564dfa2e8e3589b6ecc",
+      "member": "saved-comparison/SAVED-ALL42-AND-CRITICAL-THREE-COMPARISON.json",
+      "raw_sha256": "df822e1d6cf9868f536698bb8988a57732782de4a1e009cb8706d7457e64e363",
+      "raw_bytes": 47371
+    }
+  },
+  "gain_regression_scope": {
+    "old_unrooted_components_with_any_newrooted_material": 33,
+    "old_unrooted_components_fullycovered_by_newrooted_material": 21,
+    "new_unrooted_components_overlapping_old_rooted_material": 0,
+    "old_to_new_absent_target_sum_mm2": 0.5672890701455565,
+    "new_unrooted_target_absent_old_sum_mm2": 0.11646202713908096,
+    "limitations": "No newunrootedcomponentoverlapsoldrootedmaterialinthiscompletecohort; thisisnotwholeobjectmaterial/featurefidelity/fit/maskingcertificate. Allliteralold-minus-new/new-minus-oldtargetmasksretained; nonemptydisplacementnotautomaticallycalledregression. Bothgeometryskinandprocessflagchanged, so gainsarenotisolatedFVSbenefit."
+  },
+  "normalized_all153_path_arrays": {
+    "exact_bitwise_groups": 1,
+    "nonidentical_groups": 152,
+    "fields": [
+      "allorderedpolylinepoints",
+      "pointcounts",
+      "WIDTH",
+      "HEIGHT",
+      "tool",
+      "role",
+      "volumes"
+    ],
+    "ignored_only": [
+      "absoluteGcodeLineID",
+      "globalstrokeID"
+    ],
+    "all_old_new_group_closedfacts": {
+      "archive": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/COMPLETE-RAW-RECORDS.tar.gz",
+      "archive_sha256": "f2c391f6a2b00daa7f0c00178c4a1f3cea576a09065f7564dfa2e8e3589b6ecc",
+      "member": "saved-comparison/SAVED-ALL153-NORMALIZED-ARRAYS-AND-643-SETTINGS.json",
+      "raw_sha256": "7b27e67597f59dfd04f272c048cc7996a9ee9c106a4bdabf455349e162f57f6b",
+      "raw_bytes": 315776
+    },
+    "causality": "Same643processrepeatvaried41groups ininvalidnoneexperiment, so pergroupdifferencealoneisnotgeometryregressionorcausalproof. No automaticinheritanceoffidelity."
+  },
+  "resource_failure_and_explicit_correction": {
+    "initial180MBwholeparent": "RESOURCE_TERMINATED at187,756,300sampledbytes; threepostprocessingcopies+35MBinput. No completednative orpathclaimfromthatattempt.",
+    "full_raw_file_hashes_sizes_headers_tails_inode_inventory": {
+      "archive": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/COMPLETE-RAW-RECORDS.tar.gz",
+      "archive_sha256": "f2c391f6a2b00daa7f0c00178c4a1f3cea576a09065f7564dfa2e8e3589b6ecc",
+      "member": "RAW-RESOURCE-FAILURE-ALL-FILES-AND-EXACT-CAUSE.json",
+      "raw_sha256": "7a08837f684c96468ecbef285e924da5ba9a38fbed39f0f874b60a0b4b9ab89f",
+      "raw_bytes": 22636
+    },
+    "only_failed_three_temporary_files_retired": {
+      "archive": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/COMPLETE-RAW-RECORDS.tar.gz",
+      "archive_sha256": "f2c391f6a2b00daa7f0c00178c4a1f3cea576a09065f7564dfa2e8e3589b6ecc",
+      "member": "FAILED-THREE-TEMPORARIES-RETIREMENT-AND-RESOURCE-CORRECTION.json",
+      "raw_sha256": "8441edab2d35f8e4913df9c9bdb01e130fcde0fa0c33bf70dbac75a483a4bc32",
+      "raw_bytes": 3653
+    },
+    "continuation": "Rootexplicit230MBwholeparentresourcecorrection; exactsameverifiedinput/settings/helper. Notautomaticgeometryretry. Completedarchive/processverified.",
+    "all_stage_bounds_and_actuals": {
+      "input": {
+        "status": "TERMINAL_SUCCESS",
+        "peak_tree_RSS_bytes": 157171712,
+        "terminal_elapsed_seconds": 7.84339229100442,
+        "output_bytes": 35055966
+      },
+      "strict": {
+        "status": "TERMINAL_SUCCESS",
+        "peak_tree_RSS_bytes": 175882240,
+        "terminal_elapsed_seconds": 8.709237040995504,
+        "output_bytes": 18287
+      },
+      "initial180MBfailure": {
+        "status": "RESOURCE_TERMINATED",
+        "peak_tree_RSS_bytes": 2558689280,
+        "terminal_elapsed_seconds": 20.6670239160012,
+        "output_bytes": 187756300
+      },
+      "explicit230MBcontinuation": {
+        "status": "TERMINAL_SUCCESS",
+        "peak_tree_RSS_bytes": 2522365952,
+        "terminal_elapsed_seconds": 23.105528667001636,
+        "output_bytes": 106154546
+      },
+      "canonical": {
+        "status": "TERMINAL_SUCCESS",
+        "peak_tree_RSS_bytes": 1720156160,
+        "terminal_elapsed_seconds": 19.818480166999507,
+        "output_bytes": 21609508
+      },
+      "allTOPscreen": {
+        "status": "TERMINAL_SUCCESS",
+        "peak_tree_RSS_bytes": 501972992,
+        "terminal_elapsed_seconds": 37.488098333997186,
+        "output_bytes": 21964222
+      },
+      "completeparents": {
+        "status": "TERMINAL_SUCCESS",
+        "peak_tree_RSS_bytes": 432128000,
+        "terminal_elapsed_seconds": 0.5448222499981057,
+        "output_bytes": 364720
+      },
+      "allcomponentancestry": {
+        "status": "TERMINAL_SUCCESS",
+        "peak_tree_RSS_bytes": 617955328,
+        "terminal_elapsed_seconds": 50.926112250002916,
+        "output_bytes": 942361
+      },
+      "wholegeometriccomparison": {
+        "status": "TERMINAL_SUCCESS",
+        "peak_tree_RSS_bytes": 1014054912,
+        "terminal_elapsed_seconds": 29.004919875005726,
+        "output_bytes": 606942
+      }
+    }
+  },
+  "RAM_bindings": {
+    "current_R06_canonical": {
+      "path": "/Volumes/FrameFactoryScratch/Portrait-R06-TenNormal-FVSoff-Once/canonical/output/ACTUAL-PATHS.npz",
+      "sha256": "5041f441b63644a97ec85ab798e41a9b4cc1d9b0ae26fc5c6f33e1266360d178",
+      "bytes": 21598514
+    },
+    "rehydrated_R04_baseline": {
+      "path": "/Volumes/FrameFactoryScratch/Portrait-R04-Canonical-for-R06-Comparison-Once/canonical/ACTUAL-PATHS.npz",
+      "sha256": "8093904d8487e0502668def6a009051a15e1ef928280f8eab04e016813b0b828",
+      "bytes": 21594287
+    },
+    "baseline_independent_byteexact_rehydration": {
+      "archive": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/COMPLETE-RAW-RECORDS.tar.gz",
+      "archive_sha256": "f2c391f6a2b00daa7f0c00178c4a1f3cea576a09065f7564dfa2e8e3589b6ecc",
+      "member": "OLD-R04-EXACT-REHYDRATE-AND-PLAIN-RETIREMENT.json",
+      "raw_sha256": "9aa1f28e09d5df21a3e572e8d25372a3706ba5334190b26bedb2fe2f58bd53ba",
+      "raw_bytes": 936
+    },
+    "successful_R06_duplicate_input_native_plain_retired": {
+      "archive": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/COMPLETE-RAW-RECORDS.tar.gz",
+      "archive_sha256": "f2c391f6a2b00daa7f0c00178c4a1f3cea576a09065f7564dfa2e8e3589b6ecc",
+      "member": "SUCCESSFUL-INPUT-NATIVE-PLAIN-RAM-DUPLICATES-RETIREMENT.json",
+      "raw_sha256": "a1481c5df057d5cc7239ebbefd7bf56e6efd28aaa0cc4454c643a0287f293d23",
+      "raw_bytes": 2261
+    },
+    "other_aliases": "P/C/Bbaselinecache retirement wasexplicitrootR111action; thisagentrehydratedonlyPbaseline809390afterengineinput/plaincleanup. No source/master retired."
+  },
+  "all_raw_evidence_archive": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/COMPLETE-RAW-RECORDS.tar.gz",
+    "sha256": "f2c391f6a2b00daa7f0c00178c4a1f3cea576a09065f7564dfa2e8e3589b6ecc",
+    "bytes": 1537294
+  },
+  "current_raw_member_binding_map": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/CURRENT-RAW-RECORD-ARCHIVE-MAP.json",
+    "sha256": "f039d295b2cb2b4e42046fdc9f4d2c2333ac4c5e75ad94de7d0182b3cf9145f1",
+    "bytes": 19262
+  },
+  "storage": "All76complete rawrecordbytes retainedlosslessly; metadataonly fixedPAXtar+gzip, eachrawmemberSHA/sizeverified; nativeZIP untouched. Wholecandidate hardcap17,500,000B inclfinalhandoff. Currentbindings usearchive/member wherestandaloneduplicatewasretired.",
+  "blocked_criterion": "41nativeunrootedfamilies/87orderedstartflagsremain; fiveArootrepairincomplete andfar2407priorinkstillabsent. No wholepairfit/masking/mechanical/visualpromotion; no furthernative/source/processcontrol authorized inthisstage.",
+  "adopted": false,
+  "print_authorized": false,
+  "publication_authorized": false,
+  "index_written": false
+}

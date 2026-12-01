@@ -1,0 +1,51 @@
+{
+  "coefficient_order": [
+    "constant",
+    "cos1",
+    "sin1",
+    "cos2",
+    "sin2",
+    "cos3",
+    "sin3",
+    "cos4",
+    "sin4",
+    "cos5",
+    "sin5",
+    "cos6",
+    "sin6",
+    "cos7",
+    "sin7",
+    "cos8",
+    "sin8"
+  ],
+  "coefficients": [
+    31.414859450290486,
+    0.014982761581868703,
+    0.10517120741940272,
+    7.516233806600396,
+    0.07290548441955706,
+    0.0107848568129692,
+    0.13858974117527825,
+    -3.931894375487894,
+    0.010554994115927946,
+    0.2827512879413158,
+    0.05813791968907007,
+    -2.1646869537224456,
+    -0.08530780328965396,
+    0.11617163088855083,
+    -0.2617914876814635,
+    -0.3703774797360046,
+    -0.017932161787558572
+  ],
+  "periodic_parameter_domain": [
+    0,
+    6.283185307179586
+  ],
+  "exact_owner_definition": "r(theta)=c0+sum(an*cos(n*theta)+bn*sin(n*theta)); p=r[cos,sin]; Nout=[p_y_prime,-p_x_prime]/|p_prime|; q=p-6.062182083987571*Nout. For EVERYtheta qownerisptheta, notnearest discretevertex orAPpostrounding.",
+  "why_no_hidden_medial_owner": "Intervalboundspositive: 1-u*kappa>0 and r^2-u*speed>0 forallthetaand0<=u<=w. Everyintermediateq_u isregularstarshapedwithstrictlyincreasingpolarangleandnestedsignedradialflow. Normalcoordinatesformone-to-oneannulus; innerboundaryq_w hasuniqueinwardnormalowner p(theta). Analyticalargument conditionalonconservativecomputedbounds; notphysical/visualapproval.",
+  "bounds": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r23-global-quiet-architecture-readonly-r01/CONTINUUM-OFFSET-OWNER-BOUNDS.json",
+    "sha256": "3a9ad11a8a2f4ffd51fd0c63147f48dd055682169a403767930a5023200585c5"
+  },
+  "polygonization": "7200samples forWKT/renderonly; analyticcurve/owneraboveisdatum authority. Polygonfirst/lastjoinedperiodically, no selftrim/buffer-generatedcorners."
+}

@@ -1,0 +1,353 @@
+{
+  "scope": "ACTUAL_ALL_SOURCE_TRIANGLES_SUPPLIED_TO_PREVIEW_NOT_FIT_NATIVE_OR_STYLE_APPROVAL",
+  "config": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/CONFIG.json",
+    "sha256": "6edc789643c4eeee7fca75d83d45f8b6e1a83d8c11f0d51cf72070dab2f42006"
+  },
+  "producer": {
+    "path": "/Users/os/repos/baroque-instax-frames/source/frame_lightweight_mesh_preview.py",
+    "sha256": "5e8a76878c36b84ac70b06d815818727ba7c71f7755472de8b5f427d40b226e2"
+  },
+  "exercised_rasterizer_sources": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/render_utils.py",
+      "sha256": "a35cc6cad965304777d0e7ce6819eaa206909bd5ceb74cbf6fad62ea2cc747cf"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/critic_mesh_renderer_bounded_v2.py",
+      "sha256": "ead8efd3e0ff1d704a1b4830fc2cba1af254e8b4c102d5f9a25f30e1d0c4ec3f"
+    }
+  ],
+  "numpy": "2.5.5",
+  "coordinate_contract": "raw_npz_already_installed_identity",
+  "meshes": [
+    {
+      "id": "front0",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-d14d-6468-unified-positive-basal-plan-2026-11-30/qualification-a091/circumscribed-coherent-return-preflight/one-body-CONTINUATION-RAW-UNAPPROVED/ACTUAL-SEGMENTAL-CIRCUMSCRIBED-RETURN-UNQUALIFIED.npz",
+      "sha256": "63533b747b22e315611c1834e7085114e9375f96bb2ac136ebbec87231e5e86f",
+      "color": [
+        0.6,
+        0.65,
+        0.69
+      ],
+      "vertices": 937000,
+      "faces": 1874160,
+      "bounds_mm": [
+        [
+          -62.50000000000001,
+          -62.52947010689474,
+          0.0
+        ],
+        [
+          62.5,
+          62.52947010689475,
+          13.62998734965041
+        ]
+      ]
+    },
+    {
+      "id": "front1",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental63533-grouped-ownform-receiver-plan-2026-11-30/one-existingbank-stock-maquette/raw/ACTUAL-EXISTINGBANK-OWN-ACANTHUS-STOCK-MAQUETTE-UNQUALIFIED.npz",
+      "sha256": "423c3a70dbad4a3994e665aa2d5ce9bce16f67af50a28e7f6264bdad1337a860",
+      "color": [
+        0.6,
+        0.65,
+        0.69
+      ],
+      "vertices": 12508,
+      "faces": 25008,
+      "bounds_mm": [
+        [
+          42.28456189483404,
+          47.20301341444212,
+          0.008704973794491533
+        ],
+        [
+          51.590940039097184,
+          54.95497754216194,
+          3.4
+        ]
+      ]
+    },
+    {
+      "id": "front2",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental63533-grouped-ownform-receiver-plan-2026-11-30/two-normal-positive-return-trial/one-actual1098-saved-field-stock/input-plumbing-correction/output/ACTUAL-1098-ORIGINAL-CDT-SAVED-FIELD-CORRIDOR-UNQUALIFIED.npz",
+      "sha256": "99c51464789a48a7123745ce7e11ffbf2bbc216d27711374ece20e5d272cbfd7",
+      "color": [
+        0.6,
+        0.65,
+        0.69
+      ],
+      "vertices": 435,
+      "faces": 866,
+      "bounds_mm": [
+        [
+          47.825435988557075,
+          43.0,
+          1.5200000500000002
+        ],
+        [
+          51.92794560847548,
+          45.86110785603523,
+          3.720000000000003
+        ]
+      ]
+    },
+    {
+      "id": "back",
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/segmental-arch/r27-even-mat-ray-derived-inset-r01/one-actual-current-pair-r01/Matching-Back-Assembled-UNAPPROVED.npz",
+      "sha256": "6468227a48b750a4b75956a0a43c590e71a24dc65d662b13c351a84ea64a9180",
+      "color": [
+        0.16,
+        0.17,
+        0.18
+      ],
+      "vertices": 15959,
+      "faces": 31950,
+      "bounds_mm": [
+        [
+          -41.024899837342424,
+          -45.06256107616214,
+          -3.6
+        ],
+        [
+          42.119792954702305,
+          50.3,
+          4.4
+        ]
+      ]
+    }
+  ],
+  "views": [
+    {
+      "id": "FRONT",
+      "elev": 90,
+      "azim": -90,
+      "width": 1100,
+      "mesh_ids": [
+        "front0",
+        "front1",
+        "front2",
+        "back"
+      ],
+      "output": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/FRONT.png",
+      "sha256": "50c107ed286efbbf546501d2fb339adf87e5fb0b3d6b7cd06813f7c1760d2291",
+      "camera_matrix": [
+        [
+          1.0,
+          -6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          -6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          1.0
+        ]
+      ],
+      "lo": [
+        -63.50000000000001,
+        -63.52947010689474
+      ],
+      "hi": [
+        63.5,
+        63.52947010689475
+      ],
+      "image_shape": [
+        1100,
+        1100,
+        3
+      ],
+      "elapsed_seconds": 3.0575879579992034
+    },
+    {
+      "id": "LOW-RIGHT",
+      "elev": 20,
+      "azim": -40,
+      "width": 1100,
+      "mesh_ids": [
+        "front0",
+        "front1",
+        "front2",
+        "back"
+      ],
+      "output": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/LOW-RIGHT.png",
+      "sha256": "ed5e4d8849f694ee1d71d887764dc129ccf67bc58db5b224ab71955e2dc92918",
+      "camera_matrix": [
+        [
+          0.6427876096865393,
+          -0.2620026302293849,
+          0.7198463103929542
+        ],
+        [
+          0.766044443118978,
+          0.21984631039295416,
+          -0.6040227735550536
+        ],
+        [
+          0.0,
+          0.9396926207859082,
+          0.3420201433256687
+        ]
+      ],
+      "lo": [
+        -80.84677833226543,
+        -28.345898967196117
+      ],
+      "hi": [
+        75.1372211435099,
+        36.270925338936436
+      ],
+      "image_shape": [
+        455,
+        1100,
+        3
+      ],
+      "elapsed_seconds": 2.883095584009425
+    },
+    {
+      "id": "LOW-LEFT",
+      "elev": 20,
+      "azim": -140,
+      "width": 1100,
+      "mesh_ids": [
+        "front0",
+        "front1",
+        "front2",
+        "back"
+      ],
+      "output": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/LOW-LEFT.png",
+      "sha256": "44b4cde72593a17357a203b38afa31c6806e4f8f5a6230e5db086b12a1988e4a",
+      "camera_matrix": [
+        [
+          0.6427876096865395,
+          0.2620026302293849,
+          -0.7198463103929541
+        ],
+        [
+          -0.7660444431189779,
+          0.21984631039295424,
+          -0.6040227735550538
+        ],
+        [
+          0.0,
+          0.9396926207859084,
+          0.3420201433256687
+        ]
+      ],
+      "lo": [
+        -81.48471173173616,
+        -27.7773110762544
+      ],
+      "hi": [
+        82.11482052138285,
+        32.72673765625283
+      ],
+      "image_shape": [
+        406,
+        1100,
+        3
+      ],
+      "elapsed_seconds": 2.666439499997068
+    },
+    {
+      "id": "LOW-BOTTOM",
+      "elev": 15,
+      "azim": -90,
+      "width": 1100,
+      "mesh_ids": [
+        "front0",
+        "front1",
+        "front2",
+        "back"
+      ],
+      "output": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/LOW-BOTTOM.png",
+      "sha256": "859559a8f24bd401e0afaf8dde9c7f20be3f98af900733cb4a7c47e052f54f0a",
+      "camera_matrix": [
+        [
+          1.0,
+          -1.5848095757158825e-17,
+          5.914589856893349e-17
+        ],
+        [
+          6.123233995736766e-17,
+          0.25881904510252074,
+          -0.9659258262890683
+        ],
+        [
+          0.0,
+          0.9659258262890683,
+          0.25881904510252074
+        ]
+      ],
+      "lo": [
+        -63.50000000000001,
+        -16.83972556027427
+      ],
+      "hi": [
+        63.5,
+        29.074314706661
+      ],
+      "image_shape": [
+        397,
+        1100,
+        3
+      ],
+      "elapsed_seconds": 1.7208030830079224
+    },
+    {
+      "id": "REAR",
+      "elev": -90,
+      "azim": -90,
+      "width": 1100,
+      "mesh_ids": [
+        "front0",
+        "front1",
+        "front2",
+        "back"
+      ],
+      "output": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/REAR.png",
+      "sha256": "2bd92c810f99f623e0f9ed2745f0e0e7614ece01ac94b618a4c2e5bff8f06aa9",
+      "camera_matrix": [
+        [
+          1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          -1.0,
+          -6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ],
+      "lo": [
+        -63.50000000000001,
+        -63.52947010689475
+      ],
+      "hi": [
+        63.5,
+        63.52947010689474
+      ],
+      "image_shape": [
+        1100,
+        1100,
+        3
+      ],
+      "elapsed_seconds": 2.2177450000017416
+    }
+  ],
+  "no_simplification": true,
+  "no_geometry_changes": true,
+  "no_image_retouching": true,
+  "standard_backface_and_zero_projected_area_culling": true,
+  "material_scope": "Explicit RGB and legacy lighting/specular rules; not calibrated physical PLA appearance"
+}

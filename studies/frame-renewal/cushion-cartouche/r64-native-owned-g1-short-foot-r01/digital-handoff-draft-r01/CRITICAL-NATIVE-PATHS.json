@@ -1,0 +1,43 @@
+{
+  "front": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/Full-Front-R64-UNAPPROVED.npz",
+    "sha256": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57"
+  },
+  "back": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Matching-Back-Original-Snaps-UNAPPROVED.npz",
+    "sha256": "1b0a9c52677442bfa5b886d6f2aa0ff20a86c029e123b563f261fe59d34c53e5"
+  },
+  "selected_front_terminal": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/saved-native-continuation-r03/TERMINAL.json",
+    "sha256": "0f2e4da772af0c68d4371cdba9a9a65353d068330893c2836e43cf7c998cd126"
+  },
+  "selected_front_paths": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/saved-native-continuation-r03/paths/ACTUAL-PATHS.npz",
+    "sha256": "a74cf0fe69e39634b2a1c747230adb7912157c17012298e8c00cb909c0b167bb"
+  },
+  "selected_front_screen": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/saved-native-continuation-r03/paths/ALL-LAYER-SCREEN-PREPARED.json",
+    "sha256": "8e4209e941daaae8b21aab5a553201da065ccfb9e4ce43c4d7ee660b7c37c62c"
+  },
+  "selected_front_readback": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/saved-native-continuation-r03/SOURCE-HEIGHT-READBACK.json",
+    "sha256": "f54666f8005b0b9bf09e4b863bace27b82ffcec113d96387ddb909a3137fae7f"
+  },
+  "independent_whole_disposition": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/GAIN-AND-RISK-REVIEW.json",
+    "sha256": "5ef7951f0d12fe0d602529a01642491bd63b56143c0125f78660a76df20f9166"
+  },
+  "back_paths": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/paths-r01/ACTUAL-PATHS.npz",
+    "sha256": "fb38994a2115e0a133ef52abf47ae0f1a1ae5d41a6e477c43dd150337046071a"
+  },
+  "back_readback": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/SOURCE-READBACK.json",
+    "sha256": "6c442ba7175c35e0b5bb809fadce7833d40225927e4dc783f03b79b9bb86d0ff"
+  },
+  "native_pair": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/NATIVE-PAIR-REPLAY-TERMINAL.json",
+    "sha256": "ce4ac425af4fc69f29be42798f0141600a4d9b56939f50e48605919d55ef4f47"
+  },
+  "limits": "All22starts/6whole no-prior/428bridges retained; nominal digital disposition, not zero-warning or physical proof."
+}

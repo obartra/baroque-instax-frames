@@ -1,0 +1,316 @@
+{
+  "status": "COMPLETE_CURRENT_B5_FUNCTIONAL_MEASUREMENTS_READY_FOR_INDEPENDENT_MANUFACTURING_INTERPRETATION",
+  "report": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/functional/REPORT.json.xz",
+    "sha256": "d9772c84fc577f49def7728b489dc4ca6853ff552a6eda6b6aca29e3b7d51626"
+  },
+  "raw_bank": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/functional/RAW-FUNCTIONAL.xz",
+    "sha256": "9e3db198aa857da97e51886eaa54b73a14e772772fdb305ac735a6d63e27db66"
+  },
+  "raw_readback": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/COMPLETE-RAW-READBACK.json",
+    "sha256": "415acb522d807554c75dd4d5ce6561fe97e188812c5ccb672e9c9f3a201a5290"
+  },
+  "functional_observations": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/COMPLETE-FUNCTIONAL-OBSERVATIONS.json",
+    "sha256": "8c280662c729438d6e7285915c98ebec066f5d4941d9cae8a0b2306a3af24867"
+  },
+  "back_current_cohort_report": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/cohort/REPORT.json.xz",
+    "sha256": "ddbde7deae936fd46663cd60dfec9e3b8fc9ee446f524b2a1a11f94720f24ab3"
+  },
+  "back_current_cohort_packet": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/cohort/EXACT-CURRENT-BACK-WARNING-COHORT.tar.xz",
+    "sha256": "0ae73df956a7e5f6e172d0156dbad954ba4f8ee6840f9ae21b297abb73386421"
+  },
+  "front_editable": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/Front-Editable.3mf",
+    "sha256": "23acd2f4614a4d59015162e666dc12c79f4a37b3261503258e828a33a31e9f42"
+  },
+  "source_pose_and_calibration": {
+    "source_scope": "Original intended unscaled small peg/socket profile targets only; no large source bodies or source/native F64 identity assay.",
+    "front_native": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-five-normal-native-result-2026-12-01/Botanical3409-FiveNormal-EFC0-One-Minimum-Sliced-UNAPPROVED.3mf",
+      "sha256": "a4abafb83025fec8676fe292c33fa9b7d0412f3ea8d46801acfbf8a02c888992"
+    },
+    "back_native": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-unchanged-b55-back-current-native-2026-12-01/native/Botanical-Exact-Unchanged-B55-Back-Minimum-Sliced-UNAPPROVED.3mf",
+      "sha256": "9e72cd5ecfdf0a02a846d76e0c775dc307df9634bcd828b08340d41b77b0675e"
+    },
+    "front_translation": [
+      -128,
+      -128,
+      0
+    ],
+    "back_translation": [
+      -128,
+      -128,
+      -3.6
+    ],
+    "genuine_B_sites": [
+      {
+        "xy": [
+          47.407865890457145,
+          -24.68004666066659
+        ],
+        "rotation_deg": 60
+      },
+      {
+        "xy": [
+          -38.06480449140931,
+          31.537993251402824
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "xy": [
+          21.904942083755483,
+          -30.996680358651926
+        ],
+        "rotation_deg": 120
+      }
+    ],
+    "genuine_B_modules": [
+      [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          0,
+          -6.0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    ],
+    "HEIGHT_collision_evidence": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-pair-HEIGHT-2026-12-01/FROZEN-HANDOFF.json",
+      "sha256": "d402595131ec2f6ba27fa0bdf8fb14769b1da44d682df21bbe263dd9450fe394"
+    },
+    "no_HEIGHT_replay": true,
+    "roof_witness4p69": true,
+    "room_contact_roles": "True beam/tip/attachment source primitives and native moat connectivity at their active HEIGHT, never broad protective labels."
+  },
+  "all_canonical_commands": {
+    "front": 1036083,
+    "back": 61323
+  },
+  "all_canonical_groups": {
+    "front": 157,
+    "back": 79
+  },
+  "functional_rows": {
+    "front_courses": 64,
+    "back_courses": 79,
+    "room_courses": 12,
+    "cavity_witnesses": 180,
+    "peg_profiles": 237,
+    "open_forks": 210,
+    "magnet_bores": 90,
+    "magnet_roof_courses": 5
+  },
+  "current_back_warning": {
+    "flags": 0,
+    "no_prior_components": 0,
+    "unrooted_families": 0
+  },
+  "summary": {
+    "cavity_witness_rows": 180,
+    "mating_depth_center_unclear": [],
+    "literal_cavity_incursion_rows": 180,
+    "critical_4p69": [
+      {
+        "site": 0,
+        "Z": 4.689999800000001,
+        "center_clear": false,
+        "literal_incursion_empty": false
+      },
+      {
+        "site": 1,
+        "Z": 4.689999800000001,
+        "center_clear": false,
+        "literal_incursion_empty": false
+      },
+      {
+        "site": 2,
+        "Z": 4.689999800000001,
+        "center_clear": false,
+        "literal_incursion_empty": false
+      }
+    ],
+    "front_final_roof_missing_empty": {
+      "0": true,
+      "1": true,
+      "2": false
+    },
+    "peg_rows": 237,
+    "peg_component_without_ink": 0,
+    "literal_peg_missing_rows": 221,
+    "fork_rows": 210,
+    "fork_mouth_failures": 0,
+    "bore_rows": 90,
+    "nominal_R3_disc_failures": 0,
+    "literal_R3p15_bore_incursion_rows": 90,
+    "back_final_magnet_roof_missing_empty": {
+      "0": true,
+      "1": true,
+      "2": true
+    },
+    "room_rows": 12,
+    "room_nonempty_rows": 10,
+    "room_outside_true_active_spring_rows": 10,
+    "room_observed_roles": {
+      "FREE_TIP_OR_BEAM_COMPONENT": 0,
+      "FREE_TIP_OR_BEAM_COMPONENT_WITH_BOUNDARY_RISK": 40,
+      "UNCLASSIFIED_OR_FIXED_LOCAL_MATERIAL": 0
+    },
+    "physical_force_or_fit": "UNTESTED; not a digital source-identity or functional topology requirement",
+    "all_literal_residuals_preserved": true
+  },
+  "first_literal_cumulative_front_roof_closure_TOP": {
+    "0": 4.84,
+    "1": 4.84,
+    "2": 4.84
+  },
+  "remaining_for_independent_interpretation": [
+    "Literal front roof closure/roundoff chronology; everyrawdeficit retained.",
+    "All40true-tip/beam native components have source-moat boundary contacts outside allowed attachment;10/12room courses retain outside-anatomy literal residues (max0.002972909160850328mm2). No guard-as-anatomy acceptance.",
+    "No physical force, motion, adhesion or prototype claim. Source/native exactF64 identity was outside this task."
+  ],
+  "runtime": {
+    "all_guard_terminal_seconds": 35.347416249947855,
+    "peak_tree_RSS_bytes": 438386688,
+    "guard_receipts": [
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/BOTANICAL5-CURRENT-FUNCTIONAL-ONCE-RESOURCE-WATCH.json",
+        "sha256": "00ad342241ac0c8e0bf2c937211a25e4ad44cdf76780d3715123071ef6842891"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/BOTANICAL5-FINAL-SAVED-COURSE78-ONCE-RESOURCE-WATCH.json",
+        "sha256": "24c8d814abe61d672375abf8f632445ed1876b10c2288ccefe17f73a96a18755"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/BOTANICAL5-CURRENT-FUNCTIONAL-SAVED-SUFFIX-RESOURCE-WATCH.json",
+        "sha256": "b4c95845a0dc82b7771210234854f637ce1884b0201dce27e5c221d97d267da1"
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/BOTANICAL5-CURRENT-FUNCTIONAL-SHARED-XZ-FINISH-RESOURCE-WATCH.json",
+        "sha256": "ccee9321126b555d1cfc14a9cceba046aee1cfa851dad53f1a9489652a1eb4d0"
+      }
+    ],
+    "root_amended_final_cap_bytes": 3000000,
+    "root_allowed_temporary_peak_bytes": 4500000,
+    "geometry_replayed": false,
+    "source_bodies_loaded": false,
+    "engine_parser_changed": false,
+    "serializer_stops": "Preserved complete prefixes64front+13back, then39back+12room, then78back. Only untouched suffixes proceeded; final storage safe replacement was verified from RAM first."
+  },
+  "HEIGHT_handoff": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-pair-HEIGHT-2026-12-01/FROZEN-HANDOFF.json",
+    "sha256": "d402595131ec2f6ba27fa0bdf8fb14769b1da44d682df21bbe263dd9450fe394"
+  },
+  "HEIGHT_replayed": false,
+  "COLLECTION_edited": false,
+  "all_hardware_PASS": false,
+  "print_authorized": false,
+  "publication_authorized": false,
+  "front_native_to_installed_translation_mm": [
+    -128,
+    -128,
+    0
+  ]
+}

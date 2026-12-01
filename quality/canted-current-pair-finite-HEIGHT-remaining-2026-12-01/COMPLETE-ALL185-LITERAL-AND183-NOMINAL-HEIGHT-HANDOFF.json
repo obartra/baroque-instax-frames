@@ -1,0 +1,3646 @@
+{
+  "status": "ALL_CURRENT_NOMINAL_NATIVE_HEIGHT_CLEARANCE_183_PLUS2_LITERAL_BOUNDARY_ROWS_EMPTY_NOT_FULL_PAIR_APPROVAL",
+  "all185_current_case_rows": [
+    {
+      "case_id": 0,
+      "front_group": 0,
+      "back_group": 35,
+      "back_dz": 0,
+      "overlap_mm": 0.10000000000000009,
+      "decimal_nominal_overlap_mm": "0.1",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-0-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 1,
+      "front_group": 0,
+      "back_group": 36,
+      "back_dz": 0,
+      "overlap_mm": 0.09999989999999981,
+      "decimal_nominal_overlap_mm": "0.0999999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-1-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 2,
+      "front_group": 0,
+      "back_group": 37,
+      "back_dz": 0,
+      "overlap_mm": 2.7755575615628914e-16,
+      "decimal_nominal_overlap_mm": "0.0",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-2-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 3,
+      "front_group": 1,
+      "back_group": 37,
+      "back_dz": 0,
+      "overlap_mm": 0.08000000000000002,
+      "decimal_nominal_overlap_mm": "0.08",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-3-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 4,
+      "front_group": 2,
+      "back_group": 37,
+      "back_dz": 0,
+      "overlap_mm": 0.01999999999999985,
+      "decimal_nominal_overlap_mm": "0.02",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-4-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 5,
+      "front_group": 2,
+      "back_group": 38,
+      "back_dz": 0,
+      "overlap_mm": 0.059999899999999884,
+      "decimal_nominal_overlap_mm": "0.0599999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-5-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 6,
+      "front_group": 3,
+      "back_group": 38,
+      "back_dz": 0,
+      "overlap_mm": 0.039999999999999925,
+      "decimal_nominal_overlap_mm": "0.04",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-6-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 7,
+      "front_group": 3,
+      "back_group": 39,
+      "back_dz": 0,
+      "overlap_mm": 0.0399999000000007,
+      "decimal_nominal_overlap_mm": "0.0399999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-7-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 8,
+      "front_group": 4,
+      "back_group": 39,
+      "back_dz": 0,
+      "overlap_mm": 0.059999999999999554,
+      "decimal_nominal_overlap_mm": "0.06",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-8-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 9,
+      "front_group": 4,
+      "back_group": 40,
+      "back_dz": 0,
+      "overlap_mm": 0.01999990000000018,
+      "decimal_nominal_overlap_mm": "0.0199999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-9-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 10,
+      "front_group": 5,
+      "back_group": 40,
+      "back_dz": 0,
+      "overlap_mm": 0.07999999999999996,
+      "decimal_nominal_overlap_mm": "0.08",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-10-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 11,
+      "front_group": 6,
+      "back_group": 41,
+      "back_dz": 0,
+      "overlap_mm": 0.07999999999999996,
+      "decimal_nominal_overlap_mm": "0.08",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-11-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 12,
+      "front_group": 7,
+      "back_group": 41,
+      "back_dz": 0,
+      "overlap_mm": 0.019999999999999685,
+      "decimal_nominal_overlap_mm": "0.02",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-12-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 13,
+      "front_group": 7,
+      "back_group": 42,
+      "back_dz": 0,
+      "overlap_mm": 0.059999899999999995,
+      "decimal_nominal_overlap_mm": "0.0599999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-13-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 14,
+      "front_group": 8,
+      "back_group": 42,
+      "back_dz": 0,
+      "overlap_mm": 0.04000000000000026,
+      "decimal_nominal_overlap_mm": "0.04",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-14-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 15,
+      "front_group": 8,
+      "back_group": 43,
+      "back_dz": 0,
+      "overlap_mm": 0.03999990000000031,
+      "decimal_nominal_overlap_mm": "0.0399999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-15-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 16,
+      "front_group": 9,
+      "back_group": 43,
+      "back_dz": 0,
+      "overlap_mm": 0.05999999999999983,
+      "decimal_nominal_overlap_mm": "0.06",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-16-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 17,
+      "front_group": 9,
+      "back_group": 44,
+      "back_dz": 0,
+      "overlap_mm": 0.019999900000000737,
+      "decimal_nominal_overlap_mm": "0.0199999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-17-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 18,
+      "front_group": 10,
+      "back_group": 44,
+      "back_dz": 0,
+      "overlap_mm": 0.07999999999999952,
+      "decimal_nominal_overlap_mm": "0.08",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-18-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 19,
+      "front_group": 11,
+      "back_group": 45,
+      "back_dz": 0,
+      "overlap_mm": 0.07999990000000023,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-19-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 20,
+      "front_group": 12,
+      "back_group": 45,
+      "back_dz": 0,
+      "overlap_mm": 0.01999990000000018,
+      "decimal_nominal_overlap_mm": "0.0199999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-20-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 21,
+      "front_group": 12,
+      "back_group": 46,
+      "back_dz": 0,
+      "overlap_mm": 0.05999999999999983,
+      "decimal_nominal_overlap_mm": "0.06",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-21-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 22,
+      "front_group": 13,
+      "back_group": 46,
+      "back_dz": 0,
+      "overlap_mm": 0.039999999999999813,
+      "decimal_nominal_overlap_mm": "0.04",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-22-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 23,
+      "front_group": 13,
+      "back_group": 47,
+      "back_dz": 0,
+      "overlap_mm": 0.03999989999999998,
+      "decimal_nominal_overlap_mm": "0.0399999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-23-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 24,
+      "front_group": 14,
+      "back_group": 47,
+      "back_dz": 0,
+      "overlap_mm": 0.060000000000000275,
+      "decimal_nominal_overlap_mm": "0.06",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-24-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 25,
+      "front_group": 14,
+      "back_group": 48,
+      "back_dz": 0,
+      "overlap_mm": 0.019999900000000403,
+      "decimal_nominal_overlap_mm": "0.0199999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-25-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 26,
+      "front_group": 15,
+      "back_group": 48,
+      "back_dz": 0,
+      "overlap_mm": 0.07999990000000001,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-26-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 27,
+      "front_group": 16,
+      "back_group": 49,
+      "back_dz": 0,
+      "overlap_mm": 0.07999990000000068,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-27-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 28,
+      "front_group": 17,
+      "back_group": 49,
+      "back_dz": 0,
+      "overlap_mm": 0.019999899999999515,
+      "decimal_nominal_overlap_mm": "0.0199999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-28-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 29,
+      "front_group": 17,
+      "back_group": 50,
+      "back_dz": 0,
+      "overlap_mm": 0.05999990000000022,
+      "decimal_nominal_overlap_mm": "0.0599999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-29-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 30,
+      "front_group": 18,
+      "back_group": 50,
+      "back_dz": 0,
+      "overlap_mm": 0.04000000000000026,
+      "decimal_nominal_overlap_mm": "0.04",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-30-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 31,
+      "front_group": 18,
+      "back_group": 51,
+      "back_dz": 0,
+      "overlap_mm": 0.039999999999999813,
+      "decimal_nominal_overlap_mm": "0.04",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-31-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 32,
+      "front_group": 19,
+      "back_group": 51,
+      "back_dz": 0,
+      "overlap_mm": 0.05999999999999983,
+      "decimal_nominal_overlap_mm": "0.06",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-32-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 33,
+      "front_group": 19,
+      "back_group": 52,
+      "back_dz": 0,
+      "overlap_mm": 0.01999989999999996,
+      "decimal_nominal_overlap_mm": "0.0199999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-33-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 34,
+      "front_group": 20,
+      "back_group": 52,
+      "back_dz": 0,
+      "overlap_mm": 0.07999990000000001,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-34-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 35,
+      "front_group": 21,
+      "back_group": 52,
+      "back_dz": 0,
+      "overlap_mm": 4.440892098500626e-16,
+      "decimal_nominal_overlap_mm": "0.00",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-35-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 36,
+      "front_group": 21,
+      "back_group": 53,
+      "back_dz": 0,
+      "overlap_mm": 0.07999990000000023,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/CASE-36-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 37,
+      "front_group": 22,
+      "back_group": 53,
+      "back_dz": 0,
+      "overlap_mm": 0.020000000000000018,
+      "decimal_nominal_overlap_mm": "0.02",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-37-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 38,
+      "front_group": 22,
+      "back_group": 54,
+      "back_dz": 0,
+      "overlap_mm": 0.05999990000000066,
+      "decimal_nominal_overlap_mm": "0.0599999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-38-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 39,
+      "front_group": 23,
+      "back_group": 54,
+      "back_dz": 0,
+      "overlap_mm": 0.03999989999999953,
+      "decimal_nominal_overlap_mm": "0.0399999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-39-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 40,
+      "front_group": 23,
+      "back_group": 55,
+      "back_dz": 0,
+      "overlap_mm": 0.0399999000000002,
+      "decimal_nominal_overlap_mm": "0.0399999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-40-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 41,
+      "front_group": 24,
+      "back_group": 55,
+      "back_dz": 0,
+      "overlap_mm": 0.05999989999999977,
+      "decimal_nominal_overlap_mm": "0.0599999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-41-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 42,
+      "front_group": 24,
+      "back_group": 56,
+      "back_dz": 0,
+      "overlap_mm": 0.020000000000000018,
+      "decimal_nominal_overlap_mm": "0.02",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-42-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 43,
+      "front_group": 25,
+      "back_group": 56,
+      "back_dz": 0,
+      "overlap_mm": 0.08000019999999974,
+      "decimal_nominal_overlap_mm": "0.0800002",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-43-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 44,
+      "front_group": 26,
+      "back_group": 57,
+      "back_dz": 0,
+      "overlap_mm": 0.07999989999999979,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-44-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 45,
+      "front_group": 27,
+      "back_group": 57,
+      "back_dz": 0,
+      "overlap_mm": 0.01999990000000018,
+      "decimal_nominal_overlap_mm": "0.0199999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-45-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 46,
+      "front_group": 27,
+      "back_group": 58,
+      "back_dz": 0,
+      "overlap_mm": 0.05999990000000022,
+      "decimal_nominal_overlap_mm": "0.0599999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-46-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 47,
+      "front_group": 28,
+      "back_group": 58,
+      "back_dz": 0,
+      "overlap_mm": 0.04000020000000015,
+      "decimal_nominal_overlap_mm": "0.0400002",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-47-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 48,
+      "front_group": 28,
+      "back_group": 59,
+      "back_dz": 0,
+      "overlap_mm": 0.03999990000000064,
+      "decimal_nominal_overlap_mm": "0.0399999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-48-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 49,
+      "front_group": 29,
+      "back_group": 59,
+      "back_dz": 0,
+      "overlap_mm": 0.05999989999999933,
+      "decimal_nominal_overlap_mm": "0.0599999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-49-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 50,
+      "front_group": 29,
+      "back_group": 60,
+      "back_dz": 0,
+      "overlap_mm": 0.01999990000000018,
+      "decimal_nominal_overlap_mm": "0.0199999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-50-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 51,
+      "front_group": 30,
+      "back_group": 60,
+      "back_dz": 0,
+      "overlap_mm": 0.07999989999999979,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-51-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 52,
+      "front_group": 31,
+      "back_group": 60,
+      "back_dz": 0,
+      "overlap_mm": 2.0000000011677344e-07,
+      "decimal_nominal_overlap_mm": "2E-7",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-52-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 53,
+      "front_group": 31,
+      "back_group": 61,
+      "back_dz": 0,
+      "overlap_mm": 0.08000000000000007,
+      "decimal_nominal_overlap_mm": "0.08",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-53-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 54,
+      "front_group": 32,
+      "back_group": 61,
+      "back_dz": 0,
+      "overlap_mm": 0.019999899999999737,
+      "decimal_nominal_overlap_mm": "0.0199999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-54-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 55,
+      "front_group": 32,
+      "back_group": 62,
+      "back_dz": 0,
+      "overlap_mm": 0.05999989999999977,
+      "decimal_nominal_overlap_mm": "0.0599999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-55-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 56,
+      "front_group": 33,
+      "back_group": 62,
+      "back_dz": 0,
+      "overlap_mm": 0.0399999000000002,
+      "decimal_nominal_overlap_mm": "0.0399999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-56-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 57,
+      "front_group": 33,
+      "back_group": 63,
+      "back_dz": 0,
+      "overlap_mm": 0.0399999000000002,
+      "decimal_nominal_overlap_mm": "0.0399999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-57-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 58,
+      "front_group": 34,
+      "back_group": 63,
+      "back_dz": 0,
+      "overlap_mm": 0.06000020000000017,
+      "decimal_nominal_overlap_mm": "0.0600002",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-58-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 59,
+      "front_group": 34,
+      "back_group": 64,
+      "back_dz": 0,
+      "overlap_mm": 0.019999900000000626,
+      "decimal_nominal_overlap_mm": "0.0199999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-59-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 60,
+      "front_group": 35,
+      "back_group": 64,
+      "back_dz": 0,
+      "overlap_mm": 0.07999989999999935,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/CASE-60-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 61,
+      "front_group": 36,
+      "back_group": 65,
+      "back_dz": 0,
+      "overlap_mm": 0.07999989999999979,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-61-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 62,
+      "front_group": 37,
+      "back_group": 65,
+      "back_dz": 0,
+      "overlap_mm": 0.020000200000000135,
+      "decimal_nominal_overlap_mm": "0.0200002",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-62-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 63,
+      "front_group": 37,
+      "back_group": 66,
+      "back_dz": 0,
+      "overlap_mm": 0.06000000000000005,
+      "decimal_nominal_overlap_mm": "0.06",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-63-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 64,
+      "front_group": 38,
+      "back_group": 66,
+      "back_dz": 0,
+      "overlap_mm": 0.03999989999999931,
+      "decimal_nominal_overlap_mm": "0.0399999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-64-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 65,
+      "front_group": 38,
+      "back_group": 67,
+      "back_dz": 0,
+      "overlap_mm": 0.0399999000000002,
+      "decimal_nominal_overlap_mm": "0.0399999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-65-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 66,
+      "front_group": 39,
+      "back_group": 67,
+      "back_dz": 0,
+      "overlap_mm": 0.05999990000000022,
+      "decimal_nominal_overlap_mm": "0.0599999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-66-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 67,
+      "front_group": 39,
+      "back_group": 68,
+      "back_dz": 0,
+      "overlap_mm": 0.01999990000000018,
+      "decimal_nominal_overlap_mm": "0.0199999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-67-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 68,
+      "front_group": 40,
+      "back_group": 68,
+      "back_dz": 0,
+      "overlap_mm": 0.08000020000000019,
+      "decimal_nominal_overlap_mm": "0.0800002",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-68-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 69,
+      "front_group": 41,
+      "back_group": 69,
+      "back_dz": 0,
+      "overlap_mm": 0.07999989999999979,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-69-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 70,
+      "front_group": 42,
+      "back_group": 69,
+      "back_dz": 0,
+      "overlap_mm": 0.019999899999999293,
+      "decimal_nominal_overlap_mm": "0.0199999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-70-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 71,
+      "front_group": 42,
+      "back_group": 70,
+      "back_dz": 0,
+      "overlap_mm": 0.05999990000000022,
+      "decimal_nominal_overlap_mm": "0.0599999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-71-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 72,
+      "front_group": 43,
+      "back_group": 70,
+      "back_dz": 0,
+      "overlap_mm": 0.04000020000000015,
+      "decimal_nominal_overlap_mm": "0.0400002",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-72-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 73,
+      "front_group": 43,
+      "back_group": 71,
+      "back_dz": 0,
+      "overlap_mm": 0.040000000000000036,
+      "decimal_nominal_overlap_mm": "0.04",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-73-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 74,
+      "front_group": 44,
+      "back_group": 71,
+      "back_dz": 0,
+      "overlap_mm": 0.05999989999999933,
+      "decimal_nominal_overlap_mm": "0.0599999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-74-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 75,
+      "front_group": 44,
+      "back_group": 72,
+      "back_dz": 0,
+      "overlap_mm": 0.01999990000000018,
+      "decimal_nominal_overlap_mm": "0.0199999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-75-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 76,
+      "front_group": 45,
+      "back_group": 72,
+      "back_dz": 0,
+      "overlap_mm": 0.07999989999999979,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-76-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 77,
+      "front_group": 46,
+      "back_group": 72,
+      "back_dz": 0,
+      "overlap_mm": 2.0000000056086265e-07,
+      "decimal_nominal_overlap_mm": "2E-7",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-77-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 78,
+      "front_group": 46,
+      "back_group": 73,
+      "back_dz": 0,
+      "overlap_mm": 0.07999990000000023,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-78-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 79,
+      "front_group": 47,
+      "back_group": 73,
+      "back_dz": 0,
+      "overlap_mm": 0.019999899999999737,
+      "decimal_nominal_overlap_mm": "0.0199999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-79-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 80,
+      "front_group": 47,
+      "back_group": 74,
+      "back_dz": 0,
+      "overlap_mm": 0.05999990000000066,
+      "decimal_nominal_overlap_mm": "0.0599999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-80-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 81,
+      "front_group": 48,
+      "back_group": 74,
+      "back_dz": 0,
+      "overlap_mm": 0.03999989999999931,
+      "decimal_nominal_overlap_mm": "0.0399999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-81-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 82,
+      "front_group": 48,
+      "back_group": 75,
+      "back_dz": 0,
+      "overlap_mm": 0.03999990000000064,
+      "decimal_nominal_overlap_mm": "0.0399999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-82-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 83,
+      "front_group": 49,
+      "back_group": 75,
+      "back_dz": 0,
+      "overlap_mm": 0.05999989999999933,
+      "decimal_nominal_overlap_mm": "0.0599999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-83-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 84,
+      "front_group": 49,
+      "back_group": 76,
+      "back_dz": 0,
+      "overlap_mm": 0.020000000000000462,
+      "decimal_nominal_overlap_mm": "0.02",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/CASE-84-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 85,
+      "front_group": 50,
+      "back_group": 76,
+      "back_dz": 0,
+      "overlap_mm": 0.0799998999999989,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-85-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 86,
+      "front_group": 51,
+      "back_group": 76,
+      "back_dz": 0,
+      "overlap_mm": 3.9999999934536845e-07,
+      "decimal_nominal_overlap_mm": "4E-7",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-86-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 87,
+      "front_group": 51,
+      "back_group": 77,
+      "back_dz": 0,
+      "overlap_mm": 0.07999989999999979,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-87-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 88,
+      "front_group": 52,
+      "back_group": 77,
+      "back_dz": 0,
+      "overlap_mm": 0.01999990000000018,
+      "decimal_nominal_overlap_mm": "0.0199999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-88-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 89,
+      "front_group": 52,
+      "back_group": 78,
+      "back_dz": 0,
+      "overlap_mm": 0.05999990000000022,
+      "decimal_nominal_overlap_mm": "0.0599999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-89-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 90,
+      "front_group": 53,
+      "back_group": 78,
+      "back_dz": 0,
+      "overlap_mm": 0.039999899999999755,
+      "decimal_nominal_overlap_mm": "0.0399999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-90-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 91,
+      "front_group": 0,
+      "back_group": 36,
+      "back_dz": -0.15,
+      "overlap_mm": 0.04999999999999974,
+      "decimal_nominal_overlap_mm": "0.05",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-91-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 92,
+      "front_group": 0,
+      "back_group": 37,
+      "back_dz": -0.15,
+      "overlap_mm": 0.10000000000000009,
+      "decimal_nominal_overlap_mm": "0.10",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-92-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 93,
+      "front_group": 0,
+      "back_group": 38,
+      "back_dz": -0.15,
+      "overlap_mm": 0.0499998999999999,
+      "decimal_nominal_overlap_mm": "0.0499999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-93-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 94,
+      "front_group": 1,
+      "back_group": 38,
+      "back_dz": -0.15,
+      "overlap_mm": 0.049999999999999906,
+      "decimal_nominal_overlap_mm": "0.05",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-94-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 95,
+      "front_group": 1,
+      "back_group": 39,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999900000000745,
+      "decimal_nominal_overlap_mm": "0.0299999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-95-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 96,
+      "front_group": 2,
+      "back_group": 39,
+      "back_dz": -0.15,
+      "overlap_mm": 0.06999999999999956,
+      "decimal_nominal_overlap_mm": "0.07",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-96-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 97,
+      "front_group": 2,
+      "back_group": 40,
+      "back_dz": -0.15,
+      "overlap_mm": 0.009999900000000173,
+      "decimal_nominal_overlap_mm": "0.0099999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-97-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 98,
+      "front_group": 3,
+      "back_group": 40,
+      "back_dz": -0.15,
+      "overlap_mm": 0.08000000000000002,
+      "decimal_nominal_overlap_mm": "0.08",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-98-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 99,
+      "front_group": 4,
+      "back_group": 40,
+      "back_dz": -0.15,
+      "overlap_mm": 0.010000000000000064,
+      "decimal_nominal_overlap_mm": "0.01",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-99-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 100,
+      "front_group": 4,
+      "back_group": 41,
+      "back_dz": -0.15,
+      "overlap_mm": 0.06999999999999995,
+      "decimal_nominal_overlap_mm": "0.07",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-100-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 101,
+      "front_group": 5,
+      "back_group": 41,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999999999999694,
+      "decimal_nominal_overlap_mm": "0.03",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-101-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 102,
+      "front_group": 5,
+      "back_group": 42,
+      "back_dz": -0.15,
+      "overlap_mm": 0.049999899999999986,
+      "decimal_nominal_overlap_mm": "0.0499999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-102-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 103,
+      "front_group": 6,
+      "back_group": 42,
+      "back_dz": -0.15,
+      "overlap_mm": 0.050000000000000155,
+      "decimal_nominal_overlap_mm": "0.05",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-103-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 104,
+      "front_group": 6,
+      "back_group": 43,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999900000000412,
+      "decimal_nominal_overlap_mm": "0.0299999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-104-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 105,
+      "front_group": 7,
+      "back_group": 43,
+      "back_dz": -0.15,
+      "overlap_mm": 0.06999999999999984,
+      "decimal_nominal_overlap_mm": "0.07",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-105-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 106,
+      "front_group": 7,
+      "back_group": 44,
+      "back_dz": -0.15,
+      "overlap_mm": 0.009999900000000728,
+      "decimal_nominal_overlap_mm": "0.0099999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-106-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 107,
+      "front_group": 8,
+      "back_group": 44,
+      "back_dz": -0.15,
+      "overlap_mm": 0.07999999999999996,
+      "decimal_nominal_overlap_mm": "0.08",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-107-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 108,
+      "front_group": 9,
+      "back_group": 44,
+      "back_dz": -0.15,
+      "overlap_mm": 0.009999999999999454,
+      "decimal_nominal_overlap_mm": "0.01",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-108-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 109,
+      "front_group": 9,
+      "back_group": 45,
+      "back_dz": -0.15,
+      "overlap_mm": 0.06999990000000023,
+      "decimal_nominal_overlap_mm": "0.0699999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-109-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 110,
+      "front_group": 10,
+      "back_group": 45,
+      "back_dz": -0.15,
+      "overlap_mm": 0.030000000000000027,
+      "decimal_nominal_overlap_mm": "0.03",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-110-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 111,
+      "front_group": 10,
+      "back_group": 46,
+      "back_dz": -0.15,
+      "overlap_mm": 0.04999999999999993,
+      "decimal_nominal_overlap_mm": "0.05",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-111-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 112,
+      "front_group": 11,
+      "back_group": 46,
+      "back_dz": -0.15,
+      "overlap_mm": 0.04999999999999982,
+      "decimal_nominal_overlap_mm": "0.05",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-112-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 113,
+      "front_group": 11,
+      "back_group": 47,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999899999999968,
+      "decimal_nominal_overlap_mm": "0.0299999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-113-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 114,
+      "front_group": 12,
+      "back_group": 47,
+      "back_dz": -0.15,
+      "overlap_mm": 0.06999990000000045,
+      "decimal_nominal_overlap_mm": "0.0699999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-114-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 115,
+      "front_group": 12,
+      "back_group": 48,
+      "back_dz": -0.15,
+      "overlap_mm": 0.009999900000000173,
+      "decimal_nominal_overlap_mm": "0.0099999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-115-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 116,
+      "front_group": 13,
+      "back_group": 48,
+      "back_dz": -0.15,
+      "overlap_mm": 0.08000000000000007,
+      "decimal_nominal_overlap_mm": "0.08",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-116-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 117,
+      "front_group": 14,
+      "back_group": 48,
+      "back_dz": -0.15,
+      "overlap_mm": 0.010000000000000009,
+      "decimal_nominal_overlap_mm": "0.01",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-117-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 118,
+      "front_group": 14,
+      "back_group": 49,
+      "back_dz": -0.15,
+      "overlap_mm": 0.06999990000000067,
+      "decimal_nominal_overlap_mm": "0.0699999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-118-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 119,
+      "front_group": 15,
+      "back_group": 49,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999899999999746,
+      "decimal_nominal_overlap_mm": "0.0299999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/CASE-119-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 120,
+      "front_group": 15,
+      "back_group": 50,
+      "back_dz": -0.15,
+      "overlap_mm": 0.049999899999999986,
+      "decimal_nominal_overlap_mm": "0.0499999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-120-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 121,
+      "front_group": 16,
+      "back_group": 50,
+      "back_dz": -0.15,
+      "overlap_mm": 0.050000000000000266,
+      "decimal_nominal_overlap_mm": "0.05",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-121-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 122,
+      "front_group": 16,
+      "back_group": 51,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999999999999805,
+      "decimal_nominal_overlap_mm": "0.03",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-122-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 123,
+      "front_group": 17,
+      "back_group": 51,
+      "back_dz": -0.15,
+      "overlap_mm": 0.06999989999999978,
+      "decimal_nominal_overlap_mm": "0.0699999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-123-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 124,
+      "front_group": 17,
+      "back_group": 52,
+      "back_dz": -0.15,
+      "overlap_mm": 0.00999989999999995,
+      "decimal_nominal_overlap_mm": "0.0099999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-124-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 125,
+      "front_group": 18,
+      "back_group": 52,
+      "back_dz": -0.15,
+      "overlap_mm": 0.08000000000000007,
+      "decimal_nominal_overlap_mm": "0.08",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-125-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 126,
+      "front_group": 19,
+      "back_group": 52,
+      "back_dz": -0.15,
+      "overlap_mm": 0.010000000000000453,
+      "decimal_nominal_overlap_mm": "0.01",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-126-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 127,
+      "front_group": 19,
+      "back_group": 53,
+      "back_dz": -0.15,
+      "overlap_mm": 0.06999990000000023,
+      "decimal_nominal_overlap_mm": "0.0699999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-127-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 128,
+      "front_group": 20,
+      "back_group": 53,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999899999999968,
+      "decimal_nominal_overlap_mm": "0.0299999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-128-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 129,
+      "front_group": 20,
+      "back_group": 54,
+      "back_dz": -0.15,
+      "overlap_mm": 0.04999990000000065,
+      "decimal_nominal_overlap_mm": "0.0499999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-129-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 130,
+      "front_group": 21,
+      "back_group": 54,
+      "back_dz": -0.15,
+      "overlap_mm": 0.04999999999999982,
+      "decimal_nominal_overlap_mm": "0.05",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-130-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 131,
+      "front_group": 21,
+      "back_group": 55,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999899999999968,
+      "decimal_nominal_overlap_mm": "0.0299999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-131-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 132,
+      "front_group": 22,
+      "back_group": 55,
+      "back_dz": -0.15,
+      "overlap_mm": 0.07000000000000028,
+      "decimal_nominal_overlap_mm": "0.07",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-132-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 133,
+      "front_group": 22,
+      "back_group": 56,
+      "back_dz": -0.15,
+      "overlap_mm": 0.009999999999999787,
+      "decimal_nominal_overlap_mm": "0.01",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-133-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 134,
+      "front_group": 23,
+      "back_group": 56,
+      "back_dz": -0.15,
+      "overlap_mm": 0.07999990000000001,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-134-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 135,
+      "front_group": 24,
+      "back_group": 56,
+      "back_dz": -0.15,
+      "overlap_mm": 0.009999899999999506,
+      "decimal_nominal_overlap_mm": "0.0099999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-135-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 136,
+      "front_group": 24,
+      "back_group": 57,
+      "back_dz": -0.15,
+      "overlap_mm": 0.0699999,
+      "decimal_nominal_overlap_mm": "0.0699999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-136-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 137,
+      "front_group": 25,
+      "back_group": 57,
+      "back_dz": -0.15,
+      "overlap_mm": 0.030000200000000365,
+      "decimal_nominal_overlap_mm": "0.0300002",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-137-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 138,
+      "front_group": 25,
+      "back_group": 58,
+      "back_dz": -0.15,
+      "overlap_mm": 0.04999990000000043,
+      "decimal_nominal_overlap_mm": "0.0499999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-138-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 139,
+      "front_group": 26,
+      "back_group": 58,
+      "back_dz": -0.15,
+      "overlap_mm": 0.049999899999999986,
+      "decimal_nominal_overlap_mm": "0.0499999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-139-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 140,
+      "front_group": 26,
+      "back_group": 59,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999900000000412,
+      "decimal_nominal_overlap_mm": "0.0299999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-140-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 141,
+      "front_group": 27,
+      "back_group": 59,
+      "back_dz": -0.15,
+      "overlap_mm": 0.06999989999999956,
+      "decimal_nominal_overlap_mm": "0.0699999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-141-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 142,
+      "front_group": 27,
+      "back_group": 60,
+      "back_dz": -0.15,
+      "overlap_mm": 0.00999989999999995,
+      "decimal_nominal_overlap_mm": "0.0099999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-142-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 143,
+      "front_group": 28,
+      "back_group": 60,
+      "back_dz": -0.15,
+      "overlap_mm": 0.08000020000000019,
+      "decimal_nominal_overlap_mm": "0.0800002",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/CASE-143-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 144,
+      "front_group": 29,
+      "back_group": 60,
+      "back_dz": -0.15,
+      "overlap_mm": 0.00999989999999995,
+      "decimal_nominal_overlap_mm": "0.0099999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-144-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 145,
+      "front_group": 29,
+      "back_group": 61,
+      "back_dz": -0.15,
+      "overlap_mm": 0.06999999999999984,
+      "decimal_nominal_overlap_mm": "0.07",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-145-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 146,
+      "front_group": 30,
+      "back_group": 61,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999899999999524,
+      "decimal_nominal_overlap_mm": "0.0299999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-146-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 147,
+      "front_group": 30,
+      "back_group": 62,
+      "back_dz": -0.15,
+      "overlap_mm": 0.049999899999999986,
+      "decimal_nominal_overlap_mm": "0.0499999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-147-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 148,
+      "front_group": 31,
+      "back_group": 62,
+      "back_dz": -0.15,
+      "overlap_mm": 0.05000020000000038,
+      "decimal_nominal_overlap_mm": "0.0500002",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-148-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 149,
+      "front_group": 31,
+      "back_group": 63,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999900000000412,
+      "decimal_nominal_overlap_mm": "0.0299999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-149-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 150,
+      "front_group": 32,
+      "back_group": 63,
+      "back_dz": -0.15,
+      "overlap_mm": 0.0699999,
+      "decimal_nominal_overlap_mm": "0.0699999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-150-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 151,
+      "front_group": 32,
+      "back_group": 64,
+      "back_dz": -0.15,
+      "overlap_mm": 0.009999900000000395,
+      "decimal_nominal_overlap_mm": "0.0099999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-151-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 152,
+      "front_group": 33,
+      "back_group": 64,
+      "back_dz": -0.15,
+      "overlap_mm": 0.07999989999999979,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-152-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 153,
+      "front_group": 34,
+      "back_group": 64,
+      "back_dz": -0.15,
+      "overlap_mm": 0.010000199999999904,
+      "decimal_nominal_overlap_mm": "0.0100002",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-153-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 154,
+      "front_group": 34,
+      "back_group": 65,
+      "back_dz": -0.15,
+      "overlap_mm": 0.0699999,
+      "decimal_nominal_overlap_mm": "0.0699999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-154-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 155,
+      "front_group": 35,
+      "back_group": 65,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999899999999968,
+      "decimal_nominal_overlap_mm": "0.0299999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-155-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 156,
+      "front_group": 35,
+      "back_group": 66,
+      "back_dz": -0.15,
+      "overlap_mm": 0.04999999999999982,
+      "decimal_nominal_overlap_mm": "0.05",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-156-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 157,
+      "front_group": 36,
+      "back_group": 66,
+      "back_dz": -0.15,
+      "overlap_mm": 0.04999989999999954,
+      "decimal_nominal_overlap_mm": "0.0499999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-157-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 158,
+      "front_group": 36,
+      "back_group": 67,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999899999999968,
+      "decimal_nominal_overlap_mm": "0.0299999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-158-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 159,
+      "front_group": 37,
+      "back_group": 67,
+      "back_dz": -0.15,
+      "overlap_mm": 0.0700002000000004,
+      "decimal_nominal_overlap_mm": "0.0700002",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-159-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 160,
+      "front_group": 37,
+      "back_group": 68,
+      "back_dz": -0.15,
+      "overlap_mm": 0.009999900000000395,
+      "decimal_nominal_overlap_mm": "0.0099999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-160-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 161,
+      "front_group": 38,
+      "back_group": 68,
+      "back_dz": -0.15,
+      "overlap_mm": 0.07999989999999979,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-161-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 162,
+      "front_group": 39,
+      "back_group": 68,
+      "back_dz": -0.15,
+      "overlap_mm": 0.00999989999999995,
+      "decimal_nominal_overlap_mm": "0.0099999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-162-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 163,
+      "front_group": 39,
+      "back_group": 69,
+      "back_dz": -0.15,
+      "overlap_mm": 0.06999990000000045,
+      "decimal_nominal_overlap_mm": "0.0699999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-163-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 164,
+      "front_group": 40,
+      "back_group": 69,
+      "back_dz": -0.15,
+      "overlap_mm": 0.03000019999999992,
+      "decimal_nominal_overlap_mm": "0.0300002",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-164-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 165,
+      "front_group": 40,
+      "back_group": 70,
+      "back_dz": -0.15,
+      "overlap_mm": 0.049999899999999986,
+      "decimal_nominal_overlap_mm": "0.0499999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-165-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 166,
+      "front_group": 41,
+      "back_group": 70,
+      "back_dz": -0.15,
+      "overlap_mm": 0.049999899999999986,
+      "decimal_nominal_overlap_mm": "0.0499999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-166-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 167,
+      "front_group": 41,
+      "back_group": 71,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999999999999805,
+      "decimal_nominal_overlap_mm": "0.03",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/CASE-167-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 168,
+      "front_group": 42,
+      "back_group": 71,
+      "back_dz": -0.15,
+      "overlap_mm": 0.06999989999999956,
+      "decimal_nominal_overlap_mm": "0.0699999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-168-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 169,
+      "front_group": 42,
+      "back_group": 72,
+      "back_dz": -0.15,
+      "overlap_mm": 0.00999989999999995,
+      "decimal_nominal_overlap_mm": "0.0099999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-169-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 170,
+      "front_group": 43,
+      "back_group": 72,
+      "back_dz": -0.15,
+      "overlap_mm": 0.08000020000000019,
+      "decimal_nominal_overlap_mm": "0.0800002",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-170-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 171,
+      "front_group": 44,
+      "back_group": 72,
+      "back_dz": -0.15,
+      "overlap_mm": 0.00999989999999995,
+      "decimal_nominal_overlap_mm": "0.0099999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-171-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 172,
+      "front_group": 44,
+      "back_group": 73,
+      "back_dz": -0.15,
+      "overlap_mm": 0.06999990000000045,
+      "decimal_nominal_overlap_mm": "0.0699999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-172-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 173,
+      "front_group": 45,
+      "back_group": 73,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999899999999968,
+      "decimal_nominal_overlap_mm": "0.0299999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-173-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 174,
+      "front_group": 45,
+      "back_group": 74,
+      "back_dz": -0.15,
+      "overlap_mm": 0.04999990000000043,
+      "decimal_nominal_overlap_mm": "0.0499999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-174-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 175,
+      "front_group": 46,
+      "back_group": 74,
+      "back_dz": -0.15,
+      "overlap_mm": 0.05000019999999994,
+      "decimal_nominal_overlap_mm": "0.0500002",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-175-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 176,
+      "front_group": 46,
+      "back_group": 75,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999900000000412,
+      "decimal_nominal_overlap_mm": "0.0299999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-176-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 177,
+      "front_group": 47,
+      "back_group": 75,
+      "back_dz": -0.15,
+      "overlap_mm": 0.06999989999999956,
+      "decimal_nominal_overlap_mm": "0.0699999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-177-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 178,
+      "front_group": 47,
+      "back_group": 76,
+      "back_dz": -0.15,
+      "overlap_mm": 0.010000000000000231,
+      "decimal_nominal_overlap_mm": "0.01",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-178-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 179,
+      "front_group": 48,
+      "back_group": 76,
+      "back_dz": -0.15,
+      "overlap_mm": 0.07999989999999979,
+      "decimal_nominal_overlap_mm": "0.0799999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-179-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 180,
+      "front_group": 49,
+      "back_group": 76,
+      "back_dz": -0.15,
+      "overlap_mm": 0.009999899999998618,
+      "decimal_nominal_overlap_mm": "0.0099999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-180-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 181,
+      "front_group": 49,
+      "back_group": 77,
+      "back_dz": -0.15,
+      "overlap_mm": 0.0699999,
+      "decimal_nominal_overlap_mm": "0.0699999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-181-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 182,
+      "front_group": 50,
+      "back_group": 77,
+      "back_dz": -0.15,
+      "overlap_mm": 0.029999899999999968,
+      "decimal_nominal_overlap_mm": "0.0299999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-182-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 183,
+      "front_group": 50,
+      "back_group": 78,
+      "back_dz": -0.15,
+      "overlap_mm": 0.04999990000000043,
+      "decimal_nominal_overlap_mm": "0.0499999",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-183-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 184,
+      "front_group": 51,
+      "back_group": 78,
+      "back_dz": -0.15,
+      "overlap_mm": 0.050000400000000056,
+      "decimal_nominal_overlap_mm": "0.0500004",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/CASE-184-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    }
+  ],
+  "all185_ordered_ids_exact": true,
+  "all183_positive_decimal_nominal_rows_empty": true,
+  "two_extra_literal_float_positive_boundary_rows": [
+    {
+      "case_id": 2,
+      "front_group": 0,
+      "back_group": 37,
+      "back_dz": 0,
+      "overlap_mm": 2.7755575615628914e-16,
+      "decimal_nominal_overlap_mm": "0.0",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-2-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    },
+    {
+      "case_id": 35,
+      "front_group": 21,
+      "back_group": 52,
+      "back_dz": 0,
+      "overlap_mm": 4.440892098500626e-16,
+      "decimal_nominal_overlap_mm": "0.00",
+      "intersection": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/CASE-35-FULL-RAW-INTERSECTION.wkb.gz",
+        "sha256": "13108050cae1648a56e19a109cdf3d388611e572916bea5bd60206dc99c670a9"
+      },
+      "raw_WKB_sha256": "e60dcba9c652b544bf3cedaec7717c107cced114bab8dddb58e6d5a0bae36572",
+      "empty": true,
+      "positive_area": false,
+      "area_descriptor_mm2": 0.0,
+      "positive_volume_descriptor_mm3": 0.0,
+      "bounds": [],
+      "interpretation": "Literal nominalQ32 actualslabintersection retained, no source underneath/priorink/materialperfectness claim. Decimal-zero/literalpositive boundary cases remain distinct."
+    }
+  ],
+  "actual_back_dz": [
+    0,
+    -0.15
+  ],
+  "front_commands": 757225,
+  "back_commands": 60446,
+  "exact_whole_actual_Q32_capsules": true,
+  "all_finite_batch_reports": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-batch01-2026-12-01/COMPLETE-FINITE24-HEIGHT-READBACK.json",
+      "sha256": "9994557d7612ec4680214f7ab42bceb1e4090dd64697c0743ecf8f1e8c9a68f4"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-02/COMPLETE-BATCH-HEIGHT-READBACK.json",
+      "sha256": "dd4044a6e8a1f0690433300e9e29f1a362d43e48aa4af3a47c64fdefcf6f269e"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-03/COMPLETE-BATCH-HEIGHT-READBACK.json",
+      "sha256": "9c5c41679a3bf03755b6c2286a399ba41249e51c645a78a2b7111a64cc433a85"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-04/COMPLETE-BATCH-HEIGHT-READBACK.json",
+      "sha256": "ca0e6c9ad7471bf1c30b318eb32c44c48e3faafa84193dce95edb6fe509fecde"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-05/COMPLETE-BATCH-HEIGHT-READBACK.json",
+      "sha256": "5aa3829ea1d3d47b5be185ebd6e185a2357ad235dd2269a0ae8a59690c2c3a2a"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-06/COMPLETE-BATCH-HEIGHT-READBACK.json",
+      "sha256": "e5db784441c1b818e4db87f3de1a6b93e077d7998e5cadb5fc9fd10b6da5ab5b"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-07/COMPLETE-BATCH-HEIGHT-READBACK.json",
+      "sha256": "a2a8805a2df90b8370b02376c46368cb6fbcdc53c4e5aa535645474b90233e72"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/BATCH-08/COMPLETE-BATCH-HEIGHT-READBACK.json",
+      "sha256": "15a6131b769f94e093eb0ed61cccbbab18f11cba97c7a04b177ca92b6de6fa4c"
+    }
+  ],
+  "all_remaining_guard_terminal_success": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/CANTED-REMAINING185-HEIGHT-02-RESOURCE-WATCH.json",
+      "sha256": "7801b43a3865d3270f6bb276bad5b201a4ebf83cb4aadf5bd8466a7d948f3f5e"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/CANTED-REMAINING185-HEIGHT-03-RESOURCE-WATCH.json",
+      "sha256": "d0a118164e2ce1fc405185ef8bdb6d2dfc707b3c03cf9ea1ee05119a839b320f"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/CANTED-REMAINING185-HEIGHT-04-RESOURCE-WATCH.json",
+      "sha256": "2d149dd6ca7c81ad04cc5cc06504ce01c19a3a46742f5f2d742614e53d9a51dd"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/CANTED-REMAINING185-HEIGHT-05-RESOURCE-WATCH.json",
+      "sha256": "fa8279fe3246dddb725868141a9a667ba5b42bffeb964eb5974b17cb927c77b3"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/CANTED-REMAINING185-HEIGHT-06-RESOURCE-WATCH.json",
+      "sha256": "416c565b5fc96c05fe835e68e4dcd0148e4380afa77433e19750be6468e70269"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/CANTED-REMAINING185-HEIGHT-07-RESOURCE-WATCH.json",
+      "sha256": "e96863d8b7a668b35107feeece151e72cb4e215542b3e6899fa893901420a9c3"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-pair-finite-HEIGHT-remaining-2026-12-01/CANTED-REMAINING185-HEIGHT-08-RESOURCE-WATCH.json",
+      "sha256": "04267b160725d149657b250a2accba88b6dc9e73f4f19bdfe8d2a89a223a6797"
+    }
+  ],
+  "complete_all185_inventory": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-six-normal-canonical-parse-2026-12-01/ALL-ACTUAL-TOP-HEIGHT-AND-PROCESS-INVENTORY.json",
+    "sha256": "08cf5ecab059d02607fffc99cd4f868a4e2fc595267094bb686119a73359b05c"
+  },
+  "no_area_volume_cutoff": true,
+  "no_geometry_repair": true,
+  "no_source_native_identity_perfect_containment_claim": true,
+  "all_groupink_RAM_only_and_processes_exited": true,
+  "no_global_bank_written": true,
+  "scope": "Currentcommandedpositivefront/backslabvolumeintersections acrossall185literalpositiveHEIGHTpairs areEMPTY. This includesall183nominaldecimalpositiveHEIGHTpairs;2extraactualfloatingboundaryrows alsomeasuredEMPTY, notdropped. No physicalsnapforce/tolerance, upperfeature/ancestry, film-mask or overallpairapproval.",
+  "remaining": "Currentfull100mask+200stress/30controls, sourcefullpairoptical, originalfullmechanism/cavity/roof/profile andsourceformnativefidelity/starts/bridges/independentappearance/manufacturing remain separatelyrequired.",
+  "print_authorized": false,
+  "publication_authorized": false
+}

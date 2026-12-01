@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "design_id": "landscape-oval",
+  "revision": "r46-two-continuing-form-underside-returns-r01",
+  "criterion": "photo_fit_and_masking",
+  "decision": "PASS",
+  "blockers": [],
+  "reviewer": "Independent manufacturing reviewer /root/landscape_r36_current_whole_sculpture; not current geometry/native author",
+  "subjects": {
+    "config": "da98b437b6a440ad79b4bd3efea762a741282b9ecadb8311255d258ac3511ff6",
+    "front_mesh": "aa166f89556a931c66a2db84b59db3f1abd450152f1ddb9389225225585fbb4d",
+    "back_mesh": "4c5980752c459875b773539a80a411feb370d6cec978fa07dcbc2461745c56d8",
+    "installed": "266e57ba72a2a367c279f13b5dd43c867108c06a2c708dab327730cb7ec42a30",
+    "critical_sections": "e13cde8d3ace8178bf99012e9e7fdfdc77a0a5de31ed86a0a3e440aef4138cd8"
+  },
+  "scope": "PASS for declared exact digital room and bounded finite-film optical cases using current R46 front plus seated exact R33 back.",
+  "findings": [
+    "86.3×54.3×1.2 mm room and correct seated-back datum retained. Actual current TOP+height native footprints have zero nominal nonspring room contact at the correct datum; the wrong-datum control produces contact.",
+    "Current finite-film factory exercises 100 declared poses/views at 1.16 mm film thickness with no exposed white border. Deliberate exposure controls detect exposure. Current installed display shows height-based Gray/Black front and back seated at source Z−.04; it is a display shader, not separate manufactured material partitions."
+  ],
+  "limits": [
+    "Finite source-ray screen plus nominal native room clearance is not every possible angle, measured film stock/thickness, retention play, printed warpage or a native bead optical guarantee."
+  ],
+  "evidence": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-r46-independent-current-native-manufacturing-2026-11-27/REVIEW.json",
+      "sha256": "2d016f6495bb5e842d14108efb649fc2c80cef81921ef1bbf704531fb375a0f5"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-r46-independent-current-native-manufacturing-2026-11-27/FIRST-RESPONSE.md",
+      "sha256": "96dd3cf3321cdef4ac604d0599e2bf69ec9b7a7d2085dcb269923589f22d5931"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-r46-independent-current-native-manufacturing-2026-11-27/INPUTS-AND-EVIDENCE.json",
+      "sha256": "5654b54a95d3189af4e5d70aa94290b958a8fdd04311504333d36e5dcbab78ed"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-r46-independent-current-native-manufacturing-2026-11-27/factory-attestations-r02/EXACT-INVENTORY-VERIFICATION.json",
+      "sha256": "064ae9e4256530258dd8723dbc57669f72c08c4e2b28a2fb018a522ccdb4fada"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/current-native-pair-r01/CURRENT-NATIVE-PAIR-INTERFACE.json",
+      "sha256": "f739c3c8f339cda2f8ba33b3b0d10b342ff80bba88dbd31867641f61373b8953"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/current-literal-optical-factory-r01/result/REPORT.json",
+      "sha256": "299a2a67e0c6561139c5381d80aa527bdb9682822be214da309142f146dcf24c"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/CURRENT-LITERAL-FILM-CONFIG.json",
+      "sha256": "4839da035d3413a90a7f95ecb52c774871fe89dd0547f938f1319df9cdbd5291"
+    }
+  ],
+  "native_warning_exact": "It seems object Landscape R46 two finite root returns Gray then Black UNAPPROVED has floating regions. Please re-orient the object or enable support generation.",
+  "remaining_whole_no_prior_components": 3,
+  "remaining_start_flags": 246,
+  "authorization": {
+    "physical_print_approved": false,
+    "print_authorized": false,
+    "publication_authorized": false
+  }
+}

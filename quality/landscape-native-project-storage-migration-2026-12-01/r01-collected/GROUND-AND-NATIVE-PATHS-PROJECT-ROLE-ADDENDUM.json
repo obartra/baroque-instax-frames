@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "design_id": "landscape-oval",
+  "revision": "r46-two-continuing-form-underside-returns-r01",
+  "claim": "period_inspired",
+  "criterion": "ground_and_native_paths",
+  "role": "ground_and_native_paths",
+  "decision": "PASS",
+  "blockers": [],
+  "subjects": {
+    "config": "da98b437b6a440ad79b4bd3efea762a741282b9ecadb8311255d258ac3511ff6",
+    "front_mesh": "aa166f89556a931c66a2db84b59db3f1abd450152f1ddb9389225225585fbb4d",
+    "back_mesh": "4c5980752c459875b773539a80a411feb370d6cec978fa07dcbc2461745c56d8",
+    "front_project": "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360",
+    "back_project": "8444cbc6742c23c61e47bd23f32aedcca21ef0e3e541f08b8909a816f150a6cc",
+    "front_slice": "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360",
+    "back_slice": "8444cbc6742c23c61e47bd23f32aedcca21ef0e3e541f08b8909a816f150a6cc",
+    "front_gcode": "bf69d418a8fed085538461372a19f801a69f7b45e8667a917aa04cafa30b6a93",
+    "back_gcode": "a0e015abe5ebfb7f9869d5d08096140c39f566143d77883d287b2725a5994055",
+    "toolpath_critical": "43101b83b7b2e7b75d04917b8d8ec09eb794160483085bfaa9e631f5c0fbc4ee"
+  },
+  "reviewer": "/root/segmental_final_appearance_and_mat; independent project/native role-continuity reviewer, not original Landscape geometry/native author",
+  "addendum_kind": "Exactunchangednative project-role identity adoption only",
+  "scope": "PASS solely for adopting the exact existing fullnative as currenteditableproject as well as current slice. Original exactdigital ground_and_native_paths review remains adopted unchanged at its own bounded scope/limits. No newgeometry/nativepath/physical approval.",
+  "adopted_original_criterion_report": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-r46-independent-current-native-manufacturing-2026-11-27/factory-attestations-r02/ground_and_native_paths.json",
+    "sha256": "87b5ea9341ec86b6eca5abcb5c532a0930c2c95f0e8529d73807bfb40fe31e3e",
+    "bytes": 6378
+  },
+  "independent_continuity_readback": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-native-project-storage-migration-2026-12-01/r01-collected/INDEPENDENT-PROJECT-NATIVE-CONTINUITY.json",
+    "sha256": "f8536c9224590e8558e9c7429217c3ed77d91e08ae11d186f1dd9ccc057c401a",
+    "bytes": 11097
+  },
+  "changed_subjects": {
+    "front_project": [
+      "c83cb83656cce65b4dfb40120bea6eab8de1b0d0c98f088963f452dc389d2a07",
+      "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360"
+    ],
+    "back_project": [
+      "f18c038f316267f82036f15c7cd9238eebe8ffec75e8a1d9590cc25e0f53ec79",
+      "8444cbc6742c23c61e47bd23f32aedcca21ef0e3e541f08b8909a816f150a6cc"
+    ]
+  },
+  "findings": [
+    "Both originalunsliced inputvertices andfaceindices reproduceexactly from retained float64masters, with explicitback+3.6Z resource pose and literalcomponent/build metadata. No exact geometryrecord lost.",
+    "Native fullarchivesunchanged, eachretainsone normalpart/fullmodel, actualpose,643settings, matchingevents and exactembeddedGcode. Newprojectrolespointto thesealreadyreviewed nativehashes; all othercurrentsubjects unchanged.",
+    "Original637inputsettings/metadata/skeleton remain outside stagingcontainers. Nativefloat32 is not master; all original collapse/finish/physical limits persist.",
+    "No fresh fullrender orsource/nativeconstruction is needed for an identity role adoption."
+  ],
+  "original_scoped_findings_and_risks_unchanged": {
+    "scope": "PASS for this exact digital source and supports-off native pair, after complete current-parent/source/ordered-ancestry disposition. Not zero islands or calibrated deposition.",
+    "findings": [
+      "Single normal preserves exact R45 source prefix and adds 190 closed-web faces. Editable transfer exact; sliced maximum coordinate delta 7.70955e-6 mm. 69116 preexisting positive-source faces collapse under native float32; no new web face collapses. Source equality alone is not the native proof.",
+      "All 150 courses, 246 flags and their complete parents examined. Both former actionable continuing source-void births at 2.92/4.04 now have finite lower-stock routes and actual anchored complete current wall parents 11155/11156/11157/18774. Six earlier true-void improvements persist. Former 5.08 native watchpoint current wall 27009 has anchored first and end caps.",
+      "Three no-prior whole components and nine wholly unanchored parent paths remain: buried lower-right .92 shell, internal/gap native omissions and two terminal crest paths. These are retained bounded risks based on full source/ancestor/later joins and exposed location, not generic area or grain waivers.",
+      "145 actual bridge groups assessed with ordered endpoints and actual TOP/height pairs. Largest 16.58077 mm prior-uncovered interval is endpoint anchored. The six endpoint exceptions retain individual dispositions; .4 mm metadata is flow/round-bead evidence, not an assumed physical rectangular height."
+    ],
+    "limits": [
+      "Supports-off digital viability is not a physical print success guarantee. Internal bridge termination group 3781 and exposed terminal crests can affect finish; slicer floating-regions warning remains. No wholefill or new source filler is recommended solely to eliminate these classified flags."
+    ],
+    "strongest_counterexample": "Parent 1733 TOP .92 is an actual 8.01559 mm floating shell; nearest whole-parent preceding gap .1446266 mm. Whole older ink is at TOP .68, not .76/.84. Source lower stock and later same-course join/next-course growth make this a bounded buried native-omission/adhesion/droop risk, not an erased warning.",
+    "native_warning_exact": "It seems object Landscape R46 two finite root returns Gray then Black UNAPPROVED has floating regions. Please re-orient the object or enable support generation.",
+    "remaining_whole_no_prior_components": 3,
+    "remaining_start_flags": 246,
+    "authorization": {
+      "physical_print_approved": false,
+      "print_authorized": false,
+      "publication_authorized": false
+    }
+  },
+  "limits": [
+    "This addendum does not rerun or expand original quality conclusions. It independently establishes exactartifact/model/settings/sourcecontinuity for the storage role change.",
+    "Supports-off, nominalbead/bridge assumptions, 3whole no-prior components and246startflags, buried.92shell, terminalfinish, printedfit/spring/roof/thermal/film risks remain as originally reported. No zeroisland/allbead/physicalsuccess claim.",
+    "Historical reports remain unchanged; retiredstagingfilepresenceaudit will not bereplayable from itsformerfile path. Current successor audit uses fullnative as bothcurrentproject/slice."
+  ],
+  "print_authorized": false,
+  "publication_authorized": false,
+  "physical_acceptance": false
+}

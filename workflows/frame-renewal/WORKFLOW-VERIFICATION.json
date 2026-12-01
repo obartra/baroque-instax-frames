@@ -1,0 +1,72 @@
+{
+  "recorded_at": "2026-11-24T21:28:57.560556+00:00",
+  "status": "WORKFLOW_CAPTURE_VALIDATED_NOT_COLLECTION_GEOMETRY_APPROVAL",
+  "skill_validation": "quick_validate passed using /tmp/frame-overhang-env/bin/python",
+  "budget_behavior_tests": {
+    "passed": 7,
+    "test_file": "/Users/os/repos/baroque-instax-frames/source/test_frame_meshy_budget.py",
+    "live_ledger_used_for_tests": false
+  },
+  "baseline_artifact_hashes_verified": 82,
+  "baseline_scripts_verified": 11,
+  "jobs": [
+    {
+      "created": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/segmental-arch/r01/JOB.json",
+      "missing_inputs": [],
+      "status": "INVENTORY_AND_BRIEF_PENDING_NOT_APPROVED"
+    },
+    {
+      "created": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/botanical-garland/r01/JOB.json",
+      "missing_inputs": [],
+      "status": "INVENTORY_AND_BRIEF_PENDING_NOT_APPROVED"
+    },
+    {
+      "created": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r01/JOB.json",
+      "missing_inputs": [],
+      "status": "INVENTORY_AND_BRIEF_PENDING_NOT_APPROVED"
+    },
+    {
+      "created": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r01/JOB.json",
+      "missing_inputs": [],
+      "status": "INVENTORY_AND_BRIEF_PENDING_NOT_APPROVED"
+    },
+    {
+      "created": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/portrait-oval/r01/JOB.json",
+      "missing_inputs": [],
+      "status": "INVENTORY_AND_BRIEF_PENDING_NOT_APPROVED"
+    },
+    {
+      "created": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r01/JOB.json",
+      "missing_inputs": [],
+      "status": "INVENTORY_AND_BRIEF_PENDING_NOT_APPROVED"
+    },
+    {
+      "created": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r01/JOB.json",
+      "missing_inputs": [],
+      "status": "INVENTORY_AND_BRIEF_PENDING_NOT_APPROVED"
+    },
+    {
+      "created": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r01/JOB.json",
+      "missing_inputs": [],
+      "status": "INVENTORY_AND_BRIEF_PENDING_NOT_APPROVED"
+    }
+  ],
+  "meshy_access": {
+    "route": "Native Chrome AX",
+    "signed_in_workspace_and_generation_controls_observed": true,
+    "paid_generation_executed_this_task": false,
+    "direct_extension_attachment": "Unavailable; requires app update"
+  },
+  "credits": {
+    "cap": 200,
+    "spent": 0,
+    "reserved": 0,
+    "remaining": 200
+  },
+  "limitations": [
+    "Pilot digital prototype scope only; no collection-wide approval.",
+    "Physical fit/retention and cleaned print acceptance pending.",
+    "Paid Meshy Generate has not been exercised under this new budget.",
+    "PETG support-interface screenshot is a changed process outside the reviewed all-PLA baseline."
+  ]
+}

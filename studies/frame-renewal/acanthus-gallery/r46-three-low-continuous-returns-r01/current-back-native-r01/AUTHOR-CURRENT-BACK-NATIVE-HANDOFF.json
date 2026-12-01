@@ -1,0 +1,612 @@
+{
+  "status": "AUTHOR_CURRENT_BACK_NATIVE_EVIDENCE_COMPLETE_NOT_APPROVAL",
+  "scope": "One unchanged Acanthus R46 matching back. Current native source/pose/process and complete prepared layer evidence for separate exact-pair review. No front native was duplicated.",
+  "producer": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/freeze_author_handoff.py",
+    "sha256": "d14958f95bca3c03685edb305a8fc10cbb0623f295766b05c21c9e71304d96b5",
+    "bytes": 7723
+  },
+  "exact_assembled_back": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/one-matched-pair-r01/carrier-remnant-retirement-r01/Matching-Back-Assembled.npz",
+    "sha256": "3c57e99eeb30d4a544a40ff331248928fd5f5a44e8092c9e68e909e6c6ce13de"
+  },
+  "exact_print_pose": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r37-collar-constrained-connected-reverse-r01/one-matched-pair-r01/carrier-remnant-retirement-r01/Matching-Back-PrintPose.npz",
+    "sha256": "f5b2aa0f9b1c3f10b82e9617fcbbf8c1aa03a6a5359979255ab4971d6639a1e3"
+  },
+  "pose": {
+    "same_ordered_faces": true,
+    "literal_printpose_equals_assembled_plus_3p6Z": true,
+    "assembled_to_print_4x4": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        3.6
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "print_to_native_4x4": [
+      [
+        1,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        1,
+        0,
+        128
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "assembled_to_native_4x4": [
+      [
+        1,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        1,
+        0,
+        128
+      ],
+      [
+        0,
+        0,
+        1,
+        3.6
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "assembled_bounds": [
+      [
+        -53.1,
+        -41.55527242506298,
+        -3.6
+      ],
+      [
+        50.1,
+        34.61929538932134,
+        4.4
+      ]
+    ],
+    "printpose_bounds": [
+      [
+        -53.1,
+        -41.55527242506298,
+        0.0
+      ],
+      [
+        50.1,
+        34.61929538932134,
+        8.0
+      ]
+    ],
+    "installed_datum": "Assembled NPZ already occupies the Acanthus front source frame: back base Z -3.6 mm, full original pegs through Z 4.4 mm. No additional Landscape -3.64 mm or -0.04 mm translation is applied."
+  },
+  "preparation": {
+    "base_project": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r12-back-source-solid-trial-r01/factory-run-r01/native/Process-Trial-Editable-UNAPPROVED.3mf",
+      "sha256": "3df78f8929d1b141c0c9edf5538a08ebd47d1ea775f66c95c4fd946db2b2149e",
+      "bytes": 123120
+    },
+    "generic_prepare_only": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r11-source-restoration-candidate-r01/native-r01/prepare_native_normal_ONLY.py",
+      "sha256": "555dacb2235bc4afa8cfdc52dcbf04b7527b288298ba36e6ebf9a2af0765f84e",
+      "bytes": 9464
+    },
+    "editable_project_settings_bytes_equal_base": true,
+    "policy": "Only the one normal mesh resource is replaced. Frozen settings, build placement and material are retained. No guards are applicable to this one-part package. Exact metadata is in the readback."
+  },
+  "execution": {
+    "native_command_count": 1,
+    "exit_code": 0,
+    "seconds": 1.295864834,
+    "timeout": null,
+    "record": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/NATIVE-EXECUTION.json",
+      "sha256": "7b7166693dfdfc047a40ffa4bc9bf570ebd519d0f415b1a05771d7aeaa403f8b",
+      "bytes": 3614
+    },
+    "precommand_wrapper_correction": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/PRE-COMMAND-WRAPPER-CORRECTION.json",
+      "sha256": "06ed7f12e442f8b38ea9858be1ab9d35a191f234b74f9a944942776e2dc0bb46",
+      "bytes": 982
+    },
+    "wrapper_failure_scope": "A Python syntax error stopped the first wrapper before any native launch. Corrected code was compiled before the sole native execution; the failed wrapper is retained."
+  },
+  "source_readback": {
+    "report": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/SINGLE-PART-SOURCE-READBACK.json",
+      "sha256": "a67afd50b3593953c46b45fa21c20d0195438d5bbd1719955a15f398a71eed0b",
+      "bytes": 129904
+    },
+    "editable_source_coordinates_exact": true,
+    "ordered_face_indices_equal": true,
+    "vertices": 36547,
+    "faces": 73130,
+    "maximum_native_source_frame_coordinate_delta_mm": 2.87431173617847e-06,
+    "maximum_delta_by_axis_mm": [
+      1.9363525396443038e-06,
+      2.87431173617847e-06,
+      1.8260419620830248e-07
+    ],
+    "serialization_contract": {
+      "absolute_coordinate_limit_mm": 1e-05,
+      "physical_tolerance": false,
+      "physical_fidelity_approved": false
+    },
+    "all_literal_collapses": {
+      "editable": {
+        "actual_zero_area_face_indices": [],
+        "source_zero_area_face_indices": [],
+        "positive_source_faces_collapsed": []
+      },
+      "sliced": {
+        "actual_zero_area_face_indices": [],
+        "source_zero_area_face_indices": [],
+        "positive_source_faces_collapsed": []
+      }
+    },
+    "embedded_gcode_byte_identical": true,
+    "native_settings_differences": {
+      "cross_part_color_penetration": [
+        null,
+        "1"
+      ],
+      "effect_plate_temp": [
+        null,
+        [
+          "45"
+        ]
+      ],
+      "effect_plate_temp_initial_layer": [
+        null,
+        [
+          "45"
+        ]
+      ],
+      "filament_dev_chamber_drying_time": [
+        [
+          "12.0"
+        ],
+        [
+          "12"
+        ]
+      ],
+      "filament_map_2": [
+        null,
+        [
+          "1"
+        ]
+      ],
+      "inherits_group": [
+        null,
+        [
+          "",
+          "",
+          ""
+        ]
+      ],
+      "seam_embedded_headroom": [
+        null,
+        "0"
+      ],
+      "version": [
+        "02.09.01.70",
+        "02.09.02.62"
+      ]
+    }
+  },
+  "process": {
+    "declared": "Bambu P2S, 0.4 mm nozzle, PLA black extruder 1, textured PEI 55 C / nozzle 220 C, first layer 0.20 mm then 0.08 mm, 100% zig-zag, unchanged walls/Arachne and all other effective settings. Supports, raft, brim and prime tower OFF.",
+    "parser_model_roles": {
+      "Inner wall": 18814,
+      "Outer wall": 32196,
+      "Bottom surface": 895,
+      "Internal solid infill": 14104,
+      "Sparse infill": 9059,
+      "Floating vertical shell": 9339,
+      "Gap infill": 132,
+      "Top surface": 863,
+      "Bridge": 149
+    },
+    "parser_model_tools": {
+      "0": 85551
+    },
+    "tool_model_z_ranges": {
+      "0": [
+        0.2,
+        7.96
+      ]
+    },
+    "all_heat_commands": [
+      {
+        "line": 662,
+        "command": [
+          "M140",
+          "S55"
+        ],
+        "logical_z": 0.0,
+        "role": "Custom"
+      },
+      {
+        "line": 715,
+        "command": [
+          "M191",
+          "S0"
+        ],
+        "logical_z": 0.0,
+        "role": "Custom"
+      },
+      {
+        "line": 730,
+        "command": [
+          "M104",
+          "S140",
+          "A"
+        ],
+        "logical_z": 0.0,
+        "role": "Custom"
+      },
+      {
+        "line": 751,
+        "command": [
+          "M104",
+          "S140",
+          "A"
+        ],
+        "logical_z": 0.0,
+        "role": "Custom"
+      },
+      {
+        "line": 783,
+        "command": [
+          "M104",
+          "S220"
+        ],
+        "logical_z": 0.0,
+        "role": "Custom"
+      },
+      {
+        "line": 801,
+        "command": [
+          "M109",
+          "S220"
+        ],
+        "logical_z": 0.0,
+        "role": "Custom"
+      },
+      {
+        "line": 815,
+        "command": [
+          "M109",
+          "S220"
+        ],
+        "logical_z": 0.0,
+        "role": "Custom"
+      },
+      {
+        "line": 844,
+        "command": [
+          "M104",
+          "S140",
+          "A"
+        ],
+        "logical_z": 0.0,
+        "role": "Custom"
+      },
+      {
+        "line": 852,
+        "command": [
+          "M109",
+          "S140",
+          "A"
+        ],
+        "logical_z": 0.0,
+        "role": "Custom"
+      },
+      {
+        "line": 883,
+        "command": [
+          "M190",
+          "S55"
+        ],
+        "logical_z": 0.0,
+        "role": "Custom"
+      },
+      {
+        "line": 884,
+        "command": [
+          "M109",
+          "S140",
+          "A"
+        ],
+        "logical_z": 0.0,
+        "role": "Custom"
+      },
+      {
+        "line": 913,
+        "command": [
+          "M104",
+          "S220",
+          "A"
+        ],
+        "logical_z": 0.0,
+        "role": "Custom"
+      },
+      {
+        "line": 917,
+        "command": [
+          "M190",
+          "S55"
+        ],
+        "logical_z": 0.0,
+        "role": "Custom"
+      },
+      {
+        "line": 962,
+        "command": [
+          "M109",
+          "S220"
+        ],
+        "logical_z": 0.0,
+        "role": "Custom"
+      },
+      {
+        "line": 152645,
+        "command": [
+          "M140",
+          "S0"
+        ],
+        "logical_z": 7.96,
+        "role": "Custom"
+      },
+      {
+        "line": 152658,
+        "command": [
+          "M104",
+          "S0"
+        ],
+        "logical_z": 7.96,
+        "role": "Custom"
+      }
+    ],
+    "all_tool_commands": [
+      {
+        "line": 776,
+        "tool": 0,
+        "logical_z": 0.0
+      },
+      {
+        "line": 938,
+        "tool": 0,
+        "logical_z": 0.0
+      },
+      {
+        "line": 152653,
+        "tool": 65535,
+        "logical_z": 7.96
+      }
+    ],
+    "log_diagnostic": "Native exit 0 retained one GCodeProcessor error diagnostic: Invalid T command (T65535). Hash-bound parser places T65535 at final Custom line 152653 after all model extrusion; only model tool 0 has positive deposition. No startup or ending macros were edited. This diagnostic is disclosed, not silently suppressed.",
+    "native_added_settings": "All native settings differences are retained above. effect_plate_temp and effect_plate_temp_initial_layer 45 C were newly serialized; actual selected Textured PEI bed commands remain 55 C. Do not describe the entire sliced settings object as byte-identical to the editable input."
+  },
+  "complete_native_screen": {
+    "report": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/factory-evidence-r01/paths/ALL-LAYER-SCREEN-PREPARED.json",
+      "sha256": "1f96a3b51657c030e9e7f380fcb845d71cb99f2de0ce370105dfc727b800dd2d",
+      "bytes": 32680
+    },
+    "logical_layers": 98,
+    "positive_commands": 85551,
+    "whole_layer_no_prior_overlap_components": 0,
+    "stroke_start_flags": 0,
+    "all_bridge_groups": [
+      {
+        "z": 3.16,
+        "line": 131696,
+        "endline": 131742,
+        "width": 0.434948,
+        "group_length_mm": 98.98947252044921,
+        "max_prior_uncovered_centerline_interval_mm": 5.788519253801128,
+        "longest_interval_xy": [
+          [
+            152.33437107266167,
+            90.67466149446516
+          ],
+          [
+            146.54896409831315,
+            90.48486873173199
+          ]
+        ],
+        "group_start_prior_overlap": true,
+        "group_end_prior_overlap": true
+      },
+      {
+        "z": 3.16,
+        "line": 133310,
+        "endline": 133356,
+        "width": 0.436778,
+        "group_length_mm": 111.43895807278274,
+        "max_prior_uncovered_centerline_interval_mm": 5.828757797572933,
+        "longest_interval_xy": [
+          [
+            102.84041526799103,
+            93.799
+          ],
+          [
+            97.0116574704181,
+            93.799
+          ]
+        ],
+        "group_start_prior_overlap": true,
+        "group_end_prior_overlap": true
+      },
+      {
+        "z": 3.16,
+        "line": 133390,
+        "endline": 133445,
+        "width": 0.424258,
+        "group_length_mm": 113.6325480818176,
+        "max_prior_uncovered_centerline_interval_mm": 5.84323343059333,
+        "longest_interval_xy": [
+          [
+            128.978,
+            161.38528383516964
+          ],
+          [
+            128.978,
+            155.54205040457632
+          ]
+        ],
+        "group_start_prior_overlap": true,
+        "group_end_prior_overlap": true
+      }
+    ],
+    "interpretation": "Prepared nominal-bead screen of all current actual model commands, with ordered start checks. Three Z 3.16 mm bridge groups have both group endpoints overlapping preceding-layer stock; maximum prior-uncovered centerline interval 5.84323343059333 mm. This does not establish physical bridge quality, cavity/slot clearance, flex force, fit or release readiness."
+  },
+  "artifacts": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/FROZEN-BACK-NATIVE-CONFIG.json",
+      "sha256": "6470f0ba507247e47f7a7abf91e74418ae62a2ad7576295de63c3daf44f336e7",
+      "bytes": 2486
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/PRE-NATIVE-POSE-AND-PROCESS-INVENTORY.json",
+      "sha256": "6c7fc477595e838351399d75ecf731e8a8db61645f071d182bab0a4e7bf68e99",
+      "bytes": 4836
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/PRE-COMMAND-WRAPPER-CORRECTION.json",
+      "sha256": "06ed7f12e442f8b38ea9858be1ab9d35a191f234b74f9a944942776e2dc0bb46",
+      "bytes": 982
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/NATIVE-EXECUTION.json",
+      "sha256": "7b7166693dfdfc047a40ffa4bc9bf570ebd519d0f415b1a05771d7aeaa403f8b",
+      "bytes": 3614
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/native/PACKAGE-REPORT.json",
+      "sha256": "d93d94c9bf653f37ba637c188bcbaf7e298d2931f6d016f69896145ebfd8a083",
+      "bytes": 3370
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/native/Candidate-Editable-UNAPPROVED.3mf",
+      "sha256": "f8717754f7ad5f648075a09ec65abafc83e165761c7c18cf8d103377a89cbfc0",
+      "bytes": 763500
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/native/Candidate-Sliced-UNAPPROVED.3mf",
+      "sha256": "aa92839cb47d47291b5ff8c11ca47e578f31723d416b57ee652d1702de663a7a",
+      "bytes": 1623675
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/native/plate_1.gcode",
+      "sha256": "97a17728020ea928c2a19f42d7f308295cb4535eb997e219532ea7c5aa8b1797",
+      "bytes": 3752125
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/native/result.json",
+      "sha256": "ce0324c496a68be7c2adba5a55c19952f30262dcb367cc14dc4fd9255d028aef",
+      "bytes": 3648
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/native/slice.log",
+      "sha256": "4047910e41a46e5064eaff4dcc762de0956b09d9a3837047c0490ae181f78d75",
+      "bytes": 124
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/EXISTING-NATIVE-PARSE-CONFIG.json",
+      "sha256": "ffd2ebcde78b1009b466c285324832b28b821bf003f06b68244fdf054ff48f1c",
+      "bytes": 924
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/factory-evidence-r01/recipe.json",
+      "sha256": "42c8eb2f8dfb0c116fde2045b49cc980d088e6de0f62ee5962383de3902d7b4f",
+      "bytes": 6330
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/factory-evidence-r01/paths/ACTUAL-PATHS.npz",
+      "sha256": "b51dafac2913b306d48fc8ceccfc5f6c827bcf7b787a55e8bb5ad9912c3f22f2",
+      "bytes": 1208598
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/factory-evidence-r01/paths/PARSE-AUDIT.json",
+      "sha256": "e868b0074cfd501f44a2f02556a2f1f66ebde7ccdd5549ce029c1c59cfe08d04",
+      "bytes": 4291
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/factory-evidence-r01/paths/ALL-LAYER-CHECKPOINT-PREPARED.json",
+      "sha256": "efb46e31326aa475c35159ce7c49b1d49d088ce2a97c70ad84d06c64a9d3317b",
+      "bytes": 29224
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/factory-evidence-r01/paths/ALL-LAYER-SCREEN-PREPARED.json",
+      "sha256": "1f96a3b51657c030e9e7f380fcb845d71cb99f2de0ce370105dfc727b800dd2d",
+      "bytes": 32680
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/SINGLE-PART-READBACK-CONFIG.json",
+      "sha256": "dd673081c7eff629bea5c9527abbc42e09a24e460d40f164cf0234b3b1a9b731",
+      "bytes": 2447
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/SINGLE-PART-SOURCE-READBACK.json",
+      "sha256": "a67afd50b3593953c46b45fa21c20d0195438d5bbd1719955a15f398a71eed0b",
+      "bytes": 129904
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/NATIVE-ARCHIVE-MEMBER-INVENTORY.json",
+      "sha256": "84a52b32d150bd646065f861072ceaf1b9e2e2f1b91088f774f681a282b20436",
+      "bytes": 5531
+    }
+  ],
+  "remaining_scope": [
+    "Independent exact R46 front plus this current back pair judgment, including source and native fit/peg slots/clearances and blind socket connection.",
+    "Physical print, adhesion, calibrated bridges and snap force remain untested. The current static and native evidence is not a physical guarantee."
+  ],
+  "geometry_modified": false,
+  "current_front_native_duplicated": false,
+  "print_authorized": false,
+  "publication_authorized": false,
+  "approval_claimed": false
+}

@@ -1,0 +1,292 @@
+{
+  "role": "Independent historical whole-design review",
+  "claim_level": "period_inspired",
+  "claimed_target": "Modern miniature French Rococo-inspired ca. 1730–1750, not identified-object reproduction",
+  "exact_subject_binding": {
+    "preview_bindings": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/PREVIEW-BINDINGS.json",
+    "preview_bindings_sha256": "62251e472388025c224a593178d8b87dade24ca038be601cf6c2625c13732a0c",
+    "current_subject": "/Users/os/repos/baroque-instax-frames/quality/current-goal-progress-2026-11-28/current-trial-subjects-r01/segmental-arch.json",
+    "current_subject_sha256": "5cd176b5f867f84fa2143f4153d83a0726d0fdeb553633a0a13b6d43f1231c14",
+    "scope": "All three assembled front sources plus current matching back. Source identity only; no native, fit or manufacturing inference.",
+    "hash_checks": [
+      {
+        "id": "front0",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-d14d-6468-unified-positive-basal-plan-2026-11-30/qualification-a091/circumscribed-coherent-return-preflight/one-body-CONTINUATION-RAW-UNAPPROVED/ACTUAL-SEGMENTAL-CIRCUMSCRIBED-RETURN-UNQUALIFIED.npz",
+        "sha256": "63533b747b22e315611c1834e7085114e9375f96bb2ac136ebbec87231e5e86f",
+        "matches_binding": true
+      },
+      {
+        "id": "front1",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental63533-grouped-ownform-receiver-plan-2026-11-30/one-existingbank-stock-maquette/raw/ACTUAL-EXISTINGBANK-OWN-ACANTHUS-STOCK-MAQUETTE-UNQUALIFIED.npz",
+        "sha256": "423c3a70dbad4a3994e665aa2d5ce9bce16f67af50a28e7f6264bdad1337a860",
+        "matches_binding": true
+      },
+      {
+        "id": "front2",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental63533-grouped-ownform-receiver-plan-2026-11-30/two-normal-positive-return-trial/one-actual1098-saved-field-stock/input-plumbing-correction/output/ACTUAL-1098-ORIGINAL-CDT-SAVED-FIELD-CORRIDOR-UNQUALIFIED.npz",
+        "sha256": "99c51464789a48a7123745ce7e11ffbf2bbc216d27711374ece20e5d272cbfd7",
+        "matches_binding": true
+      },
+      {
+        "id": "back",
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/segmental-arch/r27-even-mat-ray-derived-inset-r01/one-actual-current-pair-r01/Matching-Back-Assembled-UNAPPROVED.npz",
+        "sha256": "6468227a48b750a4b75956a0a43c590e71a24dc65d662b13c351a84ea64a9180",
+        "matches_binding": true
+      },
+      {
+        "id": "FRONT",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/FRONT.png",
+        "sha256": "50c107ed286efbbf546501d2fb339adf87e5fb0b3d6b7cd06813f7c1760d2291",
+        "matches_binding": true
+      },
+      {
+        "id": "LOW-RIGHT",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/LOW-RIGHT.png",
+        "sha256": "ed5e4d8849f694ee1d71d887764dc129ccf67bc58db5b224ab71955e2dc92918",
+        "matches_binding": true
+      },
+      {
+        "id": "LOW-LEFT",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/LOW-LEFT.png",
+        "sha256": "44b4cde72593a17357a203b38afa31c6806e4f8f5a6230e5db086b12a1988e4a",
+        "matches_binding": true
+      },
+      {
+        "id": "LOW-BOTTOM",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/LOW-BOTTOM.png",
+        "sha256": "859559a8f24bd401e0afaf8dde9c7f20be3f98af900733cb4a7c47e052f54f0a",
+        "matches_binding": true
+      },
+      {
+        "id": "REAR",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/views/REAR.png",
+        "sha256": "2bd92c810f99f623e0f9ed2745f0e0e7614ece01ac94b618a4c2e5bff8f06aa9",
+        "matches_binding": true
+      }
+    ]
+  },
+  "whole_first_frozen_utc": "2026-11-30T23:58:20.597060+00:00",
+  "whole_first_before_sections_or_peer_findings": {
+    "views_inspected": [
+      "FRONT",
+      "LOW-RIGHT",
+      "LOW-LEFT",
+      "LOW-BOTTOM",
+      "REAR"
+    ],
+    "verdict": "PASS for bounded visible historical plausibility of period-inspired design; not broad sculpture, physical or manufacture approval",
+    "whole_architecture": "A continuous moulded rail with straight uprights and a segmental arched head is legible inside a climbing external foliage circuit. The large top shell crowns and continues the arch axis; the smaller basal shell and paired inward-running scrolls anchor the bottom. Lower corner C-scrolls turn from the base toward rising side stems, which carry buds and leaves and open into the two shoulder flowers. This is a hierarchical shell/rail/scroll construction, not a random collection of period motifs. The two sides balance without literally repeating all buds/stems.",
+    "junctions": [
+      {
+        "location": "top-centre shell to arched head, FRONT and LOW-BOTTOM",
+        "observation": "The fan shell ribs converge on a basal pendant; small inward C-scroll feet rest over the curved moulded rail. The rail remains readable to either side. Shell and arched head share an axis and distribute outward into leaf sprays."
+      },
+      {
+        "location": "lower-left corner to side stem and bottom rail, FRONT and LOW-LEFT",
+        "observation": "A broad C-scroll wraps the corner; its inner curl overlaps the basal rail while a leaf-covered branch rises from the same corner circuit. Void pockets separate curled tips from stems, preserving an outer openwork reading."
+      },
+      {
+        "location": "upper-right shoulder, FRONT and LOW-RIGHT",
+        "observation": "The curved head meets the upright at a small stepped moulding shoulder. A cupped flower sits above this transition with several buds on separate curving stems; leaf sprays point outward and upward rather than becoming a rectangular slab."
+      },
+      {
+        "location": "bottom-centre shell to paired scrolls, FRONT and LOW-BOTTOM",
+        "observation": "The smaller fan shell interrupts a horizontally balanced leaf-scroll run. Its lower pendant projects at the centre, with scrolls returning into the corner masses; the base reads as a composed termination."
+      }
+    ],
+    "strongest_reason_to_reject": "The large open flowers and broad soft leaf surfaces are more generalized and evenly rounded than sharply articulated period carving; most upright rail lengths remain straight while their ornament sits outside. A stricter reproduction claim, or evidence that these joins are only appliqué without a legible rail/plant circuit, would be untenable. This miniature period-inspired claim permits simplification, but broad final sculptural approval needs better surface and intended-material evidence.",
+    "strongest_counterreading_to_acceptance": "Recognizable shells and acanthus can disguise a modern collage. I traced roots, overlaps, corners, crown and base rather than counting motifs: here the climbing stems emerge from basal scrolls, leaves turn with those stems, and shell centres align the architecture. These relationships support bounded plausibility even though the composition is not a copy of the consulted swept frames.",
+    "least_certain_region": "Small upper-right shoulder/root joins and the underside depth under crowded shoulder flowers are obscured or tiny in whole views. Smooth clay shading can conceal abrupt surface transitions. Rear functional masses are modern adaptations; the image does not establish their optical invisibility in all real viewing conditions.",
+    "modern_adaptations": "Mat, polymer, snaps and hidden local roots are accepted modern elements; no historical joinery or underside fidelity is demanded. Thin basal cut edges are not a rejection. Whole-envelope plaques or lost upper forms would remain unacceptable, but the supplied frontal/oblique whole views retain volumetric cups and major outer voids."
+  },
+  "independence": "No maker, peer verdict, success narrative, INDEX or manufacturing findings read. Institutional images already inspected during independent calibration may be reused.",
+  "institutional_comparisons": [
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "object_id": 460701,
+      "object_number": "1975.1.2533",
+      "catalogue_title": "Swept frame",
+      "catalogue_date": "ca. 1735–45",
+      "catalogue_region": "French",
+      "date_region_basis": "Institutional catalogue statements, not independent visual dating.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/460701",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/460701/915615/main-image",
+      "image_sha256": "5b50847fabbeaa86cc4c54f79dcffeeb7770d1f2dcb6bb60540905c69f595288",
+      "actually_inspected_image": "/Users/os/repos/baroque-instax-frames/quality/historian-fresh-style-calibration-2026-12-01/Met-460701-inspected.jpg",
+      "observed_reference_details": "Ribbed shell/leaf corner masses fold around a rectangular sight edge; midpoint C-scroll cartouches interrupt long rail reserves; the outer rail bows between these accents.",
+      "feature_mapping": [
+        {
+          "active_feature": "Top shell and bottom shell, FRONT",
+          "reference_detail": "Fan-like ribbing in corner masses, contrasted with converging scroll centres.",
+          "comparison": "The active shells similarly organize ribs toward a rooted base and use curls at the rail. Moving one dominant fan to the arched crown and one to the basal centre is a new compositional choice, not a copied object detail."
+        },
+        {
+          "active_feature": "Lower corner C-scroll to rising side foliage, FRONT/LOW-LEFT",
+          "reference_detail": "Lower corners wrap the rail with outward curl and nested inner return.",
+          "comparison": "Both resolve a rail turn through a larger scroll whose smaller inner curl produces a pocket of negative space. Active stems grow more continuously beyond the rail."
+        }
+      ],
+      "differences": "Active segmental head, long external climbing stems, broad plain modern mat, and large open flowers are not the same composition. The reference does not prove that exact arrangement, hidden roots or miniature polymer articulation is historical."
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "object_id": 461722,
+      "object_number": "1975.1.2272",
+      "catalogue_title": "Swept frame",
+      "catalogue_date": "1735–40",
+      "catalogue_region": "French",
+      "date_region_basis": "Institutional catalogue statements, not independent visual dating.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/461722",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/461722/916251/main-image",
+      "image_sha256": "70cd432550a7c4d12a73697c586956c69d3b1475cb560162639054b629e4d125",
+      "actually_inspected_image": "/Users/os/repos/baroque-instax-frames/quality/historian-fresh-style-calibration-2026-12-01/Met-461722-inspected.jpg",
+      "observed_reference_details": "Corner fans sweep diagonally from the outer contour toward the sight edge; paired top-centre scrolls and a lower central cartouche dominate over finer trailing foliage.",
+      "feature_mapping": [
+        {
+          "active_feature": "Shoulder flower/leaf junctions, FRONT/LOW-RIGHT/LOW-LEFT",
+          "reference_detail": "Upper corner fans redirect the rail into diagonal projecting forms and curling leaf ends.",
+          "comparison": "Active shoulder blossoms and outward leaf sprays likewise occupy the architectural transition rather than being repeated evenly along all rails. The active flower anatomy and arch shape are different."
+        },
+        {
+          "active_feature": "Hierarchy of large crown shell, smaller basal shell, major shoulder flowers and subordinate buds, FRONT",
+          "reference_detail": "Large corner/centre cartouches stand above dense smaller foliage and repeating sight-edge detail.",
+          "comparison": "Both have legible primary/secondary carving hierarchy; active lower density and smoother surfaces are miniature simplifications whose final sculptural adequacy remains open."
+        }
+      ],
+      "differences": "Reference is an almost square rectangular swept frame with crowded ornament and visible damaged/separated joints; active taller arched frame retains plainer rail strips and external open foliage. Reference damage is not a model for active voids. Neither frontal source proves hidden undercut depth."
+    }
+  ],
+  "supplemental_sections_after_whole_freeze": {
+    "images_inspected": [
+      {
+        "folder": "sections",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-0.png",
+        "sha256": "b29d837c22a579250c425a3a46ef80f6b8698b229045541b6d16f06deadb5ded",
+        "matches_report": true,
+        "axis": 0,
+        "level_mm": -36
+      },
+      {
+        "folder": "sections",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-1.png",
+        "sha256": "d8466afbf3b73707e1146633e6da307f07f904229700d1fb33e7aaa84fd593c6",
+        "matches_report": true,
+        "axis": 0,
+        "level_mm": -32
+      },
+      {
+        "folder": "sections",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-2.png",
+        "sha256": "022e4a326623aac213b95e4457a7cb582c6064d3d8b6dacc1e977f92b81085a9",
+        "matches_report": true,
+        "axis": 0,
+        "level_mm": 32
+      },
+      {
+        "folder": "sections",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-3.png",
+        "sha256": "9cef331fb50415f7132890fbc62ab4daae3c4db5f0a85ddd0a1cf035cde842ef",
+        "matches_report": true,
+        "axis": 0,
+        "level_mm": 36
+      },
+      {
+        "folder": "sections",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-4.png",
+        "sha256": "e53613abf9376ce537977c59aeb081a3890a4f8a46c813c99f3d572b02c6465f",
+        "matches_report": true,
+        "axis": 1,
+        "level_mm": 28
+      },
+      {
+        "folder": "sections",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-5.png",
+        "sha256": "dcaddb781514e1aa12fc6bb7ab23b6d029553c5f068fa888408cf0bc70c68c0c",
+        "matches_report": true,
+        "axis": 1,
+        "level_mm": 32
+      },
+      {
+        "folder": "sections",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-6.png",
+        "sha256": "f7a6d3f9e8eb5771de98a7c4852aaa537befffd99d1ec82d8f0dec674244fa22",
+        "matches_report": true,
+        "axis": 1,
+        "level_mm": 36
+      },
+      {
+        "folder": "sections",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-7.png",
+        "sha256": "bf4be2357c68387284a4beff02f1dac16bffc4aa380dd3c9579a3da280a465f2",
+        "matches_report": true,
+        "axis": 1,
+        "level_mm": 40
+      },
+      {
+        "folder": "sections",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/sections/PLANE-8.png",
+        "sha256": "e97f752912acba5180805ab69a8633d7f66189b1c886d7ac6fcfc75715c8829e",
+        "matches_report": true,
+        "axis": 0,
+        "level_mm": -12
+      },
+      {
+        "folder": "stock-crossing-sections",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/stock-crossing-sections/PLANE-0.png",
+        "sha256": "d9e92938879dca820c6a1d23acad1cf92c8cf623de3d91db6ffe7ce5d7911668",
+        "matches_report": true,
+        "axis": 0,
+        "level_mm": 49
+      },
+      {
+        "folder": "stock-crossing-sections",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/stock-crossing-sections/PLANE-1.png",
+        "sha256": "35e71b66300bcb117324d5b6c685d11c0a6f0ba80297576eede3dde283409e30",
+        "matches_report": true,
+        "axis": 1,
+        "level_mm": 44.5
+      },
+      {
+        "folder": "stock-crossing-sections",
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-current-whole-pair-views-2026-12-01/stock-crossing-sections/PLANE-2.png",
+        "sha256": "f7efbb1d10cd8459b7bfeba2f75a271022083b5df1812351fe23e3b6f6be55bd",
+        "matches_report": true,
+        "axis": 1,
+        "level_mm": 50
+      }
+    ],
+    "observation": "All 12 finite section plots inspected. Shoulder-region cuts show genuinely raised nonuniform upper contours with hollow/cupped intervals and separate stem/profile crossings rather than a single uniform-height cutout. The added-source crossings are localized linework beneath/at edge forms; they do not prove optical invisibility or smoothness at the small shoulder join. These plots do not depict the whole external skin and are not a solid-union/fit/anchoring test.",
+    "relevance": "No new whole-style contradiction. Section contour complexity cannot by itself establish carved anatomy, historical undercuts, or joined-solid continuity. Upper-right tiny roots remain least certain."
+  },
+  "criterion_decisions": [
+    {
+      "criterion": "Whole visible architectural circuit and hierarchy plausibly belong to claimed period-inspired tradition",
+      "verdict": "PASS",
+      "reason": "Crown/arch, basal shell/corner-scroll return, growing side stems and differentiated shoulder accents create a coherent visible circuit; comparison does not rely on isolated shell presence."
+    },
+    {
+      "criterion": "At least two actually inspected institutional objects and honest feature-specific comparison",
+      "verdict": "PASS",
+      "reason": "Two independent Met objects, official pages and main images inspected in prior frozen calibration, reused with object IDs, image hashes, specific details and differences."
+    },
+    {
+      "criterion": "Exposed motif/rail relationships in supplied neutral views",
+      "verdict": "PASS",
+      "reason": "Moulded head and uprights remain legible; cupped upper flowers, ribbed shells, stems and outer void pockets survive these views. This is a bounded visual historical relationship judgment, not full sculptural validation."
+    },
+    {
+      "criterion": "Broad final sculpture/material and hidden-junction acceptance",
+      "verdict": "INSUFFICIENT EVIDENCE",
+      "reason": "Not historian approval scope. No calibrated intended-material full front, photo installed, reverse raking/diffuse comparison or close exact-mesh shoulder details supplied. Tiny upper-right roots and concealed undersides cannot be judged universally from whole views and finite sections."
+    }
+  ],
+  "final_historian_verdict": "PASS — only visible historical plausibility of this exact period-inspired composition and source comparison. No claim that all sculpture/visual evidence gates pass.",
+  "missing_evidence_and_limits": [
+    "No intended-material rendering establishes the final gray/black visual hierarchy or real finish. Explicit-RGB clay preview is not calibrated PLA.",
+    "No photo-installed front establishes how the large modern mat relates to the photograph; mat acceptance is an adaptation, not a historical observation.",
+    "No macro view establishes all tiny upper-right shoulder/root joins. Hidden/local underside geometry has no period-authenticity requirement but may still need sculpture evidence for visible consequences.",
+    "No native, fit, hardware, manufacturability, toolpath, physical-print, user approval or publication judgment made. No previous verdict imported."
+  ],
+  "frozen_utc": "2026-11-30T23:59:28.364928+00:00",
+  "no_author_or_peer_verdicts_read": true
+}

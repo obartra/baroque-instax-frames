@@ -1,0 +1,24 @@
+{
+  "schema": "frozen-control-response-display-correction/v1",
+  "frozen_utc": "2026-12-01T11:08:45.672519+00:00",
+  "corrects_without_overwriting": [
+    "CONTROL-CLASSIFICATIONS-FROZEN.json T63 LOW-B blank claim",
+    "FINAL-FROZEN-REPORT.json control caveat repeating T63 blank claim"
+  ],
+  "finding": "The blank LOW-B observation was my batch-display inspection error. Direct separate view now shows the same geometric ring/bars/blocks as LOW-A. Both source PNGs are byte-identical800x369,6169bytes,SHA2564ab418f859169ac2d7ff09163f83eb35eb73d26decf50e38eb28f44032a36e75. No source image is blank.",
+  "corrected_T63_evidence": "FRONT is a plain square ring without the reference sculptural circuit; both LOW-A and LOW-B show an identical geometric assembly of plain bars and repeated rectangular blocks. Both lows support the same visible mismatch; they do not supply distinct asymmetric-detail coverage.",
+  "classification_unchanged": "T63 REVISE, high confidence. Root-reported semantic8/8 remains bounded geometry-category calibration, with no fine-finish/history/physical claim.",
+  "verification": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/fresh-sculpture-category-calibration-v4-2026-12-01/public/T63-LOW-A.png",
+      "sha256": "4ab418f859169ac2d7ff09163f83eb35eb73d26decf50e38eb28f44032a36e75",
+      "bytes": 6169
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/fresh-sculpture-category-calibration-v4-2026-12-01/public/T63-LOW-B.png",
+      "sha256": "4ab418f859169ac2d7ff09163f83eb35eb73d26decf50e38eb28f44032a36e75",
+      "bytes": 6169
+    }
+  ],
+  "remaining_control_uncertainty": "N36 medium-high lighting ambiguity retained. All eight classifications and original observations remain frozen for audit."
+}

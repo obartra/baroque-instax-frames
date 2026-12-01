@@ -1,0 +1,235 @@
+{
+  "design_id": "landscape-oval",
+  "revision": "r46-two-continuing-form-underside-returns-r01",
+  "scope": "Exact current DIGITAL candidate; all factory criteria await independent attestations.",
+  "source": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r39-complete-small-flower-source-edit-r01/raw-intake-fixed-old-transform-r01/R39-Edited-Posed-SAME-TRANSFORM.npz",
+    "sha256": "36e132a2775cc6c62d769ba603242f38b482a1b3b08cae2ec6b64b98d21e2745"
+  },
+  "front": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/one-batch-literal-body-r02-complete-vertex-hull/Landscape-R46-Front-Two-Continuous-Underside-Returns-Literal-UNAPPROVED.npz",
+    "sha256": "aa166f89556a931c66a2db84b59db3f1abd450152f1ddb9389225225585fbb4d"
+  },
+  "back": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r33-full-spring-preserved-continuous-room-cut-r01/one-complete-spring-preserved-cut-r01/Matching-Back-Room-Allowance-UNAPPROVED.npz",
+    "sha256": "4c5980752c459875b773539a80a411feb370d6cec978fa07dcbc2461745c56d8"
+  },
+  "source_to_installed_4x4": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "source_pose_scope": "R39 input is already posed. Earlier raw intake transform remains bound below; do not apply it twice.",
+  "raw_intake_transform": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r39-complete-small-flower-source-edit-r01/raw-intake-fixed-old-transform-r01/RAW-INTAKE-AND-FIXED-TRANSFORM.json",
+    "sha256": "0501c24f3bf2d5d7380f9ebd089631e3bb18256fc363d4f57863061f32c83b67"
+  },
+  "front_native_translation_mm": [
+    128,
+    128,
+    0
+  ],
+  "back_source_to_installed_translation_mm": [
+    0,
+    0,
+    -0.04
+  ],
+  "back_native_to_installed_translation_mm": [
+    0,
+    0,
+    -3.64
+  ],
+  "photo_room_mm": [
+    86.3,
+    54.3,
+    1.2
+  ],
+  "room_bounds_mm": [
+    [
+      -47.15,
+      -27.15,
+      -1.2
+    ],
+    [
+      39.15,
+      27.15,
+      0
+    ]
+  ],
+  "sheet_mm": [
+    86,
+    54
+  ],
+  "sheet_center_xy_mm": [
+    -4,
+    0
+  ],
+  "image_mm": [
+    62,
+    46
+  ],
+  "image_center_xy_mm": [
+    0,
+    0
+  ],
+  "socket_sites": [
+    {
+      "xy": [
+        0.0,
+        36.0
+      ],
+      "rotation_deg": 0
+    },
+    {
+      "xy": [
+        -19.0,
+        -38.0
+      ],
+      "rotation_deg": 0
+    },
+    {
+      "xy": [
+        17.0,
+        -38.0
+      ],
+      "rotation_deg": 0
+    }
+  ],
+  "original_profiles": {
+    "helper": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/author-toolkit-r06/pair_geometry.py",
+      "sha256": "d0038f2e1477a563ed5d900b5b3d34840566f511ef2e10612b5efcc66ff8da86"
+    },
+    "full_original_geometry": true,
+    "roof_Z_mm": [
+      4.7,
+      5.2
+    ],
+    "socket_top_mm": 4.7
+  },
+  "assembly_and_actual_path_check": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/current-native-pair-r01/CURRENT-NATIVE-PAIR-INTERFACE.json",
+    "sha256": "f739c3c8f339cda2f8ba33b3b0d10b342ff80bba88dbd31867641f61373b8953"
+  },
+  "nominal_mat": {
+    "quiet_curve": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r16-even-mat-parallax-prebuild-r01/W141-QUIET.wkt",
+      "sha256": "5a4edc15e40f9f4efa2b50fa08ee152c75c799b7207fc97bf6b92f12766f4d58"
+    },
+    "aperture": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r16-even-mat-parallax-prebuild-r01/W141-PARALLAX-APERTURE.wkt",
+      "sha256": "aecce3245a10e763fa933efbf8f2e0ab071fcbba7029a9739dcbee933c18a377"
+    },
+    "constant_inset_mm": 9.115754576285482,
+    "height_mm": 0.36,
+    "definition": "Quiet oval minus aperture. Composite low rail plus explicit mat supplies it; do not count the photo opening as missing mat.",
+    "corrected_old_requirement_readback": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r40-r39-source-rail-local-root-original-snap-pair-r01/CORRECTED-NOMINAL-MAT-REQUIREMENT-READBACK.json",
+      "sha256": "0a571ad6dc0e0a2a63559068bcde124cc1e14087d3bf89750b78fe7e37f27edc"
+    },
+    "actual_frontal_image_fraction": 0.7018762207977401
+  },
+  "construction": {
+    "current_body": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/FINAL-AUTHOR-HANDOFF.json",
+      "sha256": "dfe1bcb5f6e2f15be389a77d12d7f9a109938775d8f1ac84ad3e30c18b118811"
+    },
+    "representation": "One current normal contains original overlapping closed positive shells and two appended guarded closed webs. Exact source triangles retained; no global manifold union or old Gray/Black material partition equivalence claimed. Native positive 2D union and complete current ordered ancestry remain mandatory.",
+    "all_previous_R45_vertices_faces_retained": true,
+    "added_closed_web_faces": 190,
+    "new_useful_material_mm3": [
+      3.095442782701704,
+      0.39524844097666
+    ],
+    "full_cap_guards_and_unchanged_back": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/one-batch-literal-body-r02-complete-vertex-hull/FINITE-CAP-NUMERIC-AND-SEATED-BACK-GUARDS.json",
+      "sha256": "31c3c64e4d068fb0d957c031eea8beaf551fb3b1a5656938d77a2a05797d9f24"
+    }
+  },
+  "process": {
+    "printer": "Bambu Lab P2S",
+    "nozzle_mm": 0.4,
+    "first_layer_mm": 0.2,
+    "detail_layer_mm": 0.08,
+    "filaments": [
+      "Gray PLA",
+      "Black PLA"
+    ],
+    "gray_through_TOP_mm": 0.36,
+    "first_black_TOP_mm": 0.44,
+    "one_height_transition": true,
+    "back": "Black PLA",
+    "supports": false,
+    "PETG": false,
+    "tower": false,
+    "raft": false,
+    "brim": false,
+    "nozzle_print_C": 220,
+    "bed_print_C": 55,
+    "preparation": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/native-preparation-r01/PREPARATION-REPORT.json",
+      "sha256": "c8590053e504102ea2253e3c85bcce7e895d6b06be10f529b8aa548cc1d23f80"
+    },
+    "actual_native_execution": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/native-preparation-r01/ONE-NATIVE-EXECUTION.json",
+      "sha256": "f830f780643b6eca6f5829ea81d0daac52e1e98eaea2755e3ea47da4f1f2b424"
+    },
+    "actual_normal_and_material_readback": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/native-preparation-r01/SINGLE-FULL-NORMAL-SOURCE-HEIGHT-READBACK.json",
+      "sha256": "e3d02745942cf0effb19e60dc56677e2105d21c92e90e143d2f707a88e4ead9a"
+    },
+    "front_sparse_infill_percent": 15,
+    "back_sparse_infill_percent": 100
+  },
+  "finite_optical_domain": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/CURRENT-LITERAL-FILM-CONFIG.json",
+    "sha256": "4839da035d3413a90a7f95ecb52c774871fe89dd0547f938f1319df9cdbd5291"
+  },
+  "size_selection_scope": "Current fixed old141 source pose, actual front width140.79868. Feasible current geometry/native/masking tested; no global minimum or revalidation of earlier different-source size cohorts claimed.",
+  "earlier_size_cohort_context_only": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r16-even-mat-parallax-prebuild-r01/DERIVED-SIZE-COMPLETE-EDGE-COHORT-r02.json",
+    "sha256": "2808eb6a5408272cfdb7508b9829d0d0f9aae6c705d3372a8ad28168df4a2e07"
+  },
+  "producer": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/build_current_factory_inventory.py",
+    "sha256": "4340a6ac13781c49b47d5c1752207300bbef227cdceedbe1063f6bad702cf7f1"
+  },
+  "print_authorized": false,
+  "publication_authorized": false,
+  "process_scope_correction": {
+    "superseded_ambiguous_config": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/digital-handoff-draft-r01/EXACT-PAIR-CONFIG.json",
+      "sha256": "3022adf7bc57a79b8bb30684d847a2dc4b1ca308a998930b9f274a87600bb8cb"
+    },
+    "actual_project_settings": {
+      "front_project": "15%",
+      "back_project": "100%"
+    },
+    "meaning": "Explicitly scope infill by part. No geometry/native/process command changed.",
+    "producer": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/clarify_front_and_back_process_inventory.py",
+      "sha256": "ac50a4c83dbdd92ab697479c922eecbf799a7bbbe8a4e729364eadf51f47d4f0"
+    }
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "scope": "INTENDED_HEIGHT_COLORS_EXACT_DISPLAY_PARTITION_NOT_PHYSICAL_OR_QUALITY_APPROVAL",
+  "config": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/PHOTO-INSTALLED-FRONT-CONFIG.json",
+    "sha256": "f0e8db557b03c1a28e1a2a1636273ef8b0ea7f6899e8b6472beba954e87f787f"
+  },
+  "producer": {
+    "path": "/Users/os/repos/baroque-instax-frames/source/frame_height_material_preview_v2.py",
+    "sha256": "1417289946d28d9f5ae196efd569f3817a012c0a4bac2a216fdc2132de2095c9"
+  },
+  "display_helpers": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/render_utils.py",
+      "sha256": "a35cc6cad965304777d0e7ce6819eaa206909bd5ceb74cbf6fad62ea2cc747cf"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/critic_mesh_renderer_bounded_v2.py",
+      "sha256": "ead8efd3e0ff1d704a1b4830fc2cba1af254e8b4c102d5f9a25f30e1d0c4ec3f"
+    }
+  ],
+  "loader": {
+    "path": "/Users/os/repos/baroque-instax-frames/source/frame_lightweight_mesh_preview.py",
+    "sha256": "5e8a76878c36b84ac70b06d815818727ba7c71f7755472de8b5f427d40b226e2"
+  },
+  "meshes": [
+    {
+      "id": "front0",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-whole-annular-course-r04-2026-12-01/body-output/PORTRAIT-WHOLE-ANNULAR-COURSE-R04-UNQUALIFIED.npz",
+      "sha256": "cfd2d050941f0a7cec2e6827da7cdad9bd7d18a613ee97ada63479b5c1ef5ee0",
+      "color": [
+        0.6,
+        0.65,
+        0.69
+      ],
+      "height_color": {
+        "plane_mm": 0.36000001430511475,
+        "lower_color": [
+          0.63,
+          0.65,
+          0.66
+        ],
+        "upper_color": [
+          0.16,
+          0.17,
+          0.18
+        ]
+      },
+      "partition": {
+        "source_faces": 2827042,
+        "crossing_source_faces": 70768,
+        "lower_display_faces": 452003,
+        "upper_display_faces": 2515613
+      }
+    },
+    {
+      "id": "front1",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1877-CONE-ALL-RAW-MESH.npz",
+      "sha256": "5eeea3cb4d9ed54966c81d0ff7d8aca347a99cd9634068f03a9009b5c497c930",
+      "color": [
+        0.6,
+        0.65,
+        0.69
+      ],
+      "height_color": {
+        "plane_mm": 0.36000001430511475,
+        "lower_color": [
+          0.63,
+          0.65,
+          0.66
+        ],
+        "upper_color": [
+          0.16,
+          0.17,
+          0.18
+        ]
+      },
+      "partition": {
+        "source_faces": 1000,
+        "crossing_source_faces": 133,
+        "lower_display_faces": 261,
+        "upper_display_faces": 1005
+      }
+    },
+    {
+      "id": "front2",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1877-ROOT-COLUMNS-ALL-RAW-MESH.npz",
+      "sha256": "18e795ba6e342304e010de5c4644ae4cbfaac377fdecff3b2a239ad498b383e6",
+      "color": [
+        0.6,
+        0.65,
+        0.69
+      ],
+      "height_color": {
+        "plane_mm": 0.36000001430511475,
+        "lower_color": [
+          0.63,
+          0.65,
+          0.66
+        ],
+        "upper_color": [
+          0.16,
+          0.17,
+          0.18
+        ]
+      },
+      "partition": {
+        "source_faces": 224,
+        "crossing_source_faces": 114,
+        "lower_display_faces": 226,
+        "upper_display_faces": 226
+      }
+    },
+    {
+      "id": "front3",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1878-CONE-ALL-RAW-MESH.npz",
+      "sha256": "f70664817101c972416b92cc9c1482dd7127a5ffe6dc44d6497f631117be3510",
+      "color": [
+        0.6,
+        0.65,
+        0.69
+      ],
+      "height_color": {
+        "plane_mm": 0.36000001430511475,
+        "lower_color": [
+          0.63,
+          0.65,
+          0.66
+        ],
+        "upper_color": [
+          0.16,
+          0.17,
+          0.18
+        ]
+      },
+      "partition": {
+        "source_faces": 856,
+        "crossing_source_faces": 133,
+        "lower_display_faces": 261,
+        "upper_display_faces": 861
+      }
+    },
+    {
+      "id": "front4",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1878-ROOT-COLUMNS-ALL-RAW-MESH.npz",
+      "sha256": "129826a2c53d8edb11393698bc832412a934b3cb73db359d6767c8a3594ef40a",
+      "color": [
+        0.6,
+        0.65,
+        0.69
+      ],
+      "height_color": {
+        "plane_mm": 0.36000001430511475,
+        "lower_color": [
+          0.63,
+          0.65,
+          0.66
+        ],
+        "upper_color": [
+          0.16,
+          0.17,
+          0.18
+        ]
+      },
+      "partition": {
+        "source_faces": 212,
+        "crossing_source_faces": 108,
+        "lower_display_faces": 214,
+        "upper_display_faces": 214
+      }
+    },
+    {
+      "id": "front5",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1879-CONE-ALL-RAW-MESH.npz",
+      "sha256": "420b0f39b82878c2965f0604e3c047afe03109a118197034949034b75f8d2aef",
+      "color": [
+        0.6,
+        0.65,
+        0.69
+      ],
+      "height_color": {
+        "plane_mm": 0.36000001430511475,
+        "lower_color": [
+          0.63,
+          0.65,
+          0.66
+        ],
+        "upper_color": [
+          0.16,
+          0.17,
+          0.18
+        ]
+      },
+      "partition": {
+        "source_faces": 780,
+        "crossing_source_faces": 133,
+        "lower_display_faces": 261,
+        "upper_display_faces": 785
+      }
+    },
+    {
+      "id": "front6",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1879-ROOT-COLUMNS-ALL-RAW-MESH.npz",
+      "sha256": "3ddd1f9f8515ce41e838d3f01648098b5f4c2553218028308f886196268405e5",
+      "color": [
+        0.6,
+        0.65,
+        0.69
+      ],
+      "height_color": {
+        "plane_mm": 0.36000001430511475,
+        "lower_color": [
+          0.63,
+          0.65,
+          0.66
+        ],
+        "upper_color": [
+          0.16,
+          0.17,
+          0.18
+        ]
+      },
+      "partition": {
+        "source_faces": 212,
+        "crossing_source_faces": 108,
+        "lower_display_faces": 214,
+        "upper_display_faces": 214
+      }
+    },
+    {
+      "id": "front7",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1882-CONE-ALL-RAW-MESH.npz",
+      "sha256": "bb0eaa8fb21b43897f9c16b774ec6fa0e51990beac73b54c1493a751df2111f1",
+      "color": [
+        0.6,
+        0.65,
+        0.69
+      ],
+      "height_color": {
+        "plane_mm": 0.36000001430511475,
+        "lower_color": [
+          0.63,
+          0.65,
+          0.66
+        ],
+        "upper_color": [
+          0.16,
+          0.17,
+          0.18
+        ]
+      },
+      "partition": {
+        "source_faces": 1082,
+        "crossing_source_faces": 151,
+        "lower_display_faces": 291,
+        "upper_display_faces": 1093
+      }
+    },
+    {
+      "id": "front8",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1882-ROOT-COLUMNS-ALL-RAW-MESH.npz",
+      "sha256": "847e7b3a7a1f4b55ee9752a26500d6cd263e07a51ba0f77fb4ed49684fc9a409",
+      "color": [
+        0.6,
+        0.65,
+        0.69
+      ],
+      "height_color": {
+        "plane_mm": 0.36000001430511475,
+        "lower_color": [
+          0.63,
+          0.65,
+          0.66
+        ],
+        "upper_color": [
+          0.16,
+          0.17,
+          0.18
+        ]
+      },
+      "partition": {
+        "source_faces": 240,
+        "crossing_source_faces": 122,
+        "lower_display_faces": 242,
+        "upper_display_faces": 242
+      }
+    },
+    {
+      "id": "five-A-source-shadow-skin",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/FIVE-A-CONTINUOUS-UNDERSIDE-SKIN-R06-UNQUALIFIED.npz",
+      "sha256": "c651c7a7f1475531f9fb0ce80b5738e161cc2562a5dc32c4219cca4b4ed22f80",
+      "color": [
+        0.6,
+        0.65,
+        0.69
+      ],
+      "height_color": {
+        "plane_mm": 0.36000001430511475,
+        "lower_color": [
+          0.63,
+          0.65,
+          0.66
+        ],
+        "upper_color": [
+          0.16,
+          0.17,
+          0.18
+        ]
+      },
+      "partition": {
+        "source_faces": 2952,
+        "crossing_source_faces": 651,
+        "lower_display_faces": 1258,
+        "upper_display_faces": 2990
+      }
+    },
+    {
+      "id": "newback",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-carrier-thin-bearing-r02-2026-12-01/BACK-CARRIER-THIN-BEARING-R02-UNQUALIFIED.npz",
+      "sha256": "32705592424df7a6c3db3982de32468e430f14f7d6499b69b519426d93748b97",
+      "color": [
+        0.16,
+        0.17,
+        0.18
+      ],
+      "partition": {}
+    },
+    {
+      "id": "virtual-film-reference",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-photo-installed-clarification-2026-12-01/VIRTUAL-UNCUT-FILM-REFERENCE-ONLY.npz",
+      "sha256": "54d65b13472e6e84d740380732b473efa7b96671027dba6268e63dd52917b939",
+      "color": [
+        0.95,
+        0.94,
+        0.9
+      ],
+      "partition": {}
+    },
+    {
+      "id": "virtual-photo-image-reference",
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-photo-installed-clarification-2026-12-01/VIRTUAL-IMAGE-REFERENCE-ONLY.npz",
+      "sha256": "988677081b1aeb12906a1643b570f93a031dc10583890405ffcc3c5d0f6bf5f2",
+      "color": [
+        0.5,
+        0.65,
+        0.71
+      ],
+      "partition": {}
+    }
+  ],
+  "views": [
+    {
+      "id": "PHOTO-INSTALLED-FRONT",
+      "elev": 90,
+      "azim": -90,
+      "width": 1100,
+      "mesh_ids": [
+        "front0",
+        "front1",
+        "front2",
+        "front3",
+        "front4",
+        "front5",
+        "front6",
+        "front7",
+        "front8",
+        "five-A-source-shadow-skin",
+        "newback",
+        "virtual-film-reference",
+        "virtual-photo-image-reference"
+      ],
+      "limits": [
+        [
+          -59.70556652601347,
+          -71.52334022998808
+        ],
+        [
+          63.34691724944664,
+          72.51923901715357
+        ]
+      ],
+      "output": "/Users/os/repos/baroque-instax-frames/quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/views/PHOTO-INSTALLED-FRONT/PHOTO-INSTALLED-FRONT.png",
+      "sha256": "a80f0594f1784a867462edc427df38626fd592bf57fe938325a52eedc4301327",
+      "camera_matrix": [
+        [
+          1.0,
+          -6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          -6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          1.0
+        ]
+      ],
+      "lo": [
+        -59.70556652601347,
+        -71.52334022998808
+      ],
+      "hi": [
+        63.34691724944664,
+        72.51923901715357
+      ],
+      "elapsed_seconds": 18.17182916701131
+    }
+  ],
+  "source_files_unchanged": true,
+  "no_caps_or_new_solid": true,
+  "no_smoothing": true,
+  "display_tessellation": "Exact linear intersections with color plane; fragments cover original facet, no physical geometry edit",
+  "material_scope": "Intended Gray and Black RGB, legacy lighting; no calibrated PLA reflectance, no cast shadows"
+}

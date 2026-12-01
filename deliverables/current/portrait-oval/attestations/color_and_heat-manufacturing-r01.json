@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "criterion": "color_and_heat",
+  "role": "manufacturing",
+  "design_id": "portrait-oval",
+  "revision": "current-r06-ten-front-327-back-digital-draft-r01",
+  "claim": "period_inspired",
+  "decision": "PASS",
+  "blockers": [],
+  "subjects": {
+    "config": "870908c7a567eb3ccea695e9f6416dac81543af1243ce81784f1c7a4afc6e2ff",
+    "front_project": "24c1e44da43c6cb782134a977efa4c4a8c1eef9639df62a3538e0a16a8988baf",
+    "back_project": "27477319602494940eedee0c1fe71c9c01aa192ad6eb5f93ce5d5ffb1ca34ebb",
+    "front_gcode": "6aa2294f71fb866105d5c02504f1e78ee9a465936f88fe1b73da4cd2f5c87aa2",
+    "back_gcode": "eb89915245a6e4fe389f3a7dfbf61746bebfb261b5a12aa71bb99f980648a359"
+  },
+  "complete_front_positive_parts": {
+    "front_positive_part_1": "5eeea3cb4d9ed54966c81d0ff7d8aca347a99cd9634068f03a9009b5c497c930",
+    "front_positive_part_2": "18e795ba6e342304e010de5c4644ae4cbfaac377fdecff3b2a239ad498b383e6",
+    "front_positive_part_3": "f70664817101c972416b92cc9c1482dd7127a5ffe6dc44d6497f631117be3510",
+    "front_positive_part_4": "129826a2c53d8edb11393698bc832412a934b3cb73db359d6767c8a3594ef40a",
+    "front_positive_part_5": "420b0f39b82878c2965f0604e3c047afe03109a118197034949034b75f8d2aef",
+    "front_positive_part_6": "3ddd1f9f8515ce41e838d3f01648098b5f4c2553218028308f886196268405e5",
+    "front_positive_part_7": "bb0eaa8fb21b43897f9c16b774ec6fa0e51990beac73b54c1493a751df2111f1",
+    "front_positive_part_8": "847e7b3a7a1f4b55ee9752a26500d6cd263e07a51ba0f77fb4ed49684fc9a409",
+    "front_positive_part_9": "c651c7a7f1475531f9fb0ce80b5738e161cc2562a5dc32c4219cca4b4ed22f80"
+  },
+  "evidence": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-final-independent-manufacturing-2026-12-01/FROZEN-MANUFACTURING-REPORT.json",
+      "sha256": "6430161e8ef07e8a295ff849be29ec50974b5faf6b885f17426a0eb10d26581a"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-final-independent-manufacturing-2026-12-01/FROZEN-BRIDGE-QUALIFICATION-ADDENDUM.json",
+      "sha256": "757eea0d6cee4ae343927a6cfb60fcdd3938c42903646eaf6bd07ea62e1811d5"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-final-independent-manufacturing-2026-12-01/FROZEN-CURRENT-FINAL-ROLE-HANDOFF.json",
+      "sha256": "e2eb8b6133f9a2df274756ecd42cdca82c3dda1bee1599f06796abe3957432e5"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/portrait-oval/ARTIFACT-INVENTORY.json",
+      "sha256": "862f519fea8de55770277648f81350242b1da3e43d36fc02669160674aad7cb6"
+    }
+  ],
+  "scope": "Actual front Gray22428commands throughTOP.36 then exactlyoneBlacktransitionat.44 with1384701Blackcommands to12.36; back62271Blackonly79courses.220Cnozzle/55Cbed actualcommands,140Cconditioning/0off retained. PLAonly/supports/PETG/tower/brim/raftoff. Front.20first/.08detail/EFC.15/100%infill;back.20first/.10detail/EFC.15 explicitback-onlyphase. EffectiveFVS0 with remaining rolelabels; actual chronology governs. Digital settings do not calibrate physical material/printer.",
+  "limits": "Current engineered all10positive sourceassembly +327 matchingback only. These typed statements retain initial report/addendum bounded digital scope, every original raw residue and all128consequence decisions. No rawAItransfer/authenticatedantique, physical/user, print or publication approval. Stable config/critical evidence unchanged.",
+  "print_authorized": false,
+  "publication_authorized": false
+}

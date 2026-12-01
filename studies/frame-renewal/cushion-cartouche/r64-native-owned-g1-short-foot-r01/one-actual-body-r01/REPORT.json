@@ -1,0 +1,337 @@
+{
+  "status": "ONE_ACTUAL_ADDITIVE_BODY_SAVED_NOT_APPROVAL",
+  "config": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/BODY-CONFIG.json",
+    "sha256": "efd756a8d6025660568070eca586a15da9b7641dcdfc9d5fadbe2b1b2bd497d7"
+  },
+  "producer": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/build_one_body.py",
+    "sha256": "a97d1cf12637cbf5dea1e40529a229dcb6aa59b48718e82125204918145427d7"
+  },
+  "source": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r58-four-owner-continuous-belly-root-prospect-r01/actual-one-material-body-r02/Full-Front-R58-Literal-Gray-Black-UNAPPROVED.npz",
+    "sha256": "00c77f31a33055f9554a9c9e5f0d7125b5fd91c3e07d956d5b237ea96481dea6"
+  },
+  "body": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/Full-Front-R64-UNAPPROVED.npz",
+    "sha256": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57",
+    "vertices": 1048157,
+    "faces": 2096730,
+    "kernel_status": "Error.NoError",
+    "signed_volume_mm3": 44461.2932104148,
+    "empty": false
+  },
+  "Gray": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/Gray-R64-UNAPPROVED.npz",
+    "sha256": "67d299af83b244fcef52708abf7e06c8ba169d5266829230053f2818aa7e5fa5",
+    "vertices": 128743,
+    "faces": 257698,
+    "kernel_status": "Error.NoError",
+    "signed_volume_mm3": 2632.280025176332,
+    "empty": false
+  },
+  "Black": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/Black-R64-UNAPPROVED.npz",
+    "sha256": "4fc66b1e5728f6eed6352744c951fda3fcca63691a5cffa4b633528e448a580f",
+    "vertices": 938723,
+    "faces": 1876530,
+    "kernel_status": "Error.NoError",
+    "signed_volume_mm3": 41829.01318523846,
+    "empty": false
+  },
+  "unguarded_stock": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/UNGUARDED-TWO-LOCAL-STOCKS.npz",
+    "sha256": "14cc39acd90632b6969fa7bf52510416d33eb629ffdeb7816d22501ced94f0ad",
+    "vertices": 2603,
+    "faces": 5198,
+    "kernel_status": "Error.NoError",
+    "signed_volume_mm3": 5.924196909276589,
+    "empty": false
+  },
+  "stock": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/GUARDED-TWO-LOCAL-STOCKS.npz",
+    "sha256": "0f9a4b30d8754d93c085e79defcc0ddf92cb93a0befb03b6bdb0a1008e876eae",
+    "vertices": 2603,
+    "faces": 5198,
+    "kernel_status": "Error.NoError",
+    "signed_volume_mm3": 5.924196909276591,
+    "empty": false
+  },
+  "actual_new_stock": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/ACTUAL-NEW-STOCK-MINUS-SOURCE.npz",
+    "sha256": "2a9d9f460a865ee983c62d1ce4e82082f59f178ba48f97338e9a66bc7bb84b6c",
+    "vertices": 5046,
+    "faces": 10084,
+    "kernel_status": "Error.NoError",
+    "signed_volume_mm3": 5.15315937187146,
+    "empty": false
+  },
+  "actual_short_foot_new_stock": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/ACTUAL-SHORT-FOOT-MINUS-SOURCE.npz",
+    "sha256": "6cf3e5975fcf402290a8d8bcb5f15ed2e23adec36d25fa112fcc1a148c6c5de3",
+    "vertices": 2404,
+    "faces": 4804,
+    "kernel_status": "Error.NoError",
+    "signed_volume_mm3": 0.04616264632938846,
+    "empty": false
+  },
+  "all_guard_intersections": [
+    {
+      "guard": {
+        "id": "complete-original-mat",
+        "kind": "required_mat",
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r23-global-quiet-architecture-readonly-r01/READONLY-MAT-SHADOW-PRIMITIVE-NOT-BODY.npz",
+        "sha256": "1004b00bd868be1738547e5d7c080b028219c0d3f38e43cdd8626959d27141f7"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "id": "complete-original-room",
+        "kind": "required_room",
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Exact-Photo-Room-86p3x54p3x1p2.npz",
+        "sha256": "3023363b5d480cfdb2e0a850852209e151d71d0647ba838f96ce64480e77deae"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "id": "complete-actual-socket-cavities",
+        "kind": "empty_socket_cavity",
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Full-Socket-Cutters.npz",
+        "sha256": "b2be92ef8bfc81cb1a2579e0f725a1f4fdbc73053c7622cf16adb93b72180788"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "id": "actual-placed-full-profile-envelopes",
+        "kind": "required_mechanical_stock",
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r51-ink-root-and-scroll-neck-whole-correction-r01/FINAL-ORIGINAL-MECHANIC-KEEP-ENVELOPES.npz",
+        "sha256": "3b7d63073b8fd89235648529a5d0dba9163d4add632d6f47708bff058d6e121c"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "id": "original-canonical-wall-stock",
+        "kind": "required_mechanical_stock",
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Canonical-Wall-Stock-Addition.npz",
+        "sha256": "0fd4d4881b1951654ce4cc275e1414dd6008a38fc48ea2a8e46c3e4a988ce055"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "id": "actual-working-placed-0-WALL",
+        "kind": "required_mechanical_stock",
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r51-ink-root-and-scroll-neck-whole-correction-r01/ACTUAL-WORKING-PLACED-0-WALL.npz",
+        "sha256": "fa01ec543a771263333436fd086eabb2840d0ef6382f989285021a76d2f9327e"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "id": "actual-working-placed-0-ROOF",
+        "kind": "required_mechanical_stock",
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r51-ink-root-and-scroll-neck-whole-correction-r01/ACTUAL-WORKING-PLACED-0-ROOF.npz",
+        "sha256": "ac1ae6518bbaad0846277ffb5c0564ae6e07dddd16619fa447c59c379509abfc"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "id": "actual-working-placed-1-WALL",
+        "kind": "required_mechanical_stock",
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r51-ink-root-and-scroll-neck-whole-correction-r01/ACTUAL-WORKING-PLACED-1-WALL.npz",
+        "sha256": "f4559aad6a853b930a8e1d5c5b2d5ac211f9dccfdbdd6925a06f96ed0a947cf5"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "id": "actual-working-placed-1-ROOF",
+        "kind": "required_mechanical_stock",
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r51-ink-root-and-scroll-neck-whole-correction-r01/ACTUAL-WORKING-PLACED-1-ROOF.npz",
+        "sha256": "9445ede6cb46c7987b20a6c46dbd08e6545f8f22d63b4b9a25335cd5d5dcdaa4"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "id": "actual-working-placed-2-WALL",
+        "kind": "required_mechanical_stock",
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r51-ink-root-and-scroll-neck-whole-correction-r01/ACTUAL-WORKING-PLACED-2-WALL.npz",
+        "sha256": "a76a0a67181a57c86351ff615121b474a89ec837039c190edfe9a39a965f4db3"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "id": "actual-working-placed-2-ROOF",
+        "kind": "required_mechanical_stock",
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r51-ink-root-and-scroll-neck-whole-correction-r01/ACTUAL-WORKING-PLACED-2-ROOF.npz",
+        "sha256": "594d87e37c7b0f2ca15c2f1d0ea701b37237f42584e23df59195cb887f6fad72"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Photo-Insertion-Sweep-8mm-DIAGNOSTIC.npz",
+        "sha256": "38a747c9aa0e19effea04b12d34948bff21b120c4b1d03d52c0c8b7cee6758fc",
+        "source_translation_mm": [
+          0,
+          0,
+          0
+        ],
+        "kind": "assembly_exclusion"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Matching-Back-Original-Snaps-UNAPPROVED.npz",
+        "sha256": "1b0a9c52677442bfa5b886d6f2aa0ff20a86c029e123b563f261fe59d34c53e5",
+        "source_translation_mm": [
+          0,
+          0,
+          -0.04
+        ],
+        "kind": "assembly_exclusion"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Full-Original-Pegs.npz",
+        "sha256": "57085e680e59212f2f6120b3d213652f0a19399aa8d71947fedc3eb2c643a41f",
+        "source_translation_mm": [
+          0,
+          0,
+          -0.04
+        ],
+        "kind": "assembly_exclusion"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Original-Four-Springs.npz",
+        "sha256": "01f863bbe4a9f86d4a3521a9792845c3a9327cabe6684d84497614aaf904282b",
+        "source_translation_mm": [
+          0,
+          0,
+          -0.04
+        ],
+        "kind": "assembly_exclusion"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Magnet-Bore-Cutters.npz",
+        "sha256": "ea91c2c301de296c4a3f4671352fc95ee5750378135fb8f248783de4acd4c0e3",
+        "source_translation_mm": [
+          0,
+          0,
+          -0.04
+        ],
+        "kind": "assembly_exclusion"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Expected-Magnet-Point5-Roofs.npz",
+        "sha256": "14e2b94186ecb83ddfb4f6f38548f3eefff51a5ccfd44b2bf15bb8f39c7312c6",
+        "source_translation_mm": [
+          0,
+          0,
+          -0.04
+        ],
+        "kind": "assembly_exclusion"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    },
+    {
+      "guard": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Full-Root-Reliefs.npz",
+        "sha256": "f4f077817407ad5e7640e0b9d333c2582f58e889962f6e50eab88678ee3cf861",
+        "source_translation_mm": [
+          0,
+          0,
+          -0.04
+        ],
+        "kind": "assembly_exclusion"
+      },
+      "raw_contact": {
+        "empty": true,
+        "signed_volume_mm3": 0.0
+      }
+    }
+  ],
+  "original_source_preservation": "Constructive S union guarded stock, no source subtraction; no separate expensive S-minus-output equality assay claimed.",
+  "material_seam_mm": 0.360009,
+  "unchanged_back": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Matching-Back-Original-Snaps-UNAPPROVED.npz",
+    "sha256": "1b0a9c52677442bfa5b886d6f2aa0ff20a86c029e123b563f261fe59d34c53e5"
+  },
+  "limits": [
+    "Actual affected and whole views, current native slice, full ordered paths, fit/masking and independent reviews remain pending.",
+    "No .8-mm root cap criterion imposed; full original8-mm snap hardware remains unchanged."
+  ],
+  "seconds": 4.160805375024211,
+  "approval": false,
+  "print_authorized": false
+}

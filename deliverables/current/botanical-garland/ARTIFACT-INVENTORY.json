@@ -1,0 +1,263 @@
+{
+  "design_id": "botanical-garland",
+  "revision": "current-five-front-b55-back-digital-r01",
+  "claim": "period_inspired",
+  "source": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/botanical0583-plus62fc-one-pure-union-2026-11-30/output/ACTUAL-BOTANICAL-0583-PLUS62FC-FOUR-FINITE-LOWER-JOINS-DIAGNOSTIC.npz",
+    "sha256": "5edb3e46b96c7abd72005929a2bbbdc0fb603a55364142ae5e4ae30b2a2056cc"
+  },
+  "config": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/EXACT-PAIR-CONFIG.json",
+    "sha256": "9766a046c4f3c1afdac9d91a4c3df18d2b84b780b82af200bfb6cbbdbc4e9e6b"
+  },
+  "artifacts": {
+    "front_mesh": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical0583-plus62fc-one-pure-union-2026-11-30/output/ACTUAL-BOTANICAL-0583-PLUS62FC-FOUR-FINITE-LOWER-JOINS-DIAGNOSTIC.npz",
+      "sha256": "5edb3e46b96c7abd72005929a2bbbdc0fb603a55364142ae5e4ae30b2a2056cc"
+    },
+    "back_mesh": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-366e-carrier-only-perside0p10-plan-2026-11-30/one-candidate-raw/BACK.npz",
+      "sha256": "b55e493c02e1f634c75ad3d8013e24a01dddb1fb910b3b01ade5ba59dba7f728"
+    },
+    "front_project": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/Front-Editable.3mf",
+      "sha256": "23acd2f4614a4d59015162e666dc12c79f4a37b3261503258e828a33a31e9f42"
+    },
+    "back_project": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-unchanged-b55-back-current-native-2026-12-01/editable/Botanical-Exact-Unchanged-B55-Back-Editable-UNAPPROVED.3mf",
+      "sha256": "a9a44330e101370f123177df57cb40b737190f6e03fda1426efc33cb4d99e81a"
+    },
+    "front_slice": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-five-normal-native-result-2026-12-01/Botanical3409-FiveNormal-EFC0-One-Minimum-Sliced-UNAPPROVED.3mf",
+      "sha256": "a4abafb83025fec8676fe292c33fa9b7d0412f3ea8d46801acfbf8a02c888992"
+    },
+    "back_slice": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-unchanged-b55-back-current-native-2026-12-01/native/Botanical-Exact-Unchanged-B55-Back-Minimum-Sliced-UNAPPROVED.3mf",
+      "sha256": "9e72cd5ecfdf0a02a846d76e0c775dc307df9634bcd828b08340d41b77b0675e"
+    },
+    "front_gcode": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-five-normal-native-result-2026-12-01/Botanical3409-FiveNormal-EFC0-One-Minimum-Sliced-UNAPPROVED.3mf",
+      "sha256": "6a89e5b27268b290d6ab7cbebb0e2910a60f00c01bc2e35a9d6fa12255dd173e",
+      "zip_member": "Metadata/plate_1.gcode",
+      "container_sha256": "a4abafb83025fec8676fe292c33fa9b7d0412f3ea8d46801acfbf8a02c888992"
+    },
+    "back_gcode": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-unchanged-b55-back-current-native-2026-12-01/native/Botanical-Exact-Unchanged-B55-Back-Minimum-Sliced-UNAPPROVED.3mf",
+      "sha256": "38d62572b9de799c0642e7b99255b70cfec910590dea7caed64ecfcb810e2692",
+      "zip_member": "Metadata/plate_1.gcode",
+      "container_sha256": "9e72cd5ecfdf0a02a846d76e0c775dc307df9634bcd828b08340d41b77b0675e"
+    },
+    "front_material": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-coherent-wholeform-root-preflight-2026-12-01/actual-intended-black-views/FRONT/output/FRONT-PLUS-INTENDED-BLACK-STOCK.png",
+      "sha256": "cc523f6cfec81a965ef6b2329bbe368d8a1c1ecd8b87537818af1bc6ee47d80b"
+    },
+    "oblique_left": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-independent-whole-sculpture-2026-12-01/LOWLEFT-INTENDED/output/LOWLEFT-INTENDED.png",
+      "sha256": "b09519cab9773590c7fb7f001c0e4bac1fed70567e2a83d6525938cb713909ed"
+    },
+    "oblique_right": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-whole-material-completion-2026-12-01/LOWRIGHT/output/LOWRIGHT-ASSEMBLED-INTENDED-GRAY-BLACK.png",
+      "sha256": "706121219a3d770f1c78a0fa59e7067a444a08caa9c42f65906015e576376cd0"
+    },
+    "bottom_edges": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-whole-material-completion-2026-12-01/LOWBOTTOM/output/LOWBOTTOM-ASSEMBLED-INTENDED-GRAY-BLACK.png",
+      "sha256": "709424c8a497dd13f9cb86a993d3334a1050a55664503791f7e4623c3abb5f09"
+    },
+    "installed": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/CURRENT-INSTALLED-VIEW-BINDINGS.json",
+      "sha256": "ba05806c34d5241583aafa233f960fdb33cfb040cc7ee7425befa9f4b4249116"
+    },
+    "critical_sections": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/CRITICAL-CURRENT-EVIDENCE.json",
+      "sha256": "2cd22d097f5215fcced2bc9c6ca294c7059c2cf49f1dc8b24e250dddf75c0535"
+    },
+    "toolpath_critical": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/CRITICAL-CURRENT-EVIDENCE.json",
+      "sha256": "2cd22d097f5215fcced2bc9c6ca294c7059c2cf49f1dc8b24e250dddf75c0535"
+    },
+    "front_positive_part_1": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-5edb-one-fullnormal-native-2026-11-30/one-local-bud-stock-maquette/output-v02/ACTUAL-BUD-PL-UNDERSIDE-STOCK-UNAPPROVED.npz",
+      "sha256": "49a665e16637a9cf09555ac676b2774f7995b1a213a67477c28d4208844dc06f"
+    },
+    "front_positive_part_2": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-5edb-one-fullnormal-native-2026-11-30/one-full-current1401-bank-column-maquette/output/ACTUAL-FULL-CURRENT1401-BANK-COLUMN-UNAPPROVED.npz",
+      "sha256": "2fde7de762d7502dcc80066c83e0391f487e3da318c92490862c6795c6a56966"
+    },
+    "front_positive_part_3": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-seven-basal-mask-correction-r01-2026-11-30/build-v2/output/ACTUAL-SEVEN-BASAL-PATCHES-SEPARATE-NORMAL-UNAPPROVED.npz",
+      "sha256": "4635d4afc07d67e2f53e6e10b25637bdfbd500bbaa535d05247580c59a8fc0c0"
+    },
+    "front_positive_part_4": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-coherent-wholeform-root-preflight-2026-12-01/STANDALONE-3409-30DEG-BROADER-RIBBON-UNAPPROVED.npz",
+      "sha256": "6e5b142eab5af8a01a3ed182190d83a516416abe08ab0229626f250c0ceb1e41"
+    }
+  },
+  "nominal_mat": {
+    "borders_mm": [
+      9.465463839471344,
+      9.465463839471344,
+      9.465463839471344,
+      9.465463839471344
+    ],
+    "tolerance_mm": 0,
+    "basis": "EqualnominalQ/APoperandconstructionwidth9.465463839471344mm; tolerance0denotesnominalalgebraicspecification, not measuredplastic orglobalmatidentity. Currentwholevisibleevennessreview separate. See NOMINAL-MAT-CONSTRUCTION-TRACE.json actualfloat subtractionspread."
+  },
+  "dimensions_mm": {
+    "front": [
+      117.45937766550642,
+      104.75937689840794,
+      12.714587500437624
+    ],
+    "back": [
+      99.54972431916136,
+      83.0705185493,
+      8.0
+    ],
+    "installed": [
+      117.45937766550642,
+      104.75937689840794,
+      16.314587500437625
+    ],
+    "visible_image_fraction": 0.8086133787765074,
+    "universal_minimum_proved": false,
+    "smallest_corrected_feasible_proved": false,
+    "basis": "All5front+b55savedfullsourcebounds; currentfixedsizechoice, noabsolute minimum."
+  },
+  "estimates": {
+    "front": {
+      "grams": 20.41,
+      "total_seconds": 15702,
+      "filaments": [
+        {
+          "id": "1",
+          "tray_info_idx": "GFA01",
+          "type": "PLA",
+          "color": "#9B9EA0",
+          "used_m": "0.94",
+          "used_g": "2.98",
+          "group_id": "0",
+          "nozzle_diameter": "0.40",
+          "volume_type": "Standard",
+          "used_for_object": "true",
+          "used_for_support": "false",
+          "directly_used": "true",
+          "total_load_time": "26.00",
+          "total_unload_time": "31.00"
+        },
+        {
+          "id": "2",
+          "tray_info_idx": "GFA00",
+          "type": "PLA",
+          "color": "#181818",
+          "used_m": "5.75",
+          "used_g": "17.43",
+          "group_id": "0",
+          "nozzle_diameter": "0.40",
+          "volume_type": "Standard",
+          "used_for_object": "true",
+          "used_for_support": "false",
+          "directly_used": "true",
+          "total_load_time": "26.00",
+          "total_unload_time": "0.00"
+        }
+      ],
+      "metadata_member_sha256": "940e6ce3300e5c675ca69cc12d983bb1ec1222ad06ecbad560ed35474c4eef72",
+      "metadata_member": "Metadata/slice_info.config",
+      "container": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-five-normal-native-result-2026-12-01/Botanical3409-FiveNormal-EFC0-One-Minimum-Sliced-UNAPPROVED.3mf",
+        "sha256": "a4abafb83025fec8676fe292c33fa9b7d0412f3ea8d46801acfbf8a02c888992"
+      }
+    },
+    "back": {
+      "grams": 5.68,
+      "total_seconds": 2624,
+      "filaments": [
+        {
+          "id": "1",
+          "tray_info_idx": "GFA00",
+          "type": "PLA",
+          "color": "#181818",
+          "used_m": "1.87",
+          "used_g": "5.68",
+          "group_id": "0",
+          "nozzle_diameter": "0.40",
+          "volume_type": "Standard",
+          "used_for_object": "true",
+          "used_for_support": "false",
+          "directly_used": "true",
+          "total_load_time": "26.00",
+          "total_unload_time": "0.00"
+        }
+      ],
+      "metadata_member_sha256": "ece9e07741d768f7ff7e4060a2d352614085b3c2f4c76cc43aa75a8cc86b265f",
+      "metadata_member": "Metadata/slice_info.config",
+      "container": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-unchanged-b55-back-current-native-2026-12-01/native/Botanical-Exact-Unchanged-B55-Back-Minimum-Sliced-UNAPPROVED.3mf",
+        "sha256": "9e72cd5ecfdf0a02a846d76e0c775dc307df9634bcd828b08340d41b77b0675e"
+      }
+    },
+    "source": "Actual currentnative embedded slice_info.config weight/prediction and matching Gcode header; physicaltime/weight unvalidated. Backfirst_layer_time field is nonsensical and not used."
+  },
+  "evidence": {
+    "sculpture": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-independent-whole-sculpture-2026-12-01/FINAL-FROZEN-REPORT.json",
+      "sha256": "0dcf1fc23933d90d3d8cabfc4f820c20f99ddec87ba21e8d1daf49f4ae41d7c2"
+    },
+    "sculpture_control_correction": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-independent-whole-sculpture-2026-12-01/CONTROL-DISPLAY-CORRECTION.json",
+      "sha256": "4debb394de17a5ffae539cbd223acf0d6c93959a9baaf3c2a9a6aaf57202320f"
+    },
+    "historian": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-independent-historian-2026-12-01/FROZEN-CURRENT-REVIEW.json",
+      "sha256": "805f19d5b110860ecdce8acc37440b5cf19c280ca0c451de7c8ed22bb52bf1c1"
+    },
+    "historian_eligibility": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-independent-historian-2026-12-01/BINDING-AND-ELIGIBILITY-ADDENDUM.json",
+      "sha256": "fe6d22be470d3f22cd824a391b0e9244e13a688e6ffe9086bf889b57f1d81f60"
+    },
+    "manufacturing": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-final-independent-manufacturing-2026-12-01/FROZEN-ROLE-HANDOFF.json",
+      "sha256": "761d4cf61ae0527f4f7e3b25dea810c219879a33dc2d76d888e08cfb50e76aca"
+    },
+    "manufacturing_report": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current5-final-independent-manufacturing-2026-12-01/FROZEN-MANUFACTURING-REPORT.json",
+      "sha256": "9e3beac6e0c56b8616ba4a6cd412974893df7af16c8481658dbdd85f7e5bb817"
+    },
+    "fixed100_mask": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-3409-current100-mask-preflight-2026-12-01/FIXED100-POSITIVE-COVERAGE-ASSESSMENT.json",
+      "sha256": "5559898e21e80b5aa5bddad891fdefe10b0c74a438205cfb168d5f20f54aa237"
+    },
+    "all187_HEIGHT": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-pair-HEIGHT-2026-12-01/FROZEN-HANDOFF.json",
+      "sha256": "d402595131ec2f6ba27fa0bdf8fb14769b1da44d682df21bbe263dd9450fe394"
+    },
+    "functional": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical5-current-functional-plan-2026-12-01/FINAL-COMPLETE-FUNCTIONAL-HANDOFF.json",
+      "sha256": "b9e4d19d6b654bcec74e6ec5501370099fcb3fa96e0b0a19c327e1989e1e1150"
+    },
+    "actual_photo_visibility": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-current-whole-photo-projective-area-2026-12-01/SUMMARY.json",
+      "sha256": "cfa732a0ace0e9c31f08fb7d251a14e67cb719a20177a7975e76f59f03e6a0cf"
+    },
+    "nominal_mat_trace": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/NOMINAL-MAT-CONSTRUCTION-TRACE.json",
+      "sha256": "ef7d0292cb8cd0d0037e21a8e96c0f82e2731704be62e4f3df02c43c45151ac9"
+    },
+    "envelope": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/SAVED-CURRENT-ENVELOPE-AND-NATIVE-ESTIMATES.json",
+      "sha256": "d5547be1e1d4df4bc5fb18a3c35770e896f3ff8c82749ab2cb239efe60cbb1d9"
+    },
+    "native_estimates": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/ACTUAL-NATIVE-ESTIMATES.json",
+      "sha256": "26b3552434d4208c62b8afa8bcf8fac407550a7fd388a325fe17f02551ad1f9b"
+    }
+  },
+  "print_authorized": false,
+  "publication_authorized": false,
+  "validation_risks": [
+    "195orderedcontextsretain loweronset/terminalcrest finish andfouling risks; laterrootingneverbackdates initialrooting.",
+    "Finite100mask/187HEIGHT/fulloriginalprofilesare digitalnominalscopes, notphysicalforce/retention/adhesion orallview filmcertificate.",
+    "Wholehiddenrail/fullmatvolume/mastertransfer andregisteredphoto/userpreference limits remainexplicit inindependentsculpture report.",
+    "Noformalnewproductionmasterintake, userprototypeprintapproval, physicalvalidation orpublicationauthorization."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "design_id": "floral-corners",
+  "revision": "r44-local-roots-combined-r01",
+  "decision": "PASS",
+  "blockers": [],
+  "reviewer": {
+    "owner": "/root/r34_manufacturing_intake",
+    "role": "independent manufacturing reviewer",
+    "authored_R44_geometry": false,
+    "exposure": "Prior R34\u2013R44 source/native diagnostic context and root status messages; exact subjects independently checked. Not described as blind or as the maker."
+  },
+  "scope": "Bounded current digital engineering/manufacturing for a controlled prototype; not dispatch, physical qualification, publication or another role approval.",
+  "installed_verification": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/floral-r44-independent-manufacturing-2026-11-27/factory-attestations-r01/SUBJECT-AND-INSTALLED-VERIFICATION.json",
+    "sha256": "ea4e3d5be3c5239f25bfe7a77576f587ce87b4f5dca70956526394ec5f54e3e0"
+  },
+  "reviewer_disposition": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/floral-r44-independent-manufacturing-2026-11-27/DISPOSITION-R03.json",
+    "sha256": "da2e8771ec3154755b7f6b843d370d84736c4314ab15be9f30e2497ac41a59a6"
+  },
+  "physical_risks_retained": [
+    "Six internal unsupported-start contexts retained with complete commanded-parent/source/older-stock evidence.",
+    "First-layer entry toe/numerical wall witnesses are disclosed, not an exact all-volume-profile claim.",
+    "Native bead nominal shape, physical bridging/adhesion and material dimensional spread uncalibrated.",
+    "Independent whole native appearance/historical/formal review cannot be substituted by manufacturing intake."
+  ],
+  "print_authorized": false,
+  "publication_authorized": false,
+  "criterion": "color_and_heat",
+  "subjects": {
+    "config": "7c94714e9c6b22598176cd6ed600d0500a9297fabc126d37b292a5c8f6a2552d",
+    "front_project": "4ee165cb54ed359e184d3d9417fabe4d8bea65368b15dc33d153006a12af11c4",
+    "back_project": "ea7e9c844481755f294606d34fc7d97ea653f2800072ecbe1aeb35a1c829590b",
+    "front_gcode": "5eceeb754283a6e4098eb30764fedc02f3e2b66fcb89f9f1b0a058788e228e38",
+    "back_gcode": "c8079a055efced9288354fb6edd8d5b366e8248db8d1111ff3a532d0b540462f"
+  },
+  "observations": [
+    "I verified actual current native model commands: Graytool0 fromTOP.20 through.36, then one Blacktool1 transition at.44 through9.88. ShutdownT65535 is not model extrusion.",
+    "Current P2S.4mm PLA settings and actual heat command sequence use220C model nozzle and55C bed; no PETG/support/tower/raft/brim process remains. Back is exact recorded all-Black PLA process.",
+    "Initial layer.20/detail.08 with three reviewed.16 leaf bands; H3 uses restored.08. Gray paths changed by6 commands, so fresh mask/readback evidence is bound."
+  ],
+  "strongest_counterargument": "Project tool colors and temperatures do not verify liveAMS spool identities or physical filament. No live printer mapping, bed check or dispatch is included.",
+  "acceptance_reasoning": "Actual recorded commands, exact material-part source readback and retained process settings support the digital color/heat criterion. This does not authorize printing.",
+  "evidence": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/floral-r44-native-functional-root-readback-2026-11-27/COLOR-HEAT-GRAY-PATHS.json",
+      "sha256": "b627783c0f2ddf752f54f52220375f179aeddb5efa94aa12a3573a9e3d3f1547"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/floral-r40-manufacturing-intake-2026-11-26/r44-native-readback-r02/REPORT.json",
+      "sha256": "62a1bc65a99cb4b59bb40089cebc18949cad92647c37688f5acf9007b22a63fc"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/floral-r40-back-native-independent-2026-11-26/solid-source-underlay-r01/REPORT.json",
+      "sha256": "37144914d2d4e4cdf46965d25e7f19e965084e8d9bf3e71408ee73b3c45ba1eb"
+    }
+  ]
+}

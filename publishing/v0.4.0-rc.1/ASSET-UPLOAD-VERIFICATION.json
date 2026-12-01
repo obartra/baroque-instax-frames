@@ -1,0 +1,42 @@
+{
+  "release": "v0.4.0-rc.1",
+  "release_state_at_check": "draft",
+  "verification": "Each archive independently read back before upload. GitHub asset state, size and server SHA256 digest verified before removing RAM output.",
+  "individuals": [
+    {
+      "design_id": "canted-octagon",
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-canted-octagon.zip",
+      "bytes": 16879411,
+      "sha256": "0cc2f0b1561ed47b15ef4677d95be25d3d19d5e39264934afb463e94c0d6ae1a",
+      "url": "https://github.com/obartra/baroque-instax-frames/releases/download/untagged-a586b175c2b51a31fbc3/Floral-Instax-Frames-v0.4.0-rc.1-canted-octagon.zip",
+      "server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-canted-octagon.zip"
+    },
+    {
+      "design_id": "acanthus-gallery",
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-acanthus-gallery.zip",
+      "bytes": 26817158,
+      "sha256": "33af90822c448856afa3b71bb1e4337024aa45aacc93f0b1e6a3dfbb95767de7",
+      "url": "https://github.com/obartra/baroque-instax-frames/releases/download/untagged-a586b175c2b51a31fbc3/Floral-Instax-Frames-v0.4.0-rc.1-acanthus-gallery.zip",
+      "server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-acanthus-gallery.zip"
+    },
+    {
+      "design_id": "floral-corners",
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-floral-corners.zip",
+      "bytes": 27990174,
+      "sha256": "996450ca5c9931925958c85730d761c348a3e8e550f6c188667e606b0ac439df",
+      "url": "https://github.com/obartra/baroque-instax-frames/releases/download/untagged-a586b175c2b51a31fbc3/Floral-Instax-Frames-v0.4.0-rc.1-floral-corners.zip",
+      "server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-floral-corners.zip"
+    }
+  ],
+  "remaining_designs": [
+    "landscape-oval",
+    "segmental-arch",
+    "botanical-garland",
+    "cushion-cartouche",
+    "portrait-oval"
+  ],
+  "scope": "Digital bytes and upload integrity only. No physical validation or public-release completion asserted."
+}

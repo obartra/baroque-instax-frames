@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/cushion_r64_current_manufacturing",
+  "role": "independent manufacturing critic",
+  "design_id": "cushion-cartouche",
+  "revision": "R64-normal-geometry__full100-zigzag-native-diagnostic-r02",
+  "utc": "2026-11-28T17:16:13.648887+00:00",
+  "decision": "PASS",
+  "decision_scope": "Bounded digital manufacturing/causal native diagnostic acceptance for theseexactartifacts and ordinarycontrolledprototype engineering risk; not factorycomplete/physical/printpublicationrelease.",
+  "baseline_manufacturing_REVISE_remains_true_for_baseline_native_sha256": "70b32f678a8c20242bfded99eb6e724a6c13803c97407513c2543e4556d59f0b",
+  "source_sha256": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57",
+  "diagnostic_native_paths": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/saved-native-continuation-r03/paths/ACTUAL-PATHS.npz",
+    "sha256": "a74cf0fe69e39634b2a1c747230adb7912157c17012298e8c00cb909c0b167bb"
+  },
+  "diagnostic_gcode": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/native/plate_1.gcode",
+    "sha256": "a03d50401bfb792b48a4adbf60726dfc86f61753850013c8e4c678a34194544d"
+  },
+  "unchanged_back_sha256": "1b0a9c52677442bfa5b886d6f2aa0ff20a86c029e123b563f261fe59d34c53e5",
+  "criteria": {
+    "source_process_event_and_heat": {
+      "decision": "PASS",
+      "observation": "Independenteditable readback confirms all5normalmodel/settings/eventpackage resources byteexact to baseline. Only15%gyroid\u2192100%zig-zag plus settings-bookkeeping changed. Source normalgeometry3616e3bf\u2026e9a57 unchanged; currentheight readback verifies GrayTOP.20\u2013.36, oneBlackevent.44+, allPLA, support/PETG/tower/raft/brimOFF and heat0/140/220C,bed0/55C.",
+      "reason": "This isolates a combined density/pattern process diagnostic without manufacturing a new sculptural body. It does not identify density alone as the cause.",
+      "strongest_counterexample": "A native path can change despite exactsource; omission is tested separately.",
+      "remaining_action": "Preserve exactproject/slice/Gcode/source identities for this disposition. Changedlocalization would be a newnative trial."
+    },
+    "three_continuing_internal_targets": {
+      "decision": "PASS",
+      "observation": "All3oldcomplete internal centerlines4701/4810/14058 remain covered by diagnosticcurrentink AND diagnosticpreviousink. Currentactualoverlapping10/9/2commands eachstart on previousink; actualtargetdomain centerlines have0previous-only gap. These are genuine earlierdeposition gains, not warning deletion or omittedcurves.",
+      "reason": "The exact continuing unsupported whole-parent defect from the baseline is removed in all3fixed domains. Currentfixedoldfootprints retain small nominal fringe differences(.00420985/.00003019/0mm\u00b2) explicitly; the claim is fullcenterline+actualcommand support, not literal identicalbead raster.",
+      "strongest_counterexample": "Absentoldcurves cannot countasrepairs; here the3wholeoldcenterlines are actually emitted and previouslysupported.",
+      "remaining_action": "No newCADpost indicated. Keepthese fixedtests for anynewnativeprocess."
+    },
+    "six_changed_prefix_regions": {
+      "decision": "PASS",
+      "observation": "All6original truepreparent gapdomains now have0length notcovered by diagnosticpreviousink. Everyactualdiagnosticcommand overlappingthese completeoldregions starts withpreviouscontact. Original10616/12259/14829/41051 areSparseinfill;4620/17649 areFloatingverticalshell. ChangedSparseinfillrasterneednot reproduce theold15%gyroid curves.",
+      "reason": "Earlierdeposited ink now exists under eachoriginal missingprefixdomain, and currentactualdeposition startsanchored. Rawoldfullcurve and fixedgap omissions remain recorded; .1668496mm old12259gap and.1498853mm old41051gap are notemittedbynewraster and arenot falselycredited as supporteddeposits. Those are oldinternalSparseinfillpath segments, not an identified visible-source/functionalfeature contract.",
+      "strongest_counterexample": "Fouroldwholeparents have partialoldcenterline omissions(.068199/.236867/.349110/.665312mm); thesealone do not establish either a repair or carvedformloss. Currentactualpositions and source/normalpreservation control.",
+      "remaining_action": "Retain fullrawold/current curves. A futurelocalized trial must recheck actualemittedstarts and earliercoverage, not reproduce an oldinfillraster for its own sake."
+    },
+    "complete_current_starts_and_whole_components": {
+      "decision": "PASS",
+      "observation": "ReviewedLOCALhelper retains all22currentflaggedcompleteparents:6previous-contact,16neither. Completecurve/deposition fingerprints match21to baselineparents, including the6terminalfinish parents. OwncurrentQ32check independentlyfinds10later-catchstarts and6terminalfinishes, no remaining neither-contact continuingwholebody without same-coursecatch. All6currentwhole-no-prior screencomponents retained:5exactbaselinestats,6thTOP7.0 has the samecomplete terminalparentgeometry43244\u219246571 but nonidentical floatingunionstats; not waived by an area cutoff.",
+      "reason": "This is a cause-specific bounded digital disposition, not a zero-flags requirement. The remaining shortsource-air/later-catch/terminalbeads are ordinary process-start/finefinish risks for a controlledprototype; none supplied a new concrete growing isolatedmodel-body counterexample. Futurecatches remain explicitly unavailable as initialsupport.",
+      "strongest_counterexample": "Sixterminalbeads still have no initial/latercontact and no nextcourseoverlap; claiming everybeadanchored would be false. They remain physicalfinefinish risks, not proof of a new growingflower-body.",
+      "remaining_action": "Keepall22/6records and physicalstart/finish objectives. No additional posts or globaltolerance waiver is inferred."
+    },
+    "all_current_bridges_and_previous_fourteen": {
+      "decision": "PASS",
+      "observation": "OwncurrentQ32query retains all428complete diagnosticbridgegroups and findsbothendpoints nominallycontact previousorstrictlyearliercurrentink inall428. Completegeometry/deposition identities:300matchbaseline607,128changed retained. All14baselineexceptiondomains separately compared againstcurrentactualcoordinates andpreviousink; no omissioncountedasanchorage. Prioronlyunsupportedintervals are retained, including worstcurrent5.66945mm atTOP1.88.",
+      "reason": "Currentendpoint and wholewarning evidence is strongerthan baseline; no newwholefloatingbridgebody found. Totalmeanderinggrouplength isnot unsupportedspan, and pastgeometryidentity isnot currentanchorage. Nominalendpoint acceptance doesnot certify physicalspan/adhesion or everywitness fullancestry; no newuniversalspanlimit asserted.",
+      "strongest_counterexample": "A bridgecanhave nominalanchors and still sag; longprior-onlyspans remain physicalprocessrisks. Currentactual endpoint query, not oldgeometrymatching, controls this criterion.",
+      "remaining_action": "Retainall428currentgroups/14baselinefixedregions for prototypefinish comparison and anychangedprocessregression."
+    },
+    "new_gap35234": {
+      "decision": "PASS",
+      "observation": "NewunmatchedGapinfillparent35234@4.84,6commands,1.188629mm fullcurve,widths.084071\u2013.172997mm. Firstbeaddiskhasnopreexistingcontact; leadingcenterline.404036mm and total.415988mm lackpreexistingink. Wholeparenthas.118224mm\u00b2 previousoverlap, andnext4.92courseoverlaps.132916mm\u00b2; this is a partialleadinggap in a continuingrootedregion. Directactualtriangle readback retains301candidateoriginalfaceIDs/allhits at287queries(284unique):all7pathvertices,4freeintervalends andeveryQ32footboundaryvertex. Eachscoped4.76..4.84slab is within the open sourcecellbelowitsnearestoutwardupperface, with1.051162\u20131.303283mm verticalcover. Oppositeface materialseamcrossingsat.360009 remainrawbelowthescopedcell. Querybbox43.726..44.654,-49.416..-48.489 isdisjointphoto-room andall3snapenvelopes.",
+      "reason": "This newwarning is buriedinternalgapfill, not demonstrated exposedlostcarving, a functionalcavity intrusion or an independentunsupportedwholebody. Partialexistingroot, continuinglocalwalls and substantialactualsourceoverburden make this a bounded internalprintprocessrisk comparable to accepted finefill/start risks. Acceptance is basedon itsactualanatomy and function, not sizealone. The.404mmunsupportedleadingdeposit isnot relabelledanchored or physicallyvalidated.",
+      "strongest_counterexample": "The leadingdeposit could curl/string and affect laterfill; neither sourceburial nor a laterroot proves physicaladhesion. Finiteverticalcolumns do not certify everyinteriorpoint or allanglevisibility.",
+      "remaining_action": "Retain35234as an explicit internalstart/finish inspection target for an authorizedprototype. No newCADroot or visiblecarving repair is warranted by this evidence."
+    },
+    "current_native_pair": {
+      "decision": "PASS",
+      "observation": "AllGraymodelpath fields exceptGcode linenumbers arebyteexact, legitimizing unchangedfirstcourse/seating\u22123.64print\u2192assembled(\u2212.04source). All318actualheightmatedsnapprisms across3fullenvelopes have0nominaloverlap; allpre-roofcentersopen through4.60; completeexpectedroofrectangle has0missinginkat4.76 inall3sites. ExactunchangedBlackback source/native/slots remainbound.",
+      "reason": "Reduced318versusbaseline439records reflects differentemittedbridgeheights; actualheight slabs allretained. No sourceCADquery or force/physicalclearance assumption replacesactualpath comparison.",
+      "strongest_counterexample": "Nominal0overlap doesnot establish snapforces, extrusionrealism or retention. Laterroofrectangles stillretain finite fillfringegaps recordedindividually.",
+      "remaining_action": "Physicalinsertion/removal/retention andvisiblefinish remain separate; no matchingback substitution."
+    },
+    "cost_and_candidate_selection": {
+      "decision": "INSUFFICIENT EVIDENCE",
+      "observation": {
+        "baseline_total_seconds": 22744.607421875,
+        "diagnostic_total_seconds": 27932.548828125,
+        "delta_seconds": 5187.94140625,
+        "delta_minutes": 86.46569010416667,
+        "delta_percent": 22.809544741846864,
+        "baseline_total_grams": 38.200358629226685,
+        "diagnostic_total_grams": 55.27884602546692,
+        "delta_grams": 17.078487396240234,
+        "delta_grams_percent": 44.70766246464939,
+        "slicer_estimates_not_measured": true
+      },
+      "reason": "Thecombinedprocess hasdemonstratedcausalgain, so stoppingdensityworkforzerogain isnot indicated. Global100% alsoadds17.0785gestimatedmaterial and86.4657min(+44.71%mass,+22.81%time). Whetherto retainthisglobalprocess or recoveritsgain withlocalunderlays is a scoped engineering/productselection, not a discoveredphysicalfailure.",
+      "strongest_counterexample": "A cheaperlocalizedtrialcouldlosefullfillgains orintroduceotherwarnings; no automaticlocalizationPASS or productionchoice follows.",
+      "remaining_action": "Rootmay bindthisexactglobalcandidate for furtherdigitalhandoff, or preregisteronecostfocusedlocalizedtrial withall3+6/allcurrentcohort/nativepair tests. Do not changenormalgeometry orpretendoldrasteromissionsarevisibleloss."
+    },
+    "physical_user_and_release": {
+      "decision": "INSUFFICIENT EVIDENCE",
+      "observation": "Noactualprint/adhesion/finish/forces/installedfilmthickness/userdispatchacceptance supplied. Currentnominal1.16mmfinite optical source masking remains unchanged by theprocess, withthin-stress counterexamples retained inbaselinegeometryevidence.",
+      "reason": "Digitalengineeringacceptance is not physicalcertification or authorization. Otherindependentappearance/historical/factory/user gates remain separate.",
+      "strongest_counterexample": "An internallyacceptable nativeprocess can still yield poor bedadhesion, finish or snapforces.",
+      "remaining_action": "Completeexactinstalledpair preview/otherrole/evidence binding; obtainexplicituserauthorizationbeforecontrolledvalidation. No print/publication now."
+    }
+  },
+  "current_concrete_digital_manufacturing_blockers": [],
+  "strongest_counterexample": "New35234hasanactual.404036mm initiallyunsupportedleadingGapinfill interval. Directsource/functional/currentwall evidence establishesburiedinternalprocessrisk; sourceburialdoesnotprovethatitsfirstdepositwilladhere. Thatphysicaluncertaintyisretained, not dismissedbysize.",
+  "least_certain_region": "Physicalstart/finish of35234andthe6terminalfinishes, realbridge sag/fine-lipfinish andconnectorforces; finitecolumnanalysisdoesnotcertifycontinuum/allanglevisibility.",
+  "next_action": "Completeexactinstalledpair/independentrole/evidence handoff. Rootmustexplicitlyselectglobalfull100processor onecostfocusedlocalizedprocess; a changedprocessneedsnewnativecomparison. Anyprintstillneedsuserauthorization andphysicalreview.",
+  "ordinary_print_risk_comparison": "Acceptednativeengineeringneednotmeanzero flagsor100%underlay ofeverybead. Currentwholebodyroots, explicitsourceanatomy, currentcommandorder, nominalanchors andfunctionalclearancecontrol. Smallnessalone, futurecatchalone oroldapprovaldonot.",
+  "evidence": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/FIRST-FREEZE.json",
+      "sha256": "98694c4c024c5f4cc0dfd064702d2e72d52eca7eef9770ecb1e17e0639854754"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/INDEPENDENT-EDITABLE-RESOURCE-AND-SETTING-READBACK.json",
+      "sha256": "4405315e39bb78c2397ec3a4d31d38dc5a8b18441b5d22aeaabba0f9d65dc7b5"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/contacts-r01/COMPLETE-PARENTS.json",
+      "sha256": "bb322fda34492b6b1a424e5242630236942b1ed556f912914398ad88e9d9be63"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/ALL22-CURRENT-COHORT-COMPARISON.json",
+      "sha256": "180e338af58c560c718f1090409c7cdc510d51f1ee11793cf8b5a142abea7809"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/ALL16-CURRENT-ORDERED-CONTACTS.json",
+      "sha256": "7b3668af8d66866fdf264ee8dd10b27584fa2fc1573b6b8d4477056a60cff7a6"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/ALL6-CURRENT-WHOLE-NO-PRIOR-COMPONENTS.json",
+      "sha256": "4e3f6c20cf92394c5de2da6d1b889fc50252868a7c3de26e3a08cac665a16995"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/ALL9-AND-BASELINE14-FIXED-TARGET-COMPARISON.json",
+      "sha256": "6de688daae6fe5f6a15ccea9bc4246edb4950f14b8f99a18703171cc490e758f"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/ALL428-CURRENT-BRIDGES.json",
+      "sha256": "86d84ba929b2b62f41e1b9f2d403839a0a6dcf3ddb23ef8cce9ba82a423a7e1f"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/ALL-TARGET-GAPS-WKB.npz",
+      "sha256": "b4295c90cb6075f0de82e0b73c6932e8147d786c56033d050f735ce35a38ada9"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/NEW-GAP-AND-FIXED-SIX-PREFIXES.json",
+      "sha256": "22abb7f0ce6c8978807ac23c38c21239577c2d862b16a49954e9213580a9985f"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/NEW35234-NATIVE-CONTINUATION.json",
+      "sha256": "3f2b4793aac25cbbb2d5e23e9381426ef29605981450078be71b0c895723a095"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/NEW35234-ALL-ACTUAL-TRIANGLE-COLUMNS.json",
+      "sha256": "b5d90a9c0ecdfc1f1e4a61f07323a3d2a9a555c4cf85d334506d8833ed7f89e1"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/NEW35234-SCOPED-SOLID-CELL-REDUCTION.json",
+      "sha256": "5d44aa67a29572611e8127425d815a3233d2bd1e745386433e2d7f745da676e3"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/NATIVE-PAIR-REPLAY-TERMINAL.json",
+      "sha256": "ce4ac425af4fc69f29be42798f0141600a4d9b56939f50e48605919d55ef4f47"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/ALL318-DIAGNOSTIC-MATED-SNAP-PRISMS.json.gz",
+      "sha256": "03f0d79695e0bf9cd7963562122c4e72501f6dc2b40b0a5b45dcde1c69a7ee0a"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/ALL192-DIAGNOSTIC-SOCKET-CENTER-AND-ROOF-COURSES.json",
+      "sha256": "5dea1a0fbcabd7c53eb8635142c312a21c936f57e8aa7d49789c4eef9a1c3343"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/ARTIFACT-NAME-ERRATUM.json",
+      "sha256": "46b62ca441cee8c88228845cc338ccf05ca13aade3f2aab4b381470ce4501b9b"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/SAVED-COMPARISON-TERMINAL.json",
+      "sha256": "fb2fd1e7c08bbe50569300b203a2a73c1c6c87a57b679da24a4281cd03d75b7e"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/saved-native-continuation-r03/SOURCE-HEIGHT-READBACK.json",
+      "sha256": "f54666f8005b0b9bf09e4b863bace27b82ffcec113d96387ddb909a3137fae7f"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/native/PROCESS-TRIAL.json",
+      "sha256": "6b8349c42eb4f4a4171cd4f020454ecc8105e1534ca51d240919c0b0a79e41f1"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/native/result.json",
+      "sha256": "46963185b2bc713404ebda58f55ace283e621c6ec890f8ce5ecf7fbb8cbd08f2"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/current-native-r01/native/result.json",
+      "sha256": "e40e88e5633f33f8cd2da5b36115ef3d9a6fd9058db5641eba82bb762991ba23"
+    }
+  ],
+  "execution_notes": [
+    "Rootr01enumrejectionandr02parserdependencyfailure retained; onlyonesuccessfulnative slice. Independentcritic didnotreslice/authorproject.",
+    "Owncolumnscript firstsyntaxfailureandsecondcompilecorrectionfailure preserved withoutnumericalgeometryexecution. Exactlyonecorrected directtriangle numericalrun succeeded.",
+    "Ownall22contacts.387s/.468GB; fixedcohort/428bridgecomparison5.259s/.881GB; nativepair5.854s/.805GB; trianglecolumns.527s/.353GB. GuardsendedwithoutactivePIDs.",
+    "Rawalltrianglecolumnreportflagsglobalmixedmaterialseamcrossings; scopedhit-onlyreduction distinguishes local4.76..uppercellwithoutalteringrawdata."
+  ],
+  "formal_factory_attestation": false,
+  "print_authorized": false,
+  "publication_authorized": false,
+  "physical_acceptance": "INSUFFICIENT EVIDENCE",
+  "user_permission": "INSUFFICIENT EVIDENCE"
+}

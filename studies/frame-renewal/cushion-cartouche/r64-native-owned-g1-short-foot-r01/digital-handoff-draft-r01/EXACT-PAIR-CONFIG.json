@@ -1,0 +1,226 @@
+{
+  "design_id": "cushion-cartouche",
+  "revision": "r64-native-owned-g1-short-foot-r01",
+  "scope": "Exact current digital planning pair and selected source-identical full-infill process. No prototype/physical/print approval.",
+  "source": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r58-four-owner-continuous-belly-root-prospect-r01/actual-one-material-body-r02/Full-Front-R58-Literal-Gray-Black-UNAPPROVED.npz",
+    "sha256": "00c77f31a33055f9554a9c9e5f0d7125b5fd91c3e07d956d5b237ea96481dea6"
+  },
+  "source_role": "R58 engineered sculptural baseline from Meshy; not untouched period object or raw AI identity. Current R64 source retained separately.",
+  "front": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/Full-Front-R64-UNAPPROVED.npz",
+    "sha256": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57"
+  },
+  "front_parts": {
+    "Front-Gray": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/Gray-R64-UNAPPROVED.npz",
+      "sha256": "67d299af83b244fcef52708abf7e06c8ba169d5266829230053f2818aa7e5fa5"
+    },
+    "Front-Black": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/Black-R64-UNAPPROVED.npz",
+      "sha256": "4fc66b1e5728f6eed6352744c951fda3fcca63691a5cffa4b633528e448a580f"
+    }
+  },
+  "back": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r25-section116-contact-fused-pair-r01/pair/Matching-Back-Original-Snaps-UNAPPROVED.npz",
+    "sha256": "1b0a9c52677442bfa5b886d6f2aa0ff20a86c029e123b563f261fe59d34c53e5"
+  },
+  "back_print_pose": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/EXPECTED-BACK-PRINT-POSE.npz",
+    "sha256": "aeaf3e969d806913be6d1434bdfc1c443cb057aa246bfaca7e88f96d73fdf150"
+  },
+  "source_to_installed_4x4": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "front_source_to_native_translation_mm": [
+    128,
+    128,
+    0
+  ],
+  "back_source_to_installed_translation_mm": [
+    0,
+    0,
+    -0.04
+  ],
+  "back_native_to_installed_translation_mm": [
+    -128,
+    -128,
+    -3.64
+  ],
+  "photo_room_mm": [
+    86.3,
+    54.3,
+    1.2
+  ],
+  "sheet_mm": [
+    86,
+    54
+  ],
+  "sheet_center_xy_mm": [
+    -4,
+    0
+  ],
+  "image_mm": [
+    62,
+    46
+  ],
+  "image_center_xy_mm": [
+    0,
+    0
+  ],
+  "socket_sites": [
+    {
+      "xy": [
+        -2,
+        42
+      ],
+      "rotation_deg": 0
+    },
+    {
+      "xy": [
+        -42.5,
+        -33
+      ],
+      "rotation_deg": 0
+    },
+    {
+      "xy": [
+        37,
+        -31
+      ],
+      "rotation_deg": 0
+    }
+  ],
+  "original_profile_helpers": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/build_catalog.py",
+      "sha256": "4b6dca97002663f3aeec39c80560c16f9cd4a677ad4b0287d25c59dd5821c3c4"
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/author-toolkit-r06/pair_geometry.py",
+      "sha256": "d0038f2e1477a563ed5d900b5b3d34840566f511ef2e10612b5efcc66ff8da86"
+    }
+  ],
+  "back_geometry_unchanged": true,
+  "nominal_mat": {
+    "borders_mm": [
+      6.062182083987571,
+      6.062182083987571,
+      6.062182083987571,
+      6.062182083987571
+    ],
+    "tolerance_mm": 0,
+    "basis": "Frozen architectural analytic constant-normal offset; carved ornament crossings remain separate. No exact correspondence of every carved edge claimed.",
+    "height_mm": 0.36,
+    "analytic_owner": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r23-global-quiet-architecture-readonly-r01/EXACT-ANALYTIC-ACTIVE-OFFSET-OWNER.json",
+      "sha256": "a1f84efde76bb64bf3be0b4eb7c39abc6fa0039fdbef2741ad3829ac5e49b662"
+    },
+    "current_readback": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/current-layout-r01/REPORT.json",
+      "sha256": "2b38689b47ead6e7066599fd4dcd9422fdf99bf487f9fc2a1c2eb9e0fa36a631"
+    }
+  },
+  "process": {
+    "printer": "Bambu Lab P2S",
+    "nozzle_mm": 0.4,
+    "first_layer_mm": 0.2,
+    "detail_layer_mm": 0.08,
+    "filaments": [
+      "Gray PLA",
+      "Black PLA"
+    ],
+    "gray_through_TOP_mm": 0.36,
+    "first_black_TOP_mm": 0.44,
+    "one_height_transition": true,
+    "back": "Black PLA",
+    "supports": false,
+    "PETG": false,
+    "tower": false,
+    "raft": false,
+    "brim": false,
+    "nozzle_print_C": 220,
+    "bed_print_C": 55,
+    "front_sparse_infill_percent": 100,
+    "front_sparse_infill_pattern": "zig-zag",
+    "back_sparse_infill_percent": 100,
+    "front_process": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/native/PROCESS-TRIAL.json",
+      "sha256": "6b8349c42eb4f4a4171cd4f020454ecc8105e1534ca51d240919c0b0a79e41f1"
+    },
+    "front_source_readback": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-full-infill-underlay-diagnostic-r02-2026-11-28/saved-native-continuation-r03/SOURCE-HEIGHT-READBACK.json",
+      "sha256": "f54666f8005b0b9bf09e4b863bace27b82ffcec113d96387ddb909a3137fae7f"
+    },
+    "back_process": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/PROCESS-TRIAL.json",
+      "sha256": "c9c671a61e34f0f9006bc9d67631ea79e6fff9c944d1a71e19cd162c9052fceb"
+    },
+    "back_readback": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r21-thin-outer-mat-fused-pair-r01/native-back-dense-r01/SOURCE-READBACK.json",
+      "sha256": "6c442ba7175c35e0b5bb809fadce7833d40225927e4dc783f03b79b9bb86d0ff"
+    }
+  },
+  "process_selection": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/PROCESS-SELECTION.json",
+    "sha256": "2c0fcc7f4d9e0f5592c5c6517227cce39e6cb8ca4a1c9baa806a3a050f68d357"
+  },
+  "current_geometry_handoff": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/REPORT.json",
+    "sha256": "66d52e3d62766a0573226cc9dcfd205c0c811f9c94de7e3070a7685542745f73"
+  },
+  "current_geometry_pair_readback": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-mechanics-preparation-2026-11-28/CURRENT-CRITERIA.json",
+    "sha256": "a8db001c214981ab2820fdfce58eb99e527340b20441ad0e864dce53855c12e6"
+  },
+  "selected_native_pair_review": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-independent-full-infill-diagnostic-2026-11-28/GAIN-AND-RISK-REVIEW.json",
+    "sha256": "5ef7951f0d12fe0d602529a01642491bd63b56143c0125f78660a76df20f9166"
+  },
+  "installed_views": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/views/MANIFEST.json",
+    "sha256": "d69413cc5b64d639acf2d7993787ee4c51164f5b9f3164eff8db746e2f18c6fb"
+  },
+  "installed_pose": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-installed-pair-views-2026-11-28/INSTALLED-POSE-BINDING.json",
+    "sha256": "e394d7c669dbea923ec362b197071305796f87f4e24c0724c382456fa382a49b"
+  },
+  "finite_optical_domain": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-optical-replay-2026-11-28/OPTICAL-CONFIG.json",
+    "sha256": "266eaa6d76ffcdb0147fd78394f0aece2b92801a52a71cdf411c75074c942b09"
+  },
+  "finite_optical_result": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r64-current-pair-optical-replay-2026-11-28/READBACK.json",
+    "sha256": "2945d2307082c251ae8ebd4e49cfcc27d1fd9691945b815a37a9135fd0e74a5b"
+  },
+  "size_selection_scope": "125mm source layout,68.89066% photograph visible, approximately70% not literal>=70%; smallest global feasible size not proven.",
+  "producer": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/bind_current_digital_handoff.py",
+    "sha256": "82a2e1aeb8f18b507397c01b849d0016df54f32140d6ddf09154480f831e511e"
+  },
+  "print_authorized": false,
+  "publication_authorized": false
+}

@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "status": "SUPPORTED_UNCHANGED_FULL_NATIVE_AS_EDITABLE_PROJECT_AND_SLICE",
+  "design_id": "acanthus-gallery",
+  "reviewer": "/root/segmental_final_appearance_and_mat",
+  "independent_of_original_geometry_and_native_author": true,
+  "scope": "Storage/project-role continuity only, no new geometry/path/fit/history/sculpture/physical decision.",
+  "original_handoff": {
+    "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/digital-handoff-r02-current-collector/FACTORY-HANDOFF-EMBEDDED-OUTPUTS.json",
+    "sha256": "b1cd1a83c089aa24a5c35a215911d26aebb8ac3b829e7a450dcb3ce869ee36f5",
+    "bytes": 20506
+  },
+  "master_recovery": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-native-project-storage-migration-2026-12-01/r01-collected/EXACT-HIGHPRECISION-INPUT-RECOVERY.json",
+    "sha256": "0b758476757aba4b60237156e5607f294da48c12bb9661bba11cafd2832d5566",
+    "bytes": 10280
+  },
+  "natives": [
+    {
+      "side": "front",
+      "archive": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/native-one-trial-r01/Process-Trial-Sliced-UNAPPROVED.3mf",
+        "sha256": "b8f41f85761e1ffd025a1501d2f3a06dee0a089744b669858ea928cd21794b00",
+        "bytes": 25139659
+      },
+      "normal_part_count": 2,
+      "actual_full_model_counts": [
+        {
+          "member": "3D/Objects/object_1.model",
+          "id": "1",
+          "vertices": 90614,
+          "triangles": 181076
+        },
+        {
+          "member": "3D/Objects/object_1.model",
+          "id": "2",
+          "vertices": 490522,
+          "triangles": 981128
+        }
+      ],
+      "normal_part_metadata": [
+        {
+          "object_id": "3",
+          "object_metadata": {
+            "name": "Acanthus-R37-Current-Front UNAPPROVED LOCAL DIAGNOSTIC",
+            "extruder": "1",
+            "null": null
+          },
+          "parts": [
+            {
+              "attributes": {
+                "id": "1",
+                "subtype": "normal_part",
+                "uuid": "6884182a-a6c0-48e5-9440-5d6db0300818"
+              },
+              "metadata": {
+                "name": "Front-Gray.npz",
+                "matrix": "1 0 0 -0.0018138885498046875 0 1 0 -0.064134597778320312 0 0 1 0.18000000715255737 0 0 0 1",
+                "source_file": "Front-Gray.npz",
+                "source_object_id": "-1",
+                "source_volume_id": "-1",
+                "source_offset_x": "-0.0018138885498046875",
+                "source_offset_y": "-0.064134597778320312",
+                "source_offset_z": "0.18000000715255737",
+                "extruder": "1"
+              }
+            },
+            {
+              "attributes": {
+                "id": "2",
+                "subtype": "normal_part",
+                "uuid": "2a5fb0e7-4134-4daf-8667-3727feac3d0b"
+              },
+              "metadata": {
+                "name": "Front-Black.npz",
+                "matrix": "1 0 0 0 0 1 0 0 0 0 1 5.4912144541740417 0 0 0 1",
+                "source_file": "Front-Black.npz",
+                "source_object_id": "-1",
+                "source_volume_id": "-1",
+                "source_offset_x": "0",
+                "source_offset_y": "0",
+                "source_offset_z": "5.4912144541740417",
+                "extruder": "2"
+              }
+            }
+          ]
+        }
+      ],
+      "build_items": [
+        {
+          "objectid": "3",
+          "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00000003-b1ec-4553-aec9-835e5b724bb4",
+          "transform": "1 0 0 0 1 0 0 0 1 128 128 0",
+          "printable": "1"
+        }
+      ],
+      "component_resources": [
+        {
+          "object_id": "3",
+          "components": [
+            {
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+              "objectid": "1",
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010000-b206-40ff-9872-83e8017abed1",
+              "transform": "1 0 0 0 1 0 0 0 1 -0.00181388855 -0.0641345978 0.180000007"
+            },
+            {
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+              "objectid": "2",
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010001-b206-40ff-9872-83e8017abed1",
+              "transform": "1 0 0 0 1 0 0 0 1 0 0 5.49121445"
+            }
+          ]
+        }
+      ],
+      "settings_count": 643,
+      "settings_member_sha256": "c156dad13babaa7bb73bdbb43e02149d6b2ca7a3e33d6df528f87f79da847cec",
+      "native_settings_delta_from_input": {
+        "inherits_group": [
+          null,
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "cross_part_color_penetration": [
+          null,
+          "1"
+        ],
+        "seam_embedded_headroom": [
+          null,
+          "0"
+        ],
+        "effect_plate_temp": [
+          null,
+          [
+            "45"
+          ]
+        ],
+        "effect_plate_temp_initial_layer": [
+          null,
+          [
+            "45"
+          ]
+        ],
+        "filament_dev_chamber_drying_time": [
+          [
+            "12.0",
+            "12.0"
+          ],
+          [
+            "12",
+            "12"
+          ]
+        ],
+        "version": [
+          "02.09.01.70",
+          "02.09.02.62"
+        ],
+        "filament_map_2": [
+          null,
+          [
+            "1"
+          ]
+        ]
+      },
+      "input_and_native_events_equal": true,
+      "exact_gcode": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/native-one-trial-r01/Process-Trial-Sliced-UNAPPROVED.3mf",
+        "sha256": "3abe9d6a4437ffce55216f65f924571b440e04efe0f3e501166461fd613deeaa",
+        "zip_member": "Metadata/plate_1.gcode",
+        "container_sha256": "b8f41f85761e1ffd025a1501d2f3a06dee0a089744b669858ea928cd21794b00"
+      },
+      "all_crc_valid": true,
+      "scope": "Existingcurrentnative unchanged payload/poses/settings/Gcode readback; existingprecision/collapse/orderedpath proof scopeunchanged. Nativefloat32 notlosslessmaster."
+    },
+    {
+      "side": "back",
+      "archive": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/native/Candidate-Sliced-UNAPPROVED.3mf",
+        "sha256": "aa92839cb47d47291b5ff8c11ca47e578f31723d416b57ee652d1702de663a7a",
+        "bytes": 1623675
+      },
+      "normal_part_count": 1,
+      "actual_full_model_counts": [
+        {
+          "member": "3D/Objects/object_1.model",
+          "id": "1",
+          "vertices": 36547,
+          "triangles": 73130
+        }
+      ],
+      "normal_part_metadata": [
+        {
+          "object_id": "2",
+          "object_metadata": {
+            "name": "Acanthus R46 Current Matching Back \u2014 UNAPPROVED OFFLINE DIAGNOSTIC",
+            "extruder": "1",
+            "null": null
+          },
+          "parts": [
+            {
+              "attributes": {
+                "id": "1",
+                "subtype": "normal_part",
+                "uuid": "0f999f33-463e-4066-9781-f0f07ad045cb"
+              },
+              "metadata": {
+                "name": "Matching-Back-Legacy-Snaps.npz",
+                "matrix": "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1",
+                "source_file": "Matching-Back-PrintPose.npz",
+                "source_object_id": "-1",
+                "source_volume_id": "-1",
+                "source_offset_x": "-1.5",
+                "source_offset_y": "-3.467987060546875",
+                "source_offset_z": "4"
+              }
+            }
+          ]
+        }
+      ],
+      "build_items": [
+        {
+          "objectid": "2",
+          "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00000002-b1ec-4553-aec9-835e5b724bb4",
+          "transform": "1 0 0 0 1 0 0 0 1 126.5 124.532013 4",
+          "printable": "1"
+        }
+      ],
+      "component_resources": [
+        {
+          "object_id": "2",
+          "components": [
+            {
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}path": "/3D/Objects/object_1.model",
+              "objectid": "1",
+              "{http://schemas.microsoft.com/3dmanufacturing/production/2015/06}UUID": "00010000-b206-40ff-9872-83e8017abed1",
+              "transform": "1 0 0 0 1 0 0 0 1 0 0 0"
+            }
+          ]
+        }
+      ],
+      "settings_count": 643,
+      "settings_member_sha256": "91dc21d592a6a18937c7c6a1720a8352ded23561cc8abe21781a1f4738d928c6",
+      "native_settings_delta_from_input": {
+        "inherits_group": [
+          null,
+          [
+            "",
+            "",
+            ""
+          ]
+        ],
+        "cross_part_color_penetration": [
+          null,
+          "1"
+        ],
+        "seam_embedded_headroom": [
+          null,
+          "0"
+        ],
+        "effect_plate_temp": [
+          null,
+          [
+            "45"
+          ]
+        ],
+        "effect_plate_temp_initial_layer": [
+          null,
+          [
+            "45"
+          ]
+        ],
+        "filament_dev_chamber_drying_time": [
+          [
+            "12.0"
+          ],
+          [
+            "12"
+          ]
+        ],
+        "version": [
+          "02.09.01.70",
+          "02.09.02.62"
+        ],
+        "filament_map_2": [
+          null,
+          [
+            "1"
+          ]
+        ]
+      },
+      "input_and_native_events_equal": true,
+      "exact_gcode": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/native/Candidate-Sliced-UNAPPROVED.3mf",
+        "sha256": "97a17728020ea928c2a19f42d7f308295cb4535eb997e219532ea7c5aa8b1797",
+        "zip_member": "Metadata/plate_1.gcode",
+        "container_sha256": "aa92839cb47d47291b5ff8c11ca47e578f31723d416b57ee652d1702de663a7a"
+      },
+      "all_crc_valid": true,
+      "scope": "Existingcurrentnative unchanged payload/poses/settings/Gcode readback; existingprecision/collapse/orderedpath proof scopeunchanged. Nativefloat32 notlosslessmaster."
+    }
+  ],
+  "input637metadata_stays_preserved": true,
+  "native643settings_stays_preserved": true,
+  "installed_front_cli_load_evidence": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/INSTALLED-CLI-INFO-OTHER-FOUR.json",
+    "sha256": "26b8cc1b9485895bef3da7693394b3c16f4098177f701865d411c4751107c2b6",
+    "bytes": 4157
+  },
+  "read_only_all_full_model_evidence": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/native-project-storage-independent-review-2026-12-01/r02-migration-preflight/ALL-FIVE-NATIVE-PROJECT-READBACK.json",
+    "sha256": "071523e40d69f616ee20a9858bd7761e87ad662438a7116e310d6b71c9782bf7",
+    "bytes": 95027
+  },
+  "retirement_targets_only": [
+    {
+      "side": "front",
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/native-one-trial-r01/Process-Trial-Editable-UNAPPROVED.3mf",
+      "sha256": "52fa0e1dfcfc5d80f129740ad7e8f2d8feae0c1adee55626816ed8c7a02d45db",
+      "bytes": 22849680,
+      "allocated_bytes": 22851584,
+      "nlink": 1
+    },
+    {
+      "side": "back",
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/current-back-native-r01/native/Candidate-Editable-UNAPPROVED.3mf",
+      "sha256": "f8717754f7ad5f648075a09ec65abafc83e165761c7c18cf8d103377a89cbfc0",
+      "bytes": 763500,
+      "allocated_bytes": 765952,
+      "nlink": 1
+    }
+  ],
+  "prior_original_review_risks_retained": true,
+  "no_reslice_save_export_geometry_or_original_report_changes": true,
+  "no_byteidentical_zip_replay_claim": true,
+  "print_authorized": false,
+  "publication_authorized": false
+}
