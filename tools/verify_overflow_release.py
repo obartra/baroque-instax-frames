@@ -8,7 +8,7 @@ REVISED={'Canted Octagon','Cushion Cartouche','Floral Corners','Botanical Garlan
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def require(ok,message):
  if not ok:raise ValueError(message)
-def legacy_main():
+def main():
  cat=json.loads((ROOT/'catalog/current.json').read_text());audit=json.loads((ROOT/'validation/overflow-v0.3.0.json').read_text())
  require(cat['release']==audit['release']=='v0.3.0','Release identity mismatch')
  require({r['name'] for r in audit['revised']}==REVISED,'Expected six specifically audited revisions')
@@ -28,18 +28,4 @@ def legacy_main():
  require({r['name'] for r in audit['unchanged']}=={'Segmental Arch','Acanthus Gallery'},'Expected two unchanged designs')
  for r in audit['unchanged']:require(sha(ROOT/frames[r['name']]['model'])==r['v0.2.0_project_sha256'],r['name']+': supposedly unchanged project changed')
  print('PASS unchanged models and v0.3.0 evidence. Digital checks, not physical testing.')
-def main():
- import argparse,runpy
- parser=argparse.ArgumentParser(description=__doc__)
- parser.add_argument('--release',default='auto',choices=['auto','v0.4.0-rc.1','v0.3.0'])
- args=parser.parse_args()
- current=ROOT/'publishing/v0.4.0-rc.1/export_release.py'
- if args.release=='v0.3.0' or (args.release=='auto' and not current.exists()):
-  legacy_main()
- else:
-  require(current.is_file(),'Missing v0.4.0-rc.1 verifier')
-  m=runpy.run_path(str(current))['validate_manifest']()
-  require(m['physically_validated_pairs']==0,'Unsupported physical validation claim')
-  require(all(d['review_scope'] and d['execution_scope'] for d in m['designs']),'Missing bounded review scope')
-  print('PASS renewed eight-pair scope and digital-only claims; archived v0.3.0 compatibility is separately selectable')
 if __name__=='__main__':main()

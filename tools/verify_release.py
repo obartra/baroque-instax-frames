@@ -76,7 +76,7 @@ def check_links():
             require((doc.parent / target).exists(), f"{doc.relative_to(ROOT)}: missing {target}")
 
 
-def legacy_main():
+def main():
     reports = json.loads((ROOT / "validation/slicer-summary.json").read_text())
     require(len(reports) == 7, "expected six frame reports and one coupon")
     files = {x.name for x in (ROOT / "models").glob("*.3mf")}
@@ -107,22 +107,6 @@ def legacy_main():
     check_links()
     print("PASS catalog assets and local documentation links")
     print("Integrity checks passed. Physical fit and durability remain untested.")
-
-
-def main():
-    import argparse
-    import runpy
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--release', default='auto', choices=['auto', 'v0.4.0-rc.1', 'legacy'])
-    args = parser.parse_args()
-    current = ROOT / 'publishing/v0.4.0-rc.1/export_release.py'
-    if args.release == 'legacy' or (args.release == 'auto' and not current.exists()):
-        legacy_main()
-    else:
-        require(current.is_file(), 'Missing v0.4.0-rc.1 verifier')
-        verifier = runpy.run_path(str(current))
-        verifier['validate_manifest']()
-        print('PASS v0.4.0-rc.1 portable manifest; use export_release.py --verify-sources for local project integrity')
 
 
 if __name__ == "__main__":
