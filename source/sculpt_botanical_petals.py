@@ -116,7 +116,7 @@ def flower_surface(f, xx, yy, old, factor):
     surface += np.clip(grain,-.18,.18)*.32*smooth((u-.38)/.2)
     # Keep one actual outer lip in the flagged sectors. The first test's
     # authored inner crest plus old edge read as nested complete outlines.
-    flagged=[] if f.get('disable_legacy_rim_cleanup') else ([(1.0,1.8)] if f['center'][0]<500 else [(-1.8,-.9)])
+    flagged=[(1.0,1.8)] if f['center'][0]<500 else [(-1.8,-.9)]
     rim_cleanup=np.zeros_like(old)
     for left,right in flagged:
         center=(left+right)/2;half=(right-left)/2

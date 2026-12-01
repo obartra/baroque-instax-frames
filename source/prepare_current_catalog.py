@@ -13,9 +13,6 @@ from paths import ROOT
 
 
 def main():
-    existing = ROOT / "catalog/current.json"
-    if existing.exists() and json.loads(existing.read_text()).get("schema_version", 1) >= 2:
-        raise SystemExit("Legacy catalog builder cannot overwrite the renewed catalog. Use the current frame-factory and versioned release exporter.")
     designs=json.loads(Path(os.environ.get('BAROQUE_DESIGNS_FILE',ROOT/'source/designs-period-eight.json')).read_text())
     revised=json.loads((ROOT/'source/designs-botanical-sculpture-v3.json').read_text())[0]
     records=[];current=[]

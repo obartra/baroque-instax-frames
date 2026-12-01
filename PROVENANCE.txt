@@ -1,43 +1,51 @@
-PROVENANCE — RENEWED EIGHT-FRAME DIGITAL PRERELEASE v0.4.0-rc.1
+PROVENANCE — CURRENT EIGHT-FRAME CATALOG
 
-The current consumer catalog is catalog/current.json. The versioned release
-manifest in publishing/v0.4.0-rc.1/release-manifest.json identifies each exact
-front/back project, source/configuration and scoped digital handoff. Public
-archives contain sixteen complete editable 3MF projects, not local symlinks.
-They supersede the earlier current-model naming scheme for this prerelease.
+The current catalog is catalog/current.json; source/designs-current.json
+records the CAD and cached image/surface inputs. The current native projects
+are under models/current/. The original six-model release is retained at its
+original paths and has a separate provenance record in docs/PROVENANCE-v0.1.0.txt.
 
-The renewal uses AI-assisted sculptural concepts/generated mesh masters and
-custom CAD, including local underside roots/ramps, photo and mat architecture,
-blind sockets and original split snap profiles. Meshy operations and preserved
-inputs/outputs are recorded in the renewal workflow and shared credit ledger.
-These are new modern Rococo-inspired compositions, not antique scans,
-photogrammetry, authenticated period reproductions or historical workshop work.
-The historian, sculpture and manufacturing reports remain separate scoped
-AI-role reviews of exact artifacts, not human certification.
+Current ornament comes from newly generated carving studies and custom CAD,
+not from WLM files, biyou's MakerWorld mesh or another downloaded ornamental
+mesh. Historical material input DID include The Metropolitan Museum of Art's
+public-domain photograph of frame1971.206.34, design attributed to Meissonnier,
+French ca1735. Its carving language informed the new drawings; the complete
+outline and program are not reproduced literally. Getty's Louis Style: French
+Frames1610–1792 informed research. See docs/CURRENT-CATALOG.md for direct links.
 
-Historical objects and inspected feature evidence belong to each design's
-current historian record. The shared institutional research pool is linked in
-docs/CURRENT-CATALOG.md; a shared reference is not blanket authentication.
-Miniature scale, polymer, mat, photo carrier, magnets and support-free underside
-engineering are modern adaptations. Physical finish and assembly remain untested
-for the renewed pairs. The user has accepted thin lower cut edges; upper forms
-are retained subject to the recorded digital reviews.
+This differs from the first six text-led designs: the current masters have
+historical image input. No personal photograph is used in this catalog.
+Catalog views use a synthetic CAD landscape placeholder. The project icon
+uses the actual Segmental Arch mesh with an AI-generated simulated coastal
+photograph as a material; no printable geometry was changed for that image.
+The exact prompt and cached input are recorded in assets/brand/.
+The insertion animation in assets/demo/ reuses that material with actual mesh
+depth occlusion and an uncut translating film box. The revised sequence loads
+at a rear angle, then orbits to a close front view; no model geometry changes.
 
-Current catalog views show actual mesh triangles in intended gray/black display
-materials. The new assets/demo animation shows the exact renewed Segmental Arch
-and matching back with the registered 1.2 mm film sheet. Its rear separation and
-assembly motion is illustrative, not validated snap-force or insertion proof.
-Its photograph is an AI-generated simulated coastal image, not a personal photo.
-Source geometry/cameras, media digests and limits are in assets/demo/render-record.json.
+The masters and generated surface-normal guidance were interpreted into
+continuous supported relief using cached depth/normal-derived height fields,
+local CAD refinements, exact photo apertures and independent moulding geometry.
+This is not photogrammetry, a full multi-view reconstruction, a scan of an
+antique frame or proof of historical workshop provenance. The miniature mat,
+photo carrier, clips and magnet pockets are modern adaptations. Geometry is
+uniformly scaled in XY; the ornament is not independently stretched by axis.
 
-Old Botanical print photographs, app profiles, brand artwork and assembly
-illustrations document earlier geometry. They do not validate this prerelease.
-The prior creation account is retained in docs/PROVENANCE-v0.3.0.txt, and the
-initial six-design account in docs/PROVENANCE-v0.1.0.txt. Old releases remain
-available separately; do not combine their fronts and backs with renewed parts.
+Botanical Garland's newest revision explicitly traces two unequal flowers into
+supported CAD petal bowls, curved short overlap channels, rounded lips and low
+irregular connected seed relief. The first revision's button-like centers and
+doubled margins were rejected; v3 resolved those local requests. Independent
+historian-role and product-design-role AI reviews accepted the actual v3 mesh
+for a physical prototype. These are design reviews, not human authentication.
 
-Models, renders and documentation are dedicated under CC0-1.0 to the extent
-rights exist and can be waived; code is MIT. This does not assert copyrightability
-of AI output, waive third-party rights or certify freedom from coincidental
-similarity. Reference photographs, software and dependencies retain their own
-rights. See LICENSING.md and LICENSES/.
+The backs and functional features are custom CAD primitives. Their dimensions
+carry forward from this project's own photo-channel and clip work. The intended
+PLA clips engage once and may be glued; repeated fatigue is not a release
+claim. Print profiles are configuration data for local Bambu Studio, not a
+redistribution of that application. Physical fit and durability need testing.
+
+Models/assets/docs are dedicated under CC0-1.0 to the extent rights exist and
+can be waived; code is MIT. This does not assert copyrightability of AI output,
+waive third-party rights or certify freedom from coincidental similarity.
+The Met image retains its public-domain identification; research and software
+retain their own rights. See LICENSING.md and LICENSES/.
