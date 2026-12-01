@@ -1,7 +1,111 @@
 {
   "release": "v0.4.0-rc.1",
   "release_state_at_check": "draft",
-  "verification": "Each archive independently read back before upload. GitHub asset state, size and server SHA256 digest verified before removing RAM output.",
+  "verification": "Each archive independently read back before upload. All twelve GitHub archive state/size/server SHA256 digests and all twelve checksum-sidecar server digests verified. Individual RAM archives removed only after server verification.",
+  "counts": {
+    "individual_archives": 8,
+    "aggregate_and_community_archives": 4,
+    "verified_archive_assets": 12,
+    "verified_checksum_sidecars": 12
+  },
+  "archives": [
+    {
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-Editable-3MF.zip",
+      "bytes": 290203909,
+      "sha256": "261feadff646ea4f4c3426ab03220df497f300f6d2cfca375ab2bbd3b8793b55",
+      "server_digest_verified": true,
+      "checksum_sidecar_server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-Editable-3MF.zip"
+    },
+    {
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-Community-3MF.zip",
+      "bytes": 290214304,
+      "sha256": "7e2d2b912741f5383acff4c772103c39cc19718045156a6a20f994921d457ae2",
+      "server_digest_verified": true,
+      "checksum_sidecar_server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-Community-3MF.zip"
+    },
+    {
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-Community-Part-1.zip",
+      "bytes": 147679248,
+      "sha256": "261b928fbe4385ac558286fc69c06ce47567d037cefb867086733e2d5c2a6b79",
+      "server_digest_verified": true,
+      "checksum_sidecar_server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-Community-Part-1.zip"
+    },
+    {
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-Community-Part-2.zip",
+      "bytes": 142595884,
+      "sha256": "48e96acb37932ae386937b000a12662222b86a4ba74c657a89dd0946dfeb2a95",
+      "server_digest_verified": true,
+      "checksum_sidecar_server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-Community-Part-2.zip"
+    },
+    {
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-canted-octagon.zip",
+      "bytes": 16879411,
+      "sha256": "0cc2f0b1561ed47b15ef4677d95be25d3d19d5e39264934afb463e94c0d6ae1a",
+      "server_digest_verified": true,
+      "checksum_sidecar_server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-canted-octagon.zip"
+    },
+    {
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-acanthus-gallery.zip",
+      "bytes": 26817158,
+      "sha256": "33af90822c448856afa3b71bb1e4337024aa45aacc93f0b1e6a3dfbb95767de7",
+      "server_digest_verified": true,
+      "checksum_sidecar_server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-acanthus-gallery.zip"
+    },
+    {
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-floral-corners.zip",
+      "bytes": 27990174,
+      "sha256": "996450ca5c9931925958c85730d761c348a3e8e550f6c188667e606b0ac439df",
+      "server_digest_verified": true,
+      "checksum_sidecar_server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-floral-corners.zip"
+    },
+    {
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-landscape-oval.zip",
+      "bytes": 39758920,
+      "sha256": "9c10decb343465dc609367f10d2b656e0878f6d23b34763046721ac8841ffdf0",
+      "server_digest_verified": true,
+      "checksum_sidecar_server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-landscape-oval.zip"
+    },
+    {
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-segmental-arch.zip",
+      "bytes": 39233142,
+      "sha256": "41dd8840991658d6019938785f641193c3e42ff1ad6df567d4c6637ba184c3ab",
+      "server_digest_verified": true,
+      "checksum_sidecar_server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-segmental-arch.zip"
+    },
+    {
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-portrait-oval.zip",
+      "bytes": 35758024,
+      "sha256": "f6cdbb6863de379fd91edde034a735bfd8c0dcf6d6614b11eb3bc8b2ff77d8bc",
+      "server_digest_verified": true,
+      "checksum_sidecar_server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-portrait-oval.zip"
+    },
+    {
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-botanical-garland.zip",
+      "bytes": 57493831,
+      "sha256": "3dcf179f295fb7912936661168907bfad204d00960a0f168a03f28dfcc31b469",
+      "server_digest_verified": true,
+      "checksum_sidecar_server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-botanical-garland.zip"
+    },
+    {
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-cushion-cartouche.zip",
+      "bytes": 46633125,
+      "sha256": "07a35598ae8614b86da787a5f0644e8977d4eb86f13ff5c034e4877297c7909e",
+      "server_digest_verified": true,
+      "checksum_sidecar_server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-cushion-cartouche.zip"
+    }
+  ],
   "individuals": [
     {
       "design_id": "canted-octagon",
@@ -29,14 +133,53 @@
       "url": "https://github.com/obartra/baroque-instax-frames/releases/download/untagged-a586b175c2b51a31fbc3/Floral-Instax-Frames-v0.4.0-rc.1-floral-corners.zip",
       "server_digest_verified": true,
       "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-floral-corners.zip"
+    },
+    {
+      "design_id": "landscape-oval",
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-landscape-oval.zip",
+      "bytes": 39758920,
+      "sha256": "9c10decb343465dc609367f10d2b656e0878f6d23b34763046721ac8841ffdf0",
+      "url": "https://github.com/obartra/baroque-instax-frames/releases/download/untagged-a586b175c2b51a31fbc3/Floral-Instax-Frames-v0.4.0-rc.1-landscape-oval.zip",
+      "server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-landscape-oval.zip"
+    },
+    {
+      "design_id": "segmental-arch",
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-segmental-arch.zip",
+      "bytes": 39233142,
+      "sha256": "41dd8840991658d6019938785f641193c3e42ff1ad6df567d4c6637ba184c3ab",
+      "url": "https://github.com/obartra/baroque-instax-frames/releases/download/untagged-a586b175c2b51a31fbc3/Floral-Instax-Frames-v0.4.0-rc.1-segmental-arch.zip",
+      "server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-segmental-arch.zip"
+    },
+    {
+      "design_id": "portrait-oval",
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-portrait-oval.zip",
+      "bytes": 35758024,
+      "sha256": "f6cdbb6863de379fd91edde034a735bfd8c0dcf6d6614b11eb3bc8b2ff77d8bc",
+      "url": "https://github.com/obartra/baroque-instax-frames/releases/download/untagged-a586b175c2b51a31fbc3/Floral-Instax-Frames-v0.4.0-rc.1-portrait-oval.zip",
+      "server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-portrait-oval.zip"
+    },
+    {
+      "design_id": "botanical-garland",
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-botanical-garland.zip",
+      "bytes": 57493831,
+      "sha256": "3dcf179f295fb7912936661168907bfad204d00960a0f168a03f28dfcc31b469",
+      "url": "https://github.com/obartra/baroque-instax-frames/releases/download/untagged-a586b175c2b51a31fbc3/Floral-Instax-Frames-v0.4.0-rc.1-botanical-garland.zip",
+      "server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-botanical-garland.zip"
+    },
+    {
+      "design_id": "cushion-cartouche",
+      "name": "Floral-Instax-Frames-v0.4.0-rc.1-cushion-cartouche.zip",
+      "bytes": 46633125,
+      "sha256": "07a35598ae8614b86da787a5f0644e8977d4eb86f13ff5c034e4877297c7909e",
+      "url": "https://github.com/obartra/baroque-instax-frames/releases/download/untagged-a586b175c2b51a31fbc3/Floral-Instax-Frames-v0.4.0-rc.1-cushion-cartouche.zip",
+      "server_digest_verified": true,
+      "expected_public_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-cushion-cartouche.zip"
     }
   ],
-  "remaining_designs": [
-    "landscape-oval",
-    "segmental-arch",
-    "botanical-garland",
-    "cushion-cartouche",
-    "portrait-oval"
-  ],
+  "remaining_designs": [],
   "scope": "Digital bytes and upload integrity only. No physical validation or public-release completion asserted."
 }

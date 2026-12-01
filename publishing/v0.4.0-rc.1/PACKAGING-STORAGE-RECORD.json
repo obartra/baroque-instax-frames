@@ -32,7 +32,8 @@
     "complete_model_and_project_settings_member_sha256": "PASS",
     "portable_aggregate_exact_member_set_regular_files_and_project_sha256": "PASS",
     "scope": "Digital byte integrity only; no physical validation or formal quality gate granted.",
-    "opc_container_millimetre_build_and_contained_component_resources": "PASS all sixteen projects"
+    "opc_container_millimetre_build_and_contained_component_resources": "PASS all sixteen projects",
+    "github_archive_server_digests": "PASS all twelve archives and twelve checksum sidecars"
   },
   "aggregate_output": {
     "path": "/Volumes/FrameFactoryPilotRAM/Release-v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-Editable-3MF.zip",
@@ -52,7 +53,7 @@
     "path": "/Volumes/FrameFactoryPilotRAM/Release-v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-floral-corners.zip",
     "bytes": 27990174,
     "sha256": "996450ca5c9931925958c85730d761c348a3e8e550f6c188667e606b0ac439df",
-    "lifecycle": "Initial smoke-test archive removed to free RAM. All eight final individual archives are being rebuilt/uploaded sequentially with server SHA256 verification."
+    "lifecycle": "All eight final individual archives rebuilt, portable readback checked, uploaded to draft GitHub release, then removed from RAM after matching server SHA256 verification."
   },
   "community_parts": [
     {
@@ -67,7 +68,7 @@
       "path": "/Volumes/FrameFactoryPilotRAM/Release-v0.4.0-rc.1/Floral-Instax-Frames-v0.4.0-rc.1-Community-Part-2.zip",
       "bytes": 142595884,
       "sha256": "48e96acb37932ae386937b000a12662222b86a4ba74c657a89dd0946dfeb2a95",
-      "status": "Prepared/readbackPASS. Four design pairs; root handling Printables editor upload.",
+      "status": "Root confirmed Printables editor upload complete and removed temporary RAM ZIP+sidecar after agent verified GitHub server digest. Public publication not asserted.",
       "github_upload": "PASS server state uploaded,size142595884 and SHA25648e96acb37932ae386937b000a12662222b86a4ba74c657a89dd0946dfeb2a95 verified; RAM retained pending root Printables editor proof."
     }
   ]
