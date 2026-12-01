@@ -4,7 +4,7 @@
   "workflow": "docs/FRAME-FACTORY.md",
   "runner": "source/frame_factory.py",
   "stage1": "Requestedstyle/claim-specific inspectedreferences, exactconceptprompts, reviewedcomposition/opening and concept renders. NoRococoarchitecture inherited bynewstyles.",
-  "stage2": "Reviewedconcept \u2192 agent-operatedMeshyorparametric3Dmaster \u2192 configuredfit/body/fulloriginalsnaps/back/masking/actualrenders/nativepaths/currentreviews/package.",
+  "stage2": "Reviewedconcept → agent-operatedMeshyorparametric3Dmaster → configuredfit/body/fulloriginalsnaps/back/masking/actualrenders/nativepaths/currentreviews/package.",
   "current_method": {
     "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/ROOT-ACTIVE-CHECKPOINT.json",
     "sha256": "0562ec930369cb2d670ce5518a8413248d10a8de8de101b70b80da5d597cafa8"
@@ -93,7 +93,7 @@
           "sha256": "a887de456e5b74cc78d1105d673561e3c83b44c7c8334e73605e617803a02043"
         },
         "preview_label": "R46 exact installed pair: neutral at left, intended Gray base/mat then Black frame and Black back at right. Digital package complete; physical test pending.",
-        "gain": "Current historian, sculpture and manufacturing records pass for the exact production pair. All8 criteria/11 reports pass current hash audit; complete film masking in100 nominal cases, even6.82mm mat, original snaps and single color transition. Approx69.54% image;120\u00d7105.76mm.",
+        "gain": "Current historian, sculpture and manufacturing records pass for the exact production pair. All8 criteria/11 reports pass current hash audit; complete film masking in100 nominal cases, even6.82mm mat, original snaps and single color transition. Approx69.54% image;120×105.76mm.",
         "remaining": "Exact digital pair package complete at derived back seat; physical adhesion/bridging/finish/snap force/film-edge play and user acceptance remain unvalidated. No print/publication authorization.",
         "next": "Preserve exact reviewed files; physical validation and explicit later print permission remain separate.",
         "source_preview": {
@@ -305,7 +305,7 @@
           "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-r32-transverse-undercut-2026-11-27/SELECTED-EXACT-CONTACTS.json",
           "sha256": "1a05e3dc7838375d36a48c2cf70a0c302a76d0dc22364e377a4d0c086580bded"
         },
-        "scope": "REVISEvisiblemanufacturedtrapezoidrecess. All43missingpositiveZfacets independentlyclassified lowerexposedwall/sole, no upperfold/lip/groovecropped; failureisformnotupperretention. NinefiniteXsections/49MIDs showrootedstock/no detachedstrip, nativeuntested. FourMeshLabselectedfaces\u2192254exactneighbors/0nonsharedcontacts; no globalexactclaim.",
+        "scope": "REVISEvisiblemanufacturedtrapezoidrecess. All43missingpositiveZfacets independentlyclassified lowerexposedwall/sole, no upperfold/lip/groovecropped; failureisformnotupperretention. NinefiniteXsections/49MIDs showrootedstock/no detachedstrip, nativeuntested. FourMeshLabselectedfaces→254exactneighbors/0nonsharedcontacts; no globalexactclaim.",
         "sculpture": {
           "path": "/Users/os/repos/baroque-instax-frames/quality/acanthus-r32-transverse-undercut-independent-sculpture-2026-11-27/R32-INDEPENDENT-SCULPTURE-REVIEW.json",
           "sha256": "5503f5236cf8ba6fda015d4912a2663cdfb1994ffb91be03f37b29e592f7d368"
@@ -645,7 +645,7 @@
       "current_native_packet_scope": [
         "Exact current production pair, not canonical/source equality.",
         "All15component/150start/18zero-contactparent findings retained and classified, not zero-island claim.",
-        "BacksourceZ\u2212.04/nativetransform[-128,-128,-3.64] only; physicalsnapforce/filmplay/finishunvalidated."
+        "BacksourceZ−.04/nativetransform[-128,-128,-3.64] only; physicalsnapforce/filmplay/finishunvalidated."
       ],
       "latest_appearance_review_scope": "ExactR46whole/currentaffected bounded digital sculpture only; no native/mechanical/historical/physical/release approval.",
       "historical_stale_aliases_cleanup": {
@@ -1268,7 +1268,7 @@
         "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r24-source-bound-upper-cap-underlay-preflight-r01/ram-only-implementation-r01/CURRENT-HANDOFF.json",
         "sha256": "4bcf9794bf913522f3f9995b49f5c18079dd778a803e67abaa95a3d8b3a9209d"
       },
-      "R24_current_scope": "Exact UNAPPROVED output4597\u2026/archivef21a\u2026; full150components4\u21921,startflags255\u2192252,noneadded,all100Bridgechecksunchanged. Remaining14wholeuncontactingparents classified (13futurelinks+one1.24wholecomponent); exactsourcepositivecacheomission identified. No wholesalegeometry/back/nativeapproval.",
+      "R24_current_scope": "Exact UNAPPROVED output4597…/archivef21a…; full150components4→1,startflags255→252,noneadded,all100Bridgechecksunchanged. Remaining14wholeuncontactingparents classified (13futurelinks+one1.24wholecomponent); exactsourcepositivecacheomission identified. No wholesalegeometry/back/nativeapproval.",
       "R24_emitted_unapproved_output": {
         "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r24-source-bound-upper-cap-underlay-preflight-r01/emitted-review-package-r01/CURRENT-HANDOFF.json",
         "sha256": "6c07ecd5040870145c2ba0aefbe40afc7d0d5503bb51671a2f38c4b2adc7bb4f"
@@ -1290,12 +1290,12 @@
         "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r26-two-open-parent-reversal-stable-schedule-prospect-r01/CURRENT-HANDOFF.json",
         "sha256": "ecf6797ccbb48e5ed0d135a8abbd1aa87363469f419e52781162e1921270464a"
       },
-      "R26_scope": "Author array-only full150:252\u2192239startflags, exactly13removed0added, all100Bridge records identical. Two complete open G1parents reversed with14parentstableclosure; alloriginalgeometry/volume recoverexactly. Independent review pending; no machineplan. Isolated2394 stillnotrepaired.",
+      "R26_scope": "Author array-only full150:252→239startflags, exactly13removed0added, all100Bridge records identical. Two complete open G1parents reversed with14parentstableclosure; alloriginalgeometry/volume recoverexactly. Independent review pending; no machineplan. Isolated2394 stillnotrepaired.",
       "R26_independent_array_schedule_review": {
         "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-r26-independent-array-schedule-2026-11-27/REVIEW.md",
         "sha256": "50c00737b3981b05323475a5b155c27fb55c154ae28b5c9cec8fd3e15f42ff22"
       },
-      "R26_independent_scope": "Array-only exact reversal of two complete open parents and stable same-course dependency closure. Full150 course comparison252\u2192239 flags, exactly13 removed, none added; all100 bridge records retained. No machine implementation or physical certificate.",
+      "R26_independent_scope": "Array-only exact reversal of two complete open parents and stable same-course dependency closure. Full150 course comparison252→239 flags, exactly13 removed, none added; all100 bridge records retained. No machine implementation or physical certificate.",
       "current_matching_back_independent_geometry_native_review": {
         "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-current-matching-back-engineering-2026-11-27/REVIEW.json",
         "sha256": "9260fe808616e1cbbe1e050bab4c2db6b6be2085fece8f95d24adf3816cfc31d"
@@ -1313,7 +1313,7 @@
         "path": "/Users/os/repos/baroque-instax-frames/quality/landscape-r27-independent-corridor-2026-11-27/REVIEW.json",
         "sha256": "37376f4c3fa9c7895e9023db289b49b8aaf885cdb9366060e663b4ae5a43afeb"
       },
-      "R27_scope": "Six fixed complete source-positive copies. Strict initial full-foot coverage FALSE remains; independent conservative30\u00b0lateral certificate sufficient for bounded digital development only. Full150array239\u2192238flags, only2394removed, no added flags,100Bridge records unchanged; no machine file, physical/back approval.",
+      "R27_scope": "Six fixed complete source-positive copies. Strict initial full-foot coverage FALSE remains; independent conservative30°lateral certificate sufficient for bounded digital development only. Full150array239→238flags, only2394removed, no added flags,100Bridge records unchanged; no machine file, physical/back approval.",
       "R28_complete_remaining_start_inventory": {
         "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r28-uniform-remaining-start-causal-inventory-r01/CURRENT-HANDOFF.json",
         "sha256": "43e18b369563bba5a3a6f728b362f4cc8ec89b51d21bdb519e47af793a7cbcaf"
@@ -2515,7 +2515,7 @@
         "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r42-whole-lower-source-return-readonly-preflight-r01/saved-wall-cause-readback-r01/COMPLETE-SAVED-WALL-CAUSE-READBACK.json",
         "sha256": "169300ac314a11575b5ad2eb0e7e93419e6e9569953ee0ba1a32bdf62d552ade"
       },
-      "R42_cause_scope": "All4wholephysicalrunsqueried. TOPcrest/fanwallsreach8.4844,20004wholefacesabove4.24ceiling;6294directfoldguardwallfaces. CameraRIGHT20nearbudcourseisphysicalRIGHT(X\u226554.5), wallsreach7.95459/2855facesaboveceriling/1369fold-held, noactualrailfacesorusefulrootAABBoverlap. ReportoriginalphysicalBOTTOMalsoexistsbutisnotthenearcourse. No pickedpixel\u2192wholeinference; no arbitraryceiling/foldmaskrepeat.",
+      "R42_cause_scope": "All4wholephysicalrunsqueried. TOPcrest/fanwallsreach8.4844,20004wholefacesabove4.24ceiling;6294directfoldguardwallfaces. CameraRIGHT20nearbudcourseisphysicalRIGHT(X≥54.5), wallsreach7.95459/2855facesaboveceriling/1369fold-held, noactualrailfacesorusefulrootAABBoverlap. ReportoriginalphysicalBOTTOMalsoexistsbutisnotthenearcourse. No pickedpixel→wholeinference; no arbitraryceiling/foldmaskrepeat.",
       "pre_R43_current_aliases": {
         "revision": "r42-whole-lower-source-return-readonly-preflight-r01",
         "current_candidate": {
@@ -36568,7 +36568,7 @@
         "path": "/Users/os/repos/baroque-instax-frames/quality/canted-9915-independent-current-pair-review-2026-11-30/FIRST-WHOLE-OBJECT-RESPONSE.json",
         "sha256": "59ec011a6bad46f0e2fe0be671b4107e6ca7ae399e73040b66b7b9fa9807e8c3"
       },
-      "previous_control_artifact_state_before_r52": "CanonicalR62 unchanged. SeparateR68 finite own-return skins pass bounded appearance; ONE exact two-normal native run roots former1857/2428/2762 and preserves Gray.20\u2013.36 then Black.44. Current28unrooted families all one-course; complete31/73/149 fixed comparison and feature-specific manufacturing disposition pending. Counts alone are not approval.",
+      "previous_control_artifact_state_before_r52": "CanonicalR62 unchanged. SeparateR68 finite own-return skins pass bounded appearance; ONE exact two-normal native run roots former1857/2428/2762 and preserves Gray.20–.36 then Black.44. Current28unrooted families all one-course; complete31/73/149 fixed comparison and feature-specific manufacturing disposition pending. Counts alone are not approval.",
       "latest_current_pair_independent_review": {
         "path": "/Users/os/repos/baroque-instax-frames/quality/canted-9964-fresh-independent-pair-review-2026-11-30/CURRENT-PAIR-REVIEW.json",
         "sha256": "55245e7d8f40dc88b69c3967839b10e1073a509be4fac5d6957a173552da6470"
@@ -36767,7 +36767,7 @@
         "path": "/Users/os/repos/baroque-instax-frames/quality/canted-25e495-first3-native-slab-paired-mask-plan-2026-11-30/CURRENT-SELECTED3-ASSAY-HANDOFF.json",
         "sha256": "b616e7c84933b60b16188ad4b9f3bc264217604ca0dc674dce701671ef9184c5"
       },
-      "current_selected3_finite_mask_scope": "85/100 finitephysical cases sufficient usingactualfirst3+qualifiedBACK;15subsetINCOMPLETE, notexposure. All10Front and5withdrawnLeft35 needfurtheractualnativepositive material. No3\u2192138projectionclaim.",
+      "current_selected3_finite_mask_scope": "85/100 finitephysical cases sufficient usingactualfirst3+qualifiedBACK;15subsetINCOMPLETE, notexposure. All10Front and5withdrawnLeft35 needfurtheractualnativepositive material. No3→138projectionclaim.",
       "current_native_film_mask_scope": "Exact current front and unchanged matched back,100 finite actual native viewing/physical-seat cases. Diagnostic controls separately retained; no universal optical/structural/physical claim.",
       "current_bounded_manufacturing_review": {
         "path": "/Users/os/repos/baroque-instax-frames/quality/canted-25e495-independent-native-decision-2026-11-30/CURRENT-BOUNDED-MANUFACTURING-DECISION-r02.json",
@@ -37935,7 +37935,7 @@
           "sha256": "6468227a48b750a4b75956a0a43c590e71a24dc65d662b13c351a84ea64a9180"
         },
         "status": "A091_CURRENT_NATIVE90_OF100__FIVE_GAINS_ZERO_REGRESSIONS__OUTBOARD_BASAL_OMISSION",
-        "finding": "Current actual native masking90/100, five Top20 gains and zero casewise regressions versus old85/100. All643settings unchanged; one Gray.36\u2192Black.44 transition/supportsOFF; all460actual pairedHEIGHT comparisons empty. Current39families/385bridges/234orderedparents retained. Four fixed neck samples have rooted current matches, with three nonempty old-footprint remainders retained.",
+        "finding": "Current actual native masking90/100, five Top20 gains and zero casewise regressions versus old85/100. All643settings unchanged; one Gray.36→Black.44 transition/supportsOFF; all460actual pairedHEIGHT comparisons empty. Current39families/385bridges/234orderedparents retained. Four fixed neck samples have rooted current matches, with three nonempty old-footprint remainders retained.",
         "remaining": "Ten Top15 cases retain the same small polygon even after complete79-course BACK case-ceiling proof. Two strict current source/native rays locate basal source stock ending below first MID.10, absent from actual native ink. These rays are outside the whole aperture prism, so an aperture inset cannot fix this cause. One coherent low return beneath the existing outboard rail/root is being preflighted; no new body/native or prediction promoted. Current39families and original snap/roof/native fidelity disposition still need independent qualification. No print/publication.",
         "scope": "Current development subject, bounded evidence; no manufacturing/adoption approval.",
         "current_architecture": {
@@ -38672,7 +38672,7 @@
           "sha256": "0da466917c9fbacd59d2e143695e45ffffd3dbb91e8d878b671b8c39c9b3f120"
         },
         "state": "NATIVE_SIGBUS_NO_VALID_SLICE",
-        "scope": "Prepared soleeffective walltransitionlength100%\u21920% plus explicitdeclarationmetadata; actualArachne transitionfilterstack crash18.75s. No validnativeoutput/postquery. No retry or furtherprocesssweep. Previousmin50mixedgain remainsseparateunapprovedevidence."
+        "scope": "Prepared soleeffective walltransitionlength100%→0% plus explicitdeclarationmetadata; actualArachne transitionfilterstack crash18.75s. No validnativeoutput/postquery. No retry or furtherprocesssweep. Previousmin50mixedgain remainsseparateunapprovedevidence."
       },
       "latest_local_belly_3d_preflight": {
         "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/botanical-garland/r27-min-bead-aware-local-belly-root-prospect-r01/TERMINAL-3D-PREFLIGHT-FAILURE-HANDOFF-r01.json",
@@ -38812,7 +38812,7 @@
         "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/botanical-garland/r32-native-owned-first-black-gap-short-foot-r01/native-diagnostic-r01/dense100-zigzag-process-control-r01/TERMINAL-MIXED-DENSE100-ZIGZAG-CONTROL-HANDOFF-r01.json",
         "sha256": "4efd7cb76f9965ddf3e0e44e4b878a8d6a424035bdeae90e565d9a144e2271aa"
       },
-      "dense100_scope": "Mixed process diagnostic, NOT adopted: lowtarget fixed/high5.24wall stillmissing,18/19originalcontacts; flags370\u2192340,203whole no-prior unchanged. Onebridge improves; no novelwholefootregions. +16m18s/+2.359g.",
+      "dense100_scope": "Mixed process diagnostic, NOT adopted: lowtarget fixed/high5.24wall stillmissing,18/19originalcontacts; flags370→340,203whole no-prior unchanged. Onebridge improves; no novelwholefootregions. +16m18s/+2.359g.",
       "current_high_native_family_classification": {
         "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/botanical-garland/r32-native-owned-first-black-gap-short-foot-r01/native-diagnostic-r01/dense100-zigzag-process-control-r01/high-family-through-termination-saved-r01/TERMINAL-COMPLETE-FAMILY-CLASSIFICATION-r02-CORRECTED-LABELS.json",
         "sha256": "604e7f812b59213c2732e1edcdcccf07b65ad5b923e404fe7315efd384b1f5c3"
@@ -39075,7 +39075,7 @@
         "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/botanical-garland/r26-source-approved-fitted-pair-r01/aperture-centred-room-cheap-preflight-r01/one-registered-back-r01/back.npz",
         "sha256": "38b267e7657cc98f4a5502ed4666469177c710d958a51055c2778af08dcb8bf5"
       },
-      "current_matching_back_scope": "Exact current19eb paired with366e; one spring module translatedX\u22126mm with original profile/Y/Z unchanged; full8mmpegs and3magnets. Actualbody/42queries/currentpairviews saved; no independent/native/physical approval.",
+      "current_matching_back_scope": "Exact current19eb paired with366e; one spring module translatedX−6mm with original profile/Y/Z unchanged; full8mmpegs and3magnets. Actualbody/42queries/currentpairviews saved; no independent/native/physical approval.",
       "latest_current_editable_preparation": {
         "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-19eb-prospective-streaming-editable-preparation-2026-11-30/ROOT-POSTRUN-EXACT-READBACK.json",
         "sha256": "3b84317dc64ce93e3b2e56bd6320be00eab2da220a15bb909716f95f357d7191"
@@ -39100,7 +39100,7 @@
         "path": "/Users/os/repos/baroque-instax-frames/quality/all-eight-current-underflower-architecture-audit-2026-11-30/AUDIT.json",
         "sha256": "5ced1eb49d17cf78defd1632451fd939adf03dd3b23ba6e4fa5669fa85f013f8"
       },
-      "current_underflower_scope": "Exact current5,064,764-face body: front, opposed lows, low bottom and rear;11actual planes/12proper profiles, full outer-Q-minus-newAP mat and original blind cavities separately reserved. Sampled raised profiles present; two sampled cavity roofs close above4.7mm. Nonempty0.2217687mm\u00b3 source-mat difference is not relabelled EMPTY. No all-station, mechanical, physical or print approval.",
+      "current_underflower_scope": "Exact current5,064,764-face body: front, opposed lows, low bottom and rear;11actual planes/12proper profiles, full outer-Q-minus-newAP mat and original blind cavities separately reserved. Sampled raised profiles present; two sampled cavity roofs close above4.7mm. Nonempty0.2217687mm³ source-mat difference is not relabelled EMPTY. No all-station, mechanical, physical or print approval.",
       "latest_current_pair_packet": {
         "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-19eb-current-matching-back-plan-2026-11-30/actual-pair-module-pose-v4-r01/COMPLETE-CURRENT-ACTUAL-PAIR-PACKET.json",
         "sha256": "f8058f09a6b7fe231404fe7df5bf9285e92734504414054e967bca02f263e069"
@@ -39132,7 +39132,7 @@
           "sha256": "366e971302c7238c72607a96239e5f255de8543feac56cca902b66ff6da96078"
         },
         "status": "5DBA_ARCHITECTURE_SUPPORTED__COMPLETE_CURRENT_NATIVE_CAPTURED__REMAINING_GROWING_PATHS_UNDER_REVIEW",
-        "remaining": "Current native slice captured4h20m/20.26g:157courses,1,026,119positivecommands. Strict readback confirms the source arrays, settings, heat, no support/tower roles and one Gray-to-Black transition. Flagged native families reduce171\u219288 and parents326\u2192176; complete old/current spatial comparison is running, with32multicourse families still to classify. Counts alone are not manufacturing approval. Back366e native/fit and current paired film masking remain pending; source representation differences stay recorded.",
+        "remaining": "Current native slice captured4h20m/20.26g:157courses,1,026,119positivecommands. Strict readback confirms the source arrays, settings, heat, no support/tower roles and one Gray-to-Black transition. Flagged native families reduce171→88 and parents326→176; complete old/current spatial comparison is running, with32multicourse families still to classify. Counts alone are not manufacturing approval. Back366e native/fit and current paired film masking remain pending; source representation differences stay recorded.",
         "current_native_front_bound": true,
         "older_evidence_is_control_unless_exact_hash_bound": true,
         "native_packet": {
@@ -39172,7 +39172,7 @@
         "nominal_mat_mm": 14.575811482965946,
         "geometric_image_crop_percent": 28.153895170572852,
         "stock_limit": "Nominal even-mat window only; no R26 finite all-case masking run yet.",
-        "remaining": "Current native slice captured4h20m/20.26g:157courses,1,026,119positivecommands. Strict readback confirms the source arrays, settings, heat, no support/tower roles and one Gray-to-Black transition. Flagged native families reduce171\u219288 and parents326\u2192176; complete old/current spatial comparison is running, with32multicourse families still to classify. Counts alone are not manufacturing approval. Back366e native/fit and current paired film masking remain pending; source representation differences stay recorded."
+        "remaining": "Current native slice captured4h20m/20.26g:157courses,1,026,119positivecommands. Strict readback confirms the source arrays, settings, heat, no support/tower roles and one Gray-to-Black transition. Flagged native families reduce171→88 and parents326→176; complete old/current spatial comparison is running, with32multicourse families still to classify. Counts alone are not manufacturing approval. Back366e native/fit and current paired film masking remain pending; source representation differences stay recorded."
       },
       "authoritative_current_state_r55_scope": "Retained historicalr55 checkpoint; superseded byauthoritative_current_state.",
       "authoritative_current_state": "The N4 trial adds seven small basal patches as a fourth normal volume. It reduces exposed film-border regions, but all ten previously failing low-view cases still contain residual exposure; the largest remaining test region is about 0.3194 square mm. The tested source/patches preserve the upper carving. Earlier N3 front-only manufacturing review does not qualify the changed N4 toolpaths.",
@@ -39613,8 +39613,8 @@
       },
       "historical_unadopted_trial_before_r111": {
         "status": "CURRENT_N4_PLUS_B55__SOURCE_PRESENT_NATIVE_EDGE_OMITTED__ONE_EFC_CONTROL_RELEASED",
-        "finding": "Current front/back source and native retained. All10front physical masking cases are covered. Left20 actual forward-face material covers five seat poses; five lowered poses retain four components totalling0.01029195mm\u00b2 each. Existing source material already covers all20 residual components. The actual first-layer paths omit outward material; raising the patches is unsupported. Saved complete first-layer source sections show unchanged72components/82holes with the seven patches; two patches add no material to that union.",
-        "next": "Run one controlled EFC0.15\u21920 process comparison after bounded storage is available; other636settings, four source parts/poses and color event unchanged. Then qualify current masking, HEIGHT, roots, hardware, fidelity and roles. Control is proposed, not run or approved.",
+        "finding": "Current front/back source and native retained. All10front physical masking cases are covered. Left20 actual forward-face material covers five seat poses; five lowered poses retain four components totalling0.01029195mm² each. Existing source material already covers all20 residual components. The actual first-layer paths omit outward material; raising the patches is unsupported. Saved complete first-layer source sections show unchanged72components/82holes with the seven patches; two patches add no material to that union.",
+        "next": "Run one controlled EFC0.15→0 process comparison after bounded storage is available; other636settings, four source parts/poses and color event unchanged. Then qualify current masking, HEIGHT, roots, hardware, fidelity and roles. Control is proposed, not run or approved.",
         "status_record": {
           "path": "/Users/os/repos/baroque-instax-frames/quality/underflower-architecture-current-review-2026-11-30/STATUS-r56.json",
           "sha256": "2be68f58d5cc904ae86c9fd554a240894cfe9c00337d6cfdcbc15ff6944fff89"
@@ -39667,7 +39667,7 @@
             "sha256": "a7ca08a408a6f8aea84c76b16e29ce4d11df8492a6c7e4d68750e740fda96de3"
           }
         },
-        "remaining": "Run one controlled EFC0.15\u21920 process comparison after bounded storage is available; other636settings, four source parts/poses and color event unchanged. Then qualify current masking, HEIGHT, roots, hardware, fidelity and roles. Control is proposed, not run or approved."
+        "remaining": "Run one controlled EFC0.15→0 process comparison after bounded storage is available; other636settings, four source parts/poses and color event unchanged. Then qualify current masking, HEIGHT, roots, hardware, fidelity and roles. Control is proposed, not run or approved."
       },
       "historical_primary_aliases_before_current_digital_delivery_2026_12_01": {
         "status": "CURRENT_FIVE_NORMAL_FUNCTIONAL_MASK_AND_THREE_ROLE_REVIEWS_COMPLETE__TYPED_DELIVERY_PENDING",
@@ -40193,7 +40193,7 @@
           "sha256": "cc4ab0b8347ce128cc43b79d3908cc8a221f15a44ed036c17bf394dda1059547"
         },
         "preview_label": "Actual source-mesh intended height colours; unapproved development pair.",
-        "gain": "R02 adds a local underside bevel to the trimmed back while preserving all nine front parts and the photo-bearing thickness. Neutral and intended Gray/Black views show less bulk, but the independent critic still locates an angular near-corner rear-foot cue. Cardinal mat borders are10.2mm (normal10.115\u201310.2mm); upper sculpture remains intact.",
+        "gain": "R02 adds a local underside bevel to the trimmed back while preserving all nine front parts and the photo-bearing thickness. Neutral and intended Gray/Black views show less bulk, but the independent critic still locates an angular near-corner rear-foot cue. Cardinal mat borders are10.2mm (normal10.115–10.2mm); upper sculpture remains intact.",
         "remaining": "Freeze the finite receiver neighborhood and rail entry/resumption, then one independently reviewed local body and whole photo-installed views. Keep original upper flowers, gray mat and all mechanics; the R02 back still needs its separate qualification.",
         "finding": "The photo hides the rear-holder crescent, but a separate raised front strip remains over the gray mat. Original-source comparison proves a genuine upper sculpted receiver above an inherited projected-footprint vertical return. A local 30 degree underside replacement is proposed; no corrected body exists yet."
       },
@@ -40708,7 +40708,7 @@
         "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/portrait-oval/r25-combined-architectural-contact-fused-pair-r01/first-new-native-regression-r04/REPORT.json",
         "sha256": "293e7f8dfae9ff32ca0f4fa6bf8d7d7b2765d3d7c657ef1124f4f42a8fb3cc99"
       },
-      "gain": "A new back-only trial removes the two outboard lower corner tabs; all nine front parts remain unchanged. The matched low views show improvement, but a residual angular endwall remains near the lower photo-sheet corner. These are neutral diagnostic metal/black renders, not calibrated PLA materials. Exact aperture readback gives 10.2 mm cardinal mat borders (normal width about 10.115\u201310.2 mm).",
+      "gain": "A new back-only trial removes the two outboard lower corner tabs; all nine front parts remain unchanged. The matched low views show improvement, but a residual angular endwall remains near the lower photo-sheet corner. These are neutral diagnostic metal/black renders, not calibrated PLA materials. Exact aperture readback gives 10.2 mm cardinal mat borders (normal width about 10.115–10.2 mm).",
       "latest_manufacturing_review": {
         "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-independent-manufacturing-2026-11-30/INDEPENDENT-MANUFACTURING-REVIEW.json",
         "sha256": "598be2040cd55da47284b722867f295cc7396e9bfbc518bbfcdf3005a44da052"
@@ -40780,7 +40780,7 @@
         "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/portrait-oval/r28-four-complete-source-bound-array-prospect-r01/CURRENT-HANDOFF.json",
         "sha256": "d48b2074d3b4db73b77ce753760e05e01d8580438b586b4055242eebf2516c81"
       },
-      "R28_array_scope": "Author array-only full155comparison: all1,405,122originals retained,6copies/fourparents; detached10\u21926, starts273\u2192269,0newflags, all214Bridge records identical. Independent array verification pending; no new native or machine file. R27 overbroad full-pair source label remains REVISE and no back approval is inherited.",
+      "R28_array_scope": "Author array-only full155comparison: all1,405,122originals retained,6copies/fourparents; detached10→6, starts273→269,0newflags, all214Bridge records identical. Independent array verification pending; no new native or machine file. R27 overbroad full-pair source label remains REVISE and no back approval is inherited.",
       "R28_independent_array_review": {
         "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r28-independent-array-prospect-2026-11-27/REVIEW.json",
         "sha256": "e2f7706d3799edd19d95b1a64c9241f926652521f7dfee6fef335c19f2dd4495"
@@ -40818,7 +40818,7 @@
           "reason": "Replace stale primary summary with current exact trial state; artifact references and old evidence retained.",
           "previous_primary_summary": {
             "current_artifact_state": "ExactR25literalGray/Blackparts and unchangedR20back, currentindependentart/historicalscopedPASS. All3blindroofs0loss/nominalroom+100filmclear, thin-stockstressnotallclear. Native remains held.",
-            "gain": "Current R31 back has independent bounded source/native mechanics checks satisfied. New current-pair180nominalfinitecases expose0film pixels even with expanded\u00b1.18 XYposes; all360thin stresses retained with failures.",
+            "gain": "Current R31 back has independent bounded source/native mechanics checks satisfied. New current-pair180nominalfinitecases expose0film pixels even with expanded±.18 XYposes; all360thin stresses retained with failures.",
             "remaining": "Front supports-off/ordered roof scope still unresolved; new geometry author task targets true source voids rather than command edits. Physicalstock/play/force and thin-stress masking remain unestablished."
           }
         }
@@ -40854,7 +40854,7 @@
         "nominal_cases": 180,
         "thin_p8_exposed_cases": 65,
         "thin_p0001_exposed_cases": 151,
-        "scope": "Current R31 sourceinstalled-.04 and old/newXYposes to\u00b1.18, tenviews, same unmeasured thicknessprobes. Aggregate remainsREVISE/IE due thin stresses; actual stock/play/force not measured. No whole-pair approval.",
+        "scope": "Current R31 sourceinstalled-.04 and old/newXYposes to±.18, tenviews, same unmeasured thicknessprobes. Aggregate remainsREVISE/IE due thin stresses; actual stock/play/force not measured. No whole-pair approval.",
         "handoff": {
           "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/portrait-oval/r32-current-r31-back-film-mask-r01/CURRENT-HANDOFF.json",
           "sha256": "80ac157c5e3a448eec24a2afd8eaf4a2a9a6adf7cb60cf5f7270b27458632f30"
@@ -41393,7 +41393,7 @@
         "path": "/Users/os/repos/baroque-instax-frames/quality/all-eight-current-underflower-architecture-audit-2026-11-30/AUDIT.json",
         "sha256": "5ced1eb49d17cf78defd1632451fd939adf03dd3b23ba6e4fa5669fa85f013f8"
       },
-      "current_underflower_scope": "Actual current eea213 Y4.4486 section independently checked at11 levels: required mat and raised course separately present, with open cup-side folds. Five other54034 cuts are reused only where the new return is outside their planes. Nominal mat9.9mm, nested true ellipses; same-ray widths9.90\u201310.15mm, not an exact constant-normal offset. Front image shows currenteea213 with prior1894 back; current8780 rear and opposed lows are separately bound in the pair-view handoff. No physical approval.",
+      "current_underflower_scope": "Actual current eea213 Y4.4486 section independently checked at11 levels: required mat and raised course separately present, with open cup-side folds. Five other54034 cuts are reused only where the new return is outside their planes. Nominal mat9.9mm, nested true ellipses; same-ray widths9.90–10.15mm, not an exact constant-normal offset. Front image shows currenteea213 with prior1894 back; current8780 rear and opposed lows are separately bound in the pair-view handoff. No physical approval.",
       "latest_current_native_cohort": {
         "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-2729-one-fullnormal-native-2026-11-30/COMPLETE-CURRENT-COHORT-PACKET.json",
         "sha256": "186eacedeb318c0d2c4b85a3c517124aa461e41601aac5c73f74795c1fb1d4f9"
@@ -41506,7 +41506,7 @@
         "sha256": "f373f0708245574eb68f71ab00d8b8bfae32b4a9781b2dff47b32d9ab077597e"
       },
       "authoritative_current_state_r55_scope": "Retained historicalr55 checkpoint; superseded byauthoritative_current_state.",
-      "authoritative_current_state": "R02 adds a local underside bevel to the trimmed back while preserving all nine front parts and the photo-bearing thickness. Neutral and intended Gray/Black views show less bulk, but the independent critic still locates an angular near-corner rear-foot cue. Cardinal mat borders are10.2mm (normal10.115\u201310.2mm); upper sculpture remains intact.",
+      "authoritative_current_state": "R02 adds a local underside bevel to the trimmed back while preserving all nine front parts and the photo-bearing thickness. Neutral and intended Gray/Black views show less bulk, but the independent critic still locates an angular near-corner rear-foot cue. Cardinal mat borders are10.2mm (normal10.115–10.2mm); upper sculpture remains intact.",
       "nominal_mat_mm": 10.2,
       "geometric_image_crop_percent": 26.85002,
       "stock_limit": "Currentpairedsource/nativefilmverificationpending; no oldgeometryapprovaltransfer.",
@@ -41574,7 +41574,7 @@
         "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-eea213-ap030-local-basal-return-one-front-plan-2026-11-30/COMPLETE-CURRENT72EAAF-NATIVE-FACTS-AND-ROOTS-HEIGHT-HANDOFF.json",
         "sha256": "6a7acc17f30dda2e425b826a8c5d2468aca7319a649090024da0b8fb263d0015"
       },
-      "current_artifact_state": "A new back-only trial removes the two outboard lower corner tabs; all nine front parts remain unchanged. The matched low views show improvement, but a residual angular endwall remains near the lower photo-sheet corner. These are neutral diagnostic metal/black renders, not calibrated PLA materials. Exact aperture readback gives 10.2 mm cardinal mat borders (normal width about 10.115\u201310.2 mm).",
+      "current_artifact_state": "A new back-only trial removes the two outboard lower corner tabs; all nine front parts remain unchanged. The matched low views show improvement, but a residual angular endwall remains near the lower photo-sheet corner. These are neutral diagnostic metal/black renders, not calibrated PLA materials. Exact aperture readback gives 10.2 mm cardinal mat borders (normal width about 10.115–10.2 mm).",
       "current_review_scope": "Current front has bounded architecture/sculpture/native evidence only. Full current historian/manufacturing release is pending; earlier current-named verdicts belong to their hash-bound revisions.",
       "latest_current_back_native": {
         "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-8780-one-back-0p10-native-2026-11-30/COMPLETE-CURRENT8780-BACK-NATIVE-HANDOFF.json",
@@ -41741,7 +41741,7 @@
           "sha256": "aff0b24809f9a2d58085128bf37121a2fb038f2007a44053d286d6603e17f75d"
         },
         "finding": "All41families and87completeparents now have128 conditional digital finish-risk proposals. Five initially ambiguous cases were conservatively assessed as rail-involved: later independently bed-rooted actual moulded walls preserve the complete required footprints/profile.13236 is internal stock. No located mandatory front geometry repair; onset adhesion, curl/droop/nozzle-snag uncertainty retained. This is not wholepair manufacturing approval.",
-        "next": "Execute frozen exactR06/R02 pair metadata\u2192allHEIGHT/room\u2192complete nativehardware\u2192fixed180mask stages, then independent wholepair manufacturing/historical/sculptural reconciliation and typedpackage.",
+        "next": "Execute frozen exactR06/R02 pair metadata→allHEIGHT/room→complete nativehardware→fixed180mask stages, then independent wholepair manufacturing/historical/sculptural reconciliation and typedpackage.",
         "adopted": false,
         "print_authorized": false,
         "publication_authorized": false,
@@ -42043,7 +42043,7 @@
       },
       "current_native_qualification_progress_2026_12_01": {
         "finding": "All41families and87completeparents now have128 conditional digital finish-risk proposals. Five initially ambiguous cases were conservatively assessed as rail-involved: later independently bed-rooted actual moulded walls preserve the complete required footprints/profile.13236 is internal stock. No located mandatory front geometry repair; onset adhesion, curl/droop/nozzle-snag uncertainty retained. This is not wholepair manufacturing approval.",
-        "remaining": "Execute frozen exactR06/R02 pair metadata\u2192allHEIGHT/room\u2192complete nativehardware\u2192fixed180mask stages, then independent wholepair manufacturing/historical/sculptural reconciliation and typedpackage.",
+        "remaining": "Execute frozen exactR06/R02 pair metadata→allHEIGHT/room→complete nativehardware→fixed180mask stages, then independent wholepair manufacturing/historical/sculptural reconciliation and typedpackage.",
         "current_native_packet": {
           "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-ten-normal-fvsoff-native-2026-12-01/FROZEN-EXACT-R06-TEN-NORMAL-FVSOFF-NATIVE-HANDOFF.json",
           "sha256": "e33a84253842a372371294c1b031483b700727e361de195ae877c8512d4f135b"
@@ -42181,7 +42181,7 @@
           "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r04-independent-whole-appearance-2026-12-01/FROZEN-HANDOFF.json",
           "sha256": "2eeb1231f0ef21d1afd43f628a659421e36e2e10a04948da3dfe7ad5855413e0"
         },
-        "finding": "The extra black mat line is removed in R04; actual installed front/opposed low previews preserve the moulded rim and full upper flowers. Current153-course capture retains42unrooted families/43flags/90starts. Five low local-underside families have source necks only0.057\u20130.084mm wide against a0.357mm native bead. The two sustained growers belong to that earlier underside cut, not the mat-line correction. Sixteen other cases have preceding source bead-fit but missing actual native ink; the complete literal Gcode physical heights match all1,407,137 canonical commands.",
+        "finding": "The extra black mat line is removed in R04; actual installed front/opposed low previews preserve the moulded rim and full upper flowers. Current153-course capture retains42unrooted families/43flags/90starts. Five low local-underside families have source necks only0.057–0.084mm wide against a0.357mm native bead. The two sustained growers belong to that earlier underside cut, not the mat-line correction. Sixteen other cases have preceding source bead-fit but missing actual native ink; the complete literal Gcode physical heights match all1,407,137 canonical commands.",
         "next": "Resolve one coherent hidden underside root skin for the five local families and explain source-to-native omissions before changing upper sculpture. Current pair HEIGHT/masking/socket/roof/hardware and independent manufacturing remain pending.",
         "adopted": false,
         "print_authorized": false,
@@ -42225,7 +42225,7 @@
         },
         "handoff": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/portrait-oval/r40-grouped-anatomical-midrib-landing-batch-r01/AUTHOR-CURRENT-R40-BATCH-HANDOFF.json",
         "handoff_sha256": "27872d612f4cc6d78f625483bf3454375293058e073ba119d45a1eccfca807a1",
-        "current_artifact_state": "A new back-only trial removes the two outboard lower corner tabs; all nine front parts remain unchanged. The matched low views show improvement, but a residual angular endwall remains near the lower photo-sheet corner. These are neutral diagnostic metal/black renders, not calibrated PLA materials. Exact aperture readback gives 10.2 mm cardinal mat borders (normal width about 10.115\u201310.2 mm).",
+        "current_artifact_state": "A new back-only trial removes the two outboard lower corner tabs; all nine front parts remain unchanged. The matched low views show improvement, but a residual angular endwall remains near the lower photo-sheet corner. These are neutral diagnostic metal/black renders, not calibrated PLA materials. Exact aperture readback gives 10.2 mm cardinal mat borders (normal width about 10.115–10.2 mm).",
         "remaining": "Resolve the residual end-wall/bearing pad without cutting the photo room or thinning working snaps. New back needs current appearance, film masking, insertion and native checks; prior 180-case masking applied to the old 8780 back and is not approval of this trial. Final historian calibration/handoff and physical validation remain pending."
       },
       "current_digital_handoff": {
@@ -42375,7 +42375,7 @@
   "factory_storage_cleanup_current": {
     "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/storage/APFS-COW-BYTE-IDENTICAL-CONSOLIDATION-2026-11-27-r02.json",
     "sha256": "e241a8d85d43949a804e25dc001d85e3a42fc158aa3eedba61a9ce189f63cede",
-    "scope": "683byte-identical regular artifactpaths APFS-copy-on-write shared, allpaths/bytes retained; logical14.994GB deduplicated, observed diskfree9.6Gi\u219213Gi, not a14.994GB physicalfree claim."
+    "scope": "683byte-identical regular artifactpaths APFS-copy-on-write shared, allpaths/bytes retained; logical14.994GB deduplicated, observed diskfree9.6Gi→13Gi, not a14.994GB physicalfree claim."
   },
   "experimental_material_union_helper": {
     "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/material-union-source-probe-r02/PACKET.json",
@@ -42812,7 +42812,7 @@
     "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_single_body_project.py",
     "sha256": "9df74be78be8b3d59b8b34e3bbe0c1510872564cc4a5cb1bb7025247c2383682"
   },
-  "reusable_single_full_normal_height_project_scope": "Four author controls; exact R44 complete normal prepared and one native diagnostic finished.150courses, one Gray\u2192Black event,3detached/249flags vs prior2/241. No overall manufacturing approval or production adoption.",
+  "reusable_single_full_normal_height_project_scope": "Four author controls; exact R44 complete normal prepared and one native diagnostic finished.150courses, one Gray→Black event,3detached/249flags vs prior2/241. No overall manufacturing approval or production adoption.",
   "latest_transparent_text_evidence_cleanup_r03": {
     "path": "/Users/os/repos/baroque-instax-frames/workflows/frame-factory/storage/APFS-TRANSPARENT-TEXT-EVIDENCE-COMPRESSION-2026-11-27-r03.json",
     "sha256": "6aa2f81a56823f3e28cbe3878b8358d8d5c14426d7f21edfcd53916621180cf8"
@@ -42858,7 +42858,7 @@
     "path": "/Users/os/repos/baroque-instax-frames/source/frame_native_screen_delta.py",
     "sha256": "be645732067b4635210817eb40bece34d55691b41292ddfbb937925f7d2bb075"
   },
-  "experimental_screen_delta_scope": "Threeauthorcorrespondence controls pass; actualCushionR52\u2192R56 allrecords/fullcurrentparents exercised. No semantic safety or independenthelper approval.",
+  "experimental_screen_delta_scope": "Threeauthorcorrespondence controls pass; actualCushionR52→R56 allrecords/fullcurrentparents exercised. No semantic safety or independenthelper approval.",
   "latest_local_branch_retirement_lesson": {
     "report": {
       "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/canted-octagon/r32-source-retained-local-bedspine-preflight-r01/CURRENT-NATIVE-REGRESSION-SUMMARY.json",
@@ -42898,7 +42898,7 @@
       "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r58-current-source-assisted-historian-2026-11-28/ROOT-WHOLE-STYLE-BOUNDED-SCORE.json",
       "sha256": "38a8f77413618aac21e38e4be973edbca34a96b5eeb35ffab0fc65bd4a508567"
     },
-    "scope": "Seven architectural distinctions defensible for this reviewer only. Exact current R58 bounded H01\u2013H08 PASS; full3D hybrid/source-transfer qualification remains IE. No print/physical/current manufacturing approval.",
+    "scope": "Seven architectural distinctions defensible for this reviewer only. Exact current R58 bounded H01–H08 PASS; full3D hybrid/source-transfer qualification remains IE. No print/physical/current manufacturing approval.",
     "qualification_supplement": {
       "path": "/Users/os/repos/baroque-instax-frames/quality/cushion-r58-current-source-assisted-historian-2026-11-28/QUALIFICATION-SUPPLEMENT.json",
       "sha256": "0791bef346c78a540e02ba4459eec0f49bd2ea0bffd02f166d8dd661e860bcaa"
@@ -42979,7 +42979,7 @@
     "path": "/Users/os/repos/baroque-instax-frames/quality/native-full-slab-mask-independent-review-2026-11-28/INDEPENDENT-SOUNDNESS-REVIEW.json",
     "sha256": "a6e5c9bb5df967c6307cb4dd345292a79447b67b256f7bad6f9a0141fddf0264"
   },
-  "native_full_slab_mask_scope": "One run terminal436.43s/1.554GB/85.81MB. Front+Bottom20 nominal20/100 empty; Top20 invalid affine ringgroup53 caused stop. Originalvalid ring2vertices7.1e\u221215 apart merged byprojection; exactcardinal zeros do not fix. Full100scope unavailable; no physical exposure inference. NewXY-firstbadgroup control PASS, full boundedmethod notrun.",
+  "native_full_slab_mask_scope": "One run terminal436.43s/1.554GB/85.81MB. Front+Bottom20 nominal20/100 empty; Top20 invalid affine ringgroup53 caused stop. Originalvalid ring2vertices7.1e−15 apart merged byprojection; exactcardinal zeros do not fix. Full100scope unavailable; no physical exposure inference. NewXY-firstbadgroup control PASS, full boundedmethod notrun.",
   "any_style_execution_lessons": "Stage1style-specific inspected research/concepts/reviewedmaster; Stage2configuredmatchingpair and currentevidence. Commonplatformmustpassadverseconfigcontrols, finalunionmechanicalguards, physicalposevalidation, fixedregressionfixtures. Stylearchitecture/motifs/rootsandreviewsremainperdesign. Notunattendedarbitrarymeshconversion.",
   "current_quality_interpretation": {
     "path": "/Users/os/repos/baroque-instax-frames/docs/FRAME-QUALITY-GATES.md",
@@ -43348,7 +43348,7 @@
       "path": "/Users/os/repos/baroque-instax-frames/quality/pair-evidence-binder-independent-technical-review-2026-11-28/CURRENT-CRITERIA-r02.json",
       "sha256": "4325d173545cea5e05a670e66ea45dae196b4ca7858b903cfa52173c233363bc"
     },
-    "scope": "Binder/preparedtemplates and current-output renderer\u2192coverage route independently boundedPASS after split-panel/pose-lineage fixes. ActualnewFloral front206b/back517928 yielded5views and0exposure in300finiteopticalcases. Native/seat/backqualification pending; no newpair/historical/sculptural/manufacturingapproval inherited.",
+    "scope": "Binder/preparedtemplates and current-output renderer→coverage route independently boundedPASS after split-panel/pose-lineage fixes. ActualnewFloral front206b/back517928 yielded5views and0exposure in300finiteopticalcases. Native/seat/backqualification pending; no newpair/historical/sculptural/manufacturingapproval inherited.",
     "actual_execution": {
       "path": "/Users/os/repos/baroque-instax-frames/quality/pair-evidence-actual-execution-2026-11-28/ACTUAL-EXECUTION-AUTHOR-HANDOFF-r02.json",
       "sha256": "988e126ca5ff673d179497eb61da4987a0aedbbc2f2f53834110220b20d8b81d"
@@ -44071,8 +44071,15 @@
     "path": "/Users/os/repos/baroque-instax-frames/docs/history/FRAME-FACTORY-QUICKSTART-BEFORE-RELEASE-SYNC-2026-12-01.md",
     "sha256": "bc1f9fc8f3616753423ed4939e872cf9a95b82932e19422cc62ba462091e7157"
   },
-  "current_publication_readiness": {
+  "historical_pre_distribution_readiness": {
     "path": "/Users/os/repos/baroque-instax-frames/publishing/RENEWAL-RELEASE-READINESS-2026-12-01.json",
     "sha256": "dc2e5f4ee13f012250d4f3550dc365bb63fb492114a966540fee7caaa045b94e"
-  }
+  },
+  "current_publication_record": {
+    "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.1/PUBLICATION.json",
+    "sha256": "331d200be4a1cc19624632b5fdadaf5994628397887ba6eb623261e1af501fe6"
+  },
+  "experimental_distribution_authorized": true,
+  "experimental_distribution_status": "GITHUB_PAGES_PRINTABLES_PUBLIC__MAKERWORLD_VERIFYING",
+  "publication_authorization_scope": "December 1 coordinated experimental distribution; publication_authorized=false retains the separate formal physically validated production/publication gate, not a denial of this prerelease instruction."
 }

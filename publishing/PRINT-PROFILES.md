@@ -1,3 +1,11 @@
+# Current renewed raw projects and legacy app profiles
+
+Updated December 1, 2026. **v0.4.0-rc.1 provides sixteen separate editable projects, not eight new Handy/app profiles.** All renewed pairs have scoped digital reviews and zero physical validations. Use the [versioned prerelease](https://github.com/obartra/baroque-instax-frames/releases/tag/v0.4.0-rc.1), each matching current back, and the [current printing guide](../docs/PRINTING.md). Re-slice for the actual printer and material.
+
+The existing Botanical app profile has been relabeled **LEGACY v0.2.0 Botanical Garland · original 2 plates**; its model/settings were not replaced. New app profiles require matching physical results and photographs. No new profile is represented as physically tested. The table and rebuild commands below are retained v0.3.0 history and must not be used to package the renewed collection. Use the [current release exporter](v0.4.0-rc.1/README.md).
+
+## Retained v0.3.0 profile history
+
 # MakerWorld profiles and current raw projects
 
 Updated 2026-11-20 for v0.3.0. All eight current editable two-color projects are included in the [release pack](https://github.com/obartra/baroque-instax-frames/releases/download/v0.3.0/Floral-Instax-Frames-v0.3.0-Two-Color-P2S.zip). Each contains two plates, previews, gray-mat slot 1 and black-ornament/back slot 2. Colors are examples.

@@ -1,8 +1,8 @@
 # Coordinated release checklist
 
 Digital design completion, physical acceptance and public release are different
-states. Current renewed pairs are local digital candidates; the live product is
-still v0.3.0. This checklist authorizes no upload, deployment or print.
+states. Current v0.4.0-rc.1 distribution is explicitly experimental; see the
+[publication record](../publishing/STATUS.md). Physical qualification remains pending. This checklist authorizes no upload, deployment or print.
 
 1. **Close qualification honestly.** Check the exact current formal manifests
    for prototype/publication eligibility. Keep conditional native start/bridge
