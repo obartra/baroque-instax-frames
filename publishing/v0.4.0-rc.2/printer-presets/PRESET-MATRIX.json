@@ -1,0 +1,106 @@
+{
+  "release": "v0.4.0-rc.2",
+  "scope": "Process-only adapters. Select official machine/filament profiles; do not reuse P2S startup Gcode.",
+  "profiles": [
+    {
+      "printer": "Bambu Lab P1S 0.4 nozzle",
+      "role": "Front",
+      "file": "P1S-Front-0.08.json",
+      "sha256": "1b0192a8f6ff09ee5bf30a9faf35b2b22041466f51672c98d09aa4f569620727",
+      "inherits": "0.08mm High Quality @BBL X1C",
+      "vendor_reference": "/Applications/BambuStudio.app/Contents/Resources/profiles/BBL/process/0.08mm High Quality @BBL X1C.json",
+      "vendor_sha256": "72f3bf31399f9f15d59d7200e854f5eb17a304729fa74d67d39357e933fc444c",
+      "qualification": "process adapter only; not model-specific native toolpath or physical validation"
+    },
+    {
+      "printer": "Bambu Lab P1S 0.4 nozzle",
+      "role": "Back",
+      "file": "P1S-Back-0.20.json",
+      "sha256": "af653867dd65cd14e11dc20118c5b89c9ab589f70fa9e606ebeed934a9011360",
+      "inherits": "0.20mm Standard @BBL X1C",
+      "vendor_reference": "/Applications/BambuStudio.app/Contents/Resources/profiles/BBL/process/0.20mm Standard @BBL X1C.json",
+      "vendor_sha256": "bb9db480178f9cfb0145388fbf972da397ab4e9b74663232467e5b8344e01900",
+      "qualification": "process adapter only; not model-specific native toolpath or physical validation"
+    },
+    {
+      "printer": "Bambu Lab P1P 0.4 nozzle",
+      "role": "Front",
+      "file": "P1P-Front-0.08.json",
+      "sha256": "e804b1525d451e39ceb8ac72531f90a862fa81205e09cecf1deffa53d1d0b6cd",
+      "inherits": "0.08mm High Quality @BBL P1P",
+      "vendor_reference": "/Applications/BambuStudio.app/Contents/Resources/profiles/BBL/process/0.08mm High Quality @BBL P1P.json",
+      "vendor_sha256": "a058d33b3b5c46179e02266fe34ebba5f02a6d08b5b899a978277a09771dc99a",
+      "qualification": "process adapter only; not model-specific native toolpath or physical validation"
+    },
+    {
+      "printer": "Bambu Lab P1P 0.4 nozzle",
+      "role": "Back",
+      "file": "P1P-Back-0.20.json",
+      "sha256": "8c7b0dc7c50e6223f1a3b82f840bc1f01af2784a55e80d6666bfbcafcd1001fa",
+      "inherits": "0.20mm Standard @BBL P1P",
+      "vendor_reference": "/Applications/BambuStudio.app/Contents/Resources/profiles/BBL/process/0.20mm Standard @BBL P1P.json",
+      "vendor_sha256": "14d6ff561c2ba760faa19956c44170d3d0f04e2901a9677f62afc91243110dd9",
+      "qualification": "process adapter only; not model-specific native toolpath or physical validation"
+    },
+    {
+      "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+      "role": "Front",
+      "file": "X1C-Front-0.08.json",
+      "sha256": "186eaea4444c06bccf7ddaf1d1996323d778c959f89b6c7d75006c946624d817",
+      "inherits": "0.08mm High Quality @BBL X1C",
+      "vendor_reference": "/Applications/BambuStudio.app/Contents/Resources/profiles/BBL/process/0.08mm High Quality @BBL X1C.json",
+      "vendor_sha256": "72f3bf31399f9f15d59d7200e854f5eb17a304729fa74d67d39357e933fc444c",
+      "qualification": "process adapter only; not model-specific native toolpath or physical validation"
+    },
+    {
+      "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+      "role": "Back",
+      "file": "X1C-Back-0.20.json",
+      "sha256": "8e7e6bdd12d81bb385cacb64bc50e84acdc0abf11a151be6a983f3f4eb22d934",
+      "inherits": "0.20mm Standard @BBL X1C",
+      "vendor_reference": "/Applications/BambuStudio.app/Contents/Resources/profiles/BBL/process/0.20mm Standard @BBL X1C.json",
+      "vendor_sha256": "bb9db480178f9cfb0145388fbf972da397ab4e9b74663232467e5b8344e01900",
+      "qualification": "process adapter only; not model-specific native toolpath or physical validation"
+    },
+    {
+      "printer": "Bambu Lab A1 0.4 nozzle",
+      "role": "Front",
+      "file": "A1-Front-0.08.json",
+      "sha256": "cc77f3039095dc4cac4df66e65c31d15a5e4f35b61a6fed3b25281f7a9f0ea6f",
+      "inherits": "0.08mm High Quality @BBL A1",
+      "vendor_reference": "/Applications/BambuStudio.app/Contents/Resources/profiles/BBL/process/0.08mm High Quality @BBL A1.json",
+      "vendor_sha256": "42e5fe19b966c17d309b7100b80ba2bb2ac906025707e3b2ef6150429b441765",
+      "qualification": "process adapter only; not model-specific native toolpath or physical validation"
+    },
+    {
+      "printer": "Bambu Lab A1 0.4 nozzle",
+      "role": "Back",
+      "file": "A1-Back-0.20.json",
+      "sha256": "ca80718642e771bbf2c3a01ddb2f18e372677134f9fa8aa494a6e42d3722ebad",
+      "inherits": "0.20mm Standard @BBL A1",
+      "vendor_reference": "/Applications/BambuStudio.app/Contents/Resources/profiles/BBL/process/0.20mm Standard @BBL A1.json",
+      "vendor_sha256": "93f6d4b41f3316054dbe0ce0aacc904f50395aae8126d50b379cf3262d73117e",
+      "qualification": "process adapter only; not model-specific native toolpath or physical validation"
+    },
+    {
+      "printer": "Bambu Lab A1 mini 0.4 nozzle",
+      "role": "Front",
+      "file": "A1-mini-Front-0.08.json",
+      "sha256": "5f72febb0399d8f6002136dfe7cfc6460f462493b471d42442916e5285062674",
+      "inherits": "0.08mm High Quality @BBL A1M",
+      "vendor_reference": "/Applications/BambuStudio.app/Contents/Resources/profiles/BBL/process/0.08mm High Quality @BBL A1M.json",
+      "vendor_sha256": "9970e09af0660da3fc7db4dfde18b5d5d996d3e625bb1cb1ea146ce93a232ef8",
+      "qualification": "process adapter only; not model-specific native toolpath or physical validation"
+    },
+    {
+      "printer": "Bambu Lab A1 mini 0.4 nozzle",
+      "role": "Back",
+      "file": "A1-mini-Back-0.20.json",
+      "sha256": "3a8577a9e5b473e5d2b96a92e01202a2e6ee6d36597c4f7e5f37def770e0e13a",
+      "inherits": "0.20mm Standard @BBL A1M",
+      "vendor_reference": "/Applications/BambuStudio.app/Contents/Resources/profiles/BBL/process/0.20mm Standard @BBL A1M.json",
+      "vendor_sha256": "63ec2011ff43a0eb639bc550688f16a02dc4c90746d20313748eb19e7d5fb273",
+      "qualification": "process adapter only; not model-specific native toolpath or physical validation"
+    }
+  ]
+}

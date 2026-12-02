@@ -1,0 +1,943 @@
+{
+  "scope": "Eight exact existing fronts preserved. Matching back-only repairs pass independent source/native loading and recorded changed-topface masking checks. No new whole-front/pair production or physical qualification; no print/publication dispatch.",
+  "status": "EIGHT_BACK_REPAIRS_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+  "designs": [
+    {
+      "design_id": "acanthus-gallery",
+      "status": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "front": {
+        "freeze_manifest": {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/EXISTING-EIGHT-FRONTS-FREEZE.json",
+          "sha256": "a220e362867484bd88d38d025169a0bbafabfd08c4be0af4b311bb67a48724ff",
+          "bytes": 67060
+        },
+        "design_id": "acanthus-gallery",
+        "unchanged": true,
+        "project": {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/native-one-trial-r01/Process-Trial-Sliced-UNAPPROVED.3mf",
+          "sha256": "b8f41f85761e1ffd025a1501d2f3a06dee0a089744b669858ea928cd21794b00",
+          "bytes": 25139659,
+          "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/acanthus-gallery/Front-Existing.3mf",
+          "front_geometry_changed": false
+        }
+      },
+      "back_editable": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/acanthus-gallery/Back-Editable.3mf",
+        "sha256": "06767d6f02f2ec99a0576966c1a4cf73fbec7a62a3ec1b01b04197b55f83756e",
+        "bytes": 770946
+      },
+      "back_sliced": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/acanthus-gallery/Back-Sliced.3mf",
+        "sha256": "84f6d2c187dcb3d23c77943c2a488ee03a8486b462fe1c9112a6bf760074c3e1",
+        "bytes": 1075141
+      },
+      "back_source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/acanthus-gallery.npz",
+        "sha256": "312b61e7bccb3318a5ce1a07934d0efc099d6ddb0ffad6608118c265a6ff4859",
+        "bytes": 517685
+      },
+      "source_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -0.04
+      ],
+      "print_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -3.64
+      ],
+      "parts": [
+        {
+          "role": "normal_part",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/acanthus-gallery.npz",
+            "sha256": "312b61e7bccb3318a5ce1a07934d0efc099d6ddb0ffad6608118c265a6ff4859",
+            "bytes": 517685
+          }
+        }
+      ],
+      "entry_side": "left",
+      "snap_count": 2,
+      "mechanism": "permanently glued back; photo slides in/out without removing back",
+      "back_print_time": "26m 30s",
+      "back_filament_grams": 5.31,
+      "embedded_gcode_sha256": "4a38e3663504211dd8a4544a11fbc100aa65d8422dbc08ac5ba0095e61498e29",
+      "native_engine_result": {
+        "design_id": "acanthus-gallery",
+        "returncode": 0,
+        "seconds": 1.104109,
+        "argv": [
+          "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+          "--slice",
+          "0",
+          "--orient",
+          "0",
+          "--arrange",
+          "0",
+          "--outputdir",
+          "/Volumes/FrameFactoryQualificationRAM/repaired-back-native-inputs-r01/acanthus-gallery/native",
+          "--export-3mf",
+          "acanthus-gallery-Repaired-Slide-In-Back-Sliced-DIAGNOSTIC.3mf",
+          "/Volumes/FrameFactoryQualificationRAM/repaired-back-native-inputs-r01/acanthus-gallery/acanthus-gallery-Repaired-Slide-In-Back-Editable-DIAGNOSTIC.3mf"
+        ],
+        "peak_new_allocated_bytes": 2330624,
+        "peak_global_owned_bytes": 344842240,
+        "minimum_RAM_free_bytes": 179392512,
+        "input_sha256": "06767d6f02f2ec99a0576966c1a4cf73fbec7a62a3ec1b01b04197b55f83756e",
+        "print_started": false
+      },
+      "physical_validation": false,
+      "print_started": false,
+      "independent_native_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/acanthus-gallery/REVIEW.json",
+        "sha256": "66a51c7edb15c417c8a16b13b48bfec6fded317256f18c11ee234fe4f4f8255d",
+        "bytes": 12774
+      },
+      "front_geometry_changed": false,
+      "native_reproduction": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-reproduction/acanthus-gallery",
+      "bounded_changed_topface_check": {
+        "design_id": "acanthus-gallery",
+        "status": "PASS_BOUNDED_CHANGED_TOPFACE_NO_REGRESSION",
+        "covered_rows": 100,
+        "domain_rows": 100,
+        "basis": "freshsourceplanes100"
+      },
+      "remaining": "Physical insertion/removal, spring/retention, glue strength and surface-finish acceptance; frozen front unchanged."
+    },
+    {
+      "design_id": "landscape-oval",
+      "status": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "front": {
+        "freeze_manifest": {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/EXISTING-EIGHT-FRONTS-FREEZE.json",
+          "sha256": "a220e362867484bd88d38d025169a0bbafabfd08c4be0af4b311bb67a48724ff",
+          "bytes": 67060
+        },
+        "design_id": "landscape-oval",
+        "unchanged": true,
+        "project": {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Landscape-Oval-Existing-Front-Editable.3mf",
+          "sha256": "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360",
+          "bytes": 37889805,
+          "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/landscape-oval/Front-Existing.3mf",
+          "front_geometry_changed": false
+        }
+      },
+      "back_editable": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/landscape-oval/Back-Editable.3mf",
+        "sha256": "96d65a0d99e7c7cf07dab4c2bcc8ba8664781a1e6f57a31124de39c48fcb8216",
+        "bytes": 960271
+      },
+      "back_sliced": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/landscape-oval/Back-Sliced.3mf",
+        "sha256": "99599601dc8f7e8345f2f874e8f5f71e9897ac9092d112fe144f36eb5a52fbbe",
+        "bytes": 1235360
+      },
+      "back_source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/landscape-oval.npz",
+        "sha256": "db741fdbc0f3d9dc704277f67ebbcb4b73ac32fe370d888b6c68bd22b259ecc5",
+        "bytes": 659488
+      },
+      "source_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -0.04
+      ],
+      "print_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -3.64
+      ],
+      "parts": [
+        {
+          "role": "normal_part",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/landscape-oval.npz",
+            "sha256": "db741fdbc0f3d9dc704277f67ebbcb4b73ac32fe370d888b6c68bd22b259ecc5",
+            "bytes": 659488
+          }
+        }
+      ],
+      "entry_side": "left",
+      "snap_count": 3,
+      "mechanism": "permanently glued back; photo slides in/out without removing back",
+      "back_print_time": "26m 21s",
+      "back_filament_grams": 4.92,
+      "embedded_gcode_sha256": "50d49f4cf068005517f7a5727a946045c23990739f9b0b5a75052490bff43e1a",
+      "native_engine_result": {
+        "design_id": "landscape-oval",
+        "returncode": 0,
+        "seconds": 1.4540437080000002,
+        "argv": [
+          "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+          "--slice",
+          "0",
+          "--orient",
+          "0",
+          "--arrange",
+          "0",
+          "--outputdir",
+          "/Volumes/FrameFactoryQualificationRAM/repaired-back-native-inputs-r01/landscape-oval/native",
+          "--export-3mf",
+          "landscape-oval-Repaired-Slide-In-Back-Sliced-DIAGNOSTIC.3mf",
+          "/Volumes/FrameFactoryQualificationRAM/repaired-back-native-inputs-r01/landscape-oval/landscape-oval-Repaired-Slide-In-Back-Editable-DIAGNOSTIC.3mf"
+        ],
+        "peak_new_allocated_bytes": 2617344,
+        "peak_global_owned_bytes": 338907136,
+        "minimum_RAM_free_bytes": 185339904,
+        "input_sha256": "96d65a0d99e7c7cf07dab4c2bcc8ba8664781a1e6f57a31124de39c48fcb8216",
+        "print_started": false
+      },
+      "physical_validation": false,
+      "print_started": false,
+      "independent_native_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/landscape-oval/REVIEW.json",
+        "sha256": "64097b51b6bff7d4b54031b3567b1aaeb589b472f11f1d8c4f6060b70416c909",
+        "bytes": 13884
+      },
+      "front_geometry_changed": false,
+      "native_reproduction": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-reproduction/landscape-oval",
+      "bounded_changed_topface_check": {
+        "design_id": "landscape-oval",
+        "status": "PASS_BOUNDED_CHANGED_TOPFACE_NO_REGRESSION",
+        "covered_rows": 100,
+        "domain_rows": 100,
+        "basis": "freshsourceplanes100"
+      },
+      "remaining": "Physical insertion/removal, spring/retention, glue strength and surface-finish acceptance; frozen front unchanged."
+    },
+    {
+      "design_id": "floral-corners",
+      "status": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "front": {
+        "freeze_manifest": {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/EXISTING-EIGHT-FRONTS-FREEZE.json",
+          "sha256": "a220e362867484bd88d38d025169a0bbafabfd08c4be0af4b311bb67a48724ff",
+          "bytes": 67060
+        },
+        "design_id": "floral-corners",
+        "unchanged": true,
+        "project": {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/Process-Trial-Editable-UNAPPROVED.3mf",
+          "sha256": "4ee165cb54ed359e184d3d9417fabe4d8bea65368b15dc33d153006a12af11c4",
+          "bytes": 27131277,
+          "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/floral-corners/Front-Existing.3mf",
+          "front_geometry_changed": false
+        }
+      },
+      "back_editable": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/floral-corners/Back-Editable.3mf",
+        "sha256": "6e664f0b02d116534f5c1f338e95f40e9b927a00f4716ef8d312766089e3fecb",
+        "bytes": 813975
+      },
+      "back_sliced": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/floral-corners/Back-Sliced.3mf",
+        "sha256": "8fea5aad41789169eccc4787bcca61599c95243a2983a465c3668b7077f9beda",
+        "bytes": 1091430
+      },
+      "back_source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/floral-corners.npz",
+        "sha256": "fe479bb545b81854eeee6929b0218587ea49e0fbaafea19b64ce82f0618c46e4",
+        "bytes": 542373
+      },
+      "source_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "print_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -3.6
+      ],
+      "parts": [
+        {
+          "role": "normal_part",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/floral-corners.npz",
+            "sha256": "fe479bb545b81854eeee6929b0218587ea49e0fbaafea19b64ce82f0618c46e4",
+            "bytes": 542373
+          }
+        }
+      ],
+      "entry_side": "left",
+      "snap_count": 3,
+      "mechanism": "permanently glued back; photo slides in/out without removing back",
+      "back_print_time": "26m 51s",
+      "back_filament_grams": 5.45,
+      "embedded_gcode_sha256": "615f75185805f1070835d9286a13caef98a26eecb3b4fe5c25e3e7add679b06b",
+      "native_engine_result": {
+        "design_id": "floral-corners",
+        "returncode": 0,
+        "seconds": 1.102828875,
+        "argv": [
+          "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+          "--slice",
+          "0",
+          "--orient",
+          "0",
+          "--arrange",
+          "0",
+          "--outputdir",
+          "/Volumes/FrameFactoryQualificationRAM/repaired-back-native-inputs-r01/floral-corners/native",
+          "--export-3mf",
+          "floral-corners-Repaired-Slide-In-Back-Sliced-DIAGNOSTIC.3mf",
+          "/Volumes/FrameFactoryQualificationRAM/repaired-back-native-inputs-r01/floral-corners/floral-corners-Repaired-Slide-In-Back-Editable-DIAGNOSTIC.3mf"
+        ],
+        "peak_new_allocated_bytes": 2699264,
+        "peak_global_owned_bytes": 349003776,
+        "minimum_RAM_free_bytes": 175243264,
+        "input_sha256": "6e664f0b02d116534f5c1f338e95f40e9b927a00f4716ef8d312766089e3fecb",
+        "print_started": false
+      },
+      "physical_validation": false,
+      "print_started": false,
+      "independent_native_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/floral-corners/REVIEW.json",
+        "sha256": "400639b56f4fb1e048ed0e8577bab8fb6156f12f0c5edc792910d36cb2792672",
+        "bytes": 13221
+      },
+      "front_geometry_changed": false,
+      "native_reproduction": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-reproduction/floral-corners",
+      "bounded_changed_topface_check": {
+        "design_id": "floral-corners",
+        "status": "PASS_BOUNDED_CHANGED_TOPFACE_NO_REGRESSION",
+        "covered_rows": 100,
+        "domain_rows": 100,
+        "basis": "freshsourceplanes_plus_localfulltriangles_retainedbackwhere_needed"
+      },
+      "remaining": "Physical insertion/removal, spring/retention, glue strength and surface-finish acceptance; frozen front unchanged."
+    },
+    {
+      "design_id": "canted-octagon",
+      "status": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "front": {
+        "freeze_manifest": {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/EXISTING-EIGHT-FRONTS-FREEZE.json",
+          "sha256": "a220e362867484bd88d38d025169a0bbafabfd08c4be0af4b311bb67a48724ff",
+          "bytes": 67060
+        },
+        "design_id": "canted-octagon",
+        "unchanged": true,
+        "project": {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-normal-compact-editable-reconstruction-2026-12-01/preparation/Exact-Positive-Volumes-Editable-UNAPPROVED.3mf",
+          "sha256": "8adfc51dd753e87d0875708a609cf59e2bb142ce169932bb6a1666f8cc8be7a3",
+          "bytes": 15850831,
+          "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Front-Existing.3mf",
+          "front_geometry_changed": false
+        }
+      },
+      "back_editable": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Back-Editable.3mf",
+        "sha256": "d9630cddc2009fb4ff860261f21582161e038e0853f327ed1fdc52145de818bf",
+        "bytes": 991285
+      },
+      "back_sliced": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Back-Sliced.3mf",
+        "sha256": "13c882c60614cbd13204519a885f092ac7aba57ada366c7900cb794ecf9d64e8",
+        "bytes": 1151932
+      },
+      "back_source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/canted-octagon.npz",
+        "sha256": "6f06009484a44615dbeb419833fa3f3811ed3f96af123c46b30ce300830364f6",
+        "bytes": 654927
+      },
+      "source_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "print_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -3.6
+      ],
+      "parts": [
+        {
+          "role": "normal_part",
+          "id": 1,
+          "name": "canted-octagon-Repaired-Slide-In-Back-r04",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/canted-octagon.npz",
+            "sha256": "6f06009484a44615dbeb419833fa3f3811ed3f96af123c46b30ce300830364f6",
+            "bytes": 654927
+          }
+        },
+        {
+          "role": "normal_part",
+          "id": 2,
+          "name": "Canted-Left-Source-Owned-Bed-Foot",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/canted-octagon-part-2.npz",
+            "sha256": "7f61e9617c5e7767c1f240110a3b83abdfc4b949fddfceedf7c11b355b10ddfe",
+            "bytes": 5000
+          }
+        },
+        {
+          "role": "normal_part",
+          "id": 3,
+          "name": "Canted-Right-Source-Owned-Bed-Foot",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/canted-octagon-part-3.npz",
+            "sha256": "bccff53292acbfcd10f6421e50a20a47990d663353fad0bd49e89b3ee8167405",
+            "bytes": 4984
+          }
+        },
+        {
+          "role": "negative_part",
+          "id": 4,
+          "name": "canted-octagon-Plus-X-Entry-Negative",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/canted-octagon-entry-negative.npz",
+            "sha256": "8a76be8a1db4e29c6c9eccab19e991c123ebd25cb4acf1c65655c95b5c956093",
+            "bytes": 502
+          }
+        },
+        {
+          "role": "negative_part",
+          "id": 5,
+          "name": "Canted-South-Right-Local-Moat-Lip-Relief",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/canted-octagon-part-5.npz",
+            "sha256": "97baf74e1aa29bb429e37ea0016613d6e85d2d3e472abb7e0e1eca8739385fab",
+            "bytes": 502
+          }
+        }
+      ],
+      "entry_side": "right",
+      "snap_count": 3,
+      "mechanism": "permanently glued back; photo slides in/out without removing back",
+      "back_print_time": "22m 51s",
+      "back_filament_grams": 3.18,
+      "embedded_gcode_sha256": "8eed51ba2b71d68dbac8f9a7592cf13d4adf02ae1eaf2ce52a86c8d7c9686395",
+      "native_engine_result": {
+        "design_id": "canted-octagon-r04",
+        "returncode": 0,
+        "seconds": 1.468360834,
+        "argv": [
+          "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+          "--slice",
+          "0",
+          "--orient",
+          "0",
+          "--arrange",
+          "0",
+          "--outputdir",
+          "/Volumes/FrameFactoryQualificationRAM/repaired-back-native-inputs-r01/canted-octagon-r04/native",
+          "--export-3mf",
+          "canted-octagon-Repaired-Slide-In-Back-r04-Sliced-DIAGNOSTIC.3mf",
+          "/Volumes/FrameFactoryQualificationRAM/repaired-back-native-inputs-r01/canted-octagon-r04/canted-octagon-Repaired-Slide-In-Back-r04-Editable-DIAGNOSTIC.3mf"
+        ],
+        "peak_new_allocated_bytes": 2670592,
+        "peak_global_owned_bytes": 375869440,
+        "minimum_RAM_free_bytes": 148377600,
+        "input_sha256": "d9630cddc2009fb4ff860261f21582161e038e0853f327ed1fdc52145de818bf",
+        "print_started": false
+      },
+      "physical_validation": false,
+      "print_started": false,
+      "superseded_trial": {
+        "back_editable": {
+          "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Back-Editable.3mf",
+          "sha256": "4bf818aa11ef332bf728066c91643ec711f1ba2a257c2e6ffbbc42a8bc2b1838",
+          "bytes": 977904
+        },
+        "back_sliced": {
+          "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Back-Sliced.3mf",
+          "sha256": "dd9d63abde12724bea899f52f61e72083061892de395f5c7da0c5876c1007ee6",
+          "bytes": 1135704
+        },
+        "reason": "r02 two unsupported starts; r03 weak carrier lip. Current r04 local back-only correction independently reviewed.",
+        "reviews": [
+          {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/canted-octagon/REVIEW.json",
+            "sha256": "1ea47ce432d029dfe79f49056966a1c7b11f03259f1c5b1d22eefa087f6a3eda",
+            "bytes": 18951
+          },
+          {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/canted-octagon-r03/REVIEW.json",
+            "sha256": "9cbd1a3fb62bc85a984563ed1ff6350a2fd914ff97d8552acdd43ec0eceb5e6c",
+            "bytes": 15398
+          }
+        ]
+      },
+      "revision": "r04-two-bed-feet-local-moat-relief",
+      "additional_back_geometry_evidence": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-two-local-back-feet-2026-12-02/COMPACT-HANDOFF.json",
+          "sha256": "7ee3d66c3fd0c414854f3f1361adb0879b8c98ac6823cb15e8857d49bf630ea8",
+          "bytes": 27230
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-south-moat-relief-2026-12-02/COMPACT-HANDOFF.json",
+          "sha256": "620d97b2b214fd3ae94be173ba71bf9d5b2ded4a55cc4fe8cfea6a67635caebc",
+          "bytes": 11759
+        }
+      ],
+      "independent_native_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/canted-octagon-r04/REVIEW.json",
+        "sha256": "f6cac76a5da506db4becfdd547ae245d1594cbb99effb824c887d7f5844b4627",
+        "bytes": 21716
+      },
+      "front_geometry_changed": false,
+      "native_reproduction": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-reproduction/canted-octagon-r04",
+      "bounded_changed_topface_check": {
+        "design_id": "canted-octagon",
+        "status": "PASS_BOUNDED_CHANGED_TOPFACE_NO_REGRESSION",
+        "covered_rows": 100,
+        "domain_rows": 100,
+        "basis": "freshsourceplanes_plus_localfulltriangles_retainedbackwhere_needed"
+      },
+      "remaining": "Physical insertion/removal, spring/retention, glue strength and surface-finish acceptance; frozen front unchanged."
+    },
+    {
+      "design_id": "segmental-arch",
+      "status": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "front": {
+        "freeze_manifest": {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/EXISTING-EIGHT-FRONTS-FREEZE.json",
+          "sha256": "a220e362867484bd88d38d025169a0bbafabfd08c4be0af4b311bb67a48724ff",
+          "bytes": 67060
+        },
+        "design_id": "segmental-arch",
+        "unchanged": true,
+        "project": {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Segmental-Arch-Existing-N3-Front-Editable.3mf",
+          "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+          "bytes": 38270454,
+          "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Front-Existing.3mf",
+          "front_geometry_changed": false
+        }
+      },
+      "back_editable": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Back-Editable.3mf",
+        "sha256": "3c3e084633b9469282fba14ec73f477b66ab83f8bc52a0ec0232d752eaccf2e8",
+        "bytes": 408970
+      },
+      "back_sliced": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Back-Sliced.3mf",
+        "sha256": "2c737e9d4dfb302db44e24199495487ab19158afd969b2af0c66bcac0e5c6402",
+        "bytes": 651385
+      },
+      "back_source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/segmental-arch.npz",
+        "sha256": "6777ff1fa3bfe5cdc30c890f7b9dabcbfd31169f3e49b34ba22ae308ba6b6c8c",
+        "bytes": 259845
+      },
+      "source_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "print_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -3.6
+      ],
+      "parts": [
+        {
+          "role": "normal_part",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/segmental-arch.npz",
+            "sha256": "6777ff1fa3bfe5cdc30c890f7b9dabcbfd31169f3e49b34ba22ae308ba6b6c8c",
+            "bytes": 259845
+          }
+        }
+      ],
+      "entry_side": "bottom",
+      "snap_count": 3,
+      "mechanism": "permanently glued back; photo slides in/out without removing back",
+      "back_print_time": "22m 0s",
+      "back_filament_grams": 3.47,
+      "embedded_gcode_sha256": "59129273881e6025c5db326d4411ee986e52528d837f93d172a9e082f18cdc6f",
+      "native_engine_result": {
+        "design_id": "segmental-arch",
+        "returncode": 0,
+        "seconds": 0.895903416,
+        "argv": [
+          "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+          "--slice",
+          "0",
+          "--orient",
+          "0",
+          "--arrange",
+          "0",
+          "--outputdir",
+          "/Volumes/FrameFactoryQualificationRAM/repaired-back-native-inputs-r01/segmental-arch/native",
+          "--export-3mf",
+          "segmental-arch-Repaired-Slide-In-Back-Sliced-DIAGNOSTIC.3mf",
+          "/Volumes/FrameFactoryQualificationRAM/repaired-back-native-inputs-r01/segmental-arch/segmental-arch-Repaired-Slide-In-Back-Editable-DIAGNOSTIC.3mf"
+        ],
+        "peak_new_allocated_bytes": 1654784,
+        "peak_global_owned_bytes": 358805504,
+        "minimum_RAM_free_bytes": 165441536,
+        "input_sha256": "3c3e084633b9469282fba14ec73f477b66ab83f8bc52a0ec0232d752eaccf2e8",
+        "print_started": false
+      },
+      "physical_validation": false,
+      "print_started": false,
+      "independent_native_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/segmental-arch/REVIEW.json",
+        "sha256": "5a8230529675a55f4d33d45018eec6d749831393bffa2f8305514e7c8b6225d6",
+        "bytes": 11478
+      },
+      "front_geometry_changed": false,
+      "native_reproduction": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-reproduction/segmental-arch",
+      "bounded_changed_topface_check": {
+        "design_id": "segmental-arch",
+        "status": "PASS_BOUNDED_CHANGED_TOPFACE_NO_REGRESSION",
+        "covered_rows": 100,
+        "domain_rows": 100,
+        "basis": "cachednativefrontlocal100"
+      },
+      "remaining": "Physical insertion/removal, spring/retention, glue strength and surface-finish acceptance; frozen front unchanged."
+    },
+    {
+      "design_id": "botanical-garland",
+      "status": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "front": {
+        "freeze_manifest": {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/EXISTING-EIGHT-FRONTS-FREEZE.json",
+          "sha256": "a220e362867484bd88d38d025169a0bbafabfd08c4be0af4b311bb67a48724ff",
+          "bytes": 67060
+        },
+        "design_id": "botanical-garland",
+        "unchanged": true,
+        "project": {
+          "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/Front-Editable.3mf",
+          "sha256": "23acd2f4614a4d59015162e666dc12c79f4a37b3261503258e828a33a31e9f42",
+          "bytes": 56612614,
+          "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Front-Existing.3mf",
+          "front_geometry_changed": false
+        }
+      },
+      "back_editable": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Back-Editable.3mf",
+        "sha256": "9e007b4f7c76926d95f672ca3ebb47e897e9bf20de16dfca56c64c67b1305d2a",
+        "bytes": 947190
+      },
+      "back_sliced": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Back-Sliced.3mf",
+        "sha256": "5119a4439dd36e6aa0e2158b4a46dbbfbc207bf7f57e37944e0f4ae6a9db866c",
+        "bytes": 1197507
+      },
+      "back_source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/botanical-garland.npz",
+        "sha256": "d660cbce0ebc724dbfb24e03539125ea65504081df75b79f620a1cd2dc2cd358",
+        "bytes": 627522
+      },
+      "source_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "print_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -3.6
+      ],
+      "parts": [
+        {
+          "role": "normal_part",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/botanical-garland.npz",
+            "sha256": "d660cbce0ebc724dbfb24e03539125ea65504081df75b79f620a1cd2dc2cd358",
+            "bytes": 627522
+          }
+        }
+      ],
+      "entry_side": "left",
+      "snap_count": 3,
+      "mechanism": "permanently glued back; photo slides in/out without removing back",
+      "back_print_time": "27m 6s",
+      "back_filament_grams": 5.58,
+      "embedded_gcode_sha256": "f094db98a14071e76978262356ed5757f704716aa6affb20e648bdfec848625c",
+      "native_engine_result": {
+        "design_id": "botanical-garland",
+        "returncode": 0,
+        "seconds": 1.2417075409999998,
+        "argv": [
+          "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+          "--slice",
+          "0",
+          "--orient",
+          "0",
+          "--arrange",
+          "0",
+          "--outputdir",
+          "/Volumes/FrameFactoryQualificationRAM/repaired-back-native-inputs-r01/botanical-garland/native",
+          "--export-3mf",
+          "botanical-garland-Repaired-Slide-In-Back-Sliced-DIAGNOSTIC.3mf",
+          "/Volumes/FrameFactoryQualificationRAM/repaired-back-native-inputs-r01/botanical-garland/botanical-garland-Repaired-Slide-In-Back-Editable-DIAGNOSTIC.3mf"
+        ],
+        "peak_new_allocated_bytes": 3239936,
+        "peak_global_owned_bytes": 362119168,
+        "minimum_RAM_free_bytes": 162127872,
+        "input_sha256": "9e007b4f7c76926d95f672ca3ebb47e897e9bf20de16dfca56c64c67b1305d2a",
+        "print_started": false
+      },
+      "physical_validation": false,
+      "print_started": false,
+      "independent_native_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/botanical-garland/REVIEW.json",
+        "sha256": "0f13ba3d265eae2b583c3f040de83574f9af43372590dd4de5afc9ebdab31fdd",
+        "bytes": 12056
+      },
+      "front_geometry_changed": false,
+      "native_reproduction": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-reproduction/botanical-garland",
+      "remaining": "Physical insertion/removal, spring/retention, glue strength and surface-finish acceptance; frozen front unchanged.",
+      "bounded_changed_topface_check": {
+        "design_id": "botanical-garland",
+        "status": "PASS_BOUNDED_CHANGED_TOPFACE_WITH_MEASURED_SEAT_REGISTRATION",
+        "covered_rows": 100,
+        "domain_rows": 100,
+        "basis": "Actualfrontpositive.01planeplusfulllocaltriangles, entirefresh100translated+.10Xfullyseatedregistration; newwhiteimageboundariesincluded.",
+        "effective_assembly_override": {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/changed-entry-mask-scope/botanical-seat-registration-r02/EFFECTIVE-BOTANICAL-ASSEMBLY-REGISTRATION.json",
+          "sha256": "a894b6731ad777775a013db3aeca75a450f04ba95660fcfcfb476cf075c62af1",
+          "bytes": 2779
+        },
+        "source_native_evidence": {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/changed-entry-mask-scope/botanical-seat-registration-r02/REVIEW.json",
+          "sha256": "6dede2303892e41dc17a6d82cc4a49818ea3dc14ca52d2200f970d5ef68e56f1",
+          "bytes": 8549
+        }
+      },
+      "effective_assembly_registration": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/changed-entry-mask-scope/botanical-seat-registration-r02/EFFECTIVE-BOTANICAL-ASSEMBLY-REGISTRATION.json",
+        "sha256": "a894b6731ad777775a013db3aeca75a450f04ba95660fcfcfb476cf075c62af1",
+        "bytes": 2779
+      },
+      "registered_source_and_native_loading_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/changed-entry-mask-scope/botanical-seat-registration-r02/REVIEW.json",
+        "sha256": "6dede2303892e41dc17a6d82cc4a49818ea3dc14ca52d2200f970d5ef68e56f1",
+        "bytes": 8549
+      },
+      "registration_note": "Slide fully to existing stop; measured room centerX−3.9, image centerX+.1. No new cap, source edit or native reslice."
+    },
+    {
+      "design_id": "cushion-cartouche",
+      "status": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "front": {
+        "freeze_manifest": {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/EXISTING-EIGHT-FRONTS-FREEZE.json",
+          "sha256": "a220e362867484bd88d38d025169a0bbafabfd08c4be0af4b311bb67a48724ff",
+          "bytes": 67060
+        },
+        "design_id": "cushion-cartouche",
+        "unchanged": true,
+        "project": {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Cushion-Cartouche-Existing-Front-Editable.3mf",
+          "sha256": "7d57264f793e06aa76461909717edc2eb624cdf956243354455f80eb83d7c17a",
+          "bytes": 44956593,
+          "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/cushion-cartouche/Front-Existing.3mf",
+          "front_geometry_changed": false
+        }
+      },
+      "back_editable": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/cushion-cartouche/Back-Editable.3mf",
+        "sha256": "1c52570cacf81f5a4bc0c846d51535c56873031f35666e2ad67352871436826c",
+        "bytes": 806996
+      },
+      "back_sliced": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/cushion-cartouche/Back-Sliced.3mf",
+        "sha256": "65cda160d7a9c96f9c691c4334cc73e3cf22ad3d7cb6fca3497d80f8421e0b43",
+        "bytes": 1105970
+      },
+      "back_source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/cushion-cartouche.npz",
+        "sha256": "63402583b797eb890fa92687f4ab10d69b06e3684c9a50da6b6f31822eb5de6a",
+        "bytes": 549979
+      },
+      "source_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -0.04
+      ],
+      "print_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -3.64
+      ],
+      "parts": [
+        {
+          "role": "normal_part",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/cushion-cartouche.npz",
+            "sha256": "63402583b797eb890fa92687f4ab10d69b06e3684c9a50da6b6f31822eb5de6a",
+            "bytes": 549979
+          }
+        }
+      ],
+      "entry_side": "left",
+      "snap_count": 3,
+      "mechanism": "permanently glued back; photo slides in/out without removing back",
+      "back_print_time": "27m 16s",
+      "back_filament_grams": 5.64,
+      "embedded_gcode_sha256": "34c3eda2a0462a17438d73d54f4643df2f7d8ef67ae63a434c0926563ba9f7cc",
+      "native_engine_result": {
+        "design_id": "cushion-cartouche",
+        "returncode": 0,
+        "seconds": 1.0856631250000002,
+        "argv": [
+          "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+          "--slice",
+          "0",
+          "--orient",
+          "0",
+          "--arrange",
+          "0",
+          "--outputdir",
+          "/Volumes/FrameFactoryQualificationRAM/repaired-back-native-inputs-r01/cushion-cartouche/native",
+          "--export-3mf",
+          "cushion-cartouche-Repaired-Slide-In-Back-Sliced-DIAGNOSTIC.3mf",
+          "/Volumes/FrameFactoryQualificationRAM/repaired-back-native-inputs-r01/cushion-cartouche/cushion-cartouche-Repaired-Slide-In-Back-Editable-DIAGNOSTIC.3mf"
+        ],
+        "peak_new_allocated_bytes": 2347008,
+        "peak_global_owned_bytes": 365355008,
+        "minimum_RAM_free_bytes": 158892032,
+        "input_sha256": "1c52570cacf81f5a4bc0c846d51535c56873031f35666e2ad67352871436826c",
+        "print_started": false
+      },
+      "physical_validation": false,
+      "print_started": false,
+      "independent_native_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/cushion-cartouche/REVIEW.json",
+        "sha256": "7481681782ddebeab59cdf82c2c9f6f03606cab7087f73579b953df9c354e394",
+        "bytes": 11499
+      },
+      "front_geometry_changed": false,
+      "native_reproduction": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-reproduction/cushion-cartouche",
+      "bounded_changed_topface_check": {
+        "design_id": "cushion-cartouche",
+        "status": "PASS_BOUNDED_CHANGED_TOPFACE_NO_REGRESSION",
+        "covered_rows": 100,
+        "domain_rows": 100,
+        "basis": "freshsourceplanes_plus_localfulltriangles_retainedbackwhere_needed"
+      },
+      "remaining": "Physical insertion/removal, spring/retention, glue strength and surface-finish acceptance; frozen front unchanged."
+    },
+    {
+      "design_id": "portrait-oval",
+      "status": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "front": {
+        "freeze_manifest": {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/EXISTING-EIGHT-FRONTS-FREEZE.json",
+          "sha256": "a220e362867484bd88d38d025169a0bbafabfd08c4be0af4b311bb67a48724ff",
+          "bytes": 67060
+        },
+        "design_id": "portrait-oval",
+        "unchanged": true,
+        "project": {
+          "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/portrait-oval/Portrait-R06-Ten-Normal-FVSoff-Editable-UNAPPROVED.3mf",
+          "sha256": "24c1e44da43c6cb782134a977efa4c4a8c1eef9639df62a3538e0a16a8988baf",
+          "bytes": 34970348,
+          "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/portrait-oval/Front-Existing.3mf",
+          "front_geometry_changed": false
+        }
+      },
+      "back_editable": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/portrait-oval/Back-Editable.3mf",
+        "sha256": "872d196683c92c0ef0e95741a4f522b7dcbe6b74dbea3db00bb63f8c52fccd90",
+        "bytes": 838443
+      },
+      "back_sliced": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/portrait-oval/Back-Sliced.3mf",
+        "sha256": "a6596edeb324315dd95af186d0affd0b1080ef11fdcb4e64745d4ff672e4bb5e",
+        "bytes": 1098960
+      },
+      "back_source": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/portrait-oval.npz",
+        "sha256": "4f432403edb812e5469286bd59ad71e5dda3147d60eb7667aae645d2801634c6",
+        "bytes": 556590
+      },
+      "source_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "print_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -3.6
+      ],
+      "parts": [
+        {
+          "role": "normal_part",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/portrait-oval.npz",
+            "sha256": "4f432403edb812e5469286bd59ad71e5dda3147d60eb7667aae645d2801634c6",
+            "bytes": 556590
+          }
+        }
+      ],
+      "entry_side": "bottom",
+      "snap_count": 3,
+      "mechanism": "permanently glued back; photo slides in/out without removing back",
+      "back_print_time": "26m 43s",
+      "back_filament_grams": 5.36,
+      "embedded_gcode_sha256": "87d5ce717c02155aee2795027f1387eb73a5a392829d1be7a092eef03013e8c4",
+      "native_engine_result": {
+        "design_id": "portrait-oval",
+        "returncode": 0,
+        "seconds": 1.083970334,
+        "argv": [
+          "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+          "--slice",
+          "0",
+          "--orient",
+          "0",
+          "--arrange",
+          "0",
+          "--outputdir",
+          "/Volumes/FrameFactoryQualificationRAM/repaired-back-native-inputs-r01/portrait-oval/native",
+          "--export-3mf",
+          "portrait-oval-Repaired-Slide-In-Back-Sliced-DIAGNOSTIC.3mf",
+          "/Volumes/FrameFactoryQualificationRAM/repaired-back-native-inputs-r01/portrait-oval/portrait-oval-Repaired-Slide-In-Back-Editable-DIAGNOSTIC.3mf"
+        ],
+        "peak_new_allocated_bytes": 2322432,
+        "peak_global_owned_bytes": 367927296,
+        "minimum_RAM_free_bytes": 155607040,
+        "input_sha256": "872d196683c92c0ef0e95741a4f522b7dcbe6b74dbea3db00bb63f8c52fccd90",
+        "print_started": false
+      },
+      "physical_validation": false,
+      "print_started": false,
+      "independent_native_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/portrait-oval/REVIEW.json",
+        "sha256": "4b55151b671b833f906d1478bbb6fa59abca3fddec9b6f7d23e889406cfcf948",
+        "bytes": 12728
+      },
+      "front_geometry_changed": false,
+      "native_reproduction": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-reproduction/portrait-oval",
+      "bounded_changed_topface_check": {
+        "design_id": "portrait-oval",
+        "status": "PASS_BOUNDED_CHANGED_TOPFACE_NO_REGRESSION",
+        "covered_rows": 100,
+        "domain_rows": 100,
+        "basis": "freshsourceplanes_plus_localfulltriangles_retainedbackwhere_needed"
+      },
+      "remaining": "Physical insertion/removal, spring/retention, glue strength and surface-finish acceptance; frozen front unchanged."
+    }
+  ],
+  "bytes_new_back_files": 15145761,
+  "updated_utc": "2026-12-02T22:52:47.218912+00:00",
+  "previous_provisional_handoff": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json",
+    "sha256": "918a39ee1806efe32b40a3c181bf25164acf556f4f1c8a19079b183bcb610bd3",
+    "bytes": 31073
+  },
+  "changed_entry_mask_scope": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/CHANGED-TOPFACE-FINAL-ALL-EIGHT.json",
+    "sha256": "42fca57b98b556a3b71daff73ac7fdb37cc87d979cf6c3ebd37bd0cfbfc707c1",
+    "bytes": 4756
+  },
+  "front_clearance_proof": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/UNCHANGED-FRONTS-GLUED-SLIDE-CLEARANCE.json",
+    "sha256": "5fdf46b2e1a55fbcffa324315e43a324e2496b48cf04a6013ac43b3b9c78a159",
+    "bytes": 14975
+  },
+  "credits_spent_this_repair": 0,
+  "print_started": false,
+  "publication_dispatched": false
+}

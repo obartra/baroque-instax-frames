@@ -1,0 +1,73 @@
+{
+  "status": "CURRENT_FRONT_GALLERY_ORIGINAL_PRESENTATION__BACK_SLIDING_REPAIR_IN_PROGRESS",
+  "scope": "Same gold/white materials, original photo illustration, lighting and camera angles; current source meshes. Renewed public-site geometry swap remains pending repaired back qualification. Front images retained while back-dependent obliques must be rechecked after back edits.",
+  "baseline": "bd8148c5339f51104ff485f3a4b6d2ace341af5f",
+  "producer": "source/render_presentation_catalog.py",
+  "loader": "source/render_current_presentation_models.py",
+  "files": [
+    {
+      "path": "renders/presentation/acanthus-gallery-front.webp",
+      "sha256": "1cc69f1f2c94896676d418f833ee5adc3e69382a66492dd950cf31b9d57e5181"
+    },
+    {
+      "path": "renders/presentation/botanical-garland-front.webp",
+      "sha256": "f65966f8b64c021459eaa9d6aa37530bf53ef1bfb2c7f495cf46533cf21898eb"
+    },
+    {
+      "path": "renders/presentation/canted-octagon-front.webp",
+      "sha256": "51643c093ee557ed719b59cdd5ae2470ed35a7251ea6b42a9db9a166fa8d96c2"
+    },
+    {
+      "path": "renders/presentation/cushion-cartouche-front.webp",
+      "sha256": "afb8f8dbdfbb8043f14f54f5762a64c4f4f9a5fa93b5f556833e9971bfecb94d"
+    },
+    {
+      "path": "renders/presentation/floral-corners-front.webp",
+      "sha256": "d90819225a8e8e1f7b679e606b04099eae6c66a398fbb304b1d4612ade5f63a9"
+    },
+    {
+      "path": "renders/presentation/landscape-oval-front.webp",
+      "sha256": "8ff6196a9f85dc149d262c4a192df15238ef56f5ebf14d978d23ab75dd22d8c6"
+    },
+    {
+      "path": "renders/presentation/portrait-oval-front.webp",
+      "sha256": "688d4ea3f8c2cdaa47d502f80bbf6aba3e1263fe5de28fe7386d69191fb3ca02"
+    },
+    {
+      "path": "renders/presentation/segmental-arch-front.webp",
+      "sha256": "39a490e68355de2d96c1d00a700642b630b3b93497dcd8b51b72182816b2e4d9"
+    },
+    {
+      "path": "renders/presentation/acanthus-gallery-angle.webp",
+      "sha256": "9366a626b83f2ff9c22f37210699fa7a3bbaede6c2dcd0a7fdcc8912e5a45f4b"
+    },
+    {
+      "path": "renders/presentation/botanical-garland-angle.webp",
+      "sha256": "7bc2a20406eba91a63bd127374c0933526e3a76f67dca1037cb106d330500535"
+    },
+    {
+      "path": "renders/presentation/canted-octagon-angle.webp",
+      "sha256": "95f6dfde34220032e39847cae0b1e1e7bb0272a965eb7d9d32d588e98b2f9d63"
+    },
+    {
+      "path": "renders/presentation/cushion-cartouche-angle.webp",
+      "sha256": "cbfb5744827f5c0bb6b0b33dc9a0c87e7558db98ed86d44354a45b1305e8c22b"
+    },
+    {
+      "path": "renders/presentation/floral-corners-angle.webp",
+      "sha256": "5d695e41834460fcda590fcaa41a9a7f0c7da4f0fc3b48530dbfbc668b11de4d"
+    },
+    {
+      "path": "renders/presentation/landscape-oval-angle.webp",
+      "sha256": "6ad230a85c785bb9d95a917423a8267487976d671ead278b7f19c3942839ced6"
+    },
+    {
+      "path": "renders/presentation/portrait-oval-angle.webp",
+      "sha256": "1ddbc2513f9cf22ebd0b067c4ce48edcb5b63b86b4c71b9f5b98d1fac19cb8a2"
+    },
+    {
+      "path": "renders/presentation/segmental-arch-angle.webp",
+      "sha256": "80761951ab514c2b27f8d31863d1148e4591d019286d37490ff7e152b9fa3775"
+    }
+  ]
+}

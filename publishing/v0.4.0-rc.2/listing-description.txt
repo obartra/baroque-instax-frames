@@ -1,0 +1,51 @@
+v0.4.0-rc.2 — SCULPTED FRONTS AND REPAIRED SLIDE-IN BACKS (2026-12-03)
+The eight current fronts preserve their complete carving, with flowers overlapping the mat. This update supplies matching repaired backs so the full photo slides in and out after permanent gluing. Digital loading and toolpath checks are complete within their recorded scope; physical fit, retention, glue strength and finish remain prototype checks.
+
+CURRENT DOWNLOADS
+Download both versioned v0.4.0-rc.2 Community Parts for all eight matching pairs, or choose an individual design on GitHub:
+https://github.com/obartra/baroque-instax-frames/releases/tag/v0.4.0-rc.2
+All-eight editable 3MF pack:
+https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-Editable-3MF.zip
+Optional process presets for P1S, P1P, X1 Carbon, A1 and A1 mini:
+https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-Printer-Presets.zip
+Instructions and changelog:
+https://obartra.github.io/baroque-instax-frames/
+https://github.com/obartra/baroque-instax-frames/blob/main/CHANGELOG.md
+
+RC1 is withdrawn because its backs blocked photo loading. Use each RC2 front with its own RC2 back. Earlier v0.3.0 files, STL packs, real photographs and the legacy Botanical Handy profile remain separately labeled prior versions; they do not represent this update.
+
+Eight floral Rococo-inspired magnetic frames for full, uncut Instax Mini photos. Choose a rectangular, oval, arch, octagon or cushion silhouette; the film border stays hidden behind the frame and inner mat.
+
+WHAT YOU GET
+• Eight designs: Canted Octagon, Segmental Arch, Cushion Cartouche, Floral Corners, Botanical Garland, Acanthus Gallery, Portrait Oval and Landscape Oval.
+• Two physical pieces per frame: a front with an integrated mat, plus its matching back.
+• Three concealed magnet pockets for magnetic surfaces.
+• Separate editable front and matching back Bambu Studio 3MF projects, with per-design instructions and checksums.
+• One color, or separate mat and frame colors. The supplied profiles print gray through the 0.36 mm base/mat, then black ornament; backs are black. Gold/white renders are examples.
+
+PHOTO FIT
+For Fujifilm Instax Mini: 86 × 54 mm full sheet, with a nominal 62 × 46 mm image. Insert the whole photo; do not cut instant film. The shaped opening crops some of the image, especially on the ovals. These files are not sized for Polaroid Go, full-size Polaroid, Instax Square or Instax Wide.
+
+YOU NEED
+Filament, three 6 mm diameter × 3 mm thick disc magnets per frame, and suitable glue. Magnet pockets are 6.3 mm diameter × 3.1 mm deep. Search magnets: https://www.amazon.com/s?k=6x3mm+neodymium+disc+magnets
+
+PRINT AND ASSEMBLE
+1. Open the front and matching back as separate projects and re-slice. Supplied settings use P2S, 0.4 mm nozzle and PLA, with a 0.20 mm first/0.08 mm detail front and a 0.20 mm back. Supports, tower, raft and brim are off.
+2. Glue three magnets into the back pockets; keep glue out of the photo channel.
+3. Dry-fit the matching positioning forks, then glue the back to the front while empty. Acanthus has two forks; the other seven have three. Keep glue away from the film channel and slots; cure before loading.
+4. Slide in the uncut photo: Canted Octagon loads from the right, other landscape frames from the left, and portrait frames from the bottom, viewed from the front. Follow the photo-fit diagram. Segmental Arch has the wide white film margin at the top and that edge enters first.
+5. Place on a magnetic surface.
+
+OTHER PRINTERS AND TWO COLORS
+Keep every supplied 3MF part and its position. Select your actual printer, 0.4 mm nozzle and PLA before slicing. Optional process-only presets inherit each listed Bambu printer's own machine behavior; these adaptations still require target-printer checks. Four fronts include saved P2S slices; four are editable projects without embedded Gcode.
+For two colors with the supplied front layer schedule, finish gray through layer 3 at Z=0.36 mm, then change to black before layer 4 at Z=0.44 mm. With another layer schedule inspect the first ornament layer in the preview. One-color printing needs no swap. Remap the filament slots to the spools actually loaded. The earlier STL packs are legacy geometry, not RC2 exports.
+
+ABOUT THE DESIGNS
+These are new, historically informed compositions, developed with AI-assisted carving studies and custom CAD. They are not antique scans or reproductions. The current eight designs do not reuse the earlier WLM/MakerWorld ornamental meshes. Models and project artwork are released under CC0 to the extent rights can be waived; code is MIT. Detailed provenance and license scope are in the source repository.
+
+The gallery includes actual Botanical Garland print photos alongside CAD renders and assembly illustrations. The cover uses a simulated photo. The real photos show the printed front, the rear with three magnets and an Instax darkslide demonstrating insertion, and the clip/socket assembly. The printed example uses a black frame and gray mat. These photographs document legacy Botanical Garland, not physical testing of the RC2 designs. The current gallery renders and video show the new digital models.
+
+PROJECT, DOWNLOADS AND ILLUSTRATED INSTRUCTIONS
+https://obartra.github.io/baroque-instax-frames/
+Source and license: https://github.com/obartra/baroque-instax-frames
+Design article: https://github.com/obartra/notes/tree/master/baroqueInstaxFrames

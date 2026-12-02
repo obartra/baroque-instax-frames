@@ -1,0 +1,52 @@
+{
+  "scope": "Actual current Segmental poster in the original brand/cover composition. Gold/white presentation; no CAD or print-setting changes.",
+  "poster_sha256": "c8ee8a09dd3e604a5d3da4187c59cf42eb2fa2fdb0f0738a8e3636609df957cf",
+  "font_source": "https://github.com/matplotlib/matplotlib/tree/v3.10.7/lib/matplotlib/mpl-data/fonts/ttf",
+  "fonts": [
+    {
+      "name": "DejaVuSans-Bold.ttf",
+      "sha256": "b184b89e3c1075f22f6b71575b6fc20d4972b3cfd3b23322ca6fd596dcaef167"
+    },
+    {
+      "name": "DejaVuSans.ttf",
+      "sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+    },
+    {
+      "name": "DejaVuSerif.ttf",
+      "sha256": "107244956e9962b9e96faccdc551825e0ae0898ae13737133e1b921a2fd35ffa"
+    }
+  ],
+  "typography": "Original DejaVu Sans / bold / Serif and original title wording; STL claim removed because this release contains editable3MF only.",
+  "outputs": [
+    {
+      "path": "assets/brand/project-icon.png",
+      "previous_sha256": "cbc9ca413e588b386319cf33b69aa5762dda2427156eee0e2f75932433602414",
+      "sha256": "a3549efd70f55407fa87c4c384875490c3e2a44723865f9ab274dd61b0dc4af5",
+      "bytes": 1419850
+    },
+    {
+      "path": "assets/brand/social-preview.png",
+      "previous_sha256": "7b463d3d3edd871b6181c55b811a743a33700de0e32779bc0faee4d23cb14756",
+      "sha256": "a7b8e1d2302a44a5d6cdcd7f73785043ba4dae06be27fc395c6e3efe1f646145",
+      "bytes": 421017
+    },
+    {
+      "path": "publishing/media/01-cover.png",
+      "previous_sha256": "020bd6f907867fe6300d43617d2dda9bccb26cb1d6838954bc7df04ba02337a7",
+      "sha256": "ed45d2b1ee3991b06b733e43302b01c654d05143f59762976a25dd787a091ee4",
+      "bytes": 1257467
+    },
+    {
+      "path": "publishing/media/01-cover-landscape.png",
+      "previous_sha256": "c027b5638d4495b1072ea9d6fd05a7760d8fa0b2e36a2b930ff69a15a33d632c",
+      "sha256": "207ba69769ff56a0d21d2f536b97487d855278859b5bfc0344d7b41338bfe871",
+      "bytes": 1279068
+    },
+    {
+      "path": "publishing/media/01-cover-portrait.png",
+      "previous_sha256": "3a086b4f0c429e820941d884eb5ab74c1770627b4fee7646e97fc3f58d731cf5",
+      "sha256": "18b4a10f373ffc2b148caeb4ddc687a5f183d104fa3065dbcf2d20be77b482a7",
+      "bytes": 1378971
+    }
+  ]
+}

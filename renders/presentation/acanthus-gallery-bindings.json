@@ -1,0 +1,186 @@
+{
+  "design": "acanthus-gallery",
+  "bindings": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/Production-Gray-Black-Literal-All-Faces.npz",
+      "sha256": "faaf86b3c94c6b5c8903dafc86fe35bfd655216deb78afd30661c3c3e7785cbf",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 16976723,
+      "actual_container_sha256": "faaf86b3c94c6b5c8903dafc86fe35bfd655216deb78afd30661c3c3e7785cbf",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/acanthus-gallery.npz",
+      "sha256": "312b61e7bccb3318a5ce1a07934d0efc099d6ddb0ffad6608118c265a6ff4859",
+      "bytes": 517685
+    }
+  ],
+  "registration": {
+    "design_id": "acanthus-gallery",
+    "sheet_center_xy_mm": [
+      -2.8170572427912965,
+      -2.705272425062981
+    ],
+    "image_center_xy_mm": [
+      1.1829427572087035,
+      -2.705272425062981
+    ],
+    "sheet_xy_mm": [
+      86.0,
+      54.0
+    ],
+    "image_xy_mm": [
+      62,
+      46
+    ],
+    "nominal_sheet_thickness_mm": 1.16,
+    "evaluated_photo_floor_installed_z_mm": -1.1990000000000003,
+    "evaluated_photo_top_installed_z_mm": -0.039000000000000146,
+    "working_room_xyz_mm": [
+      86.3,
+      54.3,
+      1.2
+    ],
+    "entry_side_front_view": "left",
+    "coordinate_contract": "Installed front/source coordinates, XY as source; front Z minimum0. Full sheet/image translates rigidly from entry direction. No generic photo-center sign rule.",
+    "sources": [
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/digital-handoff-draft-r01/EXACT-PAIR-CONFIG.json",
+        "sha256": "4a29ccdcd121c4df5fc1407730f99271cf06a301fa7c2f9343e4a3ae8c30e00f",
+        "bytes": 9654
+      }
+    ],
+    "front_project": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/native-one-trial-r01/Process-Trial-Sliced-UNAPPROVED.3mf",
+      "sha256": "b8f41f85761e1ffd025a1501d2f3a06dee0a089744b669858ea928cd21794b00",
+      "bytes": 25139659,
+      "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/acanthus-gallery/Front-Existing.3mf",
+      "front_geometry_changed": false
+    },
+    "back_editable": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/acanthus-gallery/Back-Editable.3mf",
+      "sha256": "06767d6f02f2ec99a0576966c1a4cf73fbec7a62a3ec1b01b04197b55f83756e",
+      "bytes": 770946
+    },
+    "back_sliced": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/acanthus-gallery/Back-Sliced.3mf",
+      "sha256": "84f6d2c187dcb3d23c77943c2a488ee03a8486b462fe1c9112a6bf760074c3e1",
+      "bytes": 1075141
+    },
+    "sheet_mm": [
+      86.0,
+      54.0
+    ],
+    "image_mm": [
+      62,
+      46
+    ],
+    "magnet_centers_xy_mm": [
+      [
+        -28.070040681534795,
+        -34.401595681534815
+      ],
+      [
+        1.1829426766581597,
+        30.469256428482375
+      ],
+      [
+        21.441850179774747,
+        -37.40526590306783
+      ]
+    ]
+  },
+  "views": [
+    {
+      "view": "front",
+      "path": "renders/presentation/acanthus-gallery-front.png",
+      "sha256": "ae70c67f7e8c7c3f7a8efffa37052ed3f73799ae5234d241707d61a25bddc625",
+      "camera": [
+        [
+          1.0,
+          -6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          -6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          1.0
+        ]
+      ]
+    },
+    {
+      "view": "angle",
+      "path": "renders/presentation/acanthus-gallery-angle.png",
+      "sha256": "bfe76c49d1f8f5e81ec5d8a6606118a0848084292f4389d5c4890de7503333de",
+      "camera": [
+        [
+          0.49999999999999994,
+          -3.0616169978683824e-17,
+          0.8660254037844387
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        [
+          -0.8660254037844387,
+          5.3028761936245346e-17,
+          0.49999999999999994
+        ]
+      ]
+    },
+    {
+      "view": "back",
+      "path": "renders/presentation/acanthus-gallery-back.png",
+      "sha256": "1b82ab3ee9ca3262151efdb960542241a7b7a2b2f92468bfe420b16392434599",
+      "camera": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "view": "fit",
+      "path": "renders/presentation/acanthus-gallery-fit.png",
+      "sha256": "cf08625c54a34fa951b886dd8f65ebac856d3b2801c19385cedbe6e6ff0210f1",
+      "camera": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ]
+    }
+  ],
+  "display_only": true,
+  "geometry_changes": 0
+}

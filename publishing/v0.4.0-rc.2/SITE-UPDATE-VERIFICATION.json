@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-03",
+  "scope": "Static site/media update; existing visible front CAD and saved printing material mappings unchanged. No deployment or print from this worker.",
+  "approved_baseline": "bd8148c5339f51104ff485f3a4b6d2ace341af5f",
+  "original_style_assets": [
+    {
+      "path": "website/style.css",
+      "sha256": "2dca8512ba2cb1949f2d7b6cad4ee4ceae1a514a2c3fe52f2cfd7d43840a9857",
+      "unchanged_from_approved_baseline": true
+    },
+    {
+      "path": "website/catalog.js",
+      "sha256": "b539beb4caed74099905f58bf46141718a72bf1a5191f21e631c12b93f247921",
+      "unchanged_from_approved_baseline": true
+    },
+    {
+      "path": "website/index.template.html",
+      "sha256": "1c54eb6e1465e712271bc3b9cd0dc28a56c73f7c1e9a459a5635d481546e20b0",
+      "unchanged_from_approved_baseline": true
+    },
+    {
+      "path": "website/frame-notes.json",
+      "sha256": "64943fbf618768ea4a58e9313169838046bc08c9626238ca3def3d5f7bb5d3fb",
+      "unchanged_from_approved_baseline": true
+    }
+  ],
+  "source_readme_sha256": "0abb7f2baeb283a46ab1e40a9cefbac3ea1754c2c637c7758d8700333ea28280",
+  "source_catalog_sha256": "7047497b6392e4d88c68fc9ddc222e97c38e04a961b8a253245c346f6382ec02",
+  "build_info": {
+    "readme_sha256": "0abb7f2baeb283a46ab1e40a9cefbac3ea1754c2c637c7758d8700333ea28280",
+    "catalog_sha256": "7047497b6392e4d88c68fc9ddc222e97c38e04a961b8a253245c346f6382ec02",
+    "frames": 8,
+    "image_count": 39
+  },
+  "static_build": "PASS 9 searchable pages,39 optimized images,32 current gallery views,links,structured data,sitemap,current RC2 downloads",
+  "pair_identity_verifier": "PASS 8 frozen fronts,8 repaired back identities,16 local editable3MF hashes, exact32 image hashes/registrations and5-step guide",
+  "visual_checks": [
+    "All8fronts and opposed-format angle/back/fit contact views inspected for coherent current material/registration",
+    "Three refreshed assembly sheets inspected",
+    "Updated original-font social card and listing cover inspected",
+    "Original16-second animation copied from independently checked root media"
+  ],
+  "browser_render_review": "Not performed locally: built-in browser explicitly rejected file protocol; no workaround attempted. Root to inspect authorized deployed HTTPS site.",
+  "selected_files": {
+    "path": "publishing/v0.4.0-rc.2/SITE-SELECTED-FILES.json",
+    "sha256": "c7cbe1a2a614d7dfd74756525e3d7449956fe29afd704c2ebffa8d662004d6fa"
+  },
+  "preview_output": "/Volumes/FrameFactoryQualificationRAM/rc2-site-preview",
+  "preview_bytes": 36733610,
+  "production_claim": false,
+  "physical_validation": false
+}

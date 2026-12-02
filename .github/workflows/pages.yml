@@ -13,11 +13,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      # Restore the approved presentation without publishing the withdrawn renewal.
-      # Unpin only with a separately qualified collection release.
       - uses: actions/checkout@v4
-        with:
-          ref: bd8148c5339f51104ff485f3a4b6d2ace341af5f
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

@@ -1,0 +1,1319 @@
+{
+  "reviewer": "release_preset_audit",
+  "date": "2026-12-03",
+  "scope": "Independent read-only exact 24 project SHA/config/native material-sequence audit; no geometry or toolpath requalification, no print and no publication dispatch.",
+  "handoff_sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7",
+  "status": "PASS_P2S_PRESET_IDENTITY_WITH_PUBLICATION_LIMITS",
+  "printer_support": {
+    "digitally_checked": "Bambu Lab P2S 0.4 mm",
+    "other_printers": "No exact printer-native qualifications in this handoff. Include portable editable geometry and adaptation instructions, not renamed qualified profiles."
+  },
+  "findings": [
+    "All 24 exact front/back editable/back sliced hashes match handoff.",
+    "All 8 fronts: P2S 0.4, PLA only, first layer 0.20/detail 0.08 mm, 220 C nozzle, 55 C textured plate, supports/tower/brim/raft off.",
+    "Four embedded front Gcodes start gray and make one black transition on Z0.44: Acanthus, Landscape, Segmental, Cushion. Four other supplied front projects are editable only: Floral, Canted, Botanical, Portrait.",
+    "Six fronts store explicit Z0.44 change XML. Acanthus and Floral store separate gray/black volume assignments; Acanthus actual Gcode confirms same single-change behavior. Floral requires native slice to assert actual sequence.",
+    "Every back uses black PLA, 0.20 mm layers, same P2S0.4/220C/55C, supports/PETG/tower/brim/raft off; every embedded back Gcode only selects filament2.",
+    "Legacy print_settings_id labels say Floral selected B and 0.08 even in back files; actual back layer_height is 0.20. Clarify metadata labels on publication copies without rewriting geometry or cached Gcode.",
+    "Back-only independent native checks and changed-region masking are digitally bounded; physical fit, insertion/removal force, spring retention, glue strength, roof finish remain untested.",
+    "Acanthus uses 2 positioning snaps plus permanent glue; others use 3. Canted right loading, Segmental/Portrait bottom loading, others left loading viewed from front.",
+    "Gold/white presentation is not the current print-profile material mapping; current profiles remain gray-to-black fronts/black backs."
+  ],
+  "package_recommendation": "Versioned v0.4.0-rc.2 prototype/development download with exact frozen fronts, matching repaired backs, hashes, per-design loading directions, P2S0.4 preset facts, and clear distinction between editable versus sliced fronts. Do not call physically validated or universally compatible. Preserve established site prose/camera/animation; replace meshes/material presentation only. Final-production publish gate still lacks physical evidence.",
+  "rows": [
+    {
+      "design_id": "acanthus-gallery",
+      "entry_side_front_view": "left",
+      "snap_count": 2,
+      "physical_validation": false,
+      "files": {
+        "front": {
+          "sha256": "b8f41f85761e1ffd025a1501d2f3a06dee0a089744b669858ea928cd21794b00",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.08",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": true,
+          "material_change_xml_present": false,
+          "actual_material_commands": [
+            {
+              "filament_zero_based": 0,
+              "layer_z_mm": null
+            },
+            {
+              "filament_zero_based": 0,
+              "layer_z_mm": null
+            },
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": 0.44
+            }
+          ]
+        },
+        "back_editable": {
+          "sha256": "06767d6f02f2ec99a0576966c1a4cf73fbec7a62a3ec1b01b04197b55f83756e",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": false
+        },
+        "back_sliced": {
+          "sha256": "84f6d2c187dcb3d23c77943c2a488ee03a8486b462fe1c9112a6bf760074c3e1",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": true,
+          "actual_material_commands": [
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": null
+            },
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "design_id": "landscape-oval",
+      "entry_side_front_view": "left",
+      "snap_count": 3,
+      "physical_validation": false,
+      "files": {
+        "front": {
+          "sha256": "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.08",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": true,
+          "material_change_xml_present": true,
+          "material_change_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<custom_gcodes_per_layer>\n<plate>\n<plate_info id=\"1\"/>\n<layer top_z=\"0.44\" type=\"2\" extruder=\"2\" color=\"#181818\" extra=\"\" gcode=\"tool_change\"/>\n<mode value=\"MultiAsSingle\"/>\n</plate>\n</custom_gcodes_per_layer>",
+          "actual_material_commands": [
+            {
+              "filament_zero_based": 0,
+              "layer_z_mm": null
+            },
+            {
+              "filament_zero_based": 0,
+              "layer_z_mm": null
+            },
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": 0.44
+            }
+          ]
+        },
+        "back_editable": {
+          "sha256": "96d65a0d99e7c7cf07dab4c2bcc8ba8664781a1e6f57a31124de39c48fcb8216",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": false
+        },
+        "back_sliced": {
+          "sha256": "99599601dc8f7e8345f2f874e8f5f71e9897ac9092d112fe144f36eb5a52fbbe",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": true,
+          "actual_material_commands": [
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": null
+            },
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "design_id": "floral-corners",
+      "entry_side_front_view": "left",
+      "snap_count": 3,
+      "physical_validation": false,
+      "files": {
+        "front": {
+          "sha256": "4ee165cb54ed359e184d3d9417fabe4d8bea65368b15dc33d153006a12af11c4",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.08",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": false,
+          "material_change_xml_present": false
+        },
+        "back_editable": {
+          "sha256": "6e664f0b02d116534f5c1f338e95f40e9b927a00f4716ef8d312766089e3fecb",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": false
+        },
+        "back_sliced": {
+          "sha256": "8fea5aad41789169eccc4787bcca61599c95243a2983a465c3668b7077f9beda",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": true,
+          "actual_material_commands": [
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": null
+            },
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "design_id": "canted-octagon",
+      "entry_side_front_view": "right",
+      "snap_count": 3,
+      "physical_validation": false,
+      "files": {
+        "front": {
+          "sha256": "8adfc51dd753e87d0875708a609cf59e2bb142ce169932bb6a1666f8cc8be7a3",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.08",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": false,
+          "material_change_xml_present": true,
+          "material_change_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?><custom_gcodes_per_layer><plate><plate_info id=\"1\"/><layer top_z=\"0.44\" type=\"2\" extruder=\"2\" color=\"#181818\" extra=\"\" gcode=\"tool_change\"/><mode value=\"MultiAsSingle\"/></plate></custom_gcodes_per_layer>"
+        },
+        "back_editable": {
+          "sha256": "d9630cddc2009fb4ff860261f21582161e038e0853f327ed1fdc52145de818bf",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": false
+        },
+        "back_sliced": {
+          "sha256": "13c882c60614cbd13204519a885f092ac7aba57ada366c7900cb794ecf9d64e8",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": true,
+          "actual_material_commands": [
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": null
+            },
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "design_id": "segmental-arch",
+      "entry_side_front_view": "bottom",
+      "snap_count": 3,
+      "physical_validation": false,
+      "files": {
+        "front": {
+          "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.08",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": true,
+          "material_change_xml_present": true,
+          "material_change_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<custom_gcodes_per_layer>\n<plate>\n<plate_info id=\"1\"/>\n<layer top_z=\"0.44\" type=\"2\" extruder=\"2\" color=\"#181818\" extra=\"\" gcode=\"tool_change\"/>\n<mode value=\"MultiAsSingle\"/>\n</plate>\n</custom_gcodes_per_layer>",
+          "actual_material_commands": [
+            {
+              "filament_zero_based": 0,
+              "layer_z_mm": null
+            },
+            {
+              "filament_zero_based": 0,
+              "layer_z_mm": null
+            },
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": 0.44
+            }
+          ]
+        },
+        "back_editable": {
+          "sha256": "3c3e084633b9469282fba14ec73f477b66ab83f8bc52a0ec0232d752eaccf2e8",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": false
+        },
+        "back_sliced": {
+          "sha256": "2c737e9d4dfb302db44e24199495487ab19158afd969b2af0c66bcac0e5c6402",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": true,
+          "actual_material_commands": [
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": null
+            },
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "design_id": "botanical-garland",
+      "entry_side_front_view": "left",
+      "snap_count": 3,
+      "physical_validation": false,
+      "files": {
+        "front": {
+          "sha256": "23acd2f4614a4d59015162e666dc12c79f4a37b3261503258e828a33a31e9f42",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.08",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": false,
+          "material_change_xml_present": true,
+          "material_change_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?><custom_gcodes_per_layer><plate><plate_info id=\"1\"/><layer top_z=\"0.44\" type=\"2\" extruder=\"2\" color=\"#181818\" extra=\"\" gcode=\"tool_change\"/><mode value=\"MultiAsSingle\"/></plate></custom_gcodes_per_layer>"
+        },
+        "back_editable": {
+          "sha256": "9e007b4f7c76926d95f672ca3ebb47e897e9bf20de16dfca56c64c67b1305d2a",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": false
+        },
+        "back_sliced": {
+          "sha256": "5119a4439dd36e6aa0e2158b4a46dbbfbc207bf7f57e37944e0f4ae6a9db866c",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": true,
+          "actual_material_commands": [
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": null
+            },
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "design_id": "cushion-cartouche",
+      "entry_side_front_view": "left",
+      "snap_count": 3,
+      "physical_validation": false,
+      "files": {
+        "front": {
+          "sha256": "7d57264f793e06aa76461909717edc2eb624cdf956243354455f80eb83d7c17a",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.08",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": true,
+          "material_change_xml_present": true,
+          "material_change_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<custom_gcodes_per_layer>\n<plate>\n<plate_info id=\"1\"/>\n<layer top_z=\"0.44\" type=\"2\" extruder=\"2\" color=\"#181818\" extra=\"\" gcode=\"tool_change\"/>\n<mode value=\"MultiAsSingle\"/>\n</plate>\n</custom_gcodes_per_layer>",
+          "actual_material_commands": [
+            {
+              "filament_zero_based": 0,
+              "layer_z_mm": null
+            },
+            {
+              "filament_zero_based": 0,
+              "layer_z_mm": null
+            },
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": 0.44
+            }
+          ]
+        },
+        "back_editable": {
+          "sha256": "1c52570cacf81f5a4bc0c846d51535c56873031f35666e2ad67352871436826c",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": false
+        },
+        "back_sliced": {
+          "sha256": "65cda160d7a9c96f9c691c4334cc73e3cf22ad3d7cb6fca3497d80f8421e0b43",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": true,
+          "actual_material_commands": [
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": null
+            },
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "design_id": "portrait-oval",
+      "entry_side_front_view": "bottom",
+      "snap_count": 3,
+      "physical_validation": false,
+      "files": {
+        "front": {
+          "sha256": "24c1e44da43c6cb782134a977efa4c4a8c1eef9639df62a3538e0a16a8988baf",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.08",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": false,
+          "material_change_xml_present": true,
+          "material_change_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?><custom_gcodes_per_layer><plate><plate_info id=\"1\"/><layer top_z=\"0.44\" type=\"2\" extruder=\"2\" color=\"#181818\" extra=\"\" gcode=\"tool_change\"/><mode value=\"MultiAsSingle\"/></plate></custom_gcodes_per_layer>"
+        },
+        "back_editable": {
+          "sha256": "872d196683c92c0ef0e95741a4f522b7dcbe6b74dbea3db00bb63f8c52fccd90",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": false
+        },
+        "back_sliced": {
+          "sha256": "a6596edeb324315dd95af186d0affd0b1080ef11fdcb4e64745d4ff672e4bb5e",
+          "handoff_hash_match": true,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "support_filament": "0",
+            "support_interface_filament": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "wall_loops": "2"
+          },
+          "embedded_gcode": true,
+          "actual_material_commands": [
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": null
+            },
+            {
+              "filament_zero_based": 1,
+              "layer_z_mm": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

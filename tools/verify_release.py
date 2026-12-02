@@ -76,7 +76,7 @@ def check_links():
             require((doc.parent / target).exists(), f"{doc.relative_to(ROOT)}: missing {target}")
 
 
-def main():
+def legacy_main():
     reports = json.loads((ROOT / "validation/slicer-summary.json").read_text())
     require(len(reports) == 7, "expected six frame reports and one coupon")
     files = {x.name for x in (ROOT / "models").glob("*.3mf")}
@@ -107,6 +107,44 @@ def main():
     check_links()
     print("PASS catalog assets and local documentation links")
     print("Integrity checks passed. Physical fit and durability remain untested.")
+
+
+def main():
+    import argparse
+    import runpy
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--release', default='auto', choices=['auto', 'v0.4.0-rc.2', 'v0.4.0-rc.1', 'legacy'])
+    args = parser.parse_args()
+    release = args.release
+    if release == 'auto':
+        catalog = ROOT / 'catalog/current.json'
+        if catalog.is_file() and json.loads(catalog.read_text()).get('release') == 'v0.4.0-rc.2':
+            release = 'v0.4.0-rc.2'
+    if release == 'v0.4.0-rc.2':
+        current = ROOT / 'publishing/v0.4.0-rc.2/export_release.py'
+        require(current.is_file(), 'Missing v0.4.0-rc.2 verifier')
+        verifier = runpy.run_path(str(current))
+        manifest = verifier['manifest']()
+        require(not manifest['front_geometry_changed'], 'Existing RC2 fronts changed')
+        require(set(manifest['community_parts']) == {'1', '2'}, 'Missing community parts')
+        members = [slug for part in manifest['community_parts'].values() for slug in part]
+        require(len(members) == 8 and set(members) == {d['id'] for d in manifest['designs']},
+                'Community archives do not partition the eight designs')
+        for design in manifest['designs']:
+            require(design['digital_status'] == 'BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING',
+                    'Unsupported RC2 qualification claim')
+            for project in design['files']:
+                require(re.fullmatch(r'[0-9a-f]{64}', project['sha256']), 'Invalid RC2 project digest')
+        print('PASS v0.4.0-rc.2 portable manifest; use export_release.py --verify-sources for local project integrity')
+        return
+    current = ROOT / 'publishing/v0.4.0-rc.1/export_release.py'
+    if args.release == 'legacy' or (args.release == 'auto' and not current.exists()):
+        legacy_main()
+    else:
+        require(current.is_file(), 'Missing v0.4.0-rc.1 verifier')
+        verifier = runpy.run_path(str(current))
+        verifier['validate_manifest']()
+        print('PASS v0.4.0-rc.1 portable manifest; use export_release.py --verify-sources for local project integrity')
 
 
 if __name__ == "__main__":

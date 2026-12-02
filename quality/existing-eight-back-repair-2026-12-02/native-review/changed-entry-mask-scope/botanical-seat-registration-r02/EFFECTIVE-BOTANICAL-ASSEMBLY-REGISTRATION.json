@@ -1,0 +1,74 @@
+{
+  "schema": "back-repair-effective-photo-registration-override/v1",
+  "design_id": "botanical-garland",
+  "supersedes_registration_only_from": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/EXACT-PAIR-CONFIG.json",
+    "sha256": "9766a046c4f3c1afdac9d91a4c3df18d2b84b780b82af200bfb6cbbdbc4e9e6b",
+    "bytes": 5292
+  },
+  "preserve_old_config_bytes": true,
+  "actual_back_source": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/botanical-garland.npz",
+    "sha256": "d660cbce0ebc724dbfb24e03539125ea65504081df75b79f620a1cd2dc2cd358",
+    "bytes": 627522
+  },
+  "actual_back_editable": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Back-Editable.3mf",
+    "sha256": "9e007b4f7c76926d95f672ca3ebb47e897e9bf20de16dfca56c64c67b1305d2a",
+    "bytes": 947190
+  },
+  "actual_back_native": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Back-Sliced.3mf",
+    "sha256": "5119a4439dd36e6aa0e2158b4a46dbbfbc207bf7f57e37944e0f4ae6a9db866c",
+    "bytes": 1197507
+  },
+  "geometry_settings_assembly_poses_unchanged": true,
+  "sheet_center_xy_mm": [
+    -3.9,
+    0
+  ],
+  "image_center_xy_mm": [
+    0.1,
+    0
+  ],
+  "sheet_mm": [
+    86,
+    54
+  ],
+  "image_mm": [
+    62,
+    46
+  ],
+  "working_room_xy_mm": [
+    86.3,
+    54.3
+  ],
+  "room_source_X_interval_mm": [
+    -47.05,
+    39.25
+  ],
+  "room_source_Y_interval_mm": [
+    -27.15,
+    27.15
+  ],
+  "room_source_Z_interval_mm": [
+    -1.2,
+    0
+  ],
+  "actual_right_stop_X_source_mm": 39.25,
+  "stock_nominal_installed_floor_mm": -1.1990000000000003,
+  "stock_nominal_mm": 1.16,
+  "fully_seated_Xplay_mm": [
+    -0.15,
+    0.15
+  ],
+  "instruction": "Slide photo fullyinto existingrightseatstop. Evaluated nominalregistration[-3.9,0] hasrightmost86mmstockedge39.25at+.15play, matchingactualsourcewall; remainingboundedplayincluded. Imagecentreistranslatedwithsheet, +4X. Old[-4,0]registrationisnotcurrentassemblytarget.",
+  "crop_change": "Fixedfrontaperture unchanged; photograph shifts.10mmright, leftcrop+.10/rightcrop\u2212.10. No scaling/cuttingphoto.",
+  "evidence": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/changed-entry-mask-scope/botanical-seat-registration-r02/REVIEW.json",
+    "sha256": "6dede2303892e41dc17a6d82cc4a49818ea3dc14ca52d2200f970d5ef68e56f1",
+    "bytes": 8549
+  },
+  "physical_limits": "Source/native digitalcheckonly. Actualfilmcutsize,handseating/slidingforce/glue/printfinish remainphysicalacceptance; partialwithdrawalnotmasked.",
+  "print_authorized": false
+}

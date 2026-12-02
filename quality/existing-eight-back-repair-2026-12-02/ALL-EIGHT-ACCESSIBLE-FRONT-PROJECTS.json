@@ -1,0 +1,90 @@
+{
+  "utc": "2026-12-02T21:56:15.511043+00:00",
+  "status": "ALL8_EXACT_EXISTING_FRONT_PROJECTS_ACCESSIBLE",
+  "freeze_manifest_sha256": "a220e362867484bd88d38d025169a0bbafabfd08c4be0af4b311bb67a48724ff",
+  "projects": [
+    {
+      "design_id": "acanthus-gallery",
+      "front_project": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/native-one-trial-r01/Process-Trial-Sliced-UNAPPROVED.3mf",
+        "sha256": "b8f41f85761e1ffd025a1501d2f3a06dee0a089744b669858ea928cd21794b00",
+        "bytes": 25139659
+      },
+      "frozen_revision": "r46-three-low-continuous-returns-r01",
+      "scope": "Exact retained pre-back-repair front project; no geometry/settings changes."
+    },
+    {
+      "design_id": "landscape-oval",
+      "front_project": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Landscape-Oval-Existing-Front-Editable.3mf",
+        "sha256": "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360",
+        "bytes": 37889805
+      },
+      "frozen_revision": "r46-two-continuing-form-underside-returns-r01",
+      "scope": "Exact retained pre-back-repair front project; no geometry/settings changes."
+    },
+    {
+      "design_id": "floral-corners",
+      "front_project": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/Process-Trial-Editable-UNAPPROVED.3mf",
+        "sha256": "4ee165cb54ed359e184d3d9417fabe4d8bea65368b15dc33d153006a12af11c4",
+        "bytes": 27131277
+      },
+      "frozen_revision": "r44-local-roots-combined-r01",
+      "scope": "Exact retained pre-back-repair front project; no geometry/settings changes."
+    },
+    {
+      "design_id": "canted-octagon",
+      "front_project": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-normal-compact-editable-reconstruction-2026-12-01/preparation/Exact-Positive-Volumes-Editable-UNAPPROVED.3mf",
+        "sha256": "8adfc51dd753e87d0875708a609cf59e2bb142ce169932bb6a1666f8cc8be7a3",
+        "bytes": 15850831
+      },
+      "frozen_revision": "current-six-front-6f-back-digital-r01",
+      "scope": "Exact retained pre-back-repair front project; no geometry/settings changes."
+    },
+    {
+      "design_id": "segmental-arch",
+      "front_project": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Segmental-Arch-Existing-N3-Front-Editable.3mf",
+        "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+        "bytes": 38270454
+      },
+      "frozen_revision": "63533-423c-99c5-current-rebuilt-pair-r01",
+      "scope": "Exact retained pre-back-repair front project; no geometry/settings changes."
+    },
+    {
+      "design_id": "botanical-garland",
+      "front_project": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/Front-Editable.3mf",
+        "sha256": "23acd2f4614a4d59015162e666dc12c79f4a37b3261503258e828a33a31e9f42",
+        "bytes": 56612614
+      },
+      "frozen_revision": "current-five-front-b55-back-digital-r01",
+      "scope": "Exact retained pre-back-repair front project; no geometry/settings changes."
+    },
+    {
+      "design_id": "cushion-cartouche",
+      "front_project": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Cushion-Cartouche-Existing-Front-Editable.3mf",
+        "sha256": "7d57264f793e06aa76461909717edc2eb624cdf956243354455f80eb83d7c17a",
+        "bytes": 44956593
+      },
+      "frozen_revision": "r64-native-owned-g1-short-foot-r01",
+      "scope": "Exact retained pre-back-repair front project; no geometry/settings changes."
+    },
+    {
+      "design_id": "portrait-oval",
+      "front_project": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/portrait-oval/Portrait-R06-Ten-Normal-FVSoff-Editable-UNAPPROVED.3mf",
+        "sha256": "24c1e44da43c6cb782134a977efa4c4a8c1eef9639df62a3538e0a16a8988baf",
+        "bytes": 34970348
+      },
+      "frozen_revision": "current-r06-ten-front-327-back-digital-draft-r01",
+      "scope": "Exact retained pre-back-repair front project; no geometry/settings changes."
+    }
+  ],
+  "front_geometry_changed": false,
+  "print_authorized": false,
+  "current_pair_qualification": "PENDING_REPAIRED_BACK_INDEPENDENT_CHECKS"
+}

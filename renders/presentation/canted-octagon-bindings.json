@@ -1,0 +1,256 @@
+{
+  "design": "canted-octagon",
+  "bindings": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/body/RAW-ONE-MICRON-REGULARIZED-FRONT.npz",
+      "sha256": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 16712987,
+      "actual_container_sha256": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/two-local-bedward-closure-trial/output/UR-leaf-ACTUAL-NEW-LOCAL-STOCK-UNAPPROVED.npz",
+      "sha256": "7775922ac53a818091b264cfb83a1b9a7b00dc334d2c942af8a595358586841d",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 108693,
+      "actual_container_sha256": "7775922ac53a818091b264cfb83a1b9a7b00dc334d2c942af8a595358586841d",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/two-local-bedward-closure-trial/output/UL-spray-ACTUAL-NEW-LOCAL-STOCK-UNAPPROVED.npz",
+      "sha256": "9970f68a59edae3ae494f532455c098954ea351ed19ae1e8844e92d2ddea6457",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 268585,
+      "actual_container_sha256": "9970f68a59edae3ae494f532455c098954ea351ed19ae1e8844e92d2ddea6457",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/unjoined-stock-maquette/BOTTOM-volute-ACTUAL-UNJOINED-UNDERLEAF-STOCK.npz",
+      "sha256": "f011e4e0fdabd4671dadc4e98f637ddbc0b029486a3392365413ebcf69662a02",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 327566,
+      "actual_container_sha256": "f011e4e0fdabd4671dadc4e98f637ddbc0b029486a3392365413ebcf69662a02",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/unjoined-stock-maquette/LR-leaf-ACTUAL-UNJOINED-UNDERLEAF-STOCK.npz",
+      "sha256": "819470871f7b92351806e84972d8e79d2d1bcb4d934125080c32ffdcf2b342fd",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 137873,
+      "actual_container_sha256": "819470871f7b92351806e84972d8e79d2d1bcb4d934125080c32ffdcf2b342fd",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/saved-body-guard-stage/output/ACTUAL-CANONICAL-WALL-1.npz",
+      "sha256": "99ba8383881f0162763927ce726178b9a441bbc4fc4fbd158c898b0b8b80c0d6",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 1798,
+      "actual_container_sha256": "99ba8383881f0162763927ce726178b9a441bbc4fc4fbd158c898b0b8b80c0d6",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/canted-octagon.npz",
+      "sha256": "6f06009484a44615dbeb419833fa3f3811ed3f96af123c46b30ce300830364f6",
+      "bytes": 654927
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/canted-octagon-part-2.npz",
+      "sha256": "7f61e9617c5e7767c1f240110a3b83abdfc4b949fddfceedf7c11b355b10ddfe",
+      "bytes": 5000
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/canted-octagon-part-3.npz",
+      "sha256": "bccff53292acbfcd10f6421e50a20a47990d663353fad0bd49e89b3ee8167405",
+      "bytes": 4984
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/canted-octagon-entry-negative.npz",
+      "sha256": "8a76be8a1db4e29c6c9eccab19e991c123ebd25cb4acf1c65655c95b5c956093",
+      "bytes": 502
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/canted-octagon-part-5.npz",
+      "sha256": "97baf74e1aa29bb429e37ea0016613d6e85d2d3e472abb7e0e1eca8739385fab",
+      "bytes": 502
+    }
+  ],
+  "registration": {
+    "design_id": "canted-octagon",
+    "sheet_center_xy_mm": [
+      -4,
+      0
+    ],
+    "image_center_xy_mm": [
+      0,
+      0
+    ],
+    "sheet_xy_mm": [
+      86,
+      54
+    ],
+    "image_xy_mm": [
+      62,
+      46
+    ],
+    "nominal_sheet_thickness_mm": 1.16,
+    "evaluated_photo_floor_installed_z_mm": -1.1990000000000003,
+    "evaluated_photo_top_installed_z_mm": -0.039000000000000146,
+    "working_room_xyz_mm": [
+      86.3,
+      54.3,
+      1.2
+    ],
+    "entry_side_front_view": "right",
+    "coordinate_contract": "Installed front/source coordinates, XY as source; front Z minimum0. Full sheet/image translates rigidly from entry direction. No generic photo-center sign rule.",
+    "sources": [
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/canted-octagon/EXACT-PAIR-CONFIG.json",
+        "sha256": "c5a6ee09c486d1b61c43d174317685235c8565fb963866626fd8f8f34edb8344",
+        "bytes": 5360
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-six-gray-selected-mask-bank-2026-12-01/CONFIG.json",
+        "sha256": "0d1fc7b67aaeef41f1be2e249f944ddab370c11006ec096377462b84fea9bfc4",
+        "bytes": 4226
+      }
+    ],
+    "front_project": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-normal-compact-editable-reconstruction-2026-12-01/preparation/Exact-Positive-Volumes-Editable-UNAPPROVED.3mf",
+      "sha256": "8adfc51dd753e87d0875708a609cf59e2bb142ce169932bb6a1666f8cc8be7a3",
+      "bytes": 15850831,
+      "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Front-Existing.3mf",
+      "front_geometry_changed": false
+    },
+    "back_editable": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Back-Editable.3mf",
+      "sha256": "d9630cddc2009fb4ff860261f21582161e038e0853f327ed1fdc52145de818bf",
+      "bytes": 991285
+    },
+    "back_sliced": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Back-Sliced.3mf",
+      "sha256": "13c882c60614cbd13204519a885f092ac7aba57ada366c7900cb794ecf9d64e8",
+      "bytes": 1151932
+    },
+    "sheet_mm": [
+      86,
+      54
+    ],
+    "image_mm": [
+      62,
+      46
+    ],
+    "magnet_centers_xy_mm": [
+      [
+        -19.999999999999936,
+        -34.49999481957157
+      ],
+      [
+        -19.722666982903068,
+        34.49999481982275
+      ],
+      [
+        -1.9700751605533555,
+        -34.49999482028249
+      ]
+    ]
+  },
+  "views": [
+    {
+      "view": "front",
+      "path": "renders/presentation/canted-octagon-front.png",
+      "sha256": "2fb535483937c895be257e65c8575d5c73214216ff62245a72be3c21885fb578",
+      "camera": [
+        [
+          1.0,
+          -6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          -6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          1.0
+        ]
+      ]
+    },
+    {
+      "view": "angle",
+      "path": "renders/presentation/canted-octagon-angle.png",
+      "sha256": "d6ea5a62e842f9fa30e81af80c657f41572deaabf7ab070fec5cbd69de3cf2a6",
+      "camera": [
+        [
+          0.49999999999999994,
+          -3.0616169978683824e-17,
+          0.8660254037844387
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        [
+          -0.8660254037844387,
+          5.3028761936245346e-17,
+          0.49999999999999994
+        ]
+      ]
+    },
+    {
+      "view": "back",
+      "path": "renders/presentation/canted-octagon-back.png",
+      "sha256": "84d87b6d383f07f31304e5cfa9fea044520454ad90cff3eb9966e47dc84702e8",
+      "camera": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "view": "fit",
+      "path": "renders/presentation/canted-octagon-fit.png",
+      "sha256": "da4aa71156adec12c105adfaa7a3f1713b1519769b4c2558118575486980f9fc",
+      "camera": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ]
+    }
+  ],
+  "display_only": true,
+  "geometry_changes": 0
+}

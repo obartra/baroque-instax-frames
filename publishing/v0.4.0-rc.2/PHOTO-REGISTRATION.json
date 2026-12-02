@@ -1,0 +1,487 @@
+{
+  "schema": "current-eight-photo-registration/v1",
+  "date": "2026-12-03",
+  "scope": "Exact currently retained frozen fronts and repaired backs; source-bound registration for gallery/animation. No geometry, slice, pose, physical acceptance, or printer changes.",
+  "audit": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/current-eight-photo-entry-audit-2026-12-01/REPORT.json",
+    "sha256": "72ce26579e5b6501edec5c443ed9952c8f6069ce9bc9e9bae91f4c1f645ce7ae",
+    "bytes": 88634
+  },
+  "front_freeze": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/EXISTING-EIGHT-FRONTS-FREEZE.json",
+    "sha256": "a220e362867484bd88d38d025169a0bbafabfd08c4be0af4b311bb67a48724ff",
+    "bytes": 67060
+  },
+  "current_back_handoff": {
+    "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json",
+    "sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7",
+    "bytes": 44776
+  },
+  "changed_topface_scope": {
+    "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/CHANGED-TOPFACE-FINAL-ALL-EIGHT.json",
+    "sha256": "42fca57b98b556a3b71daff73ac7fdb37cc87d979cf6c3ebd37bd0cfbfc707c1",
+    "bytes": 4756
+  },
+  "registration_crosscheck": {
+    "fresh_seven_mask_helper": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/changed-entry-mask-scope/fresh-source-seven/source_plane_changed_mask_USED.py",
+      "sha256": "ffb1860a965e8a50da21964391538beb4f24403a8cf75e25cf43ac199ca9eaac",
+      "bytes": 8822
+    },
+    "fresh_seven_mask_review": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/changed-entry-mask-scope/fresh-source-seven/REVIEW.json",
+      "sha256": "509ebb2e39008418ae11135ba506b23b08fa3f52542f7ca5e2355e8b52763f84",
+      "bytes": 17643
+    },
+    "interpretation": "Helper verifies explicit exact-config image placement where declared; other six current centers checked independently against retained exact pair/native mask configs. Botanical measured override and Segmental minus4Y explicitly applied."
+  },
+  "rows": [
+    {
+      "design_id": "acanthus-gallery",
+      "sheet_center_xy_mm": [
+        -2.8170572427912965,
+        -2.705272425062981
+      ],
+      "image_center_xy_mm": [
+        1.1829427572087035,
+        -2.705272425062981
+      ],
+      "sheet_xy_mm": [
+        86.0,
+        54.0
+      ],
+      "image_xy_mm": [
+        62,
+        46
+      ],
+      "nominal_sheet_thickness_mm": 1.16,
+      "evaluated_photo_floor_installed_z_mm": -1.1990000000000003,
+      "evaluated_photo_top_installed_z_mm": -0.039000000000000146,
+      "working_room_xyz_mm": [
+        86.3,
+        54.3,
+        1.2
+      ],
+      "entry_side_front_view": "left",
+      "coordinate_contract": "Installed front/source coordinates, XY as source; front Z minimum0. Full sheet/image translates rigidly from entry direction. No generic photo-center sign rule.",
+      "sources": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/digital-handoff-draft-r01/EXACT-PAIR-CONFIG.json",
+          "sha256": "4a29ccdcd121c4df5fc1407730f99271cf06a301fa7c2f9343e4a3ae8c30e00f",
+          "bytes": 9654
+        }
+      ],
+      "front_project": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/native-one-trial-r01/Process-Trial-Sliced-UNAPPROVED.3mf",
+        "sha256": "b8f41f85761e1ffd025a1501d2f3a06dee0a089744b669858ea928cd21794b00",
+        "bytes": 25139659,
+        "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/acanthus-gallery/Front-Existing.3mf",
+        "front_geometry_changed": false
+      },
+      "back_editable": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/acanthus-gallery/Back-Editable.3mf",
+        "sha256": "06767d6f02f2ec99a0576966c1a4cf73fbec7a62a3ec1b01b04197b55f83756e",
+        "bytes": 770946
+      },
+      "back_sliced": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/acanthus-gallery/Back-Sliced.3mf",
+        "sha256": "84f6d2c187dcb3d23c77943c2a488ee03a8486b462fe1c9112a6bf760074c3e1",
+        "bytes": 1075141
+      }
+    },
+    {
+      "design_id": "landscape-oval",
+      "sheet_center_xy_mm": [
+        -4.0,
+        0.0
+      ],
+      "image_center_xy_mm": [
+        0,
+        0
+      ],
+      "sheet_xy_mm": [
+        86.0,
+        54.0
+      ],
+      "image_xy_mm": [
+        62,
+        46
+      ],
+      "nominal_sheet_thickness_mm": 1.16,
+      "evaluated_photo_floor_installed_z_mm": -1.1990000000000003,
+      "evaluated_photo_top_installed_z_mm": -0.039000000000000146,
+      "working_room_xyz_mm": [
+        86.3,
+        54.3,
+        1.2
+      ],
+      "entry_side_front_view": "left",
+      "coordinate_contract": "Installed front/source coordinates, XY as source; front Z minimum0. Full sheet/image translates rigidly from entry direction. No generic photo-center sign rule.",
+      "sources": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/digital-handoff-draft-r02/EXACT-PAIR-CONFIG.json",
+          "sha256": "da98b437b6a440ad79b4bd3efea762a741282b9ecadb8311255d258ac3511ff6",
+          "bytes": 9149
+        }
+      ],
+      "front_project": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Landscape-Oval-Existing-Front-Editable.3mf",
+        "sha256": "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360",
+        "bytes": 37889805,
+        "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/landscape-oval/Front-Existing.3mf",
+        "front_geometry_changed": false
+      },
+      "back_editable": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/landscape-oval/Back-Editable.3mf",
+        "sha256": "96d65a0d99e7c7cf07dab4c2bcc8ba8664781a1e6f57a31124de39c48fcb8216",
+        "bytes": 960271
+      },
+      "back_sliced": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/landscape-oval/Back-Sliced.3mf",
+        "sha256": "99599601dc8f7e8345f2f874e8f5f71e9897ac9092d112fe144f36eb5a52fbbe",
+        "bytes": 1235360
+      }
+    },
+    {
+      "design_id": "floral-corners",
+      "sheet_center_xy_mm": [
+        -4.0,
+        0.0
+      ],
+      "image_center_xy_mm": [
+        0,
+        0
+      ],
+      "sheet_xy_mm": [
+        86.0,
+        54.0
+      ],
+      "image_xy_mm": [
+        62,
+        46
+      ],
+      "nominal_sheet_thickness_mm": 1.16,
+      "evaluated_photo_floor_installed_z_mm": -1.2000000000000002,
+      "evaluated_photo_top_installed_z_mm": -0.04000000000000048,
+      "working_room_xyz_mm": [
+        86.3,
+        54.3,
+        1.2
+      ],
+      "entry_side_front_view": "left",
+      "coordinate_contract": "Installed front/source coordinates, XY as source; front Z minimum0. Full sheet/image translates rigidly from entry direction. No generic photo-center sign rule.",
+      "sources": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/pair/RESOLVED-CONFIG.json",
+          "sha256": "7c94714e9c6b22598176cd6ed600d0500a9297fabc126d37b292a5c8f6a2552d",
+          "bytes": 4939
+        }
+      ],
+      "front_project": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/Process-Trial-Editable-UNAPPROVED.3mf",
+        "sha256": "4ee165cb54ed359e184d3d9417fabe4d8bea65368b15dc33d153006a12af11c4",
+        "bytes": 27131277,
+        "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/floral-corners/Front-Existing.3mf",
+        "front_geometry_changed": false
+      },
+      "back_editable": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/floral-corners/Back-Editable.3mf",
+        "sha256": "6e664f0b02d116534f5c1f338e95f40e9b927a00f4716ef8d312766089e3fecb",
+        "bytes": 813975
+      },
+      "back_sliced": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/floral-corners/Back-Sliced.3mf",
+        "sha256": "8fea5aad41789169eccc4787bcca61599c95243a2983a465c3668b7077f9beda",
+        "bytes": 1091430
+      }
+    },
+    {
+      "design_id": "canted-octagon",
+      "sheet_center_xy_mm": [
+        -4,
+        0
+      ],
+      "image_center_xy_mm": [
+        0,
+        0
+      ],
+      "sheet_xy_mm": [
+        86,
+        54
+      ],
+      "image_xy_mm": [
+        62,
+        46
+      ],
+      "nominal_sheet_thickness_mm": 1.16,
+      "evaluated_photo_floor_installed_z_mm": -1.1990000000000003,
+      "evaluated_photo_top_installed_z_mm": -0.039000000000000146,
+      "working_room_xyz_mm": [
+        86.3,
+        54.3,
+        1.2
+      ],
+      "entry_side_front_view": "right",
+      "coordinate_contract": "Installed front/source coordinates, XY as source; front Z minimum0. Full sheet/image translates rigidly from entry direction. No generic photo-center sign rule.",
+      "sources": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/canted-octagon/EXACT-PAIR-CONFIG.json",
+          "sha256": "c5a6ee09c486d1b61c43d174317685235c8565fb963866626fd8f8f34edb8344",
+          "bytes": 5360
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-current-six-gray-selected-mask-bank-2026-12-01/CONFIG.json",
+          "sha256": "0d1fc7b67aaeef41f1be2e249f944ddab370c11006ec096377462b84fea9bfc4",
+          "bytes": 4226
+        }
+      ],
+      "front_project": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-normal-compact-editable-reconstruction-2026-12-01/preparation/Exact-Positive-Volumes-Editable-UNAPPROVED.3mf",
+        "sha256": "8adfc51dd753e87d0875708a609cf59e2bb142ce169932bb6a1666f8cc8be7a3",
+        "bytes": 15850831,
+        "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Front-Existing.3mf",
+        "front_geometry_changed": false
+      },
+      "back_editable": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Back-Editable.3mf",
+        "sha256": "d9630cddc2009fb4ff860261f21582161e038e0853f327ed1fdc52145de818bf",
+        "bytes": 991285
+      },
+      "back_sliced": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Back-Sliced.3mf",
+        "sha256": "13c882c60614cbd13204519a885f092ac7aba57ada366c7900cb794ecf9d64e8",
+        "bytes": 1151932
+      }
+    },
+    {
+      "design_id": "segmental-arch",
+      "sheet_center_xy_mm": [
+        -0.020479757911111562,
+        -1.4625610761621424
+      ],
+      "image_center_xy_mm": [
+        -0.020479757911111562,
+        -5.462561076162142
+      ],
+      "sheet_xy_mm": [
+        54,
+        86
+      ],
+      "image_xy_mm": [
+        46,
+        62
+      ],
+      "nominal_sheet_thickness_mm": 1.16,
+      "evaluated_photo_floor_installed_z_mm": -1.1990000000000003,
+      "evaluated_photo_top_installed_z_mm": -0.039000000000000146,
+      "working_room_xyz_mm": [
+        54.3,
+        86.3,
+        1.2
+      ],
+      "entry_side_front_view": "bottom",
+      "coordinate_contract": "Installed front/source coordinates, XY as source; front Z minimum0. Full sheet/image translates rigidly from entry direction. No generic photo-center sign rule.",
+      "sources": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/r02-owner-and-image-label-correction/EXACT-PAIR-CONFIG.json",
+          "sha256": "68dcafa98364cffe55d4e5179719455db31e4739a0a24064774848dc623cf21a",
+          "bytes": 14689
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-N3-independent-manufacturing-2026-11-30/current-pair-qualification/native-mask-N3/CONFIG.json",
+          "sha256": "dd72d7656af809e380c133a0577a82aa2467f90d94c8130ac41e5db20f5dc3c0",
+          "bytes": 5154
+        }
+      ],
+      "front_project": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Segmental-Arch-Existing-N3-Front-Editable.3mf",
+        "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+        "bytes": 38270454,
+        "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Front-Existing.3mf",
+        "front_geometry_changed": false
+      },
+      "back_editable": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Back-Editable.3mf",
+        "sha256": "3c3e084633b9469282fba14ec73f477b66ab83f8bc52a0ec0232d752eaccf2e8",
+        "bytes": 408970
+      },
+      "back_sliced": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Back-Sliced.3mf",
+        "sha256": "2c737e9d4dfb302db44e24199495487ab19158afd969b2af0c66bcac0e5c6402",
+        "bytes": 651385
+      },
+      "important": "Image is sheet center minus4Y; old generic plus4Y is wrong by8mm."
+    },
+    {
+      "design_id": "botanical-garland",
+      "sheet_center_xy_mm": [
+        -3.9,
+        0
+      ],
+      "image_center_xy_mm": [
+        0.1,
+        0
+      ],
+      "sheet_xy_mm": [
+        86,
+        54
+      ],
+      "image_xy_mm": [
+        62,
+        46
+      ],
+      "nominal_sheet_thickness_mm": 1.16,
+      "evaluated_photo_floor_installed_z_mm": -1.1990000000000003,
+      "evaluated_photo_top_installed_z_mm": -0.039000000000000146,
+      "working_room_xyz_mm": [
+        86.3,
+        54.3,
+        1.2
+      ],
+      "entry_side_front_view": "left",
+      "coordinate_contract": "Installed front/source coordinates, XY as source; front Z minimum0. Full sheet/image translates rigidly from entry direction. No generic photo-center sign rule.",
+      "sources": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/EXACT-PAIR-CONFIG.json",
+          "sha256": "9766a046c4f3c1afdac9d91a4c3df18d2b84b780b82af200bfb6cbbdbc4e9e6b",
+          "bytes": 5292
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/changed-entry-mask-scope/botanical-seat-registration-r02/EFFECTIVE-BOTANICAL-ASSEMBLY-REGISTRATION.json",
+          "sha256": "a894b6731ad777775a013db3aeca75a450f04ba95660fcfcfb476cf075c62af1",
+          "bytes": 2779
+        }
+      ],
+      "front_project": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/Front-Editable.3mf",
+        "sha256": "23acd2f4614a4d59015162e666dc12c79f4a37b3261503258e828a33a31e9f42",
+        "bytes": 56612614,
+        "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Front-Existing.3mf",
+        "front_geometry_changed": false
+      },
+      "back_editable": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Back-Editable.3mf",
+        "sha256": "9e007b4f7c76926d95f672ca3ebb47e897e9bf20de16dfca56c64c67b1305d2a",
+        "bytes": 947190
+      },
+      "back_sliced": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Back-Sliced.3mf",
+        "sha256": "5119a4439dd36e6aa0e2158b4a46dbbfbc207bf7f57e37944e0f4ae6a9db866c",
+        "bytes": 1197507
+      },
+      "important": "Measured seat override supersedes old[-4,0] sheet center only; source/native geometry/settings unchanged."
+    },
+    {
+      "design_id": "cushion-cartouche",
+      "sheet_center_xy_mm": [
+        -4.0,
+        0.0
+      ],
+      "image_center_xy_mm": [
+        0,
+        0
+      ],
+      "sheet_xy_mm": [
+        86.0,
+        54.0
+      ],
+      "image_xy_mm": [
+        62,
+        46
+      ],
+      "nominal_sheet_thickness_mm": 1.16,
+      "evaluated_photo_floor_installed_z_mm": -1.1990000000000003,
+      "evaluated_photo_top_installed_z_mm": -0.039000000000000146,
+      "working_room_xyz_mm": [
+        86.3,
+        54.3,
+        1.2
+      ],
+      "entry_side_front_view": "left",
+      "coordinate_contract": "Installed front/source coordinates, XY as source; front Z minimum0. Full sheet/image translates rigidly from entry direction. No generic photo-center sign rule.",
+      "sources": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/EXACT-PAIR-CONFIG.json",
+          "sha256": "1e14808fd16290cecc2fdc0100ec5a4f40daf3d305d466e3ecea1c23b8aa9bb3",
+          "bytes": 8748
+        }
+      ],
+      "front_project": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Cushion-Cartouche-Existing-Front-Editable.3mf",
+        "sha256": "7d57264f793e06aa76461909717edc2eb624cdf956243354455f80eb83d7c17a",
+        "bytes": 44956593,
+        "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/cushion-cartouche/Front-Existing.3mf",
+        "front_geometry_changed": false
+      },
+      "back_editable": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/cushion-cartouche/Back-Editable.3mf",
+        "sha256": "1c52570cacf81f5a4bc0c846d51535c56873031f35666e2ad67352871436826c",
+        "bytes": 806996
+      },
+      "back_sliced": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/cushion-cartouche/Back-Sliced.3mf",
+        "sha256": "65cda160d7a9c96f9c691c4334cc73e3cf22ad3d7cb6fca3497d80f8421e0b43",
+        "bytes": 1105970
+      }
+    },
+    {
+      "design_id": "portrait-oval",
+      "sheet_center_xy_mm": [
+        0,
+        -4
+      ],
+      "image_center_xy_mm": [
+        0,
+        0
+      ],
+      "sheet_xy_mm": [
+        54,
+        86
+      ],
+      "image_xy_mm": [
+        46,
+        62
+      ],
+      "nominal_sheet_thickness_mm": 1.16,
+      "evaluated_photo_floor_installed_z_mm": -1.1990000000000003,
+      "evaluated_photo_top_installed_z_mm": -0.039000000000000146,
+      "working_room_xyz_mm": [
+        54.3,
+        86.3,
+        1.2
+      ],
+      "entry_side_front_view": "bottom",
+      "coordinate_contract": "Installed front/source coordinates, XY as source; front Z minimum0. Full sheet/image translates rigidly from entry direction. No generic photo-center sign rule.",
+      "sources": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/portrait-oval/EXACT-PAIR-CONFIG.json",
+          "sha256": "870908c7a567eb3ccea695e9f6416dac81543af1243ce81784f1c7a4afc6e2ff",
+          "bytes": 7604
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-current-pair-qualification-plan-2026-12-01/CURRENT180-POSITIVE-CONFIG.json",
+          "sha256": "3bc660cbd9aaffd7a2e455c4adf5967e299f65a791c84bf6269aeb84c95026ca",
+          "bytes": 7871
+        }
+      ],
+      "front_project": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/portrait-oval/Portrait-R06-Ten-Normal-FVSoff-Editable-UNAPPROVED.3mf",
+        "sha256": "24c1e44da43c6cb782134a977efa4c4a8c1eef9639df62a3538e0a16a8988baf",
+        "bytes": 34970348,
+        "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/portrait-oval/Front-Existing.3mf",
+        "front_geometry_changed": false
+      },
+      "back_editable": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/portrait-oval/Back-Editable.3mf",
+        "sha256": "872d196683c92c0ef0e95741a4f522b7dcbe6b74dbea3db00bb63f8c52fccd90",
+        "bytes": 838443
+      },
+      "back_sliced": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/portrait-oval/Back-Sliced.3mf",
+        "sha256": "a6596edeb324315dd95af186d0affd0b1080ef11fdcb4e64745d4ff672e4bb5e",
+        "bytes": 1098960
+      }
+    }
+  ],
+  "limits": "Digitally evaluated nominal1.16 stock and disclosed play domain, not proof of actual film dimension/hand seating, force, adhesion or every possible view. Virtual blue image is presentation only."
+}

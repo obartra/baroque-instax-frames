@@ -1,0 +1,186 @@
+{
+  "design": "cushion-cartouche",
+  "bindings": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/Full-Front-R64-UNAPPROVED.npz",
+      "sha256": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 29070852,
+      "actual_container_sha256": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/cushion-cartouche.npz",
+      "sha256": "63402583b797eb890fa92687f4ab10d69b06e3684c9a50da6b6f31822eb5de6a",
+      "bytes": 549979
+    }
+  ],
+  "registration": {
+    "design_id": "cushion-cartouche",
+    "sheet_center_xy_mm": [
+      -4.0,
+      0.0
+    ],
+    "image_center_xy_mm": [
+      0,
+      0
+    ],
+    "sheet_xy_mm": [
+      86.0,
+      54.0
+    ],
+    "image_xy_mm": [
+      62,
+      46
+    ],
+    "nominal_sheet_thickness_mm": 1.16,
+    "evaluated_photo_floor_installed_z_mm": -1.1990000000000003,
+    "evaluated_photo_top_installed_z_mm": -0.039000000000000146,
+    "working_room_xyz_mm": [
+      86.3,
+      54.3,
+      1.2
+    ],
+    "entry_side_front_view": "left",
+    "coordinate_contract": "Installed front/source coordinates, XY as source; front Z minimum0. Full sheet/image translates rigidly from entry direction. No generic photo-center sign rule.",
+    "sources": [
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/digital-handoff-draft-r01/EXACT-PAIR-CONFIG.json",
+        "sha256": "1e14808fd16290cecc2fdc0100ec5a4f40daf3d305d466e3ecea1c23b8aa9bb3",
+        "bytes": 8748
+      }
+    ],
+    "front_project": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Cushion-Cartouche-Existing-Front-Editable.3mf",
+      "sha256": "7d57264f793e06aa76461909717edc2eb624cdf956243354455f80eb83d7c17a",
+      "bytes": 44956593,
+      "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/cushion-cartouche/Front-Existing.3mf",
+      "front_geometry_changed": false
+    },
+    "back_editable": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/cushion-cartouche/Back-Editable.3mf",
+      "sha256": "1c52570cacf81f5a4bc0c846d51535c56873031f35666e2ad67352871436826c",
+      "bytes": 806996
+    },
+    "back_sliced": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/cushion-cartouche/Back-Sliced.3mf",
+      "sha256": "65cda160d7a9c96f9c691c4334cc73e3cf22ad3d7cb6fca3497d80f8421e0b43",
+      "bytes": 1105970
+    },
+    "sheet_mm": [
+      86.0,
+      54.0
+    ],
+    "image_mm": [
+      62,
+      46
+    ],
+    "magnet_centers_xy_mm": [
+      [
+        -23.999999999999932,
+        -34.499994819571555
+      ],
+      [
+        -5.759133747268969e-06,
+        34.50005436414568
+      ],
+      [
+        24.000000000000004,
+        -34.49999481957154
+      ]
+    ]
+  },
+  "views": [
+    {
+      "view": "front",
+      "path": "renders/presentation/cushion-cartouche-front.png",
+      "sha256": "cda151af091cacad8be56194ef623a66822bbcf748932056f19cd347479c905e",
+      "camera": [
+        [
+          1.0,
+          -6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          -6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          1.0
+        ]
+      ]
+    },
+    {
+      "view": "angle",
+      "path": "renders/presentation/cushion-cartouche-angle.png",
+      "sha256": "dfcbfcd93052110b9ff977512f337153ac27bdbeede2547a9bf33d06145c0983",
+      "camera": [
+        [
+          0.49999999999999994,
+          -3.0616169978683824e-17,
+          0.8660254037844387
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        [
+          -0.8660254037844387,
+          5.3028761936245346e-17,
+          0.49999999999999994
+        ]
+      ]
+    },
+    {
+      "view": "back",
+      "path": "renders/presentation/cushion-cartouche-back.png",
+      "sha256": "f1cff99796753708939585c1084f115b74150614fd9f8d2cff49133e4669b6d3",
+      "camera": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "view": "fit",
+      "path": "renders/presentation/cushion-cartouche-fit.png",
+      "sha256": "df9a64b9bbd4745104710ae9250490137d30767253073f687a2e2ec9faa1e6df",
+      "camera": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ]
+    }
+  ],
+  "display_only": true,
+  "geometry_changes": 0
+}

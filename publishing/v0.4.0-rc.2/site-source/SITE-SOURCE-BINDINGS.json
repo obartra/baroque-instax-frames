@@ -1,0 +1,58 @@
+{
+  "approved_presentation_baseline": "bd8148c5339f51104ff485f3a4b6d2ace341af5f",
+  "readme_sha256": "0abb7f2baeb283a46ab1e40a9cefbac3ea1754c2c637c7758d8700333ea28280",
+  "catalog_sha256": "7047497b6392e4d88c68fc9ddc222e97c38e04a961b8a253245c346f6382ec02",
+  "handoff_sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7",
+  "scope": "Site source overlay only; current global README/catalog unchanged. No deployment.",
+  "prose_changes": [
+    "Current downloads and compatibility",
+    "Current dimensions and material boundary",
+    "Current glue/slide entry instructions",
+    "Factual preset and digital/physical scope"
+  ],
+  "preserved": [
+    "Original heading/intro/order/style/template/CSS/JavaScript",
+    "Gold frame and white mat presentation",
+    "Original 16-second animation behavior; media supplied separately"
+  ],
+  "required_media": [
+    "renders/presentation/canted-octagon-front.png",
+    "renders/presentation/canted-octagon-angle.png",
+    "renders/presentation/canted-octagon-back.png",
+    "renders/presentation/canted-octagon-fit.png",
+    "renders/presentation/segmental-arch-front.png",
+    "renders/presentation/segmental-arch-angle.png",
+    "renders/presentation/segmental-arch-back.png",
+    "renders/presentation/segmental-arch-fit.png",
+    "renders/presentation/cushion-cartouche-front.png",
+    "renders/presentation/cushion-cartouche-angle.png",
+    "renders/presentation/cushion-cartouche-back.png",
+    "renders/presentation/cushion-cartouche-fit.png",
+    "renders/presentation/floral-corners-front.png",
+    "renders/presentation/floral-corners-angle.png",
+    "renders/presentation/floral-corners-back.png",
+    "renders/presentation/floral-corners-fit.png",
+    "renders/presentation/botanical-garland-front.png",
+    "renders/presentation/botanical-garland-angle.png",
+    "renders/presentation/botanical-garland-back.png",
+    "renders/presentation/botanical-garland-fit.png",
+    "renders/presentation/acanthus-gallery-front.png",
+    "renders/presentation/acanthus-gallery-angle.png",
+    "renders/presentation/acanthus-gallery-back.png",
+    "renders/presentation/acanthus-gallery-fit.png",
+    "renders/presentation/portrait-oval-front.png",
+    "renders/presentation/portrait-oval-angle.png",
+    "renders/presentation/portrait-oval-back.png",
+    "renders/presentation/portrait-oval-fit.png",
+    "renders/presentation/landscape-oval-front.png",
+    "renders/presentation/landscape-oval-angle.png",
+    "renders/presentation/landscape-oval-back.png",
+    "renders/presentation/landscape-oval-fit.png"
+  ],
+  "pending_media_review": [
+    "Current assembly illustrations",
+    "Current complete-film-fit overview",
+    "Original-timing photo-insertion media",
+    "Actual repaired-back preview poses"
+  ]
+}

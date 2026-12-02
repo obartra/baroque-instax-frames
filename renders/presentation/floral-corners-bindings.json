@@ -1,0 +1,186 @@
+{
+  "design": "floral-corners",
+  "bindings": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/pair/Front.npz",
+      "sha256": "c648966083754188806077435b46e41d3dc0184f86cad8cd69258be806dfcbdd",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 18875565,
+      "actual_container_sha256": "c648966083754188806077435b46e41d3dc0184f86cad8cd69258be806dfcbdd",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/floral-corners.npz",
+      "sha256": "fe479bb545b81854eeee6929b0218587ea49e0fbaafea19b64ce82f0618c46e4",
+      "bytes": 542373
+    }
+  ],
+  "registration": {
+    "design_id": "floral-corners",
+    "sheet_center_xy_mm": [
+      -4.0,
+      0.0
+    ],
+    "image_center_xy_mm": [
+      0,
+      0
+    ],
+    "sheet_xy_mm": [
+      86.0,
+      54.0
+    ],
+    "image_xy_mm": [
+      62,
+      46
+    ],
+    "nominal_sheet_thickness_mm": 1.16,
+    "evaluated_photo_floor_installed_z_mm": -1.2000000000000002,
+    "evaluated_photo_top_installed_z_mm": -0.04000000000000048,
+    "working_room_xyz_mm": [
+      86.3,
+      54.3,
+      1.2
+    ],
+    "entry_side_front_view": "left",
+    "coordinate_contract": "Installed front/source coordinates, XY as source; front Z minimum0. Full sheet/image translates rigidly from entry direction. No generic photo-center sign rule.",
+    "sources": [
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/pair/RESOLVED-CONFIG.json",
+        "sha256": "7c94714e9c6b22598176cd6ed600d0500a9297fabc126d37b292a5c8f6a2552d",
+        "bytes": 4939
+      }
+    ],
+    "front_project": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/Process-Trial-Editable-UNAPPROVED.3mf",
+      "sha256": "4ee165cb54ed359e184d3d9417fabe4d8bea65368b15dc33d153006a12af11c4",
+      "bytes": 27131277,
+      "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/floral-corners/Front-Existing.3mf",
+      "front_geometry_changed": false
+    },
+    "back_editable": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/floral-corners/Back-Editable.3mf",
+      "sha256": "6e664f0b02d116534f5c1f338e95f40e9b927a00f4716ef8d312766089e3fecb",
+      "bytes": 813975
+    },
+    "back_sliced": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/floral-corners/Back-Sliced.3mf",
+      "sha256": "8fea5aad41789169eccc4787bcca61599c95243a2983a465c3668b7077f9beda",
+      "bytes": 1091430
+    },
+    "sheet_mm": [
+      86.0,
+      54.0
+    ],
+    "image_mm": [
+      62,
+      46
+    ],
+    "magnet_centers_xy_mm": [
+      [
+        -20.258921621302246,
+        -34.70001034323116
+      ],
+      [
+        2.6613608823308136e-06,
+        33.17458170191925
+      ],
+      [
+        20.258907376224276,
+        -34.699993494436036
+      ]
+    ]
+  },
+  "views": [
+    {
+      "view": "front",
+      "path": "renders/presentation/floral-corners-front.png",
+      "sha256": "4a03919865c6bd202a7c35eb5f7ac3b431092d97c0b9fa5aca43f599a8d201e5",
+      "camera": [
+        [
+          1.0,
+          -6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          -6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          1.0
+        ]
+      ]
+    },
+    {
+      "view": "angle",
+      "path": "renders/presentation/floral-corners-angle.png",
+      "sha256": "5f8a6e4bd9924e47ac5b13adb3ebac12ba39e6e1c4e7a9d8191ab9412cfbf66a",
+      "camera": [
+        [
+          0.49999999999999994,
+          -3.0616169978683824e-17,
+          0.8660254037844387
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        [
+          -0.8660254037844387,
+          5.3028761936245346e-17,
+          0.49999999999999994
+        ]
+      ]
+    },
+    {
+      "view": "back",
+      "path": "renders/presentation/floral-corners-back.png",
+      "sha256": "83d4eaa3b0b69099adf3c7f44936a818bedfdb81ff5eb1a5f2bb1f693ea10790",
+      "camera": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "view": "fit",
+      "path": "renders/presentation/floral-corners-fit.png",
+      "sha256": "14de768247ff3c33b9af2565742401847bae6b75d1880bb47a00696f20d91b82",
+      "camera": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ]
+    }
+  ],
+  "display_only": true,
+  "geometry_changes": 0
+}

@@ -1,0 +1,361 @@
+{
+  "scope": "Site/media worker-owned files only; global README/catalog promotion and workflow/release publication remain root-owned. No geometry changes.",
+  "files": [
+    {
+      "path": "tools/build_pages.py",
+      "bytes": 28363,
+      "sha256": "ab33c74a95e11f5bf6917291f94515b8e6a25cbc9e4b4dded3bdc59c09ea19bd"
+    },
+    {
+      "path": "tools/verify_current_catalog.py",
+      "bytes": 20529,
+      "sha256": "a7df9390217248609d4d40d260bfb0e41056dbb3f486694d3b802f415162eadf"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/approved-original-README.md",
+      "bytes": 13858,
+      "sha256": "a231158516e203192fff369d0b3fa07f756d2a3b395a18a93d09acf4b21b30b5"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/site_overlay.py",
+      "bytes": 11959,
+      "sha256": "7e327e8559c807df1197725761c8f85449048be94ed787303806e68e56664ca5"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/refresh_site_media.py",
+      "bytes": 11519,
+      "sha256": "4e7511429b1033df278f277af19c9d784e197a8df8b843e3272fecc68d0a970b"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/site-source/README.md",
+      "bytes": 14120,
+      "sha256": "0abb7f2baeb283a46ab1e40a9cefbac3ea1754c2c637c7758d8700333ea28280"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/site-source/catalog.json",
+      "bytes": 26644,
+      "sha256": "7047497b6392e4d88c68fc9ddc222e97c38e04a961b8a253245c346f6382ec02"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/site-source/SITE-SOURCE-BINDINGS.json",
+      "bytes": 2781,
+      "sha256": "661965281e28f697482febaadb1232d62ed7bfa2fa0d9f756f59cf2f9458a76f"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/ASSEMBLY-MEDIA-REFRESH.json",
+      "bytes": 5009,
+      "sha256": "4521a3e0c795f6d1f6cb7b7d51c810f4d33f0cccc23f7ca4a6e33a6c80ccdb87"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/ANIMATION-MEDIA-REPLACEMENT.json",
+      "bytes": 1031,
+      "sha256": "e7a857e5628083591d06972406f36327849d402c07a391dedae42ed19d3d4cb0"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/BRAND-MEDIA-REFRESH.json",
+      "bytes": 2238,
+      "sha256": "8b2bf4af36ece0da4b8781384c59d87a56280628b800d3ba7729df54e5d23480"
+    },
+    {
+      "path": "renders/Eight-frames-current.png",
+      "bytes": 2019434,
+      "sha256": "a019d151d1fd2a094516d54763900d6691a8d3436a3716003c6824ae6fcb126a"
+    },
+    {
+      "path": "renders/Eight-frames-rear-film-fit.png",
+      "bytes": 811646,
+      "sha256": "e0c6828f22d83b5bb539fc8dee4ab8af7ed2dbeb834d4404f35198c22ffcd08e"
+    },
+    {
+      "path": "assets/demo/photo-insertion.mp4",
+      "bytes": 1810132,
+      "sha256": "8953c016f56a63cb515c829dddd0be9a84f2e3f767004852bf83d3d4f22d4d6e"
+    },
+    {
+      "path": "assets/demo/photo-insertion.webm",
+      "bytes": 1660667,
+      "sha256": "73ee549d76bec5778105396ec565006481485bffb33f7f2df6f935e4ba005519"
+    },
+    {
+      "path": "assets/demo/photo-insertion-poster.png",
+      "bytes": 566204,
+      "sha256": "c8ee8a09dd3e604a5d3da4187c59cf42eb2fa2fdb0f0738a8e3636609df957cf"
+    },
+    {
+      "path": "assets/demo/current-render-record.json",
+      "bytes": 4575,
+      "sha256": "a6a185135d0584de428855fd33edd7cdc25e9b186c44a9a1809b9cce6dce78d6"
+    },
+    {
+      "path": "assets/brand/project-icon.png",
+      "bytes": 1419850,
+      "sha256": "a3549efd70f55407fa87c4c384875490c3e2a44723865f9ab274dd61b0dc4af5"
+    },
+    {
+      "path": "assets/brand/social-preview.png",
+      "bytes": 421017,
+      "sha256": "a7b8e1d2302a44a5d6cdcd7f73785043ba4dae06be27fc395c6e3efe1f646145"
+    },
+    {
+      "path": "publishing/media/01-cover.png",
+      "bytes": 1257467,
+      "sha256": "ed45d2b1ee3991b06b733e43302b01c654d05143f59762976a25dd787a091ee4"
+    },
+    {
+      "path": "publishing/media/01-cover-landscape.png",
+      "bytes": 1279068,
+      "sha256": "207ba69769ff56a0d21d2f536b97487d855278859b5bfc0344d7b41338bfe871"
+    },
+    {
+      "path": "publishing/media/01-cover-portrait.png",
+      "bytes": 1378971,
+      "sha256": "18b4a10f373ffc2b148caeb4ddc687a5f183d104fa3065dbcf2d20be77b482a7"
+    },
+    {
+      "path": "docs/assembly/01-print.svg",
+      "bytes": 427336,
+      "sha256": "3d29693fcf4ea0d7d90e5a3fda8f2ccb46a52a041188c47b46fd9e4191ae7f90"
+    },
+    {
+      "path": "docs/assembly/02-assemble.svg",
+      "bytes": 718895,
+      "sha256": "51a5d2eda9ac7ea216edaa436f82b5a084fefdf53e46ca603a90b7e241b2e7ba"
+    },
+    {
+      "path": "docs/assembly/03-load-and-display.svg",
+      "bytes": 801052,
+      "sha256": "f4166fa5bf60c21ab08d0c54f0a4674f436d2293a66c4ad84c6d4d1a3ac7064b"
+    },
+    {
+      "path": "docs/assembly/01-print-and-magnets-v3.png",
+      "bytes": 192279,
+      "sha256": "8f09bc4e3aa15a32acd4a17543b0988d949b221bf2c9ab24104b246a417498e1"
+    },
+    {
+      "path": "docs/assembly/02-snap-and-load-v3.png",
+      "bytes": 266005,
+      "sha256": "c7fe9030057576b4f103115a61c0c5eea7eaff1de463daefb21d7aa1046d2c7f"
+    },
+    {
+      "path": "docs/assembly/03-magnetic-display-v3.png",
+      "bytes": 320590,
+      "sha256": "fd61dfdd9c8f4b34c5e6e57a773df6f0fb92bd57ab850672509f23ccb11ca8e9"
+    },
+    {
+      "path": "docs/assembly/README.md",
+      "bytes": 2132,
+      "sha256": "105cd391d88c4f51623820e4077ce8eaaf30cea92ea9244da4975a8ebf750ecc"
+    },
+    {
+      "path": "docs/assembly/sources.json",
+      "bytes": 5009,
+      "sha256": "4521a3e0c795f6d1f6cb7b7d51c810f4d33f0cccc23f7ca4a6e33a6c80ccdb87"
+    },
+    {
+      "path": "renders/presentation/DISPLAY-STATUS.json",
+      "bytes": 3147,
+      "sha256": "8e45a3c22467bc7fff5bdf08e50056936928095559f6710ded49345402139a6b"
+    },
+    {
+      "path": "renders/presentation/acanthus-gallery-angle.png",
+      "bytes": 577525,
+      "sha256": "bfe76c49d1f8f5e81ec5d8a6606118a0848084292f4389d5c4890de7503333de"
+    },
+    {
+      "path": "renders/presentation/acanthus-gallery-back.png",
+      "bytes": 86090,
+      "sha256": "1b82ab3ee9ca3262151efdb960542241a7b7a2b2f92468bfe420b16392434599"
+    },
+    {
+      "path": "renders/presentation/acanthus-gallery-bindings.json",
+      "bytes": 5421,
+      "sha256": "73c5c29d34e2822247b6d5a6c84a2dc980602657285776c34b6f8922fbe1febd"
+    },
+    {
+      "path": "renders/presentation/acanthus-gallery-fit.png",
+      "bytes": 85807,
+      "sha256": "cf08625c54a34fa951b886dd8f65ebac856d3b2801c19385cedbe6e6ff0210f1"
+    },
+    {
+      "path": "renders/presentation/acanthus-gallery-front.png",
+      "bytes": 413386,
+      "sha256": "ae70c67f7e8c7c3f7a8efffa37052ed3f73799ae5234d241707d61a25bddc625"
+    },
+    {
+      "path": "renders/presentation/botanical-garland-angle.png",
+      "bytes": 636156,
+      "sha256": "6d6861a54f558a0e256605056a67f09225caa6bb5ad6a66e7e80d885983ee51a"
+    },
+    {
+      "path": "renders/presentation/botanical-garland-back.png",
+      "bytes": 56075,
+      "sha256": "47de996c9d94dfd5174caa1ae4852283e087010fa64a7e11c493a3c3e9cc5966"
+    },
+    {
+      "path": "renders/presentation/botanical-garland-bindings.json",
+      "bytes": 7728,
+      "sha256": "11df02768dd1c131ecc4254422d4264ea10aa4599611dadc42a0f6342875f8e7"
+    },
+    {
+      "path": "renders/presentation/botanical-garland-fit.png",
+      "bytes": 56096,
+      "sha256": "b45344d07c052624ee5b364f6827964e0cc6f83118842319e594ef2e2d100ef4"
+    },
+    {
+      "path": "renders/presentation/botanical-garland-front.png",
+      "bytes": 445280,
+      "sha256": "38bf83d834e8fbdb556f37027370bc4436433069414d7bbf80ce852df797cc8b"
+    },
+    {
+      "path": "renders/presentation/canted-octagon-angle.png",
+      "bytes": 478856,
+      "sha256": "d6ea5a62e842f9fa30e81af80c657f41572deaabf7ab070fec5cbd69de3cf2a6"
+    },
+    {
+      "path": "renders/presentation/canted-octagon-back.png",
+      "bytes": 90680,
+      "sha256": "84d87b6d383f07f31304e5cfa9fea044520454ad90cff3eb9966e47dc84702e8"
+    },
+    {
+      "path": "renders/presentation/canted-octagon-bindings.json",
+      "bytes": 9185,
+      "sha256": "767e179c308e803edbe2a5abcae8c25a32b51473082d90513f87ea68d78d108e"
+    },
+    {
+      "path": "renders/presentation/canted-octagon-fit.png",
+      "bytes": 90439,
+      "sha256": "da4aa71156adec12c105adfaa7a3f1713b1519769b4c2558118575486980f9fc"
+    },
+    {
+      "path": "renders/presentation/canted-octagon-front.png",
+      "bytes": 340267,
+      "sha256": "2fb535483937c895be257e65c8575d5c73214216ff62245a72be3c21885fb578"
+    },
+    {
+      "path": "renders/presentation/cushion-cartouche-angle.png",
+      "bytes": 830765,
+      "sha256": "dfcbfcd93052110b9ff977512f337153ac27bdbeede2547a9bf33d06145c0983"
+    },
+    {
+      "path": "renders/presentation/cushion-cartouche-back.png",
+      "bytes": 129872,
+      "sha256": "f1cff99796753708939585c1084f115b74150614fd9f8d2cff49133e4669b6d3"
+    },
+    {
+      "path": "renders/presentation/cushion-cartouche-bindings.json",
+      "bytes": 5359,
+      "sha256": "d2006dac8a71a507421534390e63712c49648320f6b1d78b16d3766a69bdf72f"
+    },
+    {
+      "path": "renders/presentation/cushion-cartouche-fit.png",
+      "bytes": 129771,
+      "sha256": "df9a64b9bbd4745104710ae9250490137d30767253073f687a2e2ec9faa1e6df"
+    },
+    {
+      "path": "renders/presentation/cushion-cartouche-front.png",
+      "bytes": 626873,
+      "sha256": "cda151af091cacad8be56194ef623a66822bbcf748932056f19cd347479c905e"
+    },
+    {
+      "path": "renders/presentation/floral-corners-angle.png",
+      "bytes": 859956,
+      "sha256": "5f8a6e4bd9924e47ac5b13adb3ebac12ba39e6e1c4e7a9d8191ab9412cfbf66a"
+    },
+    {
+      "path": "renders/presentation/floral-corners-back.png",
+      "bytes": 126885,
+      "sha256": "83d4eaa3b0b69099adf3c7f44936a818bedfdb81ff5eb1a5f2bb1f693ea10790"
+    },
+    {
+      "path": "renders/presentation/floral-corners-bindings.json",
+      "bytes": 5264,
+      "sha256": "acac583bbf036f43d5dea9bd03e42eebe88caaaa7776752c118e3fd6cadf0691"
+    },
+    {
+      "path": "renders/presentation/floral-corners-fit.png",
+      "bytes": 126924,
+      "sha256": "14de768247ff3c33b9af2565742401847bae6b75d1880bb47a00696f20d91b82"
+    },
+    {
+      "path": "renders/presentation/floral-corners-front.png",
+      "bytes": 615577,
+      "sha256": "4a03919865c6bd202a7c35eb5f7ac3b431092d97c0b9fa5aca43f599a8d201e5"
+    },
+    {
+      "path": "renders/presentation/landscape-oval-angle.png",
+      "bytes": 810239,
+      "sha256": "853dab63cefc0132b677b9e291193ed27ec29a3a15b15db3fe71c57312b5c7a1"
+    },
+    {
+      "path": "renders/presentation/landscape-oval-back.png",
+      "bytes": 56525,
+      "sha256": "85eba27d1e29ef9ee27bf09bd89db5b79b89c6b7274fc39e1073be7954500688"
+    },
+    {
+      "path": "renders/presentation/landscape-oval-bindings.json",
+      "bytes": 5405,
+      "sha256": "eec958d7f6b700a06fa23a63ddb2b26284c52762be07b0cd69d3bb621fb0d76a"
+    },
+    {
+      "path": "renders/presentation/landscape-oval-fit.png",
+      "bytes": 56502,
+      "sha256": "7f3b92b265a38e659c5c2962fea920a585a81afb814218d3f64f2a03eb96bcc9"
+    },
+    {
+      "path": "renders/presentation/landscape-oval-front.png",
+      "bytes": 595205,
+      "sha256": "ee2254dc730895bb04aba8538744183e8d5489f0e4dcaf87f27f6be4d4858ac2"
+    },
+    {
+      "path": "renders/presentation/portrait-oval-angle.png",
+      "bytes": 720658,
+      "sha256": "ddcce96b0a08e16b1444d72504dfaf657eb69d4e83c1509b1d5f8ceb525c873d"
+    },
+    {
+      "path": "renders/presentation/portrait-oval-back.png",
+      "bytes": 88736,
+      "sha256": "f6f76a330a89fc48494dac75d03c951fa7df7560f40937adc38ddb23aaf4b2b1"
+    },
+    {
+      "path": "renders/presentation/portrait-oval-bindings.json",
+      "bytes": 10120,
+      "sha256": "a00a743f7b936fb528a1a8dfd052b41fbe4665accdd9712362ecbfaf66b62628"
+    },
+    {
+      "path": "renders/presentation/portrait-oval-fit.png",
+      "bytes": 88602,
+      "sha256": "ce935875710cab4fe44dec82496e54fbf57dfbc06122ca822d10c3674cd608c2"
+    },
+    {
+      "path": "renders/presentation/portrait-oval-front.png",
+      "bytes": 544590,
+      "sha256": "e92614ed5aff2c3cd462fbdcb448164468abf2b08bc8565e46e5c4b272e5b658"
+    },
+    {
+      "path": "renders/presentation/segmental-arch-angle.png",
+      "bytes": 688769,
+      "sha256": "74c3349230dc9fed02fd2aa4b489c2c5d8b2ddee9823d0fd2acad0272906dfcf"
+    },
+    {
+      "path": "renders/presentation/segmental-arch-back.png",
+      "bytes": 135949,
+      "sha256": "0600c41073e8a52436ab7fb9256243e05d8925fbf533b39badfe9dcd37cc59b0"
+    },
+    {
+      "path": "renders/presentation/segmental-arch-bindings.json",
+      "bytes": 5737,
+      "sha256": "fe0e2406ac0d1c4d0d5672ab6003f9d7f1664623e91a08d7342a0a6aa52ed3e0"
+    },
+    {
+      "path": "renders/presentation/segmental-arch-fit.png",
+      "bytes": 135976,
+      "sha256": "f738d06dd281c39fd567bf0e289cf3495d61052c7b954ac99e8e0ffb3620c75e"
+    },
+    {
+      "path": "renders/presentation/segmental-arch-front.png",
+      "bytes": 482005,
+      "sha256": "792501a903ba3039ad1840ef1e41b42dd6727ef44a029c198620b1a9e09b393d"
+    }
+  ],
+  "bytes": 26764782
+}

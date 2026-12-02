@@ -1,0 +1,3506 @@
+{
+  "reason": "Retired generated pre-RC2 render/native/diagnostic RAM caches only. Current frozen fronts, repaired backs, photo registration, original STL downloads, scripts, logs, archives and Git recovery objects retained. No current subject references this RAM volume.",
+  "bytes_retired": 313936479,
+  "files": [
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/STANDALONE-3409-30DEG-BROADER-RIBBON-UNAPPROVED.npz",
+      "bytes": 3358,
+      "sha256": "6e5b142eab5af8a01a3ed182190d83a516416abe08ab0229626f250c0ceb1e41"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-black-views/FRONT/output/FRONT-PLUS-INTENDED-BLACK-STOCK.png",
+      "bytes": 267572,
+      "sha256": "cc523f6cfec81a965ef6b2329bbe368d8a1c1ecd8b87537818af1bc6ee47d80b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-black-views/MACRO-FRONT/output/MACRO-FRONT-PLUS-INTENDED-BLACK-STOCK.png",
+      "bytes": 198806,
+      "sha256": "4a595695f6078b48304f4796a45d6e35b4fee2bf04b29c56f8d32680b9ef2987"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-black-views/MACRO-LOWLEFT/output/MACRO-LOWLEFT-PLUS-INTENDED-BLACK-STOCK.png",
+      "bytes": 160460,
+      "sha256": "298ac004587ecd8e901c7066cdfb1906aad35e069cc5393cb9ce0b6d8b5ec684"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-black-views/MACRO-LOWRIGHT/output/MACRO-LOWRIGHT-PLUS-INTENDED-BLACK-STOCK.png",
+      "bytes": 181651,
+      "sha256": "fda70c0417b75e7f2de62137c62900876ad5de4fcc9030e41ec1b15fe3c5216c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/FLOWER-FRONT/output/FLOWER-FRONT-OLD.png",
+      "bytes": 316404,
+      "sha256": "1c280a8828940594e9061b91f226412962d3c34105e74f6b1036ae3b61e79e30"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/FLOWER-FRONT/output/FLOWER-FRONT-PLUS-CYAN-STOCK.png",
+      "bytes": 316414,
+      "sha256": "d16e093cf3abaa9a8b6cc7304326c8d2112f641061960d5067d60d025755dbb1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/FLOWER-LOWLEFT/output/FLOWER-LOWLEFT-OLD.png",
+      "bytes": 148744,
+      "sha256": "e2c55b0ffea28d3723e1ed9e4d0dc941b435f546c80adc34fb942d9358605adc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/FLOWER-LOWLEFT/output/FLOWER-LOWLEFT-PLUS-CYAN-STOCK.png",
+      "bytes": 148744,
+      "sha256": "e2c55b0ffea28d3723e1ed9e4d0dc941b435f546c80adc34fb942d9358605adc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/FLOWER-LOWRIGHT/output/FLOWER-LOWRIGHT-OLD.png",
+      "bytes": 129830,
+      "sha256": "20c87f5138c7f01abed11bde4df5cf7c76068b1c8e89595dc7a3768d8c2dcd5c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/FLOWER-LOWRIGHT/output/FLOWER-LOWRIGHT-PLUS-CYAN-STOCK.png",
+      "bytes": 129850,
+      "sha256": "411a289afaf810d9115114154e62909eada501b5b88c7732b052699da1e1a38b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/FRONT/output/FRONT-OLD.png",
+      "bytes": 267573,
+      "sha256": "0c2209eaa2c186c3f07d923202fb5f3794be37aecbee9d0cf4a490b86c72e40c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/FRONT/output/FRONT-PLUS-CYAN-STOCK.png",
+      "bytes": 267584,
+      "sha256": "593afac52bcd8c1cc21c6cfae1f9918edcae912325ea5108a98cb653a0422a7c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/LOWLEFT/output/LOWLEFT-OLD.png",
+      "bytes": 98361,
+      "sha256": "b09519cab9773590c7fb7f001c0e4bac1fed70567e2a83d6525938cb713909ed"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/LOWLEFT/output/LOWLEFT-PLUS-CYAN-STOCK.png",
+      "bytes": 98361,
+      "sha256": "b09519cab9773590c7fb7f001c0e4bac1fed70567e2a83d6525938cb713909ed"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/LOWRIGHT/output/LOWRIGHT-OLD.png",
+      "bytes": 100510,
+      "sha256": "1edec028c27d06104bfe7c0ef8e443b801d7ef422c565bfb95a280181ede28aa"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/LOWRIGHT/output/LOWRIGHT-PLUS-CYAN-STOCK.png",
+      "bytes": 100518,
+      "sha256": "205a5c0be3d9fcfcb43a727e3fcf8fe34c84b7ea1aa411be37b7c8bba534c33f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/MACRO-FRONT/output/MACRO-FRONT-OLD.png",
+      "bytes": 198966,
+      "sha256": "d01145ad234a02f5ed089e208419812fde963c1c1ab6ba21d933d43130fb4436"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/MACRO-FRONT/output/MACRO-FRONT-PLUS-CYAN-STOCK.png",
+      "bytes": 198814,
+      "sha256": "e2decc19506a4ecdd7fd34a7c01e976cac2478944e8c7e6cbcc169580ac2a433"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/MACRO-LOWLEFT/output/MACRO-LOWLEFT-OLD.png",
+      "bytes": 160460,
+      "sha256": "298ac004587ecd8e901c7066cdfb1906aad35e069cc5393cb9ce0b6d8b5ec684"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/MACRO-LOWLEFT/output/MACRO-LOWLEFT-PLUS-CYAN-STOCK.png",
+      "bytes": 160460,
+      "sha256": "298ac004587ecd8e901c7066cdfb1906aad35e069cc5393cb9ce0b6d8b5ec684"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/MACRO-LOWRIGHT/output/MACRO-LOWRIGHT-OLD.png",
+      "bytes": 181689,
+      "sha256": "95265bdd39725e3710ad89f4a1ad4ff86eee342aa02abe8fbfa53ade9838ecfd"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/qualified-views/MACRO-LOWRIGHT/output/MACRO-LOWRIGHT-PLUS-CYAN-STOCK.png",
+      "bytes": 181684,
+      "sha256": "ecbefbe20839ea23bd931dc92f2a71c1ddd977e5012d50c4ff10f08fbf7a2812"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/views/FRONT-OLD.png",
+      "bytes": 388114,
+      "sha256": "b83f02bbf2a536dcc0f045accc83bfeb1faa766971e660f63b5c77eeef9463f2"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Botanical-Coherent-Root-Preflight-Once/views/FRONT-PLUS-CYAN-STOCK.png",
+      "bytes": 388141,
+      "sha256": "b6395d4488ed7b8c3945695183f3d33dfe091b342526ed11a62c772b242460bc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Diagnostic-Payload-Archives-Once/Canted-FVSoff/NEW-WRAPPER-EXACT-MEMBERS-RESTORED.3mf",
+      "bytes": 8522644,
+      "sha256": "b0a42fd2891b67512924d01572b96e5b96a8d542cf47ab48955bf41f739120ac"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/landscape-original-four-readonly/SITE--39.webp",
+      "bytes": 20556,
+      "sha256": "16ceb8ae3612d2f5f2a54756de1f5af7a8c7795cf3cbd98b0095ac065135a95b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/landscape-original-four-readonly/SITE-39.webp",
+      "bytes": 20512,
+      "sha256": "7f79eae784aa8b1859be45edb4b2289774688f851da30a3439e111a5466fe46a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/current-intersect--25.npz",
+      "bytes": 3560,
+      "sha256": "f84beff7c37b734ed4c84b1b8d5666c12b755efca4c5935413e177aeea6c7cd9"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/current-intersect-25.npz",
+      "bytes": 4919,
+      "sha256": "b954b80cc617d73b9b53768b755ad92fb26aa7a37f21c7bfaede47762e180be1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/old-intersect--25.npz",
+      "bytes": 2998,
+      "sha256": "cb8a2715f823baff0c9a44123640d1387acaeb935b678d7bfa0373baf229814a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/old-intersect-25.npz",
+      "bytes": 9372,
+      "sha256": "56aa409225a8b33a7885a80825d0e182631dc42ed7fd551b3caef854a8690dc9"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/original-frames.png",
+      "bytes": 506847,
+      "sha256": "62ff9fc5f609ae32ced413d6c16966ec0da6f69d558864899c3c5be8d371c350"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/original.mp4",
+      "bytes": 1332519,
+      "sha256": "f9628fafca1885c03b2ebb97c1f8c83e6ad263246128ad503160acabc32407ac"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-102.4800.png",
+      "bytes": 59759,
+      "sha256": "578816fa2a3bafc995e7ffb347935365b5add7c644bc7ea528092ad33f93cffa"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-105.6962.png",
+      "bytes": 61871,
+      "sha256": "e3dac39358b26e662f2965a8a9967662c90673261a8d8716f5527d905e96fe8d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-105.6963.png",
+      "bytes": 61872,
+      "sha256": "1425dd276e987fa2ca3b9797b84d976c5cbd5d851d7ecbfc0c67ea814e77597c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-108.8600.png",
+      "bytes": 64777,
+      "sha256": "0300648ba3773cd43eea2fc643f99d6fa1e68bf08405f59f8dd6da85dc9b0e9c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-111.9637.png",
+      "bytes": 68135,
+      "sha256": "5e4fead739ecadfd0522af229c22cb64f9d70368fc481696d14798b602639421"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-111.9638.png",
+      "bytes": 68141,
+      "sha256": "b35ed6d90e055f10b6b4ea44d83e677cfcc0bf10f5ce7ee1d57acf88cc6c49fe"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-115.0000.png",
+      "bytes": 71597,
+      "sha256": "82ba2ac3ea915dc9a795db575c70352ae12f252d19a35ccf832c79e9f896a218"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-117.9612.png",
+      "bytes": 74683,
+      "sha256": "3b58a01f7a19015f35beb26eb99d4b225291b56929d8be7fc98d00ae5bbe27fc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-117.9613.png",
+      "bytes": 74683,
+      "sha256": "7f3e0992522ffded414609815b5e33e1364640ddc6e0114a54b336d0b0eba355"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-120.8400.png",
+      "bytes": 78130,
+      "sha256": "c8f643a0445a5c21d7ea786350f593d8d6f85fd703784696db7df347d0b79746"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-123.6288.png",
+      "bytes": 80077,
+      "sha256": "63092bf1fa1a7658b4006aef5b8515cf45af748320ceb074e84a859010b6caf2"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-126.3200.png",
+      "bytes": 81756,
+      "sha256": "a734fb48057a588bd3c5042cc3dd833d9217f7ff8d62ab67e24a1aa76db3e45b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-128.9062.png",
+      "bytes": 83605,
+      "sha256": "f78391869f9f075ad865c0aa194aecbc8f089333c16dc33b414c7091f85584f1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-131.3800.png",
+      "bytes": 84475,
+      "sha256": "20269f2a686fea16f37f4bbbfc4be8bde24cd267c0821c63128d965f097b7d48"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-133.7337.png",
+      "bytes": 86328,
+      "sha256": "2c3099a7e431b67ea9dad1c56de34c43d79a87a7f0b9108f9f6bb8d9c22f4141"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-135.9600.png",
+      "bytes": 87740,
+      "sha256": "639dd946b039f14a62e9dd39cdd94b6ef204f75ca9285daf85642f88b38f2f86"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-138.0512.png",
+      "bytes": 88336,
+      "sha256": "147e84aa12714b63e8c559a3d2d7b4450a547eace5e02f163ddb29bf89692bc0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-138.0513.png",
+      "bytes": 88358,
+      "sha256": "3389c73e53d3f6a79cb7a70bbc6693a9cab06acd6afadedb279978d353fce4d1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-140.0000.png",
+      "bytes": 89900,
+      "sha256": "29ad8752b9c9d057bb5347bc246129d1fcf5ed48c7e826d78666a815d6fef729"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-141.7987.png",
+      "bytes": 90195,
+      "sha256": "12d92d6731970f91c1ff1a70a4c102bca069577cff4c8b73dd8e6f8d21453bea"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-143.4400.png",
+      "bytes": 91214,
+      "sha256": "a42fa4d18f8f1b67cff17106d1f52882f1249b111a95159e484c8e33938cbc20"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-144.9162.png",
+      "bytes": 91865,
+      "sha256": "3ae6e3875e7fac32d4f43194e64bec271337e3c985b7b5f670c3a22ff5600838"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-144.9163.png",
+      "bytes": 91870,
+      "sha256": "e8e20db9679ea4129c850de10c57e372715f60c27c95fce39c76bf853a9bc8b6"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-146.2200.png",
+      "bytes": 91947,
+      "sha256": "1153602560bda93c9b8aff731255e04f7abf8d4b5515a9c5c213363676d21d85"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-147.3437.png",
+      "bytes": 91870,
+      "sha256": "d2729161d1ccf43a68d5efd81330dbac008eca4ac308e8e9e0650a6975c6f0f0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-147.3438.png",
+      "bytes": 91882,
+      "sha256": "1573569032fc6070660d720acd86a7a4ee1564377c5b6779717f093a7d8d981b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-148.2800.png",
+      "bytes": 92427,
+      "sha256": "88f23055209c0c36abdda962f7b7da5a148c63312176ed9ec8633392aa7c5bd3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-149.0213.png",
+      "bytes": 92803,
+      "sha256": "0314f96e528e1e255e0fc6bd4f24c6abe245e4d6538b90e07b3066458ef887fc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-149.5600.png",
+      "bytes": 92846,
+      "sha256": "2398232ee98ff793f1711879876cc4c9ba06cb187aeabfb33aa65db021ad1dd2"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-149.8887.png",
+      "bytes": 92363,
+      "sha256": "dd58092e016e268610e1e97baf22dc309b034d139bd2124146ccce9cefe4e938"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-149.8888.png",
+      "bytes": 92364,
+      "sha256": "6c2c587860590c5fec51fba3898036eff33d7ea1b99ed43263a180c731073c85"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-15.0000.png",
+      "bytes": 368998,
+      "sha256": "d20f0c331ce7beac0487aa335d412d2da6217dce59cf06febcc180f36f8561ce"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-15.1112.png",
+      "bytes": 369155,
+      "sha256": "b61a06392257c8ea7b6f8038e990ee0f51a2d85dfa44bae01ce320888a33b8a3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-15.1113.png",
+      "bytes": 369167,
+      "sha256": "9f3d79e0b6e1909867c0f7bb87b7f15910733c6bb1647be9a5781583fe3a0531"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-15.4400.png",
+      "bytes": 369194,
+      "sha256": "faa2e5dce567e1b0f90bc2fa4b972d9c7c6fe455f7b959242d2514a364751b60"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-15.9787.png",
+      "bytes": 369180,
+      "sha256": "ec608d266bbda4a6e0f77891a022bf2bb33585b0395b851481f166a5ae8c1859"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-15.9788.png",
+      "bytes": 369187,
+      "sha256": "d9c1f5aea1c2fa1d89bc6a97d187a973e8e19cdb3a49899813a755c6c80b87b7"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-150.0000.png",
+      "bytes": 92690,
+      "sha256": "0791dc56a1a197c0d0c33177c1ebaffc05d907d22005bf0b6b71e33678f181b1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-16.7200.png",
+      "bytes": 368505,
+      "sha256": "6e3fbda0278a10431495c96d4ec24d1ea5cdabc7e083e63330b87ec4a4dfa1be"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-17.6562.png",
+      "bytes": 367596,
+      "sha256": "52fb65a4dde3d4131fee4ce18adbe34d2506ec8b532509a5bad2fb862bb20c3e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-18.7800.png",
+      "bytes": 366059,
+      "sha256": "9f67d1b8fdf5a01c04e5230a7612996e679e40a07c4223417b356550206a0859"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-20.0837.png",
+      "bytes": 363553,
+      "sha256": "d2b33a1d85942b7d23b50d2ce3a81eecd6d366516c3e7037b4dc79c3be5568de"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-20.0838.png",
+      "bytes": 363528,
+      "sha256": "284bf79c2b42813bd5e2411f98a80227e38cf514e807c128adb13f310737b881"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-21.5600.png",
+      "bytes": 361058,
+      "sha256": "3f20eae3a315ec77142dc11987396e3c3478b447a9f82fab221e575929e02f5e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-23.2012.png",
+      "bytes": 358357,
+      "sha256": "ea9fd7cef605c7b812d531a15bf06de3b4250a803faa0828365cbd4c3dcbe7f9"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-23.2013.png",
+      "bytes": 358371,
+      "sha256": "729d32577d18b0bc765b5f3de976cc33fd0b09d04cfad773239e4b2177f8f08a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-25.0000.png",
+      "bytes": 355478,
+      "sha256": "d445f96343edb095f7fbcf87958c4a687adcaa708211028ab6f933d78d245099"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-26.9488.png",
+      "bytes": 348754,
+      "sha256": "5b3291b398ceed95112422486aa6812032c079f04f03313fac1b1a3dc8a006dd"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-29.0400.png",
+      "bytes": 343300,
+      "sha256": "24e34c83b7033dd84d89ed266ebf5bc48751acf0c964a5cad9bf95349317db84"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-31.2662.png",
+      "bytes": 339651,
+      "sha256": "d2cd64e7cea7ce914ea0114999ad26422236cd59957e08151c505463aa40ed22"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-31.2663.png",
+      "bytes": 339649,
+      "sha256": "db84e84ba4286d6dac79b9aab5a90409a52f9004d3fe01a8ae94832598d99b12"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-33.6200.png",
+      "bytes": 333288,
+      "sha256": "0e1a659277223dfd626f7e7e6c17f475d8519670149ff05189826430f629ee67"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-36.0938.png",
+      "bytes": 324609,
+      "sha256": "3e36b4bd5845c7202f134f379734b420985c24ecedc5bf9d018f46f1c2f3d65f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-38.6800.png",
+      "bytes": 315240,
+      "sha256": "ce887f2ae2a2456a68d87e86f6292d0014fc199570a2f6e0a1cf1749e25d4fa1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-41.3712.png",
+      "bytes": 307067,
+      "sha256": "25da8eb4d1fab4ff2f1f771ad5195613cd874791e40d1dd8f533534e878cf96b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-41.3713.png",
+      "bytes": 307036,
+      "sha256": "43c1adefd2cd8b8443ee28697316b15f4cc4bde17a487900c163508d1d87f883"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-44.1600.png",
+      "bytes": 295262,
+      "sha256": "2a0999321078d0c25befeff6fdd844173e2b66b5f71134bb9c644e432283738f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-47.0387.png",
+      "bytes": 284697,
+      "sha256": "6ddafd7d1c0b6af6662cdfb24a35f1cd3c77dc870c72fc577852b97f0378468c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-50.0000.png",
+      "bytes": 273574,
+      "sha256": "9a19a51ad953de16853c4b63b4e54de13d104850d06ad66cfde65321aa713230"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-53.0362.png",
+      "bytes": 257038,
+      "sha256": "ab6c0dbb2af5778773c048567e95d081c40abfd747b3fe0fce5329151c2d7359"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-53.0363.png",
+      "bytes": 257038,
+      "sha256": "4a6332cafedc69f35faf3d947a89f77dd000a07f1759a2a00ebe10dc01363384"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-56.1400.png",
+      "bytes": 246435,
+      "sha256": "807222f4274c1e18d599968f9493346dadb7f2b01310695a4a1506b3f7dca9dd"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-59.3038.png",
+      "bytes": 228116,
+      "sha256": "1d4766f8704487c2c0c17c76a1c0ae579083c352ed24fca6769b191e45690396"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-62.5200.png",
+      "bytes": 215019,
+      "sha256": "4c29e49bb1fd53800ff02b3b773b02763243cb2c4fb5b57b64b11f66b326c039"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-65.7813.png",
+      "bytes": 197033,
+      "sha256": "bdcace9cd9e8eacc68797fdaa0106cca47c263ce3416c7d0857229ce52513a57"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-69.0800.png",
+      "bytes": 178657,
+      "sha256": "744a90a4b776d2822ca1c8702d07cf481c42f9edb5cd5b4748081f8ace0dd197"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-72.4087.png",
+      "bytes": 159485,
+      "sha256": "0914df5f549dfdd3d630c67ed2725ee807d45387fcb1255667dc5ed571dd9914"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-72.4088.png",
+      "bytes": 159481,
+      "sha256": "286bc7d8d6472f8b3fea35d07e789d5890dcc5407510e8c0f6a5ec0034e97113"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-75.7600.png",
+      "bytes": 138260,
+      "sha256": "7c0792ed00bd58c8fbb8f9bee7db8102b4130db9b382565f75ddb16fae02bbd8"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-79.1263.png",
+      "bytes": 116104,
+      "sha256": "88afa5e9f8d7933bb065031e5a23e710c07bf9e937d84b35af09ce8c635cad38"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-82.5000.png",
+      "bytes": 96477,
+      "sha256": "85d835f64066a9caf48cd9491b4b305b02e28e63691e87ac36ce7fb3a0620682"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-85.8737.png",
+      "bytes": 80550,
+      "sha256": "5264d1275e2876965463290820999a497207ae4920e90122555985d11be262d5"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-89.2400.png",
+      "bytes": 63183,
+      "sha256": "2e786095deaf62596d326e58d4b1a5a27cf9e963495603f361e5a4b4c5cfeb3d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-92.5912.png",
+      "bytes": 55571,
+      "sha256": "8f2d26e8c7ea9066abe0f20eec6a501a0174f369b6b9bf54b7d3858a624e3101"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-95.9200.png",
+      "bytes": 56194,
+      "sha256": "a3d9ba0d17b44c9396ca23f8149bc20db981bbeac4e85aea881befa1cf327e78"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-99.2187.png",
+      "bytes": 57904,
+      "sha256": "0cda1dc92cae47f5f846f0a1275d7b19d788b9c029bd12c41a23215f5724b800"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/cache/angle-99.2188.png",
+      "bytes": 57905,
+      "sha256": "226ca8d4b5f4cd5d1a28fee9717507f64c128f9b55c42981c1abba2fec79d1f0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/output/contact-sheet.png",
+      "bytes": 473436,
+      "sha256": "e129140a2aa461ddc3e2570f9f8b48b0efea27700ab09ce5ab97f604283dac77"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/output/photo-insertion-poster.png",
+      "bytes": 565636,
+      "sha256": "d6120d1a62ce4b89fe798e6b24c21a2a888ad3639fd8b808ab4bb44e330ef50f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/output/photo-insertion.mp4",
+      "bytes": 1810623,
+      "sha256": "1d5d3c8fc937030e6439ca7ea0b392b20bca6c4c272de66adda4ab86e6c7e975"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-renewed/output/photo-insertion.webm",
+      "bytes": 1624896,
+      "sha256": "1f2437a69e50e15e552c26c8ecd8d58b2cf939573626a375b0e10834104602b4"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-102.4800.png",
+      "bytes": 59759,
+      "sha256": "578816fa2a3bafc995e7ffb347935365b5add7c644bc7ea528092ad33f93cffa"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-105.6962.png",
+      "bytes": 61871,
+      "sha256": "e3dac39358b26e662f2965a8a9967662c90673261a8d8716f5527d905e96fe8d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-105.6963.png",
+      "bytes": 61872,
+      "sha256": "1425dd276e987fa2ca3b9797b84d976c5cbd5d851d7ecbfc0c67ea814e77597c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-108.8600.png",
+      "bytes": 64777,
+      "sha256": "0300648ba3773cd43eea2fc643f99d6fa1e68bf08405f59f8dd6da85dc9b0e9c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-111.9637.png",
+      "bytes": 68135,
+      "sha256": "5e4fead739ecadfd0522af229c22cb64f9d70368fc481696d14798b602639421"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-111.9638.png",
+      "bytes": 68141,
+      "sha256": "b35ed6d90e055f10b6b4ea44d83e677cfcc0bf10f5ce7ee1d57acf88cc6c49fe"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-115.0000.png",
+      "bytes": 71597,
+      "sha256": "82ba2ac3ea915dc9a795db575c70352ae12f252d19a35ccf832c79e9f896a218"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-117.9612.png",
+      "bytes": 74683,
+      "sha256": "3b58a01f7a19015f35beb26eb99d4b225291b56929d8be7fc98d00ae5bbe27fc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-117.9613.png",
+      "bytes": 74683,
+      "sha256": "7f3e0992522ffded414609815b5e33e1364640ddc6e0114a54b336d0b0eba355"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-120.8400.png",
+      "bytes": 78130,
+      "sha256": "c8f643a0445a5c21d7ea786350f593d8d6f85fd703784696db7df347d0b79746"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-123.6288.png",
+      "bytes": 80077,
+      "sha256": "63092bf1fa1a7658b4006aef5b8515cf45af748320ceb074e84a859010b6caf2"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-126.3200.png",
+      "bytes": 81756,
+      "sha256": "a734fb48057a588bd3c5042cc3dd833d9217f7ff8d62ab67e24a1aa76db3e45b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-128.9062.png",
+      "bytes": 83605,
+      "sha256": "f78391869f9f075ad865c0aa194aecbc8f089333c16dc33b414c7091f85584f1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-131.3800.png",
+      "bytes": 84475,
+      "sha256": "20269f2a686fea16f37f4bbbfc4be8bde24cd267c0821c63128d965f097b7d48"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-133.7337.png",
+      "bytes": 86328,
+      "sha256": "2c3099a7e431b67ea9dad1c56de34c43d79a87a7f0b9108f9f6bb8d9c22f4141"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-135.9600.png",
+      "bytes": 87740,
+      "sha256": "639dd946b039f14a62e9dd39cdd94b6ef204f75ca9285daf85642f88b38f2f86"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-138.0512.png",
+      "bytes": 88336,
+      "sha256": "147e84aa12714b63e8c559a3d2d7b4450a547eace5e02f163ddb29bf89692bc0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-138.0513.png",
+      "bytes": 88358,
+      "sha256": "3389c73e53d3f6a79cb7a70bbc6693a9cab06acd6afadedb279978d353fce4d1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-140.0000.png",
+      "bytes": 89900,
+      "sha256": "29ad8752b9c9d057bb5347bc246129d1fcf5ed48c7e826d78666a815d6fef729"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-141.7987.png",
+      "bytes": 90195,
+      "sha256": "12d92d6731970f91c1ff1a70a4c102bca069577cff4c8b73dd8e6f8d21453bea"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-143.4400.png",
+      "bytes": 91214,
+      "sha256": "a42fa4d18f8f1b67cff17106d1f52882f1249b111a95159e484c8e33938cbc20"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-144.9162.png",
+      "bytes": 91865,
+      "sha256": "3ae6e3875e7fac32d4f43194e64bec271337e3c985b7b5f670c3a22ff5600838"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-144.9163.png",
+      "bytes": 91870,
+      "sha256": "e8e20db9679ea4129c850de10c57e372715f60c27c95fce39c76bf853a9bc8b6"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-146.2200.png",
+      "bytes": 91947,
+      "sha256": "1153602560bda93c9b8aff731255e04f7abf8d4b5515a9c5c213363676d21d85"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-147.3437.png",
+      "bytes": 91870,
+      "sha256": "d2729161d1ccf43a68d5efd81330dbac008eca4ac308e8e9e0650a6975c6f0f0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-147.3438.png",
+      "bytes": 91882,
+      "sha256": "1573569032fc6070660d720acd86a7a4ee1564377c5b6779717f093a7d8d981b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-148.2800.png",
+      "bytes": 92427,
+      "sha256": "88f23055209c0c36abdda962f7b7da5a148c63312176ed9ec8633392aa7c5bd3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-149.0213.png",
+      "bytes": 92803,
+      "sha256": "0314f96e528e1e255e0fc6bd4f24c6abe245e4d6538b90e07b3066458ef887fc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-149.5600.png",
+      "bytes": 92846,
+      "sha256": "2398232ee98ff793f1711879876cc4c9ba06cb187aeabfb33aa65db021ad1dd2"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-149.8887.png",
+      "bytes": 92363,
+      "sha256": "dd58092e016e268610e1e97baf22dc309b034d139bd2124146ccce9cefe4e938"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-149.8888.png",
+      "bytes": 92364,
+      "sha256": "6c2c587860590c5fec51fba3898036eff33d7ea1b99ed43263a180c731073c85"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-15.0000.png",
+      "bytes": 368998,
+      "sha256": "d20f0c331ce7beac0487aa335d412d2da6217dce59cf06febcc180f36f8561ce"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-15.1112.png",
+      "bytes": 369155,
+      "sha256": "b61a06392257c8ea7b6f8038e990ee0f51a2d85dfa44bae01ce320888a33b8a3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-15.1113.png",
+      "bytes": 369167,
+      "sha256": "9f3d79e0b6e1909867c0f7bb87b7f15910733c6bb1647be9a5781583fe3a0531"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-15.4400.png",
+      "bytes": 369194,
+      "sha256": "faa2e5dce567e1b0f90bc2fa4b972d9c7c6fe455f7b959242d2514a364751b60"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-15.9787.png",
+      "bytes": 369180,
+      "sha256": "ec608d266bbda4a6e0f77891a022bf2bb33585b0395b851481f166a5ae8c1859"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-15.9788.png",
+      "bytes": 369187,
+      "sha256": "d9c1f5aea1c2fa1d89bc6a97d187a973e8e19cdb3a49899813a755c6c80b87b7"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-150.0000.png",
+      "bytes": 92690,
+      "sha256": "0791dc56a1a197c0d0c33177c1ebaffc05d907d22005bf0b6b71e33678f181b1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-16.7200.png",
+      "bytes": 368505,
+      "sha256": "6e3fbda0278a10431495c96d4ec24d1ea5cdabc7e083e63330b87ec4a4dfa1be"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-17.6562.png",
+      "bytes": 367596,
+      "sha256": "52fb65a4dde3d4131fee4ce18adbe34d2506ec8b532509a5bad2fb862bb20c3e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-18.7800.png",
+      "bytes": 366059,
+      "sha256": "9f67d1b8fdf5a01c04e5230a7612996e679e40a07c4223417b356550206a0859"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-20.0837.png",
+      "bytes": 363553,
+      "sha256": "d2b33a1d85942b7d23b50d2ce3a81eecd6d366516c3e7037b4dc79c3be5568de"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-20.0838.png",
+      "bytes": 363528,
+      "sha256": "284bf79c2b42813bd5e2411f98a80227e38cf514e807c128adb13f310737b881"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-21.5600.png",
+      "bytes": 361058,
+      "sha256": "3f20eae3a315ec77142dc11987396e3c3478b447a9f82fab221e575929e02f5e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-23.2012.png",
+      "bytes": 358357,
+      "sha256": "ea9fd7cef605c7b812d531a15bf06de3b4250a803faa0828365cbd4c3dcbe7f9"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-23.2013.png",
+      "bytes": 358371,
+      "sha256": "729d32577d18b0bc765b5f3de976cc33fd0b09d04cfad773239e4b2177f8f08a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-25.0000.png",
+      "bytes": 355478,
+      "sha256": "d445f96343edb095f7fbcf87958c4a687adcaa708211028ab6f933d78d245099"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-26.9488.png",
+      "bytes": 348754,
+      "sha256": "5b3291b398ceed95112422486aa6812032c079f04f03313fac1b1a3dc8a006dd"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-29.0400.png",
+      "bytes": 343300,
+      "sha256": "24e34c83b7033dd84d89ed266ebf5bc48751acf0c964a5cad9bf95349317db84"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-31.2662.png",
+      "bytes": 339651,
+      "sha256": "d2cd64e7cea7ce914ea0114999ad26422236cd59957e08151c505463aa40ed22"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-31.2663.png",
+      "bytes": 339649,
+      "sha256": "db84e84ba4286d6dac79b9aab5a90409a52f9004d3fe01a8ae94832598d99b12"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-33.6200.png",
+      "bytes": 333288,
+      "sha256": "0e1a659277223dfd626f7e7e6c17f475d8519670149ff05189826430f629ee67"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-36.0938.png",
+      "bytes": 324609,
+      "sha256": "3e36b4bd5845c7202f134f379734b420985c24ecedc5bf9d018f46f1c2f3d65f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-38.6800.png",
+      "bytes": 315240,
+      "sha256": "ce887f2ae2a2456a68d87e86f6292d0014fc199570a2f6e0a1cf1749e25d4fa1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-41.3712.png",
+      "bytes": 307067,
+      "sha256": "25da8eb4d1fab4ff2f1f771ad5195613cd874791e40d1dd8f533534e878cf96b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-41.3713.png",
+      "bytes": 307036,
+      "sha256": "43c1adefd2cd8b8443ee28697316b15f4cc4bde17a487900c163508d1d87f883"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-44.1600.png",
+      "bytes": 295262,
+      "sha256": "2a0999321078d0c25befeff6fdd844173e2b66b5f71134bb9c644e432283738f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-47.0387.png",
+      "bytes": 284697,
+      "sha256": "6ddafd7d1c0b6af6662cdfb24a35f1cd3c77dc870c72fc577852b97f0378468c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-50.0000.png",
+      "bytes": 273574,
+      "sha256": "9a19a51ad953de16853c4b63b4e54de13d104850d06ad66cfde65321aa713230"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-53.0362.png",
+      "bytes": 257038,
+      "sha256": "ab6c0dbb2af5778773c048567e95d081c40abfd747b3fe0fce5329151c2d7359"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-53.0363.png",
+      "bytes": 257038,
+      "sha256": "4a6332cafedc69f35faf3d947a89f77dd000a07f1759a2a00ebe10dc01363384"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-56.1400.png",
+      "bytes": 246435,
+      "sha256": "807222f4274c1e18d599968f9493346dadb7f2b01310695a4a1506b3f7dca9dd"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-59.3038.png",
+      "bytes": 228116,
+      "sha256": "1d4766f8704487c2c0c17c76a1c0ae579083c352ed24fca6769b191e45690396"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-62.5200.png",
+      "bytes": 215019,
+      "sha256": "4c29e49bb1fd53800ff02b3b773b02763243cb2c4fb5b57b64b11f66b326c039"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-65.7813.png",
+      "bytes": 197033,
+      "sha256": "bdcace9cd9e8eacc68797fdaa0106cca47c263ce3416c7d0857229ce52513a57"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-69.0800.png",
+      "bytes": 178657,
+      "sha256": "744a90a4b776d2822ca1c8702d07cf481c42f9edb5cd5b4748081f8ace0dd197"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-72.4087.png",
+      "bytes": 159485,
+      "sha256": "0914df5f549dfdd3d630c67ed2725ee807d45387fcb1255667dc5ed571dd9914"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-72.4088.png",
+      "bytes": 159481,
+      "sha256": "286bc7d8d6472f8b3fea35d07e789d5890dcc5407510e8c0f6a5ec0034e97113"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-75.7600.png",
+      "bytes": 138260,
+      "sha256": "7c0792ed00bd58c8fbb8f9bee7db8102b4130db9b382565f75ddb16fae02bbd8"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-79.1263.png",
+      "bytes": 116104,
+      "sha256": "88afa5e9f8d7933bb065031e5a23e710c07bf9e937d84b35af09ce8c635cad38"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-82.5000.png",
+      "bytes": 96477,
+      "sha256": "85d835f64066a9caf48cd9491b4b305b02e28e63691e87ac36ce7fb3a0620682"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-85.8737.png",
+      "bytes": 80550,
+      "sha256": "5264d1275e2876965463290820999a497207ae4920e90122555985d11be262d5"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-89.2400.png",
+      "bytes": 63183,
+      "sha256": "2e786095deaf62596d326e58d4b1a5a27cf9e963495603f361e5a4b4c5cfeb3d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-92.5912.png",
+      "bytes": 55571,
+      "sha256": "8f2d26e8c7ea9066abe0f20eec6a501a0174f369b6b9bf54b7d3858a624e3101"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-95.9200.png",
+      "bytes": 56194,
+      "sha256": "a3d9ba0d17b44c9396ca23f8149bc20db981bbeac4e85aea881befa1cf327e78"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-99.2187.png",
+      "bytes": 57904,
+      "sha256": "0cda1dc92cae47f5f846f0a1275d7b19d788b9c029bd12c41a23215f5724b800"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/cache-cd77ae259a7272e2/angle-99.2188.png",
+      "bytes": 57905,
+      "sha256": "226ca8d4b5f4cd5d1a28fee9717507f64c128f9b55c42981c1abba2fec79d1f0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/output/contact-sheet.png",
+      "bytes": 473436,
+      "sha256": "e129140a2aa461ddc3e2570f9f8b48b0efea27700ab09ce5ab97f604283dac77"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/output/photo-insertion-poster.png",
+      "bytes": 565636,
+      "sha256": "d6120d1a62ce4b89fe798e6b24c21a2a888ad3639fd8b808ab4bb44e330ef50f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/output/photo-insertion.mp4",
+      "bytes": 1810623,
+      "sha256": "1d5d3c8fc937030e6439ca7ea0b392b20bca6c4c272de66adda4ab86e6c7e975"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-presentation-repaired-entry-r01/output/photo-insertion.webm",
+      "bytes": 1624896,
+      "sha256": "3c04df3bb399ca3c63dc9c3d380cdcab04b688326e98a99a090c79f14d0d03a5"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-segmental-111-mask-control/FRONT-ACTUAL-PAIR.png",
+      "bytes": 251866,
+      "sha256": "2fe828564aa0ee01881e2796224a4648768e48651577800ed200fb6d32f67898"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-segmental-111-mask-control/FRONT-ACTUAL-PAIR.webp",
+      "bytes": 34126,
+      "sha256": "87abe22dd45374b382b62b6b9dd0442084d87de7375f3a01e8e09327061873cb"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-segmental-111-mask-control/LOW_BOTTOM-ACTUAL-PAIR.png",
+      "bytes": 92580,
+      "sha256": "8cd6f3da4ec944260c35f3596bfc16e8c59f700cad711f2cc17ae8ce3dd0400b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-segmental-111-mask-control/LOW_BOTTOM-ACTUAL-PAIR.webp",
+      "bytes": 14826,
+      "sha256": "1f0a158fae56ec4558ff92772a1fa7cd07323af00b338fc0299c52c235e3a451"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-segmental-111-mask-control/LOW_LEFT-ACTUAL-PAIR.png",
+      "bytes": 119864,
+      "sha256": "1e22451671f54b7ce57ad73733305579241a3920efb5f5962f12f30eca7ccb63"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-segmental-111-mask-control/LOW_LEFT-ACTUAL-PAIR.webp",
+      "bytes": 22966,
+      "sha256": "51b3ff617e42cb306b0c93bf9e368536572e5fb2cdc28ee57855a4094c863ddf"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-segmental-111-mask-control/LOW_RIGHT-ACTUAL-PAIR.png",
+      "bytes": 118225,
+      "sha256": "b89c24a57cff3c7baf94089d60f87cbb863ae4200d2dd2bf12227ce3eb254fec"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-segmental-111-mask-control/LOW_RIGHT-ACTUAL-PAIR.webp",
+      "bytes": 21918,
+      "sha256": "be625c4319e1b4a910fd0a17d16362bd0a3163855c81cdba88ba3a5dfa0d7481"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-segmental-111-mask-control/LOW_TOP-ACTUAL-PAIR.png",
+      "bytes": 92767,
+      "sha256": "7389864215b013c94a266efa28f1854890966cd790cf30597786b1fadf71561d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-segmental-111-mask-control/LOW_TOP-ACTUAL-PAIR.webp",
+      "bytes": 15272,
+      "sha256": "ed7298158ca698245047c14725b0a1430d6d59a870b22fabab5de646ced5893f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/original-segmental-back-fixed-handoff/ORIGINAL-SEGMENTAL-BACK-EXACT.npz",
+      "bytes": 53391,
+      "sha256": "ff7451cf400e6293c9d501b9c6a1e21776b1c69ae8e953af47b70337e8bf196e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/Original-angle.png",
+      "bytes": 214116,
+      "sha256": "162cee9456fe11c1bc405dbbbc7d04d4f1e540451b8f14c5aec17a3543c9b483"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/Original-front.png",
+      "bytes": 329827,
+      "sha256": "c2ae309dd2b8ca3e0af33ae2c42272028cd56311d1a490d384c2ab8f96f71a2a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/back.png",
+      "bytes": 380,
+      "sha256": "1387467f81a7cf5c49d6fdad33280757460d4204a1ade0de540a5a31bfbbe265"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/back_large.png",
+      "bytes": 620,
+      "sha256": "f40ea151241eb3385838d13866e1f792f388b4cd097c356eead91fae89826ec4"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/filesave.png",
+      "bytes": 458,
+      "sha256": "6fb72db9caccfc5da61be0f271379d1bf6bfcb8a47931dc5fb333b975f062e19"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/filesave_large.png",
+      "bytes": 720,
+      "sha256": "2cd6d10f9299dca7fb9dba7eb2dc7f6b5ffa5df18149651f0dda609a7ce846f9"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/forward.png",
+      "bytes": 357,
+      "sha256": "a4a6cb7a98068867b26364c2065f2cbe3be6ed9e024b78b2b05c5cab8191fb09"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/forward_large.png",
+      "bytes": 593,
+      "sha256": "dfa87b9bb0d90c7aa5ea491da4d3dc9328b62ca09eff1861c9abd6011cffda44"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/hand.png",
+      "bytes": 979,
+      "sha256": "d9c7214444c629ad2160d294c672400709326171013ea272fd5a923e54f45b64"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/help.png",
+      "bytes": 472,
+      "sha256": "b38a50aea690d29cbc23bbdcf61bf7048dc33bfb64cbeed804ca5a1ee0430816"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/help_large.png",
+      "bytes": 747,
+      "sha256": "d48c04c967c64609e809633eafd0891c4a204c9543e67d5cf0b5d32b8009e111"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/home.png",
+      "bytes": 468,
+      "sha256": "21c15d00051aebf034aadf083b723ca78ae95e942002527c9dd04408287b0b5c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/home_large.png",
+      "bytes": 790,
+      "sha256": "bb14b63b7b5638787589abbb09a555e1eae6209699d34ee26e6e59de2f245d88"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/matplotlib.png",
+      "bytes": 1283,
+      "sha256": "c3c28b45855afafa146576b8d618096ae42ea288acdb77f73457dd73bda95186"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/matplotlib_large.png",
+      "bytes": 3088,
+      "sha256": "125468b9ef60ad4aa4657267824fa7be1e0629fa6f278804ebd5abca309b5f95"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/move.png",
+      "bytes": 481,
+      "sha256": "4e68d1e352334b3c466e1894715eb85f4cf1d818ebc5b587ddc48abe71b6bf37"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/move_large.png",
+      "bytes": 767,
+      "sha256": "4a48f3da75bf453039b3fd20f3c81dab686b55b9ba0ce71f616e05bb8d859fd5"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/qt4_editor_options.png",
+      "bytes": 380,
+      "sha256": "12bc908d0e61876770988c6dcc216230dd54e939ddd75a750837e01f96478cd3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/qt4_editor_options_large.png",
+      "bytes": 619,
+      "sha256": "f8f77ef55879688af73d96bc3ba19efc12e8e35922127a6691d0e3f1ad752646"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/subplots.png",
+      "bytes": 445,
+      "sha256": "3147c222dab7ff2cdbf724627863a09699f463be21f0803b9b98bbd01eb78917"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/subplots_large.png",
+      "bytes": 662,
+      "sha256": "11dbbd4b054c4045c9679a205397325bb54b7305c976175ff84b71c66c5d908b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/zoom_to_rect.png",
+      "bytes": 530,
+      "sha256": "68dcf741906b220c6ef44f9f15f690c1e095362b46b83505a02dbb7b9354d8be"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/images/zoom_to_rect_large.png",
+      "bytes": 1016,
+      "sha256": "57aa64c669ba570144c5d83f3c425674adfb1c1ee4ddc13f728acb6bb45b50c9"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/sample_data/goog.npz",
+      "bytes": 22845,
+      "sha256": "400917cf30e6b664f7b0da93d7c745860d3aa9008da8b7f160d2dd12e6a318b1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/sample_data/jacksboro_fault_dem.npz",
+      "bytes": 174061,
+      "sha256": "d493f50a33e82a4420494c54d1fca1539d177bdc27ab190bc5fe6e92f62fb637"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/sample_data/logo2.png",
+      "bytes": 22279,
+      "sha256": "0d7371e055decaac47cb6e809af3442e9c1ecd02f1c1e2d063d1cfee4b4a21d7"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/sample_data/Minduka_Present_Blue_Pack.png",
+      "bytes": 13634,
+      "sha256": "5e72868826a7a4329a950e5a9efa393594807833fb7f27e5cd001a8afb9cd081"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/sample_data/topobathy.npz",
+      "bytes": 45224,
+      "sha256": "0244e03291702df45024dcb5cacbc4f3d4cb30d72dfa7fd371c4ac61c42b4fbf"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/deps/matplotlib/mpl-data/sample_data/axes_grid/bivariate_normal.npy",
+      "bytes": 1880,
+      "sha256": "0e9599f6e74087aa2ca58aa77846b6ec3e8491180e445c07a2c69c65756ef7c5"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/acanthus-gallery-angle.png",
+      "bytes": 193890,
+      "sha256": "d768a3544ea61d6da7529dfef3f8a70a775221513663940b0b4c97d32f2aac33"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/acanthus-gallery-back.png",
+      "bytes": 20008,
+      "sha256": "3e01cad3d25a781d1744ff2e8151957621974014c6facff211e73551dee31119"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/acanthus-gallery-fit.png",
+      "bytes": 90775,
+      "sha256": "6ccd0eaf55eb53fac8b058c438f4376caf34b1e8509e8f57e35dc7d6c68a6b96"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/acanthus-gallery-front.png",
+      "bytes": 269283,
+      "sha256": "0cc847ad5186ec49c6a6edd4925df6d3372543add1a191bc7e4d2d82e3e3c657"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/botanical-garland-angle.png",
+      "bytes": 194701,
+      "sha256": "e1d64c146aaedda8d671d003c8516d8ba81442f130e4c8152e36b3f34053d55e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/botanical-garland-back.png",
+      "bytes": 19875,
+      "sha256": "bde6e0c82803e810689c2d64b29c3627087e9cd052f743a29568860b4d66f5a7"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/botanical-garland-fit.png",
+      "bytes": 72819,
+      "sha256": "bcd71546be54831e0a8202386427fb9dfea2d2e1cd5de658c10059d70371d5ee"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/botanical-garland-front.png",
+      "bytes": 279675,
+      "sha256": "601dc561b58409a4e7916e15921ac600be85f67f9796441b0ce799989310a846"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/canted-octagon-angle.png",
+      "bytes": 153661,
+      "sha256": "b04cc800f53cbc4ea85f48ec0c0590822026b92186293480c1e3b08f1935483a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/canted-octagon-back.png",
+      "bytes": 23562,
+      "sha256": "5e3400230d4f44c025b16bd6d36c3a9ceefd730a2a1f0864fd2d01cd0d25d244"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/canted-octagon-fit.png",
+      "bytes": 98591,
+      "sha256": "ec92c812cecf4cc2e944436716f09f0cf2e99e82c2f2a446e686af9bf0da5905"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/canted-octagon-front.png",
+      "bytes": 224498,
+      "sha256": "60b8d5382e20e0b41d4fc7225c0c0809f1fc247f59bc78a53067058abf6fd5e2"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/cushion-cartouche-angle.png",
+      "bytes": 259356,
+      "sha256": "72ca08704e33ca481850fec0bb8c904d8c8020f853b5985cf6f7dfc81005a5f1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/cushion-cartouche-back.png",
+      "bytes": 20327,
+      "sha256": "5ffce098f2cea37a3fba075093a841df977520a8232e6f40ee1d27e84e6675ef"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/cushion-cartouche-fit.png",
+      "bytes": 118863,
+      "sha256": "22822f91b9eb170ca109404d62606929f12db0d6381a056787f7fd678cbc99c8"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/cushion-cartouche-front.png",
+      "bytes": 396892,
+      "sha256": "fd75af47b3fb4b6d90c38c05113139e733303fabd97ba3ecaafae645aaef483f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/Eight-frames-current.png",
+      "bytes": 2588588,
+      "sha256": "d4ec7205dee2374ad41da69df285f0daed7f000d0b42759c6792513fde2ee2c8"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/floral-corners-angle.png",
+      "bytes": 286800,
+      "sha256": "ee6979b1d0d89652c276e8ffb75657c10831fccff40ddb05df84a60f26016d45"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/floral-corners-back.png",
+      "bytes": 19012,
+      "sha256": "34fbb91b07b082435b43977a62395f26ec13524e718505d68f7538310f27acdd"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/floral-corners-fit.png",
+      "bytes": 114225,
+      "sha256": "19979ffc60a273f41291d7cc17bc5b0115988d1a87aca97dca1fff4e02747e20"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/floral-corners-front.png",
+      "bytes": 393125,
+      "sha256": "0d5f9bd0cdc32b4fb073333a0e90866a4df1115d01fd6e22e782023bbc57158b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/Full-film-concealment.png",
+      "bytes": 742701,
+      "sha256": "df6c334fa9902a1e27c6deffeb397806ff537365aa92195ed5f382aec9e3b38a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/landscape-oval-angle.png",
+      "bytes": 260273,
+      "sha256": "e3da489e9f24e83c05aaaf09f7b4b072e7e4e8b327f61ea6427b06f695bb4b1a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/landscape-oval-back.png",
+      "bytes": 20701,
+      "sha256": "b7096e29e1f063fbb5412b6e8dda313639a30bee62466024e55ddd492685375b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/landscape-oval-fit.png",
+      "bytes": 75928,
+      "sha256": "477bdba27567cf405d0507a8cc7008f869fec1dbdbe80ed218911f6aaf4f88b2"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/landscape-oval-front.png",
+      "bytes": 380401,
+      "sha256": "5cb32f3b3246cce802959871b59f24beb1e056179113ef8649d297d86254a1de"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/portrait-oval-angle.png",
+      "bytes": 233397,
+      "sha256": "be1c0421e093f51ac2286dafd9d02a44e6aed1a919a59335c669a77b30322c0b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/portrait-oval-back.png",
+      "bytes": 19041,
+      "sha256": "5ece75f6483589ecaf7db27b5c691350f1da6bae78adf3b956bfa646c268388f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/portrait-oval-fit.png",
+      "bytes": 99499,
+      "sha256": "91e97bf0d92bd7549ef8a134a11a8c208a4bd5470c6f219c0efe5017799540d3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/portrait-oval-front.png",
+      "bytes": 349405,
+      "sha256": "a39880fa71d14b150f5251eb60d60fa6ea42fa73a138942ea11b2690bd8281c3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/project-icon.png",
+      "bytes": 1191601,
+      "sha256": "58c1243e18005605c894f0c22efc6698a71c9ab57e9ecc4f849c987255dfa09d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/segmental-arch-angle.png",
+      "bytes": 223009,
+      "sha256": "ffbf9da638ff9b3f21243a30444bedcd5ab073969a0ec277e25100d0401ee642"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/segmental-arch-back.png",
+      "bytes": 20138,
+      "sha256": "badff3bf470121de1338c56b89a6879cc2b26d9f56fe15adaba3c87bcdc68053"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/segmental-arch-fit.png",
+      "bytes": 126565,
+      "sha256": "308537fd8ef8e3498a5e0926f7c1f73f778fb156faf361e19123df17e6850dbd"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/segmental-arch-front.png",
+      "bytes": 313587,
+      "sha256": "9a74254fe44138d1935bfe7a878a13f462baa7d88d829cd883e5d8cd44001bac"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/social-preview.png",
+      "bytes": 401326,
+      "sha256": "e0f23021342cf77a4756800dd1f8a856a4ff69cbeaa5ac2740981e79cfa300f4"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/acanthus-gallery-angle.webp",
+      "bytes": 104694,
+      "sha256": "9366a626b83f2ff9c22f37210699fa7a3bbaede6c2dcd0a7fdcc8912e5a45f4b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/acanthus-gallery-back.webp",
+      "bytes": 5328,
+      "sha256": "26d64ee8dff41d1ab4341d000c62dace7576f324ac58643036c2ef81d6565fa5"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/acanthus-gallery-fit.webp",
+      "bytes": 40094,
+      "sha256": "d8642a4f8c4ce6b6232ec76f89f211bd024d2139efcf09157a3d4afbcb239fdb"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/acanthus-gallery-front.webp",
+      "bytes": 151194,
+      "sha256": "1cc69f1f2c94896676d418f833ee5adc3e69382a66492dd950cf31b9d57e5181"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/botanical-garland-angle.webp",
+      "bytes": 105266,
+      "sha256": "7bc2a20406eba91a63bd127374c0933526e3a76f67dca1037cb106d330500535"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/botanical-garland-back.webp",
+      "bytes": 5112,
+      "sha256": "32b123a0fb5d23a865095c6e24da788bcb351d6c3752fd33b55998d8f9f7a162"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/botanical-garland-fit.webp",
+      "bytes": 30862,
+      "sha256": "76ba61ab2027ad4dfd46c7ef4e70bfb4c274e2661e7c62b4399383e6e65a0709"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/botanical-garland-front.webp",
+      "bytes": 157776,
+      "sha256": "f65966f8b64c021459eaa9d6aa37530bf53ef1bfb2c7f495cf46533cf21898eb"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/canted-octagon-angle.webp",
+      "bytes": 82022,
+      "sha256": "95f6dfde34220032e39847cae0b1e1e7bb0272a965eb7d9d32d588e98b2f9d63"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/canted-octagon-back.webp",
+      "bytes": 6924,
+      "sha256": "363d37ec49c2592b60c73fc13aa5121cd3f924ea0f0893b0085d2b19ca53f529"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/canted-octagon-fit.webp",
+      "bytes": 53994,
+      "sha256": "bc954438bf0ed24ac79a0c6511bd6653e799f711c757c0d26db941d731fb999d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/canted-octagon-front.webp",
+      "bytes": 122378,
+      "sha256": "51643c093ee557ed719b59cdd5ae2470ed35a7251ea6b42a9db9a166fa8d96c2"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/cushion-cartouche-angle.webp",
+      "bytes": 142178,
+      "sha256": "cbfb5744827f5c0bb6b0b33dc9a0c87e7558db98ed86d44354a45b1305e8c22b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/cushion-cartouche-back.webp",
+      "bytes": 5102,
+      "sha256": "eb6eb29951588c77263ce01702922cb2167c3aa932493582b8d56362a6e0ab34"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/cushion-cartouche-fit.webp",
+      "bytes": 67430,
+      "sha256": "8de367cf69c99cda687ad5b1be2591abfaffdf125d23ac935d5d214de941481e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/cushion-cartouche-front.webp",
+      "bytes": 230612,
+      "sha256": "afb8f8dbdfbb8043f14f54f5762a64c4f4f9a5fa93b5f556833e9971bfecb94d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/Eight-frames-current.webp",
+      "bytes": 1536882,
+      "sha256": "97609642ea7ad4a6d52e662907f474169463146311469ffbfc4b966186657824"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/floral-corners-angle.webp",
+      "bytes": 159748,
+      "sha256": "5d695e41834460fcda590fcaa41a9a7f0c7da4f0fc3b48530dbfbc668b11de4d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/floral-corners-back.webp",
+      "bytes": 4898,
+      "sha256": "09060aa81e0b8cc5d03cd3dcd7e3116dc847a0b47079b6696c811986abeb30d8"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/floral-corners-fit.webp",
+      "bytes": 49842,
+      "sha256": "3a5ea90b8483ba166c1a94c8c6407d2063b5b93ba3a1d0909c9ce1cf864a8077"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/floral-corners-front.webp",
+      "bytes": 228808,
+      "sha256": "d90819225a8e8e1f7b679e606b04099eae6c66a398fbb304b1d4612ade5f63a9"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/Full-film-concealment.webp",
+      "bytes": 437706,
+      "sha256": "347fe1ee81c2c49fc6ed1b8f61e2296f2c01188e17fe261e0058d5de373b8a16"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/landscape-oval-angle.webp",
+      "bytes": 142642,
+      "sha256": "6ad230a85c785bb9d95a917423a8267487976d671ead278b7f19c3942839ced6"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/landscape-oval-back.webp",
+      "bytes": 5394,
+      "sha256": "da51ab6d2f7377ca4c6302c9d629dd70a69c305dcfa90cafed3bd430c68013ce"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/landscape-oval-fit.webp",
+      "bytes": 32288,
+      "sha256": "2cb4563ee0b742325df66427307fec260d5aecb41f6f416e276cd445e786bb4c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/landscape-oval-front.webp",
+      "bytes": 218438,
+      "sha256": "8ff6196a9f85dc149d262c4a192df15238ef56f5ebf14d978d23ab75dd22d8c6"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/portrait-oval-angle.webp",
+      "bytes": 125390,
+      "sha256": "1ddbc2513f9cf22ebd0b067c4ce48edcb5b63b86b4c71b9f5b98d1fac19cb8a2"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/portrait-oval-back.webp",
+      "bytes": 4920,
+      "sha256": "adcd2b6a824dd1dca52945c6e0a27178034ecd7498754d07931e480dd4946125"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/portrait-oval-fit.webp",
+      "bytes": 57742,
+      "sha256": "525c06865007d0d125502c3396b851aa2f72502fbe9ced029bab04b305c169a3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/portrait-oval-front.webp",
+      "bytes": 196626,
+      "sha256": "688d4ea3f8c2cdaa47d502f80bbf6aba3e1263fe5de28fe7386d69191fb3ca02"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/project-icon.webp",
+      "bytes": 738898,
+      "sha256": "ffd1dbb285db749d42822e420c580ac07e8bc8aa2df0786401e2f2c5b17b303e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/segmental-arch-angle.webp",
+      "bytes": 121708,
+      "sha256": "80761951ab514c2b27f8d31863d1148e4591d019286d37490ff7e152b9fa3775"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/segmental-arch-back.webp",
+      "bytes": 5180,
+      "sha256": "749637cd235b26000dec1954f53cac324439c27f3c65277b8ed862b7d3b38b18"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/segmental-arch-fit.webp",
+      "bytes": 74038,
+      "sha256": "599537b38f8723ed854e1eb98afaa63d24db99a3dce0ab7216f649bfe765869f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/segmental-arch-front.webp",
+      "bytes": 179202,
+      "sha256": "39a490e68355de2d96c1d00a700642b630b3b93497dcd8b51b72182816b2e4d9"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/Presentation-Repair/gallery/lossless/social-preview.webp",
+      "bytes": 239608,
+      "sha256": "c09f3e3fafd797b8a315d44520dd76ac406c48278bdbd258f0b0e9c2404dc9fe"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/renewed-demo-r01/probe.png",
+      "bytes": 52793,
+      "sha256": "65f4e7b894825c9a4521990cd065b400b4f475d0bd8b0fea1eed02622c62754d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/renewed-demo-r01/output/contact-sheet.png",
+      "bytes": 206005,
+      "sha256": "3f327e83df7c63da6fa2c9bf218d3cb263e7edeed53795d9edad7dc684433f33"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/renewed-demo-r01/output/photo-insertion-poster.png",
+      "bytes": 112858,
+      "sha256": "009e2482e7b996a11cbe180505a2adf902b84defa73de40a485b0a61d66d30ff"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/renewed-demo-r01/output/photo-insertion.mp4",
+      "bytes": 197388,
+      "sha256": "2cc08fcfe7764f134f9e924cbf35c1461be480970a6f925f934c8f7c7fd8ffec"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/renewed-demo-r01/output/photo-insertion.webm",
+      "bytes": 153793,
+      "sha256": "339ae39592f4bcb1414944f8c98af4e79ed19a03e45085591f56fc2ae680be9e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-104-canonical-architecture/FRONT.png",
+      "bytes": 209956,
+      "sha256": "fdc717071b43b96590565ad77976d6ac068ab86a013be418340d7433c355f31b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-104-canonical-architecture/FRONT.webp",
+      "bytes": 37400,
+      "sha256": "a4dc8560304ad47cc8a9656a3e5901042826d6eece303bebf6a9bbef5ddfdafe"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-104-canonical-architecture/OBLIQUE.png",
+      "bytes": 122556,
+      "sha256": "b9c70e2e344b3c55fb55bbb7ebed89e32c58b712b70af940d846fa55bde8c6d0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-104-canonical-architecture/OBLIQUE.webp",
+      "bytes": 27658,
+      "sha256": "b49db9d46fb6018aa6c666a49006591f73df52862e437db36f30224c9b5915e6"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-canonical-architecture/FRONT.png",
+      "bytes": 253816,
+      "sha256": "7992b5b52d245413d5709d62bc9753c8a1f22c132fae78f346e6d3b4e392ff3c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-canonical-architecture/FRONT.webp",
+      "bytes": 44056,
+      "sha256": "fa9e2eb20360582116dc9e8eb45c1f109fa85717453695401c7aeccea66fc734"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-canonical-architecture/OBLIQUE.png",
+      "bytes": 146170,
+      "sha256": "d2e3d5c0cebef264a477cae345aa5d62e632dd49b45d13e537ec2cba8fa3377a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-canonical-architecture/OBLIQUE.webp",
+      "bytes": 30086,
+      "sha256": "3790a91cca2ef07265c6e52508b54d82b6c04243b9e082e636ed12247c610e7b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-canonical-architecture/SHOULDER-CLAY.png",
+      "bytes": 187191,
+      "sha256": "806c8727f4599713720e03d5c1e4aa41b6694f3d77bb0372aab9a107103523c8"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-canonical-architecture/SHOULDER-CLAY.webp",
+      "bytes": 45682,
+      "sha256": "a721d3da0bf4fd3a249e1ed01332e7bde4819cfd4349c1e9338c2fbd9044d930"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-engineering-r01/FRONT-ACTUAL-PAIR.png",
+      "bytes": 253720,
+      "sha256": "82362043e5507f57cb094bd5d6781234efffa5fc939c35453d130c1db8a3b043"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-engineering-r01/FRONT-ACTUAL-PAIR.webp",
+      "bytes": 39342,
+      "sha256": "fc7048535397e332d04a4eba4601fd6fa6b55ef051877b1dc128a7ae3c708c7a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-engineering-r01/LOW_BOTTOM-ACTUAL-PAIR.png",
+      "bytes": 104608,
+      "sha256": "6f1bf940d695df6c83505501d5e23d0d5302d514a5b8ca220b2f0a519990096c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-engineering-r01/LOW_BOTTOM-ACTUAL-PAIR.webp",
+      "bytes": 15352,
+      "sha256": "9fe49a59cb9cab384abedf4039a1f4ce1353871860acc65a5ade87c028e36453"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-engineering-r01/LOW_LEFT-ACTUAL-PAIR.png",
+      "bytes": 126841,
+      "sha256": "90bff4c6b9a74ea0798f5f47cae46d2f465c9f64495edd31ae9d1cdd4c770032"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-engineering-r01/LOW_LEFT-ACTUAL-PAIR.webp",
+      "bytes": 22496,
+      "sha256": "94399e68e918d4cad3dada53b894b86aad12b380a3a040dae28e9b94983f8a90"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-engineering-r01/LOW_RIGHT-ACTUAL-PAIR.png",
+      "bytes": 127842,
+      "sha256": "29bcd28d762ab84c3834d31a76b2ceb42b9f67a915f173225de2285aa0da6f03"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-engineering-r01/LOW_RIGHT-ACTUAL-PAIR.webp",
+      "bytes": 23144,
+      "sha256": "647a79ea0e1c36e199b67fcfc84442d9cf4ee0c8438f3569d98ead218e7266bb"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-engineering-r01/LOW_TOP-ACTUAL-PAIR.png",
+      "bytes": 111077,
+      "sha256": "335d6b37e29c150d06e08716225485e30e0d492a12b170c334fc6851d7538669"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-engineering-r01/LOW_TOP-ACTUAL-PAIR.webp",
+      "bytes": 16858,
+      "sha256": "3e0adbb57f2fc43b9afcff9ffbf246ba84cb730de61d264568a71c4c5c1a701d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-roof-correction/AFTER-FRONT.webp",
+      "bytes": 31612,
+      "sha256": "c66d0c7419a5f92cdb03e26fb5d6caaa94fd3cecbc017e678e30a9a7d5634fd0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-roof-correction/FRONT-INTENDED.webp",
+      "bytes": 65644,
+      "sha256": "ce2e4f2199f37ed5d2fd647edc362ee9b153ecc682778418146488ea7a19b8d1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-roof-correction/FRONT-OWNERSHIP.webp",
+      "bytes": 129692,
+      "sha256": "56de98c0675e10348681f68d46ee55d9ffc5c740c3f39e22bcd01f8f66baae49"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-roof-correction/OBLIQUE-INTENDED.webp",
+      "bytes": 43554,
+      "sha256": "99ced24e6b819a6dcf17affd8eb553aa674f9b218cb6f586e4f4e63d2c17ac72"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-roof-correction/OBLIQUE-OWNERSHIP.webp",
+      "bytes": 79424,
+      "sha256": "8c63b78b3f0b6604e43971c5482d452dd14e9d70325e93758622b92e26f43b5a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-roof-correction/SHOULDERS-INTENDED.webp",
+      "bytes": 37464,
+      "sha256": "85e7515041d915a1bd0f12fb4733f5c23357a8d60591f208696dec808a30757e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-111-roof-correction/SHOULDERS-OWNERSHIP.webp",
+      "bytes": 82302,
+      "sha256": "2c078de5f1f0e99b84a7af19276195efaa31b189a13dc6882eae93a4bbdc2461"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-layout-r01/FRONT-111-VS-115.webp",
+      "bytes": 74312,
+      "sha256": "b50955dea38aec1487d142be0d585e4d30c29fd02dd2f65f91a50ba6660f3ce4"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-layout-r01/FRONT-ACTUAL-PAIR.png",
+      "bytes": 267450,
+      "sha256": "4369a56a07449cb04f156761e1b43b93b766f23541840e0a26dd049e14b2809b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-layout-r01/FRONT-ACTUAL-PAIR.webp",
+      "bytes": 39594,
+      "sha256": "ea8660f7b483dd8a14958e3da4081e1a435fad560f7bbf3e6be6936469d83633"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-layout-r01/LOW_BOTTOM-111-VS-115.webp",
+      "bytes": 31076,
+      "sha256": "a5daa6a7805d000a1685ff22060b48d2d66573644e7077f54e46bc954c11ba3f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-layout-r01/LOW_BOTTOM-ACTUAL-PAIR.png",
+      "bytes": 108065,
+      "sha256": "83e987905bfab2820ea0876dee57842d6eae6b6f71d27ec12a2cd02094c9cf70"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-layout-r01/LOW_BOTTOM-ACTUAL-PAIR.webp",
+      "bytes": 15832,
+      "sha256": "8c0bfffbd323e3c995cea100faac60d97a4422cf9daf00ccf23cab5c90b951d9"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-layout-r01/LOW_LEFT-ACTUAL-PAIR.png",
+      "bytes": 131989,
+      "sha256": "a98d96a77b8f62c26765a58615c31a4a91c54b13014d61145d9192428d22ebd3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-layout-r01/LOW_LEFT-ACTUAL-PAIR.webp",
+      "bytes": 23146,
+      "sha256": "57e96b82aa9a4aa7e4b5a6a6a571dc0d6813a00f64fb52f94da0d3b5cbfa15ad"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-layout-r01/LOW_RIGHT-ACTUAL-PAIR.png",
+      "bytes": 133708,
+      "sha256": "ff24a8da243e1d372ce88562a8fcdd1483e75f472211b468f92cececd0311dbc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-layout-r01/LOW_RIGHT-ACTUAL-PAIR.webp",
+      "bytes": 23890,
+      "sha256": "a50792ea02d4a9135eb8c65a2804546877a16bf75d536d56bcb5e94c079d31e4"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-layout-r01/LOW_TOP-ACTUAL-PAIR.png",
+      "bytes": 117118,
+      "sha256": "aa93901665a20f73b4debb60d4c71c77f88cb59088d01f7903ce62946a998357"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-layout-r01/LOW_TOP-ACTUAL-PAIR.webp",
+      "bytes": 16504,
+      "sha256": "2a0c945598e32ea114c00907f875454fc9bb9f66746e6986e419137a9f7d6200"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-layout-r01/OBLIQUE-111-VS-115.webp",
+      "bytes": 51246,
+      "sha256": "3ac6d5a1be785e03d4ec981c59bfa35c5bca87a6862faf72c252c552abb5aa21"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-layout-r01/SHOULDERS_CLAY-111-VS-115.webp",
+      "bytes": 74766,
+      "sha256": "6e835e7fb8283c6e43ee336ede4695c6fbf927d4efadc6757a94c2de1ccbf2ee"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/FRONT-BEFORE-AFTER.webp",
+      "bytes": 57674,
+      "sha256": "a6019b615dcbdacf5ce24ba6ebf34c42d4a172d1f46adf8e53b3c99e801b6b88"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/LOW_BOTTOM-BEFORE-AFTER.webp",
+      "bytes": 29754,
+      "sha256": "2d958f87f8a93676156349695af80723ec91b39c9963d0a924247857102b206d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/LOW_BOTTOM_NEUTRAL-BEFORE-AFTER.webp",
+      "bytes": 44098,
+      "sha256": "8cb3b498bb57d6fcadc020a19917f6c482a70c641a6932ebe9ec56d89adff786"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/LOW_BOTTOM_OWNERSHIP-BEFORE-AFTER.webp",
+      "bytes": 54904,
+      "sha256": "e37d2541cac44470e2d3f43a7e2a5f54c54f457ca6943ac84e8af9653046c859"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/LOW_LEFT-BEFORE-AFTER.webp",
+      "bytes": 33356,
+      "sha256": "07929a48b7f53d44d6ba8704275166d631d1d50df01cdf33dab2d90cca85d341"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/LOW_LEFT_NEUTRAL-BEFORE-AFTER.webp",
+      "bytes": 48892,
+      "sha256": "120345b10fd6861e4121039d20dbafa3a3e5fd030f52cc2c258eea2e654afba3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/LOW_LEFT_OWNERSHIP-BEFORE-AFTER.webp",
+      "bytes": 60122,
+      "sha256": "5a8f30a7a6057f44c0fed57ad227b8fc2b463413e449a49b0d5c2b128f88dedb"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/LOW_RIGHT-BEFORE-AFTER.webp",
+      "bytes": 32962,
+      "sha256": "b46ddf5017327c941aef61f85420bb7e961e07ba005b0031843000de77ada86a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/LOW_RIGHT_NEUTRAL-BEFORE-AFTER.webp",
+      "bytes": 46430,
+      "sha256": "bd25f3d3f1d74ece5fe53c1eae99493e727f72900fee25a9f3e661198afaa540"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/LOW_RIGHT_OWNERSHIP-BEFORE-AFTER.webp",
+      "bytes": 56998,
+      "sha256": "10bd77da372710661aa2ec7d4072ff6822ead55d8d78df534444d872494988ed"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/compact-packet/AFTER-FRONT.webp",
+      "bytes": 18852,
+      "sha256": "944fd142909596f35f3e55efca489ccd158a739fadcab4a5ec78ae7ab145bbfc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/compact-packet/FRONT-BEFORE-AFTER.webp",
+      "bytes": 37990,
+      "sha256": "24924dfda3de0c66e9238496f53a4713af0d89853c3caa77e20ff01c60054758"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/compact-packet/LOW_BOTTOM-BEFORE-AFTER.webp",
+      "bytes": 19320,
+      "sha256": "f0d9ed340be4799241cabb251c8ce1a3742321853646084dd4cda595f87947ef"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/compact-packet/LOW_BOTTOM_NEUTRAL-BEFORE-AFTER.webp",
+      "bytes": 29232,
+      "sha256": "ad2cc292b71313c9f94369acfabcdcf1abadd47fc637f31bc2d1643c73d8329e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/compact-packet/LOW_BOTTOM_OWNERSHIP-BEFORE-AFTER.webp",
+      "bytes": 33530,
+      "sha256": "442b18c0590c8a1dfa32bc75ff949ad4db4fdd8b38e62ed6d21641acbd09b57c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/compact-packet/LOW_LEFT-BEFORE-AFTER.webp",
+      "bytes": 21966,
+      "sha256": "1be3df16b9d3c7d66e447ca5646b138a1cf91bf36818add4334e256bafe334b3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/compact-packet/LOW_LEFT_NEUTRAL-BEFORE-AFTER.webp",
+      "bytes": 31962,
+      "sha256": "092ae22c3a86fa0959868a6386c28bc128ccc0621fd4d8d21bf49503c78406e1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/compact-packet/LOW_LEFT_OWNERSHIP-BEFORE-AFTER.webp",
+      "bytes": 36132,
+      "sha256": "b01e964c909d546bf9ad12c3841b1b24ba478006f3d370ab1056aeca4a0395e0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/compact-packet/LOW_RIGHT-BEFORE-AFTER.webp",
+      "bytes": 21602,
+      "sha256": "5acc91ffc777f7b31dba3ed0ac063f51288552b2207ae00269462382ddd3256f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/compact-packet/LOW_RIGHT_NEUTRAL-BEFORE-AFTER.webp",
+      "bytes": 30192,
+      "sha256": "e0f40eeb1a5466cdc8ec235abc0a0db8cbddd9139569d2ec3e8424785a1b763c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-lower-rail-cut-with-caps-r01/compact-packet/LOW_RIGHT_OWNERSHIP-BEFORE-AFTER.webp",
+      "bytes": 34178,
+      "sha256": "ae43a65db7cfe3415c43e68260a4364ccaec52c8d2ce15ab4d00794bf9d0e06b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-r10-cap-reuse-r01/R10-CAPS-2-6-AT-115-BEDCLIPPED.npz",
+      "bytes": 1799925,
+      "sha256": "26612670838c0e97734e27ea73305a5584699ba6fe95d986cf32d0d827b1d65a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-thin-exposed-lower-r01/FRONT-ACTUAL-PAIR.png",
+      "bytes": 266406,
+      "sha256": "2d1183efbcd59defd32787ac9941040a12fb9ba0e29c3dcb3f046ccb15d6cae4"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-thin-exposed-lower-r01/FRONT-ACTUAL-PAIR.webp",
+      "bytes": 39240,
+      "sha256": "fc06570526a519e0c1049e976c5c153a474bdb170cda2fdc496f088f7fd91eb3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-thin-exposed-lower-r01/FRONT-BEFORE-AFTER.webp",
+      "bytes": 57282,
+      "sha256": "e3332a9abe6adba1d22f8c45e7dcec9b543cd1cd5512fa0e22d416f78315d8b7"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-thin-exposed-lower-r01/FRONT_OWNERSHIP-BEFORE-AFTER.webp",
+      "bytes": 117784,
+      "sha256": "6fc303ef3a20f77c2b25ce9f978650e888ffc0d615cbd4f6bfd01d124db0a523"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-thin-exposed-lower-r01/LOW_BOTTOM-ACTUAL-PAIR.png",
+      "bytes": 111636,
+      "sha256": "295c6f7687e47d5aea040f56ac20fd9ac802b47506e2e1b4b98209b2b8a6f52c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-thin-exposed-lower-r01/LOW_BOTTOM-ACTUAL-PAIR.webp",
+      "bytes": 16480,
+      "sha256": "0b36853de5b5384f63ebcf3fbb2b62421e407b417e1ade1f7be9680aefb49c98"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-thin-exposed-lower-r01/LOW_BOTTOM-BEFORE-AFTER.webp",
+      "bytes": 28364,
+      "sha256": "bbb8ec139ed4644421f1f5b78e274b34e1207ccf4c3df3a3b37d3136b600e5d9"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-thin-exposed-lower-r01/LOW_BOTTOM_NEUTRAL-BEFORE-AFTER.webp",
+      "bytes": 42210,
+      "sha256": "7d11e7a2eb22f430d6a0cb2e91819fb4cc72ffc08ee10b8cc1e269cefea11b44"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-thin-exposed-lower-r01/LOW_BOTTOM_OWNERSHIP-BEFORE-AFTER.webp",
+      "bytes": 52306,
+      "sha256": "4fc619f446afafc19bd937d003f9c87acdfe0549b9b62aa60d77fc5a26012140"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-thin-exposed-lower-r01/LOW_LEFT-ACTUAL-PAIR.png",
+      "bytes": 133917,
+      "sha256": "ba0620ea22ab55b3306bb99d934db737c623db246b26e71c3fbc00a2631ef09f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-thin-exposed-lower-r01/LOW_LEFT-ACTUAL-PAIR.webp",
+      "bytes": 23478,
+      "sha256": "c5a40ac605c7f1d77c6c6a6d91d378bb87e6f7ee892e8fc273b2229754194f81"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-thin-exposed-lower-r01/LOW_RIGHT-ACTUAL-PAIR.png",
+      "bytes": 135374,
+      "sha256": "5f164016fd78768cd3c02d2656cf1db4c0ab514a2e604932573c0804d8abb860"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-thin-exposed-lower-r01/LOW_RIGHT-ACTUAL-PAIR.webp",
+      "bytes": 24406,
+      "sha256": "86e61aab87e8934e5e6830ae1fdf001ea14f729037d12c922e286d5dd8d272e5"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-thin-exposed-lower-r01/LOW_TOP-ACTUAL-PAIR.png",
+      "bytes": 117114,
+      "sha256": "b30b8b79f6fab62c5dac09417bbce6cc77a7e5e5fd3c7d4b56b05811ca206846"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-115-thin-exposed-lower-r01/LOW_TOP-ACTUAL-PAIR.webp",
+      "bytes": 16568,
+      "sha256": "3e721fe4ce76088110c80b607c9f08827bbaa1a9dac7af8f4159af07e71ab29e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/actual-raw-comparison-r01/EDIT-WHOLE-BOTTOM15.png",
+      "bytes": 118757,
+      "sha256": "80b66dafef7cf721c6a6115f169ff268cceeac25ff7403ca4f5b9b53c816609c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/actual-raw-comparison-r01/EDIT-WHOLE-FRONT.png",
+      "bytes": 367706,
+      "sha256": "eff034f0775219b5fee97f741bb4034fc2d3de8e2613eea9d9f59c0887e3f4a1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/actual-raw-comparison-r01/EDIT-WHOLE-LOW-LEFT20.png",
+      "bytes": 127839,
+      "sha256": "a885f3f97b39bbcca97760d221fd46e3025725a468494fcd2a867ff558e345e3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/actual-raw-comparison-r01/EDIT-WHOLE-LOW-RIGHT20.png",
+      "bytes": 136417,
+      "sha256": "7e9b824d03e3fd6ad1c9975f6a8b840229b048aedaba058d72592f3e34d18ffe"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/actual-raw-comparison-r01/EDIT-WHOLE-REAR.png",
+      "bytes": 140228,
+      "sha256": "c286cec44b46572d2b7b0308c86caf7a15701c6179df684ebd12db16189208e9"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/actual-raw-comparison-r01/R16-WHOLE-BOTTOM15.png",
+      "bytes": 164661,
+      "sha256": "9744e967b95a898798879582cae2da66149a17650a27d34e0b747c970a83d100"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/actual-raw-comparison-r01/R16-WHOLE-FRONT.png",
+      "bytes": 371548,
+      "sha256": "3becf0ccab9871bf7c9c73f09fe72d13426fa90c96020d1a58d52aaf9401d2ec"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/actual-raw-comparison-r01/R16-WHOLE-LOW-LEFT20.png",
+      "bytes": 118668,
+      "sha256": "e424b97c80e2471c037b6c525ad61925e51190643eb3d014ea1afc9f7f47f673"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/actual-raw-comparison-r01/R16-WHOLE-LOW-RIGHT20.png",
+      "bytes": 125106,
+      "sha256": "68223a26d0be2be7eea43404150d8f80d637e2ce5850a646abb23d4ae3cf726b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/actual-raw-comparison-r01/R16-WHOLE-REAR.png",
+      "bytes": 157354,
+      "sha256": "8aaf1cf468282075a63e361af3811999a7ef7641ed998ebf57435673e433c36d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/CANDIDATE-LEFT-LOWER-CORNER-INNER.png",
+      "bytes": 275338,
+      "sha256": "38f875872f57598782bc428fd6527a10a8d18c25f5e7fbeb8f0f87f4238e4200"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/CANDIDATE-LEFT-LOWER-CORNER-OUTER.png",
+      "bytes": 236090,
+      "sha256": "64ed9eb122cc7af547c4869734b6273d632ec04ca162ac5c6a14e767a8393bf6"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/CANDIDATE-RIGHT-LOWER-CORNER-INNER.png",
+      "bytes": 259436,
+      "sha256": "7767148404e3799028837e590dab5daeafdfa6ea92ec1afdafaa0452ae56c9d1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/CANDIDATE-RIGHT-LOWER-CORNER-OUTER.png",
+      "bytes": 240386,
+      "sha256": "3a006820bf555e9998fcd475d897086cb7df89a01546b38072378d4a859843de"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/CANDIDATE-WHOLE-BOTTOM15.png",
+      "bytes": 150885,
+      "sha256": "677fd3ff0520109aea09d4862810cc377914555825c680764d296af6205566bf"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/CANDIDATE-WHOLE-FRONT.png",
+      "bytes": 351553,
+      "sha256": "e5b8fcf4b4f3733126499789002df4a91146d0557bd0e1322689861423d9b8dc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/CANDIDATE-WHOLE-LOW-LEFT20.png",
+      "bytes": 117999,
+      "sha256": "13df3d923b1b0cbfe15cc663f807d47f9f8590c1765b841aadf3f11b2ddb7ea3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/CANDIDATE-WHOLE-LOW-RIGHT20.png",
+      "bytes": 126314,
+      "sha256": "547d1a858d1dcfb2d60f0a60dab18a8fa83653ebdd37665bb3b8382791f3e765"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/CANDIDATE-WHOLE-REAR.png",
+      "bytes": 144086,
+      "sha256": "bc476fb931e9f1648340a42775488cd8b6b266c5f6e9b8c94656ae81f02cbb01"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/CLEAN-R16-WHOLE-BOTTOM15.png",
+      "bytes": 161704,
+      "sha256": "4178bf6ffebfc684405de417a5c33468a8c85d2fd4b1eb4286ec8cb0c3aaa337"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/CLEAN-R16-WHOLE-FRONT.png",
+      "bytes": 372643,
+      "sha256": "b040cfc08e68ca23751a48c7f580cbe6455962fe03ebdeb03bd4fefbb040a652"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/CLEAN-R16-WHOLE-LOW-LEFT20.png",
+      "bytes": 120571,
+      "sha256": "694a22200649dcdf8d37d5570376b7e4cc10a40040f1f54273bcfd48e34e85cc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/CLEAN-R16-WHOLE-LOW-RIGHT20.png",
+      "bytes": 129992,
+      "sha256": "cf6fb286225cb322f03802f80e6df55d5f54edde432eeaf215709c61d16514d5"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/CLEAN-R16-WHOLE-REAR.png",
+      "bytes": 158053,
+      "sha256": "94c5bec98fae0c3c798c4f656b7e7cd98013b731bc6ba6f50d022794b072a13b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/SHALLOW-7C558-LEFT-LOWER-CORNER-INNER.png",
+      "bytes": 254116,
+      "sha256": "26b8fa95020e0b98ac921972e2ec04e0c8d4eb80914b9bfd1d65c0043649b0bf"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/SHALLOW-7C558-LEFT-LOWER-CORNER-OUTER.png",
+      "bytes": 241614,
+      "sha256": "cfc054a2fe4c8f464d1a150d23dbd812aedfdc289f9a7357afbc8c35a235e596"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/SHALLOW-7C558-RIGHT-LOWER-CORNER-INNER.png",
+      "bytes": 237593,
+      "sha256": "a6d85606afd906389db4e4acd1ae29f8c49c167a162a8495d75f9065802ffe3e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/SHALLOW-7C558-RIGHT-LOWER-CORNER-OUTER.png",
+      "bytes": 242811,
+      "sha256": "b965cce81fce931bf72ec999869853e8aedbb1605de110993565255e8bbef029"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/SHALLOW-7C558-WHOLE-BOTTOM15.png",
+      "bytes": 152764,
+      "sha256": "6c9d8188d74fe13ce8deaa5bb790759cbeef93be516f5211fb5fad9d87738c3c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/SHALLOW-7C558-WHOLE-FRONT.png",
+      "bytes": 349270,
+      "sha256": "9c4bfb25d61cfa0de3bf604685595c57c12ea90ae2187c11359a417acb9b4c30"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/SHALLOW-7C558-WHOLE-LOW-LEFT20.png",
+      "bytes": 117961,
+      "sha256": "440bf90e90c1c775a80d96d23277e51d059707308c13438cbb91eea1d09ad4e0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/SHALLOW-7C558-WHOLE-LOW-RIGHT20.png",
+      "bytes": 126728,
+      "sha256": "e7e00be0c5acd0bc6c5e830f1f3d61f5bb371cf72867dc6797d23507042edba0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/lower-coil-articulation-raw-comparison-r01/SHALLOW-7C558-WHOLE-REAR.png",
+      "bytes": 161310,
+      "sha256": "d173bc6616bd212dd9fe8f7007a2f0eacda633cc986a7513bcb28cf380fd6a8e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/reverse-returns-retry-raw-comparison-r01/EDIT-LEFT-LOWER-CORNER-INNER.png",
+      "bytes": 388270,
+      "sha256": "4f6ead1823f4175600a6832c2facf3e8562362f386d4b34d6c19176bb609d2d0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/reverse-returns-retry-raw-comparison-r01/EDIT-LEFT-LOWER-CORNER-OUTER.png",
+      "bytes": 367539,
+      "sha256": "0c1a5db50da97e876bb17c14857e2a7ca36fc592f7937acecdf65f86a4fcfa2c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/reverse-returns-retry-raw-comparison-r01/EDIT-WHOLE-BOTTOM15.png",
+      "bytes": 152764,
+      "sha256": "6c9d8188d74fe13ce8deaa5bb790759cbeef93be516f5211fb5fad9d87738c3c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/reverse-returns-retry-raw-comparison-r01/EDIT-WHOLE-FRONT.png",
+      "bytes": 348868,
+      "sha256": "25bec6537842bd04d3484e60b0e363878ce91762c05caa1d933f645fc1b3f85f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/reverse-returns-retry-raw-comparison-r01/EDIT-WHOLE-LOW-LEFT20.png",
+      "bytes": 118509,
+      "sha256": "76af37801218591330020eb2cdd5c7de55d1b0655eb76cb8d7e081a590b2754f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/reverse-returns-retry-raw-comparison-r01/EDIT-WHOLE-LOW-RIGHT20.png",
+      "bytes": 129160,
+      "sha256": "100c92a92198f5540450cc473be8e6cc0f1a53a1b8fbf0584e051d0a9c96a037"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/reverse-returns-retry-raw-comparison-r01/EDIT-WHOLE-REAR.png",
+      "bytes": 161543,
+      "sha256": "b458191edadf80addc3828081c7aefd45952e4c40ff879ace7e520656fa76879"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/reverse-returns-retry-raw-comparison-r01/R16-LEFT-LOWER-CORNER-INNER.png",
+      "bytes": 453635,
+      "sha256": "d655b0afdacf03a2e4aafb4defb126880f8c61df949d2e38bf9786d38c3cde12"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/reverse-returns-retry-raw-comparison-r01/R16-LEFT-LOWER-CORNER-OUTER.png",
+      "bytes": 455762,
+      "sha256": "43839e8de3db0d5bc2da4fddd73c32e5f08844c8285dd12b5cb81a4d088250b0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/reverse-returns-retry-raw-comparison-r01/R16-WHOLE-BOTTOM15.png",
+      "bytes": 161704,
+      "sha256": "4178bf6ffebfc684405de417a5c33468a8c85d2fd4b1eb4286ec8cb0c3aaa337"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/reverse-returns-retry-raw-comparison-r01/R16-WHOLE-FRONT.png",
+      "bytes": 372893,
+      "sha256": "59eb93ad0ee4e20468fd32ac13848b12bcf0c67594e2bf669cf9246c03ff49eb"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/reverse-returns-retry-raw-comparison-r01/R16-WHOLE-LOW-LEFT20.png",
+      "bytes": 121324,
+      "sha256": "8d28cdc10b80f8185b567185e2845eb653f880ca74535d208764eafdadd40178"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/reverse-returns-retry-raw-comparison-r01/R16-WHOLE-LOW-RIGHT20.png",
+      "bytes": 131916,
+      "sha256": "979b77d0e9d618526317ae8d7562f81eb849db715950888d1cca59741d5efca3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-clean-r16-edit-intake/reverse-returns-retry-raw-comparison-r01/R16-WHOLE-REAR.png",
+      "bytes": 157915,
+      "sha256": "d8bace1df5f65504046bdc5fe33b739b95e08ffdc1eb0f650670e652a3831db3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-diagonal-bloom-placement/AFTER-FRONT.png",
+      "bytes": 252176,
+      "sha256": "03596190178e772e1bbc06e33e019d3ce9db7f84494e63cadea604d039527334"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-diagonal-bloom-placement/AFTER-OBLIQUE.png",
+      "bytes": 144903,
+      "sha256": "1206737753ca0273e3d372f951e4ff966cdc85fdf91eafbaecfd1d418d7e8b49"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-diagonal-bloom-placement/AFTER-SHOULDERS.png",
+      "bytes": 323179,
+      "sha256": "7e7a49ad985de3b3f5cfd219b04a0796a48ca5184343cf5fbba839a57790eabf"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-diagonal-bloom-placement/BEFORE-FRONT.png",
+      "bytes": 249891,
+      "sha256": "3cc638e6978f2d8618339b43c9b829b1e3dbb8404c70ed5c292764bd9194eea8"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-diagonal-bloom-placement/BEFORE-OBLIQUE.png",
+      "bytes": 146255,
+      "sha256": "2ee24bdbaa070a7519eb4ff6eb4b6c537cbfc6051f56e6f2258b8e91660f527f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-diagonal-bloom-placement/BEFORE-SHOULDERS.png",
+      "bytes": 323844,
+      "sha256": "0180e52b0f733d9e778c25a5ae292acb11875c7b46839eea63719d8f97da5f45"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-diagonal-bloom-placement/COMPARE-FRONT.webp",
+      "bytes": 88522,
+      "sha256": "5b6bf3c289b88a42b5f3abba7483343ec8b624b2a940f0dab2d1ac691290e9b8"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-diagonal-bloom-placement/COMPARE-OBLIQUE.webp",
+      "bytes": 54384,
+      "sha256": "54601a8e29434f0f762c95f5a0af288c0d963d16e01ed164f159f875a7cd8a68"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-diagonal-bloom-placement/COMPARE-SHOULDERS.webp",
+      "bytes": 91216,
+      "sha256": "3176cd179f82c58c6ffeb62800cdbcbda36ae46d1019522807e8a557dca2c284"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-family10-frozen-appearance/AFTER-R10-PLUS-FROZEN10-LOCAL-INNER.png",
+      "bytes": 62382,
+      "sha256": "30e666c1c1e824ab13b9cf05c3f2d3ee2a6be546b3f624d8c5956f2caaca0935"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-family10-frozen-appearance/AFTER-R10-PLUS-FROZEN10-LOCAL-OUTER.png",
+      "bytes": 70413,
+      "sha256": "8570c8c58192604c068b7e0fa1fa23c5b6a459d78fbc8bfd99beca08563719fa"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-family10-frozen-appearance/AFTER-R10-PLUS-FROZEN10-LOCAL-TOP.png",
+      "bytes": 52793,
+      "sha256": "2965140d60cc5484eb33cbda163fa844bc0df53cfc139431a95902828a4aaaf9"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-family10-frozen-appearance/AFTER-R10-PLUS-FROZEN10-LOCAL-UNDERSIDE-FRONT-ONLY.png",
+      "bytes": 35741,
+      "sha256": "a70586fcebf059e7fed80a17ebc78fe802fc3aafa59fb1c53d0dc80d4b4c6490"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-family10-frozen-appearance/AFTER-R10-PLUS-FROZEN10-WHOLE-FRONT.png",
+      "bytes": 267145,
+      "sha256": "7aa533535764ac1544db0b250174855d57c78fc1c775db902e5a7886377d84d3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-family10-frozen-appearance/AFTER-R10-PLUS-FROZEN10-WHOLE-LOW-LEFT.png",
+      "bytes": 92872,
+      "sha256": "1952b31b373a39f9774bad8540e91a66c1b6cbb009d26db791ed340c79a0b79d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-family10-frozen-appearance/AFTER-R10-PLUS-FROZEN10-WHOLE-LOW-RIGHT.png",
+      "bytes": 97724,
+      "sha256": "673b33e9ba6ad49633e1d53a40bdeaef3b533303932f973a14ba9794fa72fd27"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-family10-frozen-appearance/BEFORE-R10-LOCAL-INNER.png",
+      "bytes": 62360,
+      "sha256": "f7152966c5b42e01a376ee97f431fa5caf190dceb1ad99f9f718b6aa8a6e78f0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-family10-frozen-appearance/BEFORE-R10-LOCAL-OUTER.png",
+      "bytes": 71745,
+      "sha256": "715cebb7a5827a38ea34e8fed5be58baba1c0cdcaa6c7aac801efe1725db524c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-family10-frozen-appearance/BEFORE-R10-LOCAL-TOP.png",
+      "bytes": 52200,
+      "sha256": "bd3dedef2c438158cf5d00af446069b555e7fc46aae2d4bd885a3e3c56c3b1ac"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-family10-frozen-appearance/BEFORE-R10-LOCAL-UNDERSIDE-FRONT-ONLY.png",
+      "bytes": 37500,
+      "sha256": "d06884c54c3f8e8a87fabaa7d98e2bf27c33c77c1bb1af223c8ec89282d6209f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-family10-frozen-appearance/BEFORE-R10-WHOLE-FRONT.png",
+      "bytes": 267111,
+      "sha256": "13f049f47831c5cc4c08ead9246cfae9c6b31506bf50839a62bca57a16c49564"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-family10-frozen-appearance/BEFORE-R10-WHOLE-LOW-LEFT.png",
+      "bytes": 92872,
+      "sha256": "1952b31b373a39f9774bad8540e91a66c1b6cbb009d26db791ed340c79a0b79d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-family10-frozen-appearance/BEFORE-R10-WHOLE-LOW-RIGHT.png",
+      "bytes": 97748,
+      "sha256": "d1d2e81505a237cd956218fe9b431111e110f1a68b6a58b166597aaac809f535"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-family10-long-bank-r13/FAMILY10-LONG-BANK-WEB.npz",
+      "bytes": 28095,
+      "sha256": "afe05a3c3ce161493de0ffff4659469634d9968b8fa9810485faaef8224debc8"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-fixed-circle-capsule-control/Envelope.zip",
+      "bytes": 16930,
+      "sha256": "6c050717cc800013e7c66b6fd9c36a8e88e41fe050a31a366e5350cfe275aaf1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-fixed-circle-capsule-control/Exact-Control-Arrays.npz",
+      "bytes": 9709,
+      "sha256": "efc7683617295072b89c9c4698341d5230ae37a43e988d911ad5bf4bfc749a1b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-fixed-circle-capsule-control/input/Editable-CSG-DIAGNOSTIC.3mf",
+      "bytes": 28026,
+      "sha256": "725a9aebb15f6320827081f2fe479f558d8eea77d763f2843d2de103edae7e50"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-flower-isolation-control-r01/CAP-UNDERSIDE.webp",
+      "bytes": 13376,
+      "sha256": "7af94e7562ee9b86009993ecca3357bc3e75f64f45617cb26f18e4c9f9774442"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-flower-isolation-control-r01/FRONT.webp",
+      "bytes": 20066,
+      "sha256": "aa460804c2c663dd0ca31b0e63a7d3a9521b692034bf69004168ae1b0146c1eb"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-flower-isolation-control-r01/LOW.webp",
+      "bytes": 11470,
+      "sha256": "c689f4c4e97e797b40b1e9f37931c70bf4a126ae3ad84155e48a1c8db0458f17"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-flower-isolation-control-r01/OPPOSED-LOW.webp",
+      "bytes": 12124,
+      "sha256": "588bec7925c71f921544bb9ae9cfff1c10beaf227022879e282929e4bc20a1b0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-flower-isolation-control-r01/SOURCE-CUT-OVERLAY.webp",
+      "bytes": 25280,
+      "sha256": "81d9d58ad3d399f8fded23e181d78a109c21a6385c48fee3aa30f8b43ea7fb78"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-flower-isolation-control-r01/TOP-OBLIQUE.webp",
+      "bytes": 19344,
+      "sha256": "d881c9f8cf4879f25cd6d3e92fe34d3f9113e16f423408df81e7b15cb1402a10"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-native-r02/parsed/ACTUAL-PATHS.npz",
+      "bytes": 18759823,
+      "sha256": "f44d9db791c25820fc9297c87fd7f6900b17309e56b9370bddd9613d5035314b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r01/AFTER-R01-LOW-BOTTOM.png",
+      "bytes": 161175,
+      "sha256": "e85ffdca128bbf4fb04909bd61022e5888551c03fc113e7c72f557392c35b4ed"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r01/AFTER-R01-LOW-LEFT.png",
+      "bytes": 125989,
+      "sha256": "84fb9d79f7d3ebc50a09ea1594a34bf96f037f3d4d0f0498755488a905b7ff80"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r01/BEFORE-LOW-BOTTOM.png",
+      "bytes": 161162,
+      "sha256": "afd863660768d102475eb4e5a6e16b067a7d34245772509d580bd1de49621d43"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r01/BEFORE-LOW-LEFT.png",
+      "bytes": 125989,
+      "sha256": "84fb9d79f7d3ebc50a09ea1594a34bf96f037f3d4d0f0498755488a905b7ff80"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r01/DIFFERENCE-LOW-BOTTOM.png",
+      "bytes": 1676,
+      "sha256": "33e50526410ca40131e254defb93e41040e7e7befefe2483682717a2f78937a9"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r01/DIFFERENCE-LOW-LEFT.png",
+      "bytes": 1663,
+      "sha256": "1007c3ed9cd4c0941f459cc04c32b6b7089f56791fe430f44af32eb9e13b39fc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r01/FRONT.png",
+      "bytes": 383305,
+      "sha256": "616f02282036c8998c838f8fbb24af196ae73e5f15837d86aeaa15541176836f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r01/INSTALLED-LOW.png",
+      "bytes": 136147,
+      "sha256": "07e0d0c49413ac51f3da8505ff2347ac47943202657545ed0f34491e10308781"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r01/LOW-BOTTOM.png",
+      "bytes": 160831,
+      "sha256": "8a4c7e190e417c921502366ab524d5c3faa7ba84f9403a10687688aebb838d65"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r01/LOW-LEFT.png",
+      "bytes": 125723,
+      "sha256": "691deb9d09024125cff2fd0a3820bcaf06dc4434476b4d79085f56c5567af0ce"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r01/LOW-RIGHT.png",
+      "bytes": 136026,
+      "sha256": "9f783c3461f146c07ccaf3d98a0c7e11eea3c1d0ddfb42b08bafcc2c94f95592"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r01/REAR-FRONT-ONLY.png",
+      "bytes": 114875,
+      "sha256": "6a158f5603d1f2fbdfe763677c2a4f1e5dfc430c308b781f7185b00b51f51d14"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/AFTER-R02-LOW-BOTTOM.png",
+      "bytes": 161229,
+      "sha256": "f0828ab21cbf941e89c3ec7d8a030e8ea52ae815bf7c0dddf06df9fb44b28036"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/AFTER-R02-LOW-LEFT.png",
+      "bytes": 125989,
+      "sha256": "84fb9d79f7d3ebc50a09ea1594a34bf96f037f3d4d0f0498755488a905b7ff80"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/BEFORE-LOW-BOTTOM.png",
+      "bytes": 161162,
+      "sha256": "afd863660768d102475eb4e5a6e16b067a7d34245772509d580bd1de49621d43"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/BEFORE-LOW-LEFT.png",
+      "bytes": 125989,
+      "sha256": "84fb9d79f7d3ebc50a09ea1594a34bf96f037f3d4d0f0498755488a905b7ff80"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/DIFFERENCE-LOW-BOTTOM.png",
+      "bytes": 1697,
+      "sha256": "2a4bbe92c85f96d4ac55f2392d960a2a2b550517ccfc71139eff1cfc73539d06"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/DIFFERENCE-LOW-LEFT.png",
+      "bytes": 1663,
+      "sha256": "1007c3ed9cd4c0941f459cc04c32b6b7089f56791fe430f44af32eb9e13b39fc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/FILM-DIAG-ORIGINAL-BD8148C.png",
+      "bytes": 142435,
+      "sha256": "5c7bfaf1bf5aaf838d51640897e34ec754162ccadcf4e0dfd41b7aadaaaadc14"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/FILM-DIAG-R02-CLASSIFIED.png",
+      "bytes": 193676,
+      "sha256": "643813a48bf4f8a8b7f9b2d27f586b520f32658d8f7dc69af8b9aeec988c8cee"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/FILM-DIAG-R02.png",
+      "bytes": 193686,
+      "sha256": "c7c47bb7a7fd65a44b6fe36766f31f407c09b653d828bb2fb627f46502fa10f4"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/FILM-DIAG-TRANSLATED-BEFORE.png",
+      "bytes": 193686,
+      "sha256": "c7c47bb7a7fd65a44b6fe36766f31f407c09b653d828bb2fb627f46502fa10f4"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/FILM-EXPOSURE-RAYS.npz",
+      "bytes": 22826,
+      "sha256": "efe7aa71d8ab08c14965d70bab5a5a41bd8d681950ebd7905842e375916eaf31"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/FRONT.png",
+      "bytes": 383305,
+      "sha256": "616f02282036c8998c838f8fbb24af196ae73e5f15837d86aeaa15541176836f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/INSTALLED-LOW.png",
+      "bytes": 136147,
+      "sha256": "07e0d0c49413ac51f3da8505ff2347ac47943202657545ed0f34491e10308781"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/LOW-BOTTOM.png",
+      "bytes": 160894,
+      "sha256": "65eaaf2eb6353290b8fb6ba45be425d1fb45dbce0eea0b5f8c98061657cabe32"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/LOW-LEFT.png",
+      "bytes": 125723,
+      "sha256": "691deb9d09024125cff2fd0a3820bcaf06dc4434476b4d79085f56c5567af0ce"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/LOW-RIGHT.png",
+      "bytes": 136026,
+      "sha256": "9f783c3461f146c07ccaf3d98a0c7e11eea3c1d0ddfb42b08bafcc2c94f95592"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/MASK-BEFORE-LOW-BOTTOM.png",
+      "bytes": 227113,
+      "sha256": "6bc5f842d6174c9d2ea8eef1c9cb1944a1fe60527bc0bdfba57cd7034b05d9ef"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/MASK-BEFORE-LOW-LEFT.png",
+      "bytes": 178521,
+      "sha256": "d232b5191742d2b94f49b617b8996f777e8f19b5af583d491b2a8f4011385ce1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/MASK-BEFORE-LOW-RIGHT.png",
+      "bytes": 193686,
+      "sha256": "c7c47bb7a7fd65a44b6fe36766f31f407c09b653d828bb2fb627f46502fa10f4"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/MASK-BEFORE-LOW-TOP.png",
+      "bytes": 201584,
+      "sha256": "22d2b4d79bf2fb1ead15c8288ea299005327db65dfca9af4e50d4f4cd5f09e69"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/MASK-OLD-CONTROL-LOW-BOTTOM.png",
+      "bytes": 147569,
+      "sha256": "b679733fbab02e551d27673f73aab94dd5b6a5c6f57650d05c74911f055ccbea"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/MASK-OLD-CONTROL-LOW-LEFT.png",
+      "bytes": 127901,
+      "sha256": "943973184b33dcfe517bbd2827d32cfc2afd0915f5b7d15eefbe05039a927314"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/MASK-OLD-CONTROL-LOW-RIGHT.png",
+      "bytes": 142435,
+      "sha256": "5c7bfaf1bf5aaf838d51640897e34ec754162ccadcf4e0dfd41b7aadaaaadc14"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/MASK-OLD-CONTROL-LOW-TOP.png",
+      "bytes": 149350,
+      "sha256": "0f508c5380b134fed3e4b0631abf26421980d7c75ffb738b2c4d0050607a1546"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/MASK-RAYS-LOW-BOTTOM.npz",
+      "bytes": 32304,
+      "sha256": "f71cdb0c455d55d10478aacfad32a827c2bda7613bc650291be3be3be750b3fc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/MASK-RAYS-LOW-LEFT.npz",
+      "bytes": 17096,
+      "sha256": "423c81102506d857e5b946b4927e954990dc48bb07e18266152c3a6a4a135268"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/MASK-RAYS-LOW-RIGHT.npz",
+      "bytes": 19166,
+      "sha256": "a37987d699e1d1be7c2a439480e3d6f7723709584a22a0705a3e6229874f8ab4"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/PROOF-R02-FRONT.png",
+      "bytes": 541564,
+      "sha256": "8f53d498a18d96ef16077ef4bea0f432d9c1f61e00d89e64d7014413bd899ffd"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/PROOF-R02-FRONT.webp",
+      "bytes": 70794,
+      "sha256": "2f3a01b020b17b520986813af5ef0fc74685568f5064ea0ad7264b99e5a228f2"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/PROOF-R02-INSTALLED-LOW.png",
+      "bytes": 193686,
+      "sha256": "c7c47bb7a7fd65a44b6fe36766f31f407c09b653d828bb2fb627f46502fa10f4"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/PROOF-R02-INSTALLED-LOW.webp",
+      "bytes": 31440,
+      "sha256": "7a4a05141a0bee35723946d02f1a73af4a349b6cc8afe4bd9bb36a745d067950"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/REAR-FRONT-ONLY.png",
+      "bytes": 114862,
+      "sha256": "8d1d04e3f06b97b5b61f3b7711a700fb4a981ab6ad8e530beb4433e517fd2635"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/Segmental-Front-Original-Back-Pilot-Primary.npz",
+      "bytes": 25260130,
+      "sha256": "2fbb45f5aac6ec476ec65857d9e6b7cff26649f85ea63ba3af9a5be4199f57c7"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/UNCOVERABLE-RAY-LOCATORS-FRONT.png",
+      "bytes": 575843,
+      "sha256": "513b314b510a0e3f0615e4f7c972a019c9e3f0e5800c41f31c6e1266f66319a3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r02/UNCOVERABLE-RAY-LOCATORS-LOWER-CROP.png",
+      "bytes": 153052,
+      "sha256": "e2971c739245b47a71cf4ec749c9480d98e1b24eaa98f4ff57899c0b77a17fe1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/AFTER-R03-FRONT.png",
+      "bytes": 540812,
+      "sha256": "363fe2bf3161a0dad22f73655ac7441e59680a2716455e3e6063f859abf3b0cc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/AFTER-R03-LOW-BOTTOM.png",
+      "bytes": 228541,
+      "sha256": "0b2298d053b01569a663c49ea0084c9b2fe86fd09a4ddd4e0e0f4a1ef6b34845"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/AFTER-R03-LOW-LEFT.png",
+      "bytes": 179879,
+      "sha256": "f2fde64bb716858b61bce1481b4aa1c7a2b3a62161d5dd30a7e63dfdb45ffe06"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/AFTER-R03-LOW-RIGHT.png",
+      "bytes": 194871,
+      "sha256": "241628445c3145ba908ffed1cef6ea1e2e4dc66a80a875a2287580e5ebabc355"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/AFTER-R03-LOW-TOP.png",
+      "bytes": 201245,
+      "sha256": "c62f2691828fad724224fe47f522ae883a7bbdf6ec737c3bde80f0ca2f6cd4fc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/BEFORE-R02-FRONT.png",
+      "bytes": 520088,
+      "sha256": "a541a78b05e66948b8c04d5c8959c87189a1886eee837a2a859bedf2881b14f5"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/BEFORE-R02-LOW-BOTTOM.png",
+      "bytes": 217912,
+      "sha256": "e3fbe2fd803e1229b20c0cbd96ab66fac951cc247a3aa4365809fbc09b8fa536"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/BEFORE-R02-LOW-LEFT.png",
+      "bytes": 171136,
+      "sha256": "567eba82d76105f5ed840a2b8b7816c04203d60b704369ec1a08eabcb1a33ad2"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/BEFORE-R02-LOW-RIGHT.png",
+      "bytes": 185161,
+      "sha256": "b5f95a647b643a3278002afeb62162a3cf8eb6e8beb4a82172052f3391362921"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/BEFORE-R02-LOW-TOP.png",
+      "bytes": 192534,
+      "sha256": "3bd52709be8b7d9a081e8fbb7a14318d0be55ac2b9397165a8fa378c79e5df24"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/NO-FLOOR-CONTROL-LOW-BOTTOM.png",
+      "bytes": 131332,
+      "sha256": "38a6b0e76b7bf0630b2084d05a42343abf2740cc0282614ce09ae0267c6f5dcb"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/NO-FLOOR-CONTROL-LOW-RIGHT.png",
+      "bytes": 111430,
+      "sha256": "ac5f6eab3d376297ca7ec5b0c2ce782e9cbd14664b5e0402a7003b08541dfcbd"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/R03-CONTROL-036-BASAL-NEUTRAL.png",
+      "bytes": 186498,
+      "sha256": "509c6b224863f6b77ef75ad1d8b7366319faac3b52ac202ebef88aaca27ccda7"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/R03B-BASAL-FRONT-NEUTRAL.png",
+      "bytes": 207769,
+      "sha256": "144e6b21d7c3f824456a6481bd9809036f17a8b782130e34faa5cb10f9c6864c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/R03B-BASAL-INTENDED.png",
+      "bytes": 172867,
+      "sha256": "6e32a4aa61e2671bc8d424d3fbc4a68c10fc24e6f7cc4931fa6175cb4993097e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/R03B-BASAL-NEUTRAL.png",
+      "bytes": 186465,
+      "sha256": "c499bfba6e09dbd466dedb0e3b9effbdc477a5dd382fac068ab5b7bacaeb4b47"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/R03B-REAR-NEUTRAL-FRONT-ONLY.png",
+      "bytes": 202887,
+      "sha256": "a568cb1300b919b37767de64d813f761dedf72de4914a0eb02a1b1b690638a48"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/R03B-UNDERSIDE-NEUTRAL-FRONT-ONLY.png",
+      "bytes": 168361,
+      "sha256": "53a2bc30c4fc07989b5bc21e81e0054faa39586d7e4d7f3b4514e56458569a07"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/Segmental-R03-Auxiliary-1.npz",
+      "bytes": 231951,
+      "sha256": "4d8a607036a93fad73567cccd4207f9a38389ce4510afc33571002809341bb84"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-front-original-back-pilot-r03/Segmental-R03-Auxiliary-2.npz",
+      "bytes": 10344,
+      "sha256": "97fc97c468a42f89c08a1698cba8c49409909f56b0e267ff91ab4c1ab6b66afe"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/AFTER-FRONT.png",
+      "bytes": 254315,
+      "sha256": "622c6c5713da6c6d81dfba6330b4c6a124b096bc438e403d55aae52f5a9283d6"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/AFTER-OBLIQUE.png",
+      "bytes": 145911,
+      "sha256": "9d354f7a6786ff189a1f2884c4e0b36c9bffaa40a01efde8fda59e89b7aed966"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/AFTER-SHOULDERS.png",
+      "bytes": 328930,
+      "sha256": "23f581010b590a558f3d5826af09b11fe8c452f0204754fc463bfb2bfc824e5d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/BEFORE-FRONT.png",
+      "bytes": 249891,
+      "sha256": "3cc638e6978f2d8618339b43c9b829b1e3dbb8404c70ed5c292764bd9194eea8"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/BEFORE-OBLIQUE.png",
+      "bytes": 146255,
+      "sha256": "2ee24bdbaa070a7519eb4ff6eb4b6c537cbfc6051f56e6f2258b8e91660f527f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/BEFORE-SHOULDERS.png",
+      "bytes": 323844,
+      "sha256": "0180e52b0f733d9e778c25a5ae292acb11875c7b46839eea63719d8f97da5f45"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/COMPARE-FRONT.webp",
+      "bytes": 88810,
+      "sha256": "1368ba4a7654c1f035a6a2cb77e55848144fc76cb9f363f01ce44426619cc929"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/COMPARE-OBLIQUE.webp",
+      "bytes": 54366,
+      "sha256": "b0e44d81b1e8942c033997dc63add937622edc363d8ce163632a2ffe004d56de"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/COMPARE-SHOULDERS.webp",
+      "bytes": 91948,
+      "sha256": "3197d1265be85d67998c06bd6a572a09c35c2d5ab859136e04b1735acc8c6f0c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/LOW-CALYX-AFTER.png",
+      "bytes": 106828,
+      "sha256": "3c3051c7c6d47ed0085d36c418f937c63db1348ed9b32e63dc3a997cdc63f9a1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/LOW-CALYX-BEFORE.png",
+      "bytes": 106580,
+      "sha256": "38f25ee7a593090121cf04c0568bb271fd067ed93b7f4053cf5159961927ce76"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/LOW-CALYX-COMPARE.webp",
+      "bytes": 17880,
+      "sha256": "7675e8dd2befb8684ef99233196592eecc145d954ea2a687c5ac82ac114b2270"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/SHOULDERS-LEFT-OBLIQUE-AFTER.png",
+      "bytes": 170847,
+      "sha256": "dab2a165b55d1244e0377d57aad88e6251ff79d01a334c6d8861e9e4796411bb"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/SHOULDERS-LEFT-OBLIQUE-BEFORE.png",
+      "bytes": 170442,
+      "sha256": "1ea682245e3ce8198fcf3240312affd63727fde8b21611532fb52c40296d3b15"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/SHOULDERS-LEFT-OBLIQUE-COMPARE.webp",
+      "bytes": 30990,
+      "sha256": "177b3fda4d4b0413c5e308d49db18cf49073ca5a5f6468cc0fe02d69d64f1db1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/SHOULDERS-RIGHT-OBLIQUE-AFTER.png",
+      "bytes": 173539,
+      "sha256": "2ec1995e35a3c39e02933f0d8efdb4235f0e54a14935558fd3ac43ed8b07f885"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/SHOULDERS-RIGHT-OBLIQUE-BEFORE.png",
+      "bytes": 175193,
+      "sha256": "3ad68e2ab06b2dab20c90d2c2be039395e20a4806c9e7a1e03118f077ecb86cf"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-incremental-bloom-placement/SHOULDERS-RIGHT-OBLIQUE-COMPARE.webp",
+      "bytes": 31494,
+      "sha256": "1df2b8e26c91d725f8846d0ee49d87d7789a33742a71d880a4c001a787c2fb7e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-inner-moulded-rail-prototype/ACTUAL-MOULDED-INNER-RAIL.npz",
+      "bytes": 80066,
+      "sha256": "ac3c7368d63c95a22d88e31018dc704c58eed985279341db5820f54822a7e021"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-inner-moulded-rail-prototype/AFTER-6p5-GRAY-MOULDED-RAIL-FRONT.png",
+      "bytes": 249891,
+      "sha256": "3cc638e6978f2d8618339b43c9b829b1e3dbb8404c70ed5c292764bd9194eea8"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-inner-moulded-rail-prototype/AFTER-6p5-GRAY-MOULDED-RAIL-OBLIQUE.png",
+      "bytes": 146255,
+      "sha256": "2ee24bdbaa070a7519eb4ff6eb4b6c537cbfc6051f56e6f2258b8e91660f527f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-inner-moulded-rail-prototype/BEFORE-HUGE-GRAY-FRONT.png",
+      "bytes": 244964,
+      "sha256": "ef18de64ce8ecc4bf8e2e10e44bd896794451568fa6bb2fd9ff4e84893dd0281"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-inner-moulded-rail-prototype/BEFORE-HUGE-GRAY-OBLIQUE.png",
+      "bytes": 143135,
+      "sha256": "28a5e5f7bada478f0e84fab35d68777cc5b2938e75e524ea655be8cf4f134e32"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-inner-moulded-rail-prototype/COMPARE-FRONT.webp",
+      "bytes": 91216,
+      "sha256": "c0ed6dc241256af61d6b81c162f665d63cf80860186861545a856fb0a35f14fb"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-inner-moulded-rail-prototype/COMPARE-OBLIQUE.webp",
+      "bytes": 58864,
+      "sha256": "fa75d2d35bc1dc7cbcba720ef3b98e995396c1907e5752da21617a62a2c1379d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-local-bloom-placement/AFTER-FRONT.png",
+      "bytes": 250519,
+      "sha256": "04c44ac4e983d0b04d2a7baf283f8b41b08cc1d4026cd125365af189cf204d0b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-local-bloom-placement/AFTER-OBLIQUE.png",
+      "bytes": 146179,
+      "sha256": "b9aefd31d7cc7e55f7348c5a4232f148f257cd4b2c7aa3f082971b2feac778ec"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-local-bloom-placement/AFTER-SHOULDERS.png",
+      "bytes": 326965,
+      "sha256": "699ff3a9620b6d9e4333771cda12b4fea43b47a0dd9f65e6870c069aa452d22d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-local-bloom-placement/BEFORE-FRONT.png",
+      "bytes": 249891,
+      "sha256": "3cc638e6978f2d8618339b43c9b829b1e3dbb8404c70ed5c292764bd9194eea8"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-local-bloom-placement/BEFORE-OBLIQUE.png",
+      "bytes": 146255,
+      "sha256": "2ee24bdbaa070a7519eb4ff6eb4b6c537cbfc6051f56e6f2258b8e91660f527f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-local-bloom-placement/BEFORE-SHOULDERS.png",
+      "bytes": 323844,
+      "sha256": "0180e52b0f733d9e778c25a5ae292acb11875c7b46839eea63719d8f97da5f45"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-local-bloom-placement/COMPARE-FRONT.webp",
+      "bytes": 87946,
+      "sha256": "fa57388d0577ba28515900611124ca179ba33ebf133b05fd6136fb0a384a944e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-local-bloom-placement/COMPARE-OBLIQUE.webp",
+      "bytes": 54408,
+      "sha256": "135c851afdfc7a95b811dca5feb4e80020396e01e462f8c45a292289f65fc1b2"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-local-bloom-placement/COMPARE-SHOULDERS.webp",
+      "bytes": 91898,
+      "sha256": "439157a6bbb12a217d53f18dafdbf0df8b2eb427195249dafd7b0d55f2d9977e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-lower-module-assessment-r01/COMPLETE-LOWER-FRONT.png",
+      "bytes": 185918,
+      "sha256": "e0bba72d731c0dbdf37ac56ad7b0a42cc4de6a940b7dfd4f994b435f7a92a2a4"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-lower-module-assessment-r01/COMPLETE-LOWER-LOW.png",
+      "bytes": 154934,
+      "sha256": "d2afb4e77b2878c0f167a7aed67b3040eab835c084fd27cf3ce6ddeb15ca5bef"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-lower-module-assessment-r01/COMPLETE-LOWER-UNDERSIDE-LEFT.png",
+      "bytes": 142601,
+      "sha256": "0e8da8119610c345515a2075407f38f88bd177e83ccb2b0173002960cbcf0f4a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-lower-module-assessment-r01/COMPLETE-LOWER-UNDERSIDE-RIGHT.png",
+      "bytes": 146022,
+      "sha256": "c671cc430a50efcbd5621e2d1a8a4cb5483b62c55869bd79f7a89bab7dc1ef88"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/ACTUAL-CSG-FRONT.png",
+      "bytes": 429964,
+      "sha256": "bee1e57455fd996e3a6dda279f49d352bf12638b6cea4db91cd61349a45a05b7"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/ACTUAL-CSG-LOW-BOTTOM.png",
+      "bytes": 181598,
+      "sha256": "9c01b25a70b90bab75fc7b6b6530bad22c690d0211a4b49014ebb98c271e6adc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/ACTUAL-CSG-LOW-LEFT.png",
+      "bytes": 149577,
+      "sha256": "e61e6aae6a30795163ac00faa182ef2ca283317438e340de5713112e8b3ca2ba"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/ACTUAL-CSG-LOW-RIGHT.png",
+      "bytes": 157833,
+      "sha256": "0a2b0ca7ea3c4b91ebf4adfb7b51c04742b6792f891237d1991ccafb17f17e39"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/Segmental-Original-Back-CSG-R04-Editable.3mf",
+      "bytes": 28240868,
+      "sha256": "8e00877655323dfba7207bbe13496304788f57c276991aac0bc099454c0da8c2"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/full-film-mask/FRONT-FIRST-LEAK.png",
+      "bytes": 574865,
+      "sha256": "5fcbfbc641a974285cf2e47b69e68309c9e9cda40d4b9acd9d99b647e1f26bec"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/full-film-mask/FRONT-NOMINAL-COLOR-ID.png",
+      "bytes": 574866,
+      "sha256": "e86431721effbfc2ad028850a0cf4338e0e564b66802e2705b52fbc458a05ecf"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/full-film-mask/LOW-BOTTOM-NOMINAL-COLOR-ID.png",
+      "bytes": 242037,
+      "sha256": "c804cf3ef375259c50194049690c7a6d36d4fb7f52c6fa367e01f7248acf401e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/full-film-mask/LOW-LEFT-NOMINAL-COLOR-ID.png",
+      "bytes": 201804,
+      "sha256": "b259f8e7f500f6aa473cc91a0aec5d3a9b75a0d033d3fea96d84698dbf386697"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/full-film-mask/LOW-RIGHT-NOMINAL-COLOR-ID.png",
+      "bytes": 211648,
+      "sha256": "377632eeaecf483d0d784229f77c4205bee048e1c90ac2f27b970f79a081e9e3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/full-film-mask/LOW-TOP-FIRST-LEAK.png",
+      "bytes": 242398,
+      "sha256": "080d9ee644ba8cad56fb4155ea2475ea091cdc9e398308725afb41b1c85897a0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/full-film-mask/LOW-TOP-NOMINAL-COLOR-ID.png",
+      "bytes": 242391,
+      "sha256": "49012e8dcd2fdfac7dbd2ac0b53d39602121e5763a440ba6f2b5c719aa760a45"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/full-native-film-mask/FRONT-FIRST-LEAK.png",
+      "bytes": 506838,
+      "sha256": "36c00a2ee21ab53104efcf45d80c53c76c5e35e7d9c7da42f521e7d47d35d17f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/full-native-film-mask/FRONT-NOMINAL-COLOR-ID.png",
+      "bytes": 506839,
+      "sha256": "40889a516db7eee0a3c287eba0a51e2be7baa760acae12f2a93af71ccdedb7bc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/full-native-film-mask/LOW-BOTTOM-NOMINAL-COLOR-ID.png",
+      "bytes": 215237,
+      "sha256": "12d5ee1e07c1f179b327cabe09c8f40520b6db9a8175180f49614771ff336d4d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/full-native-film-mask/LOW-LEFT-NOMINAL-COLOR-ID.png",
+      "bytes": 172805,
+      "sha256": "716cc0b9bb7522dc6963522faa09583b9bf01c60c2416061de21ae21f379a94f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/full-native-film-mask/LOW-RIGHT-NOMINAL-COLOR-ID.png",
+      "bytes": 184700,
+      "sha256": "38a973ffaa0f7a9d337b666a21cd99f2ce063770e1047bd493e057a20d9e0062"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/full-native-film-mask/LOW-TOP-FIRST-LEAK.png",
+      "bytes": 214411,
+      "sha256": "5c524a4d8e2be9501b4d19701a746d6181a98c782730dbd7b2ce8e5e47a00c90"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/full-native-film-mask/LOW-TOP-NOMINAL-COLOR-ID.png",
+      "bytes": 214407,
+      "sha256": "bad1ebd69d8d6c9ec89b443b5d272d4abf6979ee3837d455ef8640a41fcdd1f0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/original-control-full-film-mask/FRONT-NOMINAL-COLOR-ID.png",
+      "bytes": 366782,
+      "sha256": "0f869aaba0da81fe4f0300af17a9102a9b97354d80825d4ff952385c1814386c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/original-control-full-film-mask/LOW-BOTTOM-NOMINAL-COLOR-ID.png",
+      "bytes": 140607,
+      "sha256": "198325d6e4d46e04fbeb23173c1c4d7f01d8c271483b3c8c127564bdfc920608"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/original-control-full-film-mask/LOW-LEFT-NOMINAL-COLOR-ID.png",
+      "bytes": 120470,
+      "sha256": "020ee8dad97371f9b090179bfde182c9d9dffe4941b943db277613067a2360e4"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/original-control-full-film-mask/LOW-RIGHT-NOMINAL-COLOR-ID.png",
+      "bytes": 132334,
+      "sha256": "81b4f9500855f5fab1961fde68f992fcf3ad4bf35218669329869545aea4e67a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-csg-r04/original-control-full-film-mask/LOW-TOP-NOMINAL-COLOR-ID.png",
+      "bytes": 142177,
+      "sha256": "ddd1a84ee76cab0338abb21ad9b61a9e86c7c67f05bf767a003bb0cd69892edc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-high-haunch-r08/AFTER-DETAIL-HIGH-26.png",
+      "bytes": 132947,
+      "sha256": "4f6321b55317596592cc950ff3cb104a7b8e695bca3d28513ca861e354b2aa1b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-high-haunch-r08/AFTER-DETAIL-HIGH-32.png",
+      "bytes": 102657,
+      "sha256": "251ffc86b667f39f86d0f30e856e2ba064ffbac7a09a304a216b0ea603e0b8e0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-high-haunch-r08/AFTER-DETAIL-HIGH-39.png",
+      "bytes": 64104,
+      "sha256": "b9188713e658b9471cbb20cbbd505c4ebec4e8247a246caa792ad0cc6ab41e75"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-high-haunch-r08/AFTER-FRONT.png",
+      "bytes": 429412,
+      "sha256": "8329aab1ed4a56ac2d9943005f4149787f6ebe8f4c6e0ea843b3c37fe50efd7f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-high-haunch-r08/AFTER-LOW-BOTTOM.png",
+      "bytes": 181480,
+      "sha256": "82249b12973ee25719feae9ce122d929cd22d1ace63f4962f81569b731553764"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-high-haunch-r08/AFTER-LOW-LEFT.png",
+      "bytes": 149474,
+      "sha256": "ccc232a1c1616aa56fb1a28eb1288f87b95fffe5e32dc271f5ab74e2097dd0bb"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-high-haunch-r08/AFTER-LOW-RIGHT.png",
+      "bytes": 157815,
+      "sha256": "a62532ae140eb72fe73ac1f7c3fcb7b6f77fa7a3f294b5b09b47bfec3e680573"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-high-haunch-r08/BEFORE-DETAIL-HIGH-26.png",
+      "bytes": 130508,
+      "sha256": "58461e945cc7ba62a3ea3e86d4f38dfb98b76c0eb74dfbfe8798955a404d31ee"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-high-haunch-r08/BEFORE-DETAIL-HIGH-32.png",
+      "bytes": 102657,
+      "sha256": "251ffc86b667f39f86d0f30e856e2ba064ffbac7a09a304a216b0ea603e0b8e0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-high-haunch-r08/BEFORE-DETAIL-HIGH-39.png",
+      "bytes": 60308,
+      "sha256": "df10ee35c4d7600c96afa1d2511a27f852753e07b9577884883263ce8353691c"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-high-haunch-r08/BEFORE-FRONT.png",
+      "bytes": 429390,
+      "sha256": "a75b1467ae640fb40e309ec995a1d9344e98d7ac060cb96f0d0764efeab01ddc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-high-haunch-r08/BEFORE-LOW-BOTTOM.png",
+      "bytes": 181487,
+      "sha256": "5acc862677bdc7de2db58343f509b396e49a6f3fcdc853bcf8dbac1eb955507f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-high-haunch-r08/BEFORE-LOW-LEFT.png",
+      "bytes": 149478,
+      "sha256": "b0508799cf4cdac6054d3ecc81714d3aaca39d6d2ccf6bf829502ac1f7383422"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-high-haunch-r08/BEFORE-LOW-RIGHT.png",
+      "bytes": 157817,
+      "sha256": "4eb4aadfc307f982fea4819702bdaef4c00bed2bab489aa4e9bce31c226a739b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-high-haunch-r08/HIGH-MICRO-HAUNCHES.npz",
+      "bytes": 353243,
+      "sha256": "c38e2869596fd5bf13a4ae4836c56d47a8f7d2cb0101200d3b8df41b426810c1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-independent-source-r02/ALL-FACET-OVERLAP-EDGES-SELECTED-INDICES.npy",
+      "bytes": 53640,
+      "sha256": "526dff7aaba49ba4fe1ca93d3858446b88d598d0be9fa8840573aebff58efd98"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-independent-source-r02/SELECTED-RAW-FACE-INDICES.npy",
+      "bytes": 313380,
+      "sha256": "68e7b790cfeb0b4438db42cba8f15d2f96c95f2432a8d053d7cad906fda2ae00"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-layout-pilot-r01/ACTUAL-FRONT.png",
+      "bytes": 430089,
+      "sha256": "2132a450cdad855ca13833983fad8bacc2c06015438ff4ccf1d41fb9c11a3703"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-layout-pilot-r01/ACTUAL-LOW-BOTTOM.png",
+      "bytes": 181698,
+      "sha256": "b1b01026b3a235e8f1b79294153f7f36888fd312b8290b96d532d97f03f1d416"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-layout-pilot-r01/ACTUAL-LOW-LEFT.png",
+      "bytes": 149632,
+      "sha256": "31b95bced6735f10f3313c43c0036c372689b6a640c8497869581ed1186fe1d8"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-layout-pilot-r01/ACTUAL-LOW-RIGHT.png",
+      "bytes": 157894,
+      "sha256": "d593ff515af322bc4f5cc5c77a1369122d24fd61fdd5c2213b7694c67701b4a1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-layout-pilot-r02/ACTUAL-FRONT.png",
+      "bytes": 430092,
+      "sha256": "517aee4aaea676560864847e488083be4b18d4daabf902677fbaf23eec6e7c58"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-layout-pilot-r02/ACTUAL-LOW-BOTTOM.png",
+      "bytes": 181686,
+      "sha256": "8ff129da1b3390f64ee6a59e1d1f81bc0a4658e8faf122e985a3cfc37749ae42"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-layout-pilot-r02/ACTUAL-LOW-LEFT.png",
+      "bytes": 149630,
+      "sha256": "5976189d8bd77fd772271738e03fe6a5868a470a3ae8b38d2d81550c18929e2e"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-layout-pilot-r02/ACTUAL-LOW-RIGHT.png",
+      "bytes": 157882,
+      "sha256": "d9d805d19b4c82bcb7fb15e0a09bb1e85959b158e4e3c26c70b32cd908e97a48"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-layout-pilot-r03/VALID-CAP-PRIMITIVES.npz",
+      "bytes": 2749706,
+      "sha256": "4110e2d4763d88feac770725ad09b31bc3d43e4628edcba2c29e9fe4381c59c8"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-mat-r05/ACTUAL-MAT-R05-FRONT.png",
+      "bytes": 429390,
+      "sha256": "a75b1467ae640fb40e309ec995a1d9344e98d7ac060cb96f0d0764efeab01ddc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-mat-r05/ACTUAL-MAT-R05-LOW-BOTTOM.png",
+      "bytes": 181510,
+      "sha256": "2a568b630e0e8bde3259cee856c90101a76b074c3c82958c0733aa2600b2fd6d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-mat-r05/ACTUAL-MAT-R05-LOW-LEFT.png",
+      "bytes": 149479,
+      "sha256": "35381ac29dcc9e10dbe4911771fcfb2badeec5927fee62b2745e5b505d3f7b70"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-mat-r05/ACTUAL-MAT-R05-LOW-RIGHT.png",
+      "bytes": 157791,
+      "sha256": "b41dccd775cc3f20ffa0625aff5cb939f7e9c37f0a44d1c22793114382c6ef14"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-mat-r05/ACTUAL-MAT-R05-LOW-TOP.png",
+      "bytes": 181874,
+      "sha256": "85c98c1e651cc4587efc3e83f8a2e0991ba80880f2af03a6973347884ad80e24"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-mat-r05/Exact-Replacement-Mat.npz",
+      "bytes": 31295,
+      "sha256": "eadb9bed51c0dbdc6973789015e60ecfcdb5a91dd3358c6b2f0e408500cfb344"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-mat-r05/full-native-film-mask/FRONT-NOMINAL-COLOR-ID.png",
+      "bytes": 575156,
+      "sha256": "30f422243b97d0d1139188eadee7aa4822ef33ad1d412b8bf0f6d5062829edeb"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-mat-r05/full-native-film-mask/LOW-BOTTOM-NOMINAL-COLOR-ID.png",
+      "bytes": 242060,
+      "sha256": "d28a1cfa445d8d428a21358941b30b4e453f1cf422219d3f9c9be60e58a8465f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-mat-r05/full-native-film-mask/LOW-LEFT-NOMINAL-COLOR-ID.png",
+      "bytes": 201720,
+      "sha256": "0fc2fb861087b368afa2e7f2211bf84c64849bccd6830548bfe267e6c447f800"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-mat-r05/full-native-film-mask/LOW-RIGHT-NOMINAL-COLOR-ID.png",
+      "bytes": 211543,
+      "sha256": "bd0a2641b291c54c7a7ef572da91e77af3742d3885b53c8038c2bac35c87211d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-mat-r05/full-native-film-mask/LOW-TOP-NOMINAL-COLOR-ID.png",
+      "bytes": 242527,
+      "sha256": "7d6c95490ea987009f487eff057fa1ef7ee2ddb88767e2d73d76d7804d55663b"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-native-independent-r04/parsed/ACTUAL-PATHS.npz",
+      "bytes": 21961201,
+      "sha256": "d80b0fd0bae06cce722377ff99ffb004859adc9cc675d81066cd1b098ef73d9d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-native-infill100-independent/parsed/ACTUAL-PATHS.npz",
+      "bytes": 22628626,
+      "sha256": "f5f117a667dce8cc31b5dacc227a3773b3fbe66255847b5a07b4daf1d8ea5301"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-native-infill100-retained-control/Segmental-R04-Infill100-ZigZagRectilinear-DIAGNOSTIC-Sliced.3mf",
+      "bytes": 36571823,
+      "sha256": "7c47751dc17b648a4ce059e89301c9d8d90cbc1e24edbf2158110eca6517add0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-native-r10-retained-bank/ACTUAL-PATHS.npz",
+      "bytes": 22637704,
+      "sha256": "522123ab5462bd9e3cf84c2168e7a0ac96b838f0cc0e73f61dc3ac0061a01c34"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r06/AFTER-DETAIL-LOW-ROOT-0.png",
+      "bytes": 172947,
+      "sha256": "b8b1ac24f41f3ea0ce9898d04b6b58a41f933212c5eba4acc1c01933d91204e3"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r06/AFTER-FRONT.png",
+      "bytes": 429457,
+      "sha256": "1d029ac60356fbf9dd63f121af935639033ad7506746dd74b29ccc5db3abb1eb"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r06/AFTER-LOW-BOTTOM.png",
+      "bytes": 181492,
+      "sha256": "93242b226c7a51be43b75bb5a33b7ab80c549292aa1f1a7f2843e6f0091ca261"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r06/AFTER-LOW-LEFT.png",
+      "bytes": 149484,
+      "sha256": "82dc924b9916b7357663a319efd3be9363f16be81021572abc9d2a6b17ba6ceb"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r06/AFTER-LOW-RIGHT.png",
+      "bytes": 157833,
+      "sha256": "e3742ccc12af8f5a10973a5999d231e13105f64518fee00bbd914b49260bbb9a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r06/BEFORE-DETAIL-LOW-ROOT-0.png",
+      "bytes": 170607,
+      "sha256": "a2f9e1e4766498b719106d4813f814917e2711f05c2e1e941237ab3d18deaac0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r06/BEFORE-FRONT.png",
+      "bytes": 429390,
+      "sha256": "a75b1467ae640fb40e309ec995a1d9344e98d7ac060cb96f0d0764efeab01ddc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r06/BEFORE-LOW-BOTTOM.png",
+      "bytes": 181510,
+      "sha256": "2a568b630e0e8bde3259cee856c90101a76b074c3c82958c0733aa2600b2fd6d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r06/BEFORE-LOW-LEFT.png",
+      "bytes": 149479,
+      "sha256": "35381ac29dcc9e10dbe4911771fcfb2badeec5927fee62b2745e5b505d3f7b70"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r06/BEFORE-LOW-RIGHT.png",
+      "bytes": 157791,
+      "sha256": "b41dccd775cc3f20ffa0625aff5cb939f7e9c37f0a44d1c22793114382c6ef14"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r06/LOCAL-UNDERSIDE-ENVELOPES.npz",
+      "bytes": 81888,
+      "sha256": "1d2093062e6b133aeb304a948615d6b7c478ee12a23c9717ef0bcff744741f70"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r06/LOW-CONTOUR-PATCH-FACE-INDICES.npz",
+      "bytes": 1294,
+      "sha256": "6dff0627104db01872353870a42bf90b6dcff13a53bc869d60f8af9901f3b359"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r06/LOW-UNDERFACE-SELECTED-INDICES.npz",
+      "bytes": 76256,
+      "sha256": "1605da2d05d58fddbdd89cc72af179e9ec49bd16e0e302f629d0c8a3c54b49d4"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r07/AFTER-DETAIL-LOW-ROOT-0.png",
+      "bytes": 171438,
+      "sha256": "7d7c20a66721f3b7723cee1050a277440c327d20b98f29c1bdd51970dc8cdb21"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r07/AFTER-DETAIL-LOW-ROOT-1.png",
+      "bytes": 162909,
+      "sha256": "d1d59247184661ea0bf66fa3f9cb4665eb357e3d767d64a3995b0c2e16c8a04d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r07/AFTER-FRONT.png",
+      "bytes": 429457,
+      "sha256": "1d029ac60356fbf9dd63f121af935639033ad7506746dd74b29ccc5db3abb1eb"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r07/AFTER-LOW-BOTTOM.png",
+      "bytes": 181492,
+      "sha256": "93242b226c7a51be43b75bb5a33b7ab80c549292aa1f1a7f2843e6f0091ca261"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r07/AFTER-LOW-LEFT.png",
+      "bytes": 149484,
+      "sha256": "82dc924b9916b7357663a319efd3be9363f16be81021572abc9d2a6b17ba6ceb"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r07/AFTER-LOW-RIGHT.png",
+      "bytes": 157832,
+      "sha256": "a7498d43bd29f6bcdc834be9e68b62ab02323ab110a993b346961f9160503aee"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r07/BEFORE-DETAIL-LOW-ROOT-0.png",
+      "bytes": 170607,
+      "sha256": "a2f9e1e4766498b719106d4813f814917e2711f05c2e1e941237ab3d18deaac0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r07/BEFORE-DETAIL-LOW-ROOT-1.png",
+      "bytes": 162909,
+      "sha256": "d1d59247184661ea0bf66fa3f9cb4665eb357e3d767d64a3995b0c2e16c8a04d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r07/BEFORE-FRONT.png",
+      "bytes": 429390,
+      "sha256": "a75b1467ae640fb40e309ec995a1d9344e98d7ac060cb96f0d0764efeab01ddc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r07/BEFORE-LOW-BOTTOM.png",
+      "bytes": 181510,
+      "sha256": "2a568b630e0e8bde3259cee856c90101a76b074c3c82958c0733aa2600b2fd6d"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r07/BEFORE-LOW-LEFT.png",
+      "bytes": 149479,
+      "sha256": "35381ac29dcc9e10dbe4911771fcfb2badeec5927fee62b2745e5b505d3f7b70"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r07/BEFORE-LOW-RIGHT.png",
+      "bytes": 157791,
+      "sha256": "b41dccd775cc3f20ffa0625aff5cb939f7e9c37f0a44d1c22793114382c6ef14"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-newmaster-underroot-r07/R07-ANATOMICAL-ROOTS.npz",
+      "bytes": 73878,
+      "sha256": "d39695b86e24dfc76862b5923ea7a9c886cd91296f00aec8e18720dccdcf13b2"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-nonstar-loft-r11/NONSTAR-REPRESENTATION-MAQUETTES.npz",
+      "bytes": 219659,
+      "sha256": "ec2d18fd55b884e3092923b2311a546afedbb9228fe4af3feae1ec3ef8fbd510"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-original-working-back-exact-editable-envelope/Original-Back-Black-Envelope.zip",
+      "bytes": 16426,
+      "sha256": "28cca630ad4b6375cef5e4aced0e586e02ef480144a5686b19b5b574e69ff8b4"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-rigid-neck-proposal/BOUNDARY-OWNERSHIP.npz",
+      "bytes": 23223,
+      "sha256": "6d338d2e9a7f458b3f615a2fc44087623e52d5c60b0235df596822b66831658f"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-rigid-neck-proposal/FRONT.webp",
+      "bytes": 45608,
+      "sha256": "395cda2d6dc9ce8bc249b4b5100d08b86b4ee2eaf71d807cbb8f5b24489c1288"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-rigid-neck-proposal/LOW.webp",
+      "bytes": 20068,
+      "sha256": "8487ab265c5d178f594255dee6312d2fd1a970c99d7dd1e740f459bf5c4d0cb7"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-slide-entry-diagnostic-r01/COMPARE-0-0.png",
+      "bytes": 9821,
+      "sha256": "a203b03e5894989df734e0add0148d66ad2509b80c914fb5e0783f9fdc6dcd75"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-slide-entry-diagnostic-r01/COMPARE-0-1.png",
+      "bytes": 9821,
+      "sha256": "a203b03e5894989df734e0add0148d66ad2509b80c914fb5e0783f9fdc6dcd75"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-slide-entry-diagnostic-r01/COMPARE-1-0.png",
+      "bytes": 4955,
+      "sha256": "25341dc7e2776db1c72015d1742de4878e4217374729aa8ede346b99a23a2c26"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-slide-entry-diagnostic-r01/COMPARE-1-1.png",
+      "bytes": 4984,
+      "sha256": "179cb97a7cfdff9a1879bccbacefa55611f30e818b5762d806ff9ec001771bd0"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-slide-entry-diagnostic-r01/COMPARE-2-0.png",
+      "bytes": 1447,
+      "sha256": "bcb2c14a046f8ae8e6f032e4579cc16bbd8a9030e096e1a0ae9ec631336d21d2"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-slide-entry-diagnostic-r01/COMPARE-2-1.png",
+      "bytes": 1472,
+      "sha256": "e78c4517fa754eb6761922503af65b3503c396337b9c13ff730b923816cff835"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-slide-entry-diagnostic-r01/Matching-Back-MINUS-Y-SLIDING-ENTRY-DIAGNOSTIC.npz",
+      "bytes": 259855,
+      "sha256": "cd77ae259a7272e25ac7af01dd56f62a614cd8c0f5520e8a8093e68a75813a94"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-slide-entry-diagnostic-r01/SOURCE-CANDIDATE-COMPARE.png",
+      "bytes": 32225,
+      "sha256": "06fdf0b17ddb75b6bdebd7dbfe636f7e32a4bde33bb3cdea5096b8dba6ac04f9"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-slide-entry-diagnostic-r01/native-one/EXACT-CANDIDATE-RESOURCE-ARRAYS.npz",
+      "bytes": 259143,
+      "sha256": "25657adf805738afca7fa44f782509a234be6d1ec57f06ca0adf69414f6f29bd"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-slide-entry-diagnostic-r01/native-one/plate_1.gcode",
+      "bytes": 2316833,
+      "sha256": "3d54f8b609f78e98abd9cbcbb6bf359d435d2234073e6355d6022da298b612fc"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-slide-entry-diagnostic-r01/native-one/Segmental-Sliding-Entry-Diagnostic-Editable.3mf",
+      "bytes": 411759,
+      "sha256": "9df067b6a41ae16375e8e7076a03ef48a616b137f84ac67f1da69ec42348d071"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-slide-entry-diagnostic-r01/native-one/Segmental-Sliding-Entry-Diagnostic-Sliced.3mf",
+      "bytes": 905706,
+      "sha256": "85c5db997df458e0ddbe945423cd065d6f6ddc48c50fa3dbe79fbd2a645d27c9"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-slide-entry-diagnostic-r01/native-one/paths/ACTUAL-PATHS.npz",
+      "bytes": 635822,
+      "sha256": "c85708d01036721d6aadd3dcf0e6da9857fb1c59b3e3bbf5c56eb5fd95a2baac"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-smaller-layout-comparison/A-111mm-MAT8p83-FRONT.png",
+      "bytes": 161483,
+      "sha256": "c5ca2e110577c7dacd02d429aa103e544744317ee8b4e2301db4aad48279a444"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-smaller-layout-comparison/A-111mm-MAT8p83-OBLIQUE.png",
+      "bytes": 95247,
+      "sha256": "572769dd0fff49c70bba14ee5aa324f637e9de4eabf13f996c3f7c1b4503da00"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-smaller-layout-comparison/B-104mm-MAT6-FRONT.png",
+      "bytes": 146821,
+      "sha256": "df473295c17a7a890ef866102c9bd067b66482f082c4e5636110a0dc1a859bc6"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-smaller-layout-comparison/B-104mm-MAT6-OBLIQUE.png",
+      "bytes": 87708,
+      "sha256": "69495722c3eca879a1c0c36f1635c1644611ad9eff58923162a5714a21adc258"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-smaller-layout-comparison/BASELINE-REJECTED-FRONT.png",
+      "bytes": 203823,
+      "sha256": "e6dd5631eec6a0f6792a97c6c9b48561d261306177a708830c73f03bc885900a"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-smaller-layout-comparison/BASELINE-REJECTED-OBLIQUE.png",
+      "bytes": 119768,
+      "sha256": "5657acd62941930d5cc7bfce20d5df47c543ab4d38ac90e750baf03655f686c4"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-smaller-layout-comparison/SIDE-BY-SIDE-FRONT.webp",
+      "bytes": 89662,
+      "sha256": "63df1fbdc465e25d8aee7a03f4543de2a74663dbb0f3a31a0ac05ab932a79006"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-smaller-layout-comparison/SIDE-BY-SIDE-OBLIQUE.webp",
+      "bytes": 60366,
+      "sha256": "2f0945a10b2fb22fd79ecc4e3c40bb0d5d61468936670cc5de381457c07551a1"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-target17-path-context/TARGET17-ACTUAL-LOCAL-OBLIQUE.png",
+      "bytes": 127602,
+      "sha256": "2169c55d7c1ca72f2d6ba84b3763522ff345cc82ec99554857503b7f993c6635"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-target17-path-context/TARGET17-ACTUAL-LOCAL-TOP.png",
+      "bytes": 103849,
+      "sha256": "9c34db44aa48eb66f18716527329fd3e91bd45beb52254f43468c53713291d97"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-target17-path-context/TARGET17-ACTUAL-WHOLE-FRONT.png",
+      "bytes": 363961,
+      "sha256": "a60bedfb20405f8470793cfd7b6e4e872f4a5b0988b875bdbcf3e8ff42f97147"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental-target17-path-context/TARGET17-NOMINAL-PATH-OVERLAY.png",
+      "bytes": 43316,
+      "sha256": "cbb4d23652010f0fd852ae80f8d5e717db5e8cc2eb80570075ce209150564a93"
+    },
+    {
+      "path": "/Volumes/FrameFactoryPilotRAM/segmental115-eight-underroots-global100-input-recipe/Dense100-native-envelope.zip",
+      "bytes": 16475,
+      "sha256": "5d39e3fa5551343596f692f48597142304e355495fe7f7db3618e5dfd7d6d01f"
+    }
+  ],
+  "new_release_RAM_lease": {
+    "mount": "/Volumes/FrameFactoryPilotRAM",
+    "maximum_output_bytes": 305000000,
+    "minimum_remaining_free_bytes": 16777216
+  }
+}

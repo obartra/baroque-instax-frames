@@ -1,0 +1,167 @@
+{
+  "reviewer": "release_preset_audit",
+  "date": "2026-12-03",
+  "status": "PASS_BOUNDED_ACTUAL_ANIMATION_PRESENTATION_REVIEW",
+  "scope": "Independent source, actual encodedMP4 matched-baseline8-frame visual comparison, completed contact sheet and both codec probes; not physical insertion or every-pixel proof. No geometry or rendering authored during this review; comparison is extracted frames only.",
+  "bindings": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_release_presentation.py",
+      "sha256": "34443d9ce64b16406fcab3bbfdcc878b711af3529aa05c3984d3ea75fa08936d",
+      "bytes": 13416
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/render_insertion_animation.py",
+      "sha256": "5a1292b3d9b83587802f6e669c17bbe1de01f289e3da507763b92ef630618b91",
+      "bytes": 9659
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/assets/demo/photo-insertion.mp4",
+      "sha256": "f9628fafca1885c03b2ebb97c1f8c83e6ad263246128ad503160acabc32407ac",
+      "bytes": 1332519
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/animation-preview/photo-insertion.mp4",
+      "sha256": "8953c016f56a63cb515c829dddd0be9a84f2e3f767004852bf83d3d4f22d4d6e",
+      "bytes": 1810132
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/animation-preview/photo-insertion.webm",
+      "sha256": "73ee549d76bec5778105396ec565006481485bffb33f7f2df6f935e4ba005519",
+      "bytes": 1660667
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/animation-preview/render-record.json",
+      "sha256": "a6a185135d0584de428855fd33edd7cdc25e9b186c44a9a1809b9cce6dce78d6",
+      "bytes": 4575
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/animation-preview/animation-review.webp",
+      "sha256": "678466b494da3e3ba58ad431d195c41b76406c37541bf9e84eeb46714319cde3",
+      "bytes": 354418
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/VIDEO-BASELINE-COMPARISON.webp",
+      "sha256": "f37ec7fb2d7dc1816a3bef6adce29bb49b99028b893acf2528f3bd8a0be97d71",
+      "bytes": 227506
+    }
+  ],
+  "native_video_facts": {
+    "mp4": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 720,
+          "height": 720,
+          "r_frame_rate": "30/1",
+          "duration": "16.000000",
+          "nb_read_frames": "480"
+        }
+      ],
+      "format": {
+        "duration": "16.000000"
+      }
+    },
+    "webm": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "width": 720,
+          "height": 720,
+          "r_frame_rate": "30/1",
+          "nb_read_frames": "480"
+        }
+      ],
+      "format": {
+        "duration": "16.000000"
+      }
+    }
+  },
+  "checked_poses": [
+    {
+      "frame": 0,
+      "time_seconds": 0.0,
+      "camera_angle_degrees": 15.0,
+      "sheet_offset_y_mm": 0,
+      "zoom": 1.0
+    },
+    {
+      "frame": 120,
+      "time_seconds": 4.0,
+      "camera_angle_degrees": 82.5,
+      "sheet_offset_y_mm": 0,
+      "zoom": 0.0
+    },
+    {
+      "frame": 150,
+      "time_seconds": 5.0,
+      "camera_angle_degrees": 150.0,
+      "sheet_offset_y_mm": 0,
+      "zoom": 0.0
+    },
+    {
+      "frame": 210,
+      "time_seconds": 7.0,
+      "camera_angle_degrees": 150.0,
+      "sheet_offset_y_mm": -94.07999999999998,
+      "zoom": 0.0
+    },
+    {
+      "frame": 235,
+      "time_seconds": 7.833333333333333,
+      "camera_angle_degrees": 150.0,
+      "sheet_offset_y_mm": -104.92841639535855,
+      "zoom": 0.0
+    },
+    {
+      "frame": 270,
+      "time_seconds": 9.0,
+      "camera_angle_degrees": 150.0,
+      "sheet_offset_y_mm": -45.36063110443275,
+      "zoom": 0.0
+    },
+    {
+      "frame": 375,
+      "time_seconds": 12.5,
+      "camera_angle_degrees": 15.0,
+      "sheet_offset_y_mm": 0,
+      "zoom": 0.0
+    },
+    {
+      "frame": 479,
+      "time_seconds": 15.966666666666667,
+      "camera_angle_degrees": 15.0,
+      "sheet_offset_y_mm": 0,
+      "zoom": 1.0
+    }
+  ],
+  "decoded_endpoint_check": {
+    "decoded_identical": false,
+    "mean_abs_rgb": [
+      1.562409336419753,
+      1.2621701388888888,
+      1.8350308641975308
+    ],
+    "max_abs_rgb": [
+      26,
+      27,
+      25
+    ],
+    "scope": "Lossy encoded endpoints may differ slightly although source-frame equality asserted before encoding."
+  },
+  "source_endpoint_check": "Producer asserts array_equal(first,last) at frame479 before recording completion; completed480-frame record exists. Original pose/ease/crop are exact AST-imported functions.",
+  "visual_observations": [
+    "Gold ornament and white mat preserved in initial/final front views; same coastal photo texture and cream background retained.",
+    "Frame remains visible during orbit, upright at narrow side view and rear view. Actual refreshed side depth and back shape differ from baseline because current meshes replace older geometry; camera/motion timing match.",
+    "At frame150 sheet is seated; frame210 shows most sheet withdrawn below frame; frame235 shows sheet fully outside with gap; frame270 shows partial reinsertion; frame375 and479 show seated photo after turn-forward. No abrupt sheet disappearance or teleport observed across inspected phases.",
+    "Rear window becomes visibly empty during extraction, then fills as whole full-thickness sheet moves in. Current front/mat and photo are depth-tested rather than redrawn to imply a different seat.",
+    "Current Segmental registered image center minus4Y is retained; narrow-width full54x86mm film moves along bottom entry with wideborder first. Legacy narrow-first caption must change, not this registration.",
+    "Sampled front poses show full hidden film border under intended white mat. This visual observation does not replace scoped digitalmask checks or establish physical opacity.",
+    "Poster has no frameedge clipping; first/final source crops remain the original720square/16second30fps motion."
+  ],
+  "no_visual_blocker_found": true,
+  "remaining": "Refresh assembly illustrations to current shapes/entry orientation; gallery-back scene intentional difference remains noted separately. Physical fit/retention/finish acceptance remains pending."
+}

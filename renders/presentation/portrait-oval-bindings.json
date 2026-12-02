@@ -1,0 +1,272 @@
+{
+  "design": "portrait-oval",
+  "bindings": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-whole-annular-course-r04-2026-12-01/body-output/PORTRAIT-WHOLE-ANNULAR-COURSE-R04-UNQUALIFIED.npz",
+      "sha256": "cfd2d050941f0a7cec2e6827da7cdad9bd7d18a613ee97ada63479b5c1ef5ee0",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 34220709,
+      "actual_container_sha256": "cfd2d050941f0a7cec2e6827da7cdad9bd7d18a613ee97ada63479b5c1ef5ee0",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1877-CONE-ALL-RAW-MESH.npz",
+      "sha256": "5eeea3cb4d9ed54966c81d0ff7d8aca347a99cd9634068f03a9009b5c497c930",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 11606,
+      "actual_container_sha256": "5eeea3cb4d9ed54966c81d0ff7d8aca347a99cd9634068f03a9009b5c497c930",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1877-ROOT-COLUMNS-ALL-RAW-MESH.npz",
+      "sha256": "18e795ba6e342304e010de5c4644ae4cbfaac377fdecff3b2a239ad498b383e6",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 2846,
+      "actual_container_sha256": "18e795ba6e342304e010de5c4644ae4cbfaac377fdecff3b2a239ad498b383e6",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1878-CONE-ALL-RAW-MESH.npz",
+      "sha256": "f70664817101c972416b92cc9c1482dd7127a5ffe6dc44d6497f631117be3510",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 10154,
+      "actual_container_sha256": "f70664817101c972416b92cc9c1482dd7127a5ffe6dc44d6497f631117be3510",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1878-ROOT-COLUMNS-ALL-RAW-MESH.npz",
+      "sha256": "129826a2c53d8edb11393698bc832412a934b3cb73db359d6767c8a3594ef40a",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 2696,
+      "actual_container_sha256": "129826a2c53d8edb11393698bc832412a934b3cb73db359d6767c8a3594ef40a",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1879-CONE-ALL-RAW-MESH.npz",
+      "sha256": "420b0f39b82878c2965f0604e3c047afe03109a118197034949034b75f8d2aef",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 9091,
+      "actual_container_sha256": "420b0f39b82878c2965f0604e3c047afe03109a118197034949034b75f8d2aef",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1879-ROOT-COLUMNS-ALL-RAW-MESH.npz",
+      "sha256": "3ddd1f9f8515ce41e838d3f01648098b5f4c2553218028308f886196268405e5",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 2692,
+      "actual_container_sha256": "3ddd1f9f8515ce41e838d3f01648098b5f4c2553218028308f886196268405e5",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1882-CONE-ALL-RAW-MESH.npz",
+      "sha256": "bb0eaa8fb21b43897f9c16b774ec6fa0e51990beac73b54c1493a751df2111f1",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 12268,
+      "actual_container_sha256": "bb0eaa8fb21b43897f9c16b774ec6fa0e51990beac73b54c1493a751df2111f1",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1882-ROOT-COLUMNS-ALL-RAW-MESH.npz",
+      "sha256": "847e7b3a7a1f4b55ee9752a26500d6cd263e07a51ba0f77fb4ed49684fc9a409",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 2856,
+      "actual_container_sha256": "847e7b3a7a1f4b55ee9752a26500d6cd263e07a51ba0f77fb4ed49684fc9a409",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/FIVE-A-CONTINUOUS-UNDERSIDE-SKIN-R06-UNQUALIFIED.npz",
+      "sha256": "c651c7a7f1475531f9fb0ce80b5738e161cc2562a5dc32c4219cca4b4ed22f80",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 33976,
+      "actual_container_sha256": "c651c7a7f1475531f9fb0ce80b5738e161cc2562a5dc32c4219cca4b4ed22f80",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/portrait-oval.npz",
+      "sha256": "4f432403edb812e5469286bd59ad71e5dda3147d60eb7667aae645d2801634c6",
+      "bytes": 556590
+    }
+  ],
+  "registration": {
+    "design_id": "portrait-oval",
+    "sheet_center_xy_mm": [
+      0,
+      -4
+    ],
+    "image_center_xy_mm": [
+      0,
+      0
+    ],
+    "sheet_xy_mm": [
+      54,
+      86
+    ],
+    "image_xy_mm": [
+      46,
+      62
+    ],
+    "nominal_sheet_thickness_mm": 1.16,
+    "evaluated_photo_floor_installed_z_mm": -1.1990000000000003,
+    "evaluated_photo_top_installed_z_mm": -0.039000000000000146,
+    "working_room_xyz_mm": [
+      54.3,
+      86.3,
+      1.2
+    ],
+    "entry_side_front_view": "bottom",
+    "coordinate_contract": "Installed front/source coordinates, XY as source; front Z minimum0. Full sheet/image translates rigidly from entry direction. No generic photo-center sign rule.",
+    "sources": [
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/portrait-oval/EXACT-PAIR-CONFIG.json",
+        "sha256": "870908c7a567eb3ccea695e9f6416dac81543af1243ce81784f1c7a4afc6e2ff",
+        "bytes": 7604
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-r06-current-pair-qualification-plan-2026-12-01/CURRENT180-POSITIVE-CONFIG.json",
+        "sha256": "3bc660cbd9aaffd7a2e455c4adf5967e299f65a791c84bf6269aeb84c95026ca",
+        "bytes": 7871
+      }
+    ],
+    "front_project": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/portrait-oval/Portrait-R06-Ten-Normal-FVSoff-Editable-UNAPPROVED.3mf",
+      "sha256": "24c1e44da43c6cb782134a977efa4c4a8c1eef9639df62a3538e0a16a8988baf",
+      "bytes": 34970348,
+      "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/portrait-oval/Front-Existing.3mf",
+      "front_geometry_changed": false
+    },
+    "back_editable": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/portrait-oval/Back-Editable.3mf",
+      "sha256": "872d196683c92c0ef0e95741a4f522b7dcbe6b74dbea3db00bb63f8c52fccd90",
+      "bytes": 838443
+    },
+    "back_sliced": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/portrait-oval/Back-Sliced.3mf",
+      "sha256": "a6596edeb324315dd95af186d0affd0b1080ef11fdcb4e64745d4ff672e4bb5e",
+      "bytes": 1098960
+    },
+    "sheet_mm": [
+      54,
+      86
+    ],
+    "image_mm": [
+      46,
+      62
+    ],
+    "magnet_centers_xy_mm": [
+      [
+        -34.49999481957154,
+        -20.00000000000001
+      ],
+      [
+        34.49999481957154,
+        0.0
+      ],
+      [
+        37.15752100602881,
+        20.023667336248508
+      ]
+    ]
+  },
+  "views": [
+    {
+      "view": "front",
+      "path": "renders/presentation/portrait-oval-front.png",
+      "sha256": "e92614ed5aff2c3cd462fbdcb448164468abf2b08bc8565e46e5c4b272e5b658",
+      "camera": [
+        [
+          1.0,
+          -6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          -6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          1.0
+        ]
+      ]
+    },
+    {
+      "view": "angle",
+      "path": "renders/presentation/portrait-oval-angle.png",
+      "sha256": "ddcce96b0a08e16b1444d72504dfaf657eb69d4e83c1509b1d5f8ceb525c873d",
+      "camera": [
+        [
+          0.49999999999999994,
+          -3.0616169978683824e-17,
+          0.8660254037844387
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        [
+          -0.8660254037844387,
+          5.3028761936245346e-17,
+          0.49999999999999994
+        ]
+      ]
+    },
+    {
+      "view": "back",
+      "path": "renders/presentation/portrait-oval-back.png",
+      "sha256": "f6f76a330a89fc48494dac75d03c951fa7df7560f40937adc38ddb23aaf4b2b1",
+      "camera": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "view": "fit",
+      "path": "renders/presentation/portrait-oval-fit.png",
+      "sha256": "ce935875710cab4fe44dec82496e54fbf57dfbc06122ca822d10c3674cd608c2",
+      "camera": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ]
+    }
+  ],
+  "display_only": true,
+  "geometry_changes": 0
+}

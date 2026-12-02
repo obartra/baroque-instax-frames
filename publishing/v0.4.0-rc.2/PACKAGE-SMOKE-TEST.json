@@ -1,0 +1,9 @@
+{
+  "asset": "Floral-Instax-Frames-v0.4.0-rc.2-canted-octagon.zip",
+  "bytes": 16879728,
+  "sha256": "82c4d6bb78e3691b262ada4175738655fa553a970e1b4cfe0cd16fe1a2857ea4",
+  "verified": true,
+  "source_verification": "All16 exact source SHA, ZIP CRC, model resource, millimeter build and settings passed.",
+  "archive_verification": "Two Canted project SHA/size, CRC, manifest equality, member path/duplicate checks passed; reopened outer ZIP.",
+  "temporary_archive_removed": true
+}

@@ -1,0 +1,862 @@
+{
+  "release": "v0.4.0-rc.2",
+  "channel": "digital_prerelease",
+  "date": "2026-12-03",
+  "handoff": {
+    "path": "deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json",
+    "sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7"
+  },
+  "physical_fit_verified": false,
+  "print_started": false,
+  "front_geometry_changed": false,
+  "designs": [
+    {
+      "id": "acanthus-gallery",
+      "name": "Acanthus Gallery",
+      "entry_side": "left",
+      "snap_count": 2,
+      "back_print_time": "26m 30s",
+      "back_filament_grams": 5.31,
+      "mechanism": "permanently glued back; photo slides in/out without removing back",
+      "digital_status": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "files": [
+        {
+          "filename": "Front-Editable.3mf",
+          "source_path": "studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/native-one-trial-r01/Process-Trial-Sliced-UNAPPROVED.3mf",
+          "sha256": "b8f41f85761e1ffd025a1501d2f3a06dee0a089744b669858ea928cd21794b00",
+          "bytes": 25139659,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_variant": "0.4",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.08",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "support_filament": "0",
+            "support_interface_filament": "0"
+          }
+        },
+        {
+          "filename": "Back-Editable.3mf",
+          "source_path": "deliverables/slide-in-back-repair-2026-12-02/acanthus-gallery/Back-Editable.3mf",
+          "sha256": "06767d6f02f2ec99a0576966c1a4cf73fbec7a62a3ec1b01b04197b55f83756e",
+          "bytes": 770946,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_variant": "0.4",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "support_filament": "0",
+            "support_interface_filament": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "landscape-oval",
+      "name": "Landscape Oval",
+      "entry_side": "left",
+      "snap_count": 3,
+      "back_print_time": "26m 21s",
+      "back_filament_grams": 4.92,
+      "mechanism": "permanently glued back; photo slides in/out without removing back",
+      "digital_status": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "files": [
+        {
+          "filename": "Front-Editable.3mf",
+          "source_path": "quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Landscape-Oval-Existing-Front-Editable.3mf",
+          "sha256": "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360",
+          "bytes": 37889805,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_variant": "0.4",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.08",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "support_filament": "0",
+            "support_interface_filament": "0"
+          }
+        },
+        {
+          "filename": "Back-Editable.3mf",
+          "source_path": "deliverables/slide-in-back-repair-2026-12-02/landscape-oval/Back-Editable.3mf",
+          "sha256": "96d65a0d99e7c7cf07dab4c2bcc8ba8664781a1e6f57a31124de39c48fcb8216",
+          "bytes": 960271,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_variant": "0.4",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "support_filament": "0",
+            "support_interface_filament": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "floral-corners",
+      "name": "Floral Corners",
+      "entry_side": "left",
+      "snap_count": 3,
+      "back_print_time": "26m 51s",
+      "back_filament_grams": 5.45,
+      "mechanism": "permanently glued back; photo slides in/out without removing back",
+      "digital_status": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "files": [
+        {
+          "filename": "Front-Editable.3mf",
+          "source_path": "studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/Process-Trial-Editable-UNAPPROVED.3mf",
+          "sha256": "4ee165cb54ed359e184d3d9417fabe4d8bea65368b15dc33d153006a12af11c4",
+          "bytes": 27131277,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_variant": "0.4",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.08",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "support_filament": "0",
+            "support_interface_filament": "0"
+          }
+        },
+        {
+          "filename": "Back-Editable.3mf",
+          "source_path": "deliverables/slide-in-back-repair-2026-12-02/floral-corners/Back-Editable.3mf",
+          "sha256": "6e664f0b02d116534f5c1f338e95f40e9b927a00f4716ef8d312766089e3fecb",
+          "bytes": 813975,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_variant": "0.4",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "support_filament": "0",
+            "support_interface_filament": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "canted-octagon",
+      "name": "Canted Octagon",
+      "entry_side": "right",
+      "snap_count": 3,
+      "back_print_time": "22m 51s",
+      "back_filament_grams": 3.18,
+      "mechanism": "permanently glued back; photo slides in/out without removing back",
+      "digital_status": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "files": [
+        {
+          "filename": "Front-Editable.3mf",
+          "source_path": "quality/canted-six-normal-compact-editable-reconstruction-2026-12-01/preparation/Exact-Positive-Volumes-Editable-UNAPPROVED.3mf",
+          "sha256": "8adfc51dd753e87d0875708a609cf59e2bb142ce169932bb6a1666f8cc8be7a3",
+          "bytes": 15850831,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_variant": "0.4",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.08",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "support_filament": "0",
+            "support_interface_filament": "0"
+          }
+        },
+        {
+          "filename": "Back-Editable.3mf",
+          "source_path": "deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Back-Editable.3mf",
+          "sha256": "d9630cddc2009fb4ff860261f21582161e038e0853f327ed1fdc52145de818bf",
+          "bytes": 991285,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_variant": "0.4",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "support_filament": "0",
+            "support_interface_filament": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "segmental-arch",
+      "name": "Segmental Arch",
+      "entry_side": "bottom",
+      "snap_count": 3,
+      "back_print_time": "22m 0s",
+      "back_filament_grams": 3.47,
+      "mechanism": "permanently glued back; photo slides in/out without removing back",
+      "digital_status": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "files": [
+        {
+          "filename": "Front-Editable.3mf",
+          "source_path": "quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Segmental-Arch-Existing-N3-Front-Editable.3mf",
+          "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+          "bytes": 38270454,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_variant": "0.4",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.08",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "support_filament": "0",
+            "support_interface_filament": "0"
+          }
+        },
+        {
+          "filename": "Back-Editable.3mf",
+          "source_path": "deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Back-Editable.3mf",
+          "sha256": "3c3e084633b9469282fba14ec73f477b66ab83f8bc52a0ec0232d752eaccf2e8",
+          "bytes": 408970,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_variant": "0.4",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "support_filament": "0",
+            "support_interface_filament": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "botanical-garland",
+      "name": "Botanical Garland",
+      "entry_side": "left",
+      "snap_count": 3,
+      "back_print_time": "27m 6s",
+      "back_filament_grams": 5.58,
+      "mechanism": "permanently glued back; photo slides in/out without removing back",
+      "digital_status": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "files": [
+        {
+          "filename": "Front-Editable.3mf",
+          "source_path": "deliverables/current/botanical-garland/Front-Editable.3mf",
+          "sha256": "23acd2f4614a4d59015162e666dc12c79f4a37b3261503258e828a33a31e9f42",
+          "bytes": 56612614,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_variant": "0.4",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.08",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "support_filament": "0",
+            "support_interface_filament": "0"
+          }
+        },
+        {
+          "filename": "Back-Editable.3mf",
+          "source_path": "deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Back-Editable.3mf",
+          "sha256": "9e007b4f7c76926d95f672ca3ebb47e897e9bf20de16dfca56c64c67b1305d2a",
+          "bytes": 947190,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_variant": "0.4",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "support_filament": "0",
+            "support_interface_filament": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cushion-cartouche",
+      "name": "Cushion Cartouche",
+      "entry_side": "left",
+      "snap_count": 3,
+      "back_print_time": "27m 16s",
+      "back_filament_grams": 5.64,
+      "mechanism": "permanently glued back; photo slides in/out without removing back",
+      "digital_status": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "files": [
+        {
+          "filename": "Front-Editable.3mf",
+          "source_path": "quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Cushion-Cartouche-Existing-Front-Editable.3mf",
+          "sha256": "7d57264f793e06aa76461909717edc2eb624cdf956243354455f80eb83d7c17a",
+          "bytes": 44956593,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_variant": "0.4",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.08",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "support_filament": "0",
+            "support_interface_filament": "0"
+          }
+        },
+        {
+          "filename": "Back-Editable.3mf",
+          "source_path": "deliverables/slide-in-back-repair-2026-12-02/cushion-cartouche/Back-Editable.3mf",
+          "sha256": "1c52570cacf81f5a4bc0c846d51535c56873031f35666e2ad67352871436826c",
+          "bytes": 806996,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_variant": "0.4",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "support_filament": "0",
+            "support_interface_filament": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "portrait-oval",
+      "name": "Portrait Oval",
+      "entry_side": "bottom",
+      "snap_count": 3,
+      "back_print_time": "26m 43s",
+      "back_filament_grams": 5.36,
+      "mechanism": "permanently glued back; photo slides in/out without removing back",
+      "digital_status": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "files": [
+        {
+          "filename": "Front-Editable.3mf",
+          "source_path": "deliverables/current/portrait-oval/Portrait-R06-Ten-Normal-FVSoff-Editable-UNAPPROVED.3mf",
+          "sha256": "24c1e44da43c6cb782134a977efa4c4a8c1eef9639df62a3538e0a16a8988baf",
+          "bytes": 34970348,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_variant": "0.4",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.08",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "support_filament": "0",
+            "support_interface_filament": "0"
+          }
+        },
+        {
+          "filename": "Back-Editable.3mf",
+          "source_path": "deliverables/slide-in-back-repair-2026-12-02/portrait-oval/Back-Editable.3mf",
+          "sha256": "872d196683c92c0ef0e95741a4f522b7dcbe6b74dbea3db00bb63f8c52fccd90",
+          "bytes": 838443,
+          "settings": {
+            "printer_model": "Bambu Lab P2S",
+            "printer_variant": "0.4",
+            "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+            "nozzle_diameter": [
+              "0.4"
+            ],
+            "layer_height": "0.2",
+            "initial_layer_print_height": "0.2",
+            "enable_support": "0",
+            "enable_prime_tower": "0",
+            "brim_type": "no_brim",
+            "raft_layers": "0",
+            "filament_type": [
+              "PLA",
+              "PLA"
+            ],
+            "filament_colour": [
+              "#9B9EA0",
+              "#181818"
+            ],
+            "filament_settings_id": [
+              "Bambu PLA Matte @BBL P2S",
+              "Bambu PLA Basic @BBL P2S"
+            ],
+            "nozzle_temperature": [
+              "220",
+              "220",
+              "220",
+              "220",
+              "220",
+              "220"
+            ],
+            "textured_plate_temp": [
+              "55",
+              "55"
+            ],
+            "support_filament": "0",
+            "support_interface_filament": "0"
+          }
+        }
+      ]
+    }
+  ],
+  "community_parts": {
+    "1": [
+      "acanthus-gallery",
+      "botanical-garland",
+      "canted-octagon",
+      "cushion-cartouche"
+    ],
+    "2": [
+      "floral-corners",
+      "landscape-oval",
+      "portrait-oval",
+      "segmental-arch"
+    ]
+  },
+  "printer_scope": "Exact preserved Bambu Lab P2S 0.4 mm project settings; re-slice on other printers, no qualified cross-printer Gcode supplied.",
+  "total_project_bytes": 287359657
+}

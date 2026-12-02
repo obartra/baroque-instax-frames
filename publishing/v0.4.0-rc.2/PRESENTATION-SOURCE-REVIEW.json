@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-03",
+  "reviewer": "release_preset_audit",
+  "status": "SOURCE_AND_POSTER_ACCEPTABLE_WITH_SCOPED_FOLLOWUPS",
+  "scope": "Independent read-only source/visible poster review; animation still rendering. Not whole-video, whole-gallery, geometry, native-print, physical or publication qualification.",
+  "bindings": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_release_presentation.py",
+      "sha256": "34443d9ce64b16406fcab3bbfdcc878b711af3529aa05c3984d3ea75fa08936d",
+      "bytes": 13416
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/render_insertion_animation.py",
+      "sha256": "5a1292b3d9b83587802f6e669c17bbe1de01f289e3da507763b92ef630618b91",
+      "bytes": 9659
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/PHOTO-REGISTRATION.json",
+      "sha256": "ef2cfa85ef2f6fa0e56e84296b9e4cc87842771f5eb4dbbf5d884a600eae3b1f",
+      "bytes": 21221
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/animation-preview/photo-insertion-poster.png",
+      "sha256": "c8ee8a09dd3e604a5d3da4187c59cf42eb2fa2fdb0f0738a8e3636609df957cf",
+      "bytes": 566204
+    }
+  ],
+  "findings": [
+    {
+      "criterion": "camera_easing_timing_crop",
+      "status": "PASS_SOURCE",
+      "observation": "Original pose/ease/crop functions and FPS/SECONDS/SIZE/angles are loaded as unchanged AST nodes. FFmpeg codecs/CRF/pix_fmt match baseline. No smoothing replacement."
+    },
+    {
+      "criterion": "source_mesh_identity",
+      "status": "PASS_SOURCE_SCOPED",
+      "observation": "All front inputs are hash-asserted frozen positives; Segmental uses exact recoveredN3 components. Back source assertions and per-handoff installed translation are present. No visible geometry edits or front remeshes."
+    },
+    {
+      "criterion": "back_CSG",
+      "status": "PASS_SOURCE_SCOPED",
+      "observation": "Union all negatives and subtract from each normal. Rendered depth union of(A-C),(B-C) matches(A unionB)-C. Negative-source part ordering does not add false solid fill."
+    },
+    {
+      "criterion": "film_photo_registration",
+      "status": "PASS_SOURCE_FOR_SEGMENTAL_AND_MAP_READBACK",
+      "observation": "Explicit source-bound registration map consumed, Segmental image sheetcenter minus4Y. Animated film Z[2.401,3.561] correctly equals evaluated[-1.199,-.039]+3.6; offset translates whole sheet/image together from bottom. Gallery now takes each exactfloor/top; illustration ink tiny offsets remain display-only."
+    },
+    {
+      "criterion": "poster_visual",
+      "status": "PASS_SCOPED",
+      "observation": "Gold carving, white mat, continuous inner rim and actual registered photo visible. No frame edge clipped; thresholded object bbox(26,45)-(674,717) inside720square. Bottom margin narrow but intact."
+    },
+    {
+      "criterion": "baseline_semantics",
+      "status": "FOLLOWUP",
+      "observation": "Legacy text says narrow leading edge/wide border trails below. Current qualified Segmental has image minus4Y from sheetcenter, making wide border above image and entering first from below. Update schematic/text to match rather than move image back."
+    },
+    {
+      "criterion": "gallery_back_scene",
+      "status": "FOLLOWUP",
+      "observation": "New back image currently includes assembled front/photo/back, while original render_current_catalog back view shows rear parts only. This is a deliberate scene change to consider; do not claim same scene."
+    },
+    {
+      "criterion": "assembly_guide_currentness",
+      "status": "FOLLOWUP",
+      "observation": "Legacy docs/assembly source outlines and v3 images depict older Floral/Segmental geometry; refresh01/02/03 and bindingrecord for exact repaired pair. Instructions must keep permanently glued-back slide-in/out, actual per-frame entrydirections and Acanthus2snaps. No newly invented locking mechanism."
+    },
+    {
+      "criterion": "complete_video",
+      "status": "PENDING",
+      "observation": "Must inspect completed contact sheet and actual unload/reload phases, verify480frames/30fps/16seconds and identical first/last source frames. Current render-record frame_count1 is poster-only, not completed-video evidence."
+    }
+  ]
+}

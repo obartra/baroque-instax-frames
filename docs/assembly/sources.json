@@ -1,43 +1,115 @@
 {
-  "generator": "source/make_assembly_instructions.py + source/assembly_steps.py",
-  "source_projects": [
+  "scope": "Current actual-mesh sprites within approved original three-sheet SVG layout. Geometry unchanged; exploded detail remains schematic.",
+  "original_layout_source": {
+    "path": "source/assembly_steps.py",
+    "sha256": "6f0a749285d4a5b1c7dca083fd48bb19f789464ee903303f613912ec001c0a4c"
+  },
+  "helper_sha256": "b660ec0efd2a0f64945f2899a9ac34dd23e5f03522c828c534f8ccfb16bba1a2",
+  "bindings": [
     {
-      "path": "models/current/15-Rocaille-Floral-Corners-Mat-Overflow-v2-Instax-Mini-3-Magnets.3mf",
-      "sha256": "6642c9268641acf04c77777f03c8a6faa47caef55bdd851bf640d141dd08e204"
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/pair/Front.npz",
+      "sha256": "c648966083754188806077435b46e41d3dc0184f86cad8cd69258be806dfcbdd",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 18875565,
+      "actual_container_sha256": "c648966083754188806077435b46e41d3dc0184f86cad8cd69258be806dfcbdd",
+      "container_hash_matches_declared": true
     },
     {
-      "path": "models/current/13-Rocaille-Segmental-Arch-Instax-Mini-3-Magnets.3mf",
-      "sha256": "fdc77998a07e4fc0259b65eca4fbab76aca84645aec31fa05b634ace9f162c1a"
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/floral-corners.npz",
+      "sha256": "fe479bb545b81854eeee6929b0218587ea49e0fbaafea19b64ce82f0618c46e4",
+      "bytes": 542373
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Segmental-Arch-Existing-N3-Front-Editable.3mf",
+      "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+      "bytes": 38270454,
+      "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Front-Existing.3mf",
+      "front_geometry_changed": false
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/segmental-arch.npz",
+      "sha256": "6777ff1fa3bfe5cdc30c890f7b9dabcbfd31169f3e49b34ba22ae308ba6b6c8c",
+      "bytes": 259845
     }
   ],
-  "geometry": "Actual native 3MF underside silhouettes, simplified by 0.10mm for illustration only; mechanics unchanged.",
-  "sequence": [
-    "print matching two plates",
-    "glue three magnets and cure",
-    "snap empty frame; glue joints if needed",
-    "slide in full uncut photo",
-    "place on a magnet-attracting surface"
+  "replaced": [
+    {
+      "path": "docs/assembly/01-print.svg",
+      "sha256": "7074e10909bcb0f8c636cc0d569dcf847cae779f793ee74203352cc8588a5e3b"
+    },
+    {
+      "path": "docs/assembly/01-print-and-magnets-v3.png",
+      "sha256": "629df24cef451351f713fa2921dca3084f29a551595fe6ea5867c75bd2e3e530"
+    },
+    {
+      "path": "docs/assembly/02-assemble.svg",
+      "sha256": "d64ba0babfcc4ea1efc3e860694890483bb5aa866ad2f64b184ad0e990971e67"
+    },
+    {
+      "path": "docs/assembly/02-snap-and-load-v3.png",
+      "sha256": "1653e0e88f090fb575f90402cd914c03dbca78ca7a7c73b0309f6f2e77b537be"
+    },
+    {
+      "path": "docs/assembly/03-load-and-display.svg",
+      "sha256": "f30a158f64afc6e5cd84fa87cab272f622ec0f00c2d192146a26b110c53231b4"
+    },
+    {
+      "path": "docs/assembly/03-magnetic-display-v3.png",
+      "sha256": "3b0bf5f56d3cdc1ea7fd2da010ae312b3cf1d86b397aca358fda30bff39ca5c1"
+    }
   ],
-  "film_mm": [
-    86,
-    54
+  "outputs": [
+    {
+      "path": "docs/assembly/01-print.svg",
+      "sha256": "3d29693fcf4ea0d7d90e5a3fda8f2ccb46a52a041188c47b46fd9e4191ae7f90",
+      "bytes": 427336
+    },
+    {
+      "path": "docs/assembly/01-print-and-magnets-v3.png",
+      "sha256": "8f09bc4e3aa15a32acd4a17543b0988d949b221bf2c9ab24104b246a417498e1",
+      "bytes": 192279
+    },
+    {
+      "path": "docs/assembly/02-assemble.svg",
+      "sha256": "51a5d2eda9ac7ea216edaa436f82b5a084fefdf53e46ca603a90b7e241b2e7ba",
+      "bytes": 718895
+    },
+    {
+      "path": "docs/assembly/02-snap-and-load-v3.png",
+      "sha256": "c7fe9030057576b4f103115a61c0c5eea7eaff1de463daefb21d7aa1046d2c7f",
+      "bytes": 266005
+    },
+    {
+      "path": "docs/assembly/03-load-and-display.svg",
+      "sha256": "f4166fa5bf60c21ab08d0c54f0a4674f436d2293a66c4ad84c6d4d1a3ac7064b",
+      "bytes": 801052
+    },
+    {
+      "path": "docs/assembly/03-magnetic-display-v3.png",
+      "sha256": "fd61dfdd9c8f4b34c5e6e57a773df6f0fb92bd57ab850672509f23ccb11ca8e9",
+      "bytes": 320590
+    }
   ],
-  "mat_height_mm": 0.68,
-  "magnet_mm": [
-    6,
-    3
-  ],
-  "magnet_count": 3,
-  "illustration_colors_are_examples": true,
-  "color_names_in_labels": false,
+  "label_changes": {
+    "Snap the empty frame together": "Seat and glue the empty frame",
+    "Join the front and back before loading the photo.": "Let the glue cure before loading the photo.",
+    "Align all 4 forks; press near each joint.": "3 forks; Acanthus has 2. Press near each joint.",
+    "Glue joints if needed; let cure before loading.": "Glue mating faces; keep the photo channel clear.",
+    "4 \u00d7": "3 \u00d7",
+    "LANDSCAPE \u00b7 from the left": "LANDSCAPE \u00b7 left (Canted: right)",
+    "Wide border trails at the left": "Keep the film in its registered orientation.",
+    "Wide border trails below": "Wide border leads above the image",
+    "Narrow border first, gently to the firm stop.": "Gently slide to the firm stop."
+  },
+  "physical_validation": false,
+  "caption_registration_correction": "Segmental illustration has the wide caption border above the image, entering first from the bottom; landscape Canted entry exception stated.",
   "context_reference_mm": [
     600,
     1700
   ],
   "context_pixels_per_mm": 0.335,
-  "context_frame_width_px": 38.602084371000004,
-  "context_appliance_width_px": 201.0,
-  "detail_enlarged_and_labeled": true,
-  "landscape_insertion": "left, narrow border first, caption border trailing left",
-  "portrait_insertion": "bottom, narrow border first, caption border trailing below"
+  "context_frame_width_mm": 148.0,
+  "context_frame_width_px": 49.58,
+  "context_appliance_width_px": 201.0
 }

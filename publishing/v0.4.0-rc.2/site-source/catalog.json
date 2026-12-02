@@ -1,0 +1,532 @@
+{
+  "schema_version": 2,
+  "release": "v0.4.0-rc.2",
+  "status": "DIGITALLY_CHECKED_PROTOTYPE_RELEASE_PHYSICAL_TEST_PENDING",
+  "physically_validated_pairs": 0,
+  "physical_quality_validated": false,
+  "formal_publish_gate_granted": false,
+  "claim": "Modern period-inspired designs, not authenticated reproductions.",
+  "full_pack_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-Editable-3MF.zip",
+  "previous_stable_release": "v0.3.0",
+  "frames": [
+    {
+      "name": "Canted Octagon",
+      "orientation": "landscape",
+      "id": "canted-octagon",
+      "slug": "canted-octagon",
+      "revision": "current-six-front-6f-back-digital-r01+slide-in-back-repair-2026-12-02",
+      "dimensions_mm": [
+        121.73435048743141,
+        107.17165988871648,
+        11.237065646582993
+      ],
+      "depth_mm": 14.837065646582992,
+      "image_visible_percent": 79.17842672680389,
+      "image_visibility_scope": "Saved projected image fraction for this exact digital pair; not physical measurement.",
+      "nominal_aperture_image_overlap_percent": null,
+      "front_minutes": 221.63333333333333,
+      "back_minutes": 22.85,
+      "download_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-canted-octagon.zip",
+      "handoff": {
+        "path": "deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json",
+        "sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7",
+        "design_id": "canted-octagon"
+      },
+      "editable_projects": {
+        "front": {
+          "path": "deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Front-Existing.3mf",
+          "sha256": "8adfc51dd753e87d0875708a609cf59e2bb142ce169932bb6a1666f8cc8be7a3"
+        },
+        "back": {
+          "path": "deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Back-Editable.3mf",
+          "sha256": "d9630cddc2009fb4ff860261f21582161e038e0853f327ed1fdc52145de818bf"
+        }
+      },
+      "views": {
+        "front": "renders/presentation/canted-octagon-front.png",
+        "angle": "renders/presentation/canted-octagon-angle.png",
+        "back": "renders/presentation/canted-octagon-back.png",
+        "fit": "renders/presentation/canted-octagon-fit.png"
+      },
+      "view_sha256": {
+        "front": "2fb535483937c895be257e65c8575d5c73214216ff62245a72be3c21885fb578",
+        "angle": "d6ea5a62e842f9fa30e81af80c657f41572deaabf7ab070fec5cbd69de3cf2a6",
+        "back": "84d87b6d383f07f31304e5cfa9fea044520454ad90cff3eb9966e47dc84702e8",
+        "fit": "da4aa71156adec12c105adfaa7a3f1713b1519769b4c2558118575486980f9fc"
+      },
+      "presentation_views": {
+        "front": "renders/presentation/canted-octagon-front.png",
+        "angle": "renders/presentation/canted-octagon-angle.png",
+        "back": "renders/presentation/canted-octagon-back.png",
+        "fit": "renders/presentation/canted-octagon-fit.png"
+      },
+      "mat_height_mm": 0.36,
+      "mat_layers": 3,
+      "current_qualification": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "entry_side_front_view": "right",
+      "positioning_snap_count": 3,
+      "back_filament_grams": 3.18,
+      "front_estimate_scope": "Retained front native-trial estimate; editable fronts require re-slicing for the selected printer and filament.",
+      "back_estimate_scope": "Exact repaired P2S 0.4 mm, PLA 0.20 mm native slice; physical fit and finish pending.",
+      "presentation_bindings": {
+        "path": "renders/presentation/canted-octagon-bindings.json",
+        "sha256": "767e179c308e803edbe2a5abcae8c25a32b51473082d90513f87ea68d78d108e"
+      }
+    },
+    {
+      "name": "Segmental Arch",
+      "orientation": "portrait",
+      "id": "segmental-arch",
+      "slug": "segmental-arch",
+      "revision": "63533-423c-99c5-current-rebuilt-pair-r01+slide-in-back-repair-2026-12-02",
+      "dimensions_mm": [
+        125.0,
+        125.0589402137895,
+        13.62998734965041
+      ],
+      "depth_mm": 17.22998734965041,
+      "image_visible_percent": null,
+      "image_visibility_scope": "Actual aperture\u2229registered nominal46\u00d762 image rectangle, not actual visible image after upper ornament or rail occlusion.",
+      "nominal_aperture_image_overlap_percent": 85.78378048734935,
+      "front_minutes": 318.51930338541666,
+      "back_minutes": 22.0,
+      "download_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-segmental-arch.zip",
+      "handoff": {
+        "path": "deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json",
+        "sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7",
+        "design_id": "segmental-arch"
+      },
+      "editable_projects": {
+        "front": {
+          "path": "deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Front-Existing.3mf",
+          "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3"
+        },
+        "back": {
+          "path": "deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Back-Editable.3mf",
+          "sha256": "3c3e084633b9469282fba14ec73f477b66ab83f8bc52a0ec0232d752eaccf2e8"
+        }
+      },
+      "views": {
+        "front": "renders/presentation/segmental-arch-front.png",
+        "angle": "renders/presentation/segmental-arch-angle.png",
+        "back": "renders/presentation/segmental-arch-back.png",
+        "fit": "renders/presentation/segmental-arch-fit.png"
+      },
+      "view_sha256": {
+        "front": "792501a903ba3039ad1840ef1e41b42dd6727ef44a029c198620b1a9e09b393d",
+        "angle": "74c3349230dc9fed02fd2aa4b489c2c5d8b2ddee9823d0fd2acad0272906dfcf",
+        "back": "0600c41073e8a52436ab7fb9256243e05d8925fbf533b39badfe9dcd37cc59b0",
+        "fit": "f738d06dd281c39fd567bf0e289cf3495d61052c7b954ac99e8e0ffb3620c75e"
+      },
+      "presentation_views": {
+        "front": "renders/presentation/segmental-arch-front.png",
+        "angle": "renders/presentation/segmental-arch-angle.png",
+        "back": "renders/presentation/segmental-arch-back.png",
+        "fit": "renders/presentation/segmental-arch-fit.png"
+      },
+      "mat_height_mm": 0.36,
+      "mat_layers": 3,
+      "current_qualification": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "entry_side_front_view": "bottom",
+      "positioning_snap_count": 3,
+      "back_filament_grams": 3.47,
+      "front_estimate_scope": "Retained front native-trial estimate; editable fronts require re-slicing for the selected printer and filament.",
+      "back_estimate_scope": "Exact repaired P2S 0.4 mm, PLA 0.20 mm native slice; physical fit and finish pending.",
+      "presentation_bindings": {
+        "path": "renders/presentation/segmental-arch-bindings.json",
+        "sha256": "fe0e2406ac0d1c4d0d5672ab6003f9d7f1664623e91a08d7342a0a6aa52ed3e0"
+      }
+    },
+    {
+      "name": "Cushion Cartouche",
+      "orientation": "landscape",
+      "id": "cushion-cartouche",
+      "slug": "cushion-cartouche",
+      "revision": "r64-native-owned-g1-short-foot-r01+slide-in-back-repair-2026-12-02",
+      "dimensions_mm": [
+        125.0,
+        121.55063786514638,
+        12.279015369850535
+      ],
+      "depth_mm": 15.919015369850536,
+      "image_visible_percent": 68.89066032516122,
+      "image_visibility_scope": "Saved projected image fraction for this exact digital pair; not physical measurement.",
+      "nominal_aperture_image_overlap_percent": null,
+      "front_minutes": 465.54248046875,
+      "back_minutes": 27.266666666666666,
+      "download_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-cushion-cartouche.zip",
+      "handoff": {
+        "path": "deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json",
+        "sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7",
+        "design_id": "cushion-cartouche"
+      },
+      "editable_projects": {
+        "front": {
+          "path": "deliverables/slide-in-back-repair-2026-12-02/cushion-cartouche/Front-Existing.3mf",
+          "sha256": "7d57264f793e06aa76461909717edc2eb624cdf956243354455f80eb83d7c17a"
+        },
+        "back": {
+          "path": "deliverables/slide-in-back-repair-2026-12-02/cushion-cartouche/Back-Editable.3mf",
+          "sha256": "1c52570cacf81f5a4bc0c846d51535c56873031f35666e2ad67352871436826c"
+        }
+      },
+      "views": {
+        "front": "renders/presentation/cushion-cartouche-front.png",
+        "angle": "renders/presentation/cushion-cartouche-angle.png",
+        "back": "renders/presentation/cushion-cartouche-back.png",
+        "fit": "renders/presentation/cushion-cartouche-fit.png"
+      },
+      "view_sha256": {
+        "front": "cda151af091cacad8be56194ef623a66822bbcf748932056f19cd347479c905e",
+        "angle": "dfcbfcd93052110b9ff977512f337153ac27bdbeede2547a9bf33d06145c0983",
+        "back": "f1cff99796753708939585c1084f115b74150614fd9f8d2cff49133e4669b6d3",
+        "fit": "df9a64b9bbd4745104710ae9250490137d30767253073f687a2e2ec9faa1e6df"
+      },
+      "presentation_views": {
+        "front": "renders/presentation/cushion-cartouche-front.png",
+        "angle": "renders/presentation/cushion-cartouche-angle.png",
+        "back": "renders/presentation/cushion-cartouche-back.png",
+        "fit": "renders/presentation/cushion-cartouche-fit.png"
+      },
+      "mat_height_mm": 0.36,
+      "mat_layers": 3,
+      "current_qualification": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "entry_side_front_view": "left",
+      "positioning_snap_count": 3,
+      "back_filament_grams": 5.64,
+      "front_estimate_scope": "Retained front native-trial estimate; editable fronts require re-slicing for the selected printer and filament.",
+      "back_estimate_scope": "Exact repaired P2S 0.4 mm, PLA 0.20 mm native slice; physical fit and finish pending.",
+      "presentation_bindings": {
+        "path": "renders/presentation/cushion-cartouche-bindings.json",
+        "sha256": "d2006dac8a71a507421534390e63712c49648320f6b1d78b16d3766a69bdf72f"
+      }
+    },
+    {
+      "name": "Floral Corners",
+      "orientation": "landscape",
+      "id": "floral-corners",
+      "slug": "floral-corners",
+      "revision": "r44-local-roots-combined-r01+slide-in-back-repair-2026-12-02",
+      "dimensions_mm": [
+        148,
+        123.72491567226729,
+        9.907562352214585
+      ],
+      "depth_mm": 13.507562352214585,
+      "image_visible_percent": 72.54494,
+      "image_visibility_scope": "Saved projected image fraction for this exact digital pair; not physical measurement.",
+      "nominal_aperture_image_overlap_percent": null,
+      "front_minutes": 416.6328125,
+      "back_minutes": 26.85,
+      "download_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-floral-corners.zip",
+      "handoff": {
+        "path": "deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json",
+        "sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7",
+        "design_id": "floral-corners"
+      },
+      "editable_projects": {
+        "front": {
+          "path": "deliverables/slide-in-back-repair-2026-12-02/floral-corners/Front-Existing.3mf",
+          "sha256": "4ee165cb54ed359e184d3d9417fabe4d8bea65368b15dc33d153006a12af11c4"
+        },
+        "back": {
+          "path": "deliverables/slide-in-back-repair-2026-12-02/floral-corners/Back-Editable.3mf",
+          "sha256": "6e664f0b02d116534f5c1f338e95f40e9b927a00f4716ef8d312766089e3fecb"
+        }
+      },
+      "views": {
+        "front": "renders/presentation/floral-corners-front.png",
+        "angle": "renders/presentation/floral-corners-angle.png",
+        "back": "renders/presentation/floral-corners-back.png",
+        "fit": "renders/presentation/floral-corners-fit.png"
+      },
+      "view_sha256": {
+        "front": "4a03919865c6bd202a7c35eb5f7ac3b431092d97c0b9fa5aca43f599a8d201e5",
+        "angle": "5f8a6e4bd9924e47ac5b13adb3ebac12ba39e6e1c4e7a9d8191ab9412cfbf66a",
+        "back": "83d4eaa3b0b69099adf3c7f44936a818bedfdb81ff5eb1a5f2bb1f693ea10790",
+        "fit": "14de768247ff3c33b9af2565742401847bae6b75d1880bb47a00696f20d91b82"
+      },
+      "presentation_views": {
+        "front": "renders/presentation/floral-corners-front.png",
+        "angle": "renders/presentation/floral-corners-angle.png",
+        "back": "renders/presentation/floral-corners-back.png",
+        "fit": "renders/presentation/floral-corners-fit.png"
+      },
+      "mat_height_mm": 0.36,
+      "mat_layers": 3,
+      "current_qualification": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "entry_side_front_view": "left",
+      "positioning_snap_count": 3,
+      "back_filament_grams": 5.45,
+      "front_estimate_scope": "Retained front native-trial estimate; editable fronts require re-slicing for the selected printer and filament.",
+      "back_estimate_scope": "Exact repaired P2S 0.4 mm, PLA 0.20 mm native slice; physical fit and finish pending.",
+      "presentation_bindings": {
+        "path": "renders/presentation/floral-corners-bindings.json",
+        "sha256": "acac583bbf036f43d5dea9bd03e42eebe88caaaa7776752c118e3fd6cadf0691"
+      }
+    },
+    {
+      "name": "Botanical Garland",
+      "orientation": "landscape",
+      "id": "botanical-garland",
+      "slug": "botanical-garland",
+      "revision": "current-five-front-b55-back-digital-r01+slide-in-back-repair-2026-12-02",
+      "dimensions_mm": [
+        117.45937766550642,
+        104.75937689840794,
+        12.714587500437624
+      ],
+      "depth_mm": 16.314587500437625,
+      "image_visible_percent": 80.86133787765074,
+      "image_visibility_scope": "Saved projected image fraction for this exact digital pair; not physical measurement.",
+      "nominal_aperture_image_overlap_percent": null,
+      "front_minutes": 261.7,
+      "back_minutes": 27.1,
+      "download_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-botanical-garland.zip",
+      "handoff": {
+        "path": "deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json",
+        "sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7",
+        "design_id": "botanical-garland"
+      },
+      "editable_projects": {
+        "front": {
+          "path": "deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Front-Existing.3mf",
+          "sha256": "23acd2f4614a4d59015162e666dc12c79f4a37b3261503258e828a33a31e9f42"
+        },
+        "back": {
+          "path": "deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Back-Editable.3mf",
+          "sha256": "9e007b4f7c76926d95f672ca3ebb47e897e9bf20de16dfca56c64c67b1305d2a"
+        }
+      },
+      "views": {
+        "front": "renders/presentation/botanical-garland-front.png",
+        "angle": "renders/presentation/botanical-garland-angle.png",
+        "back": "renders/presentation/botanical-garland-back.png",
+        "fit": "renders/presentation/botanical-garland-fit.png"
+      },
+      "view_sha256": {
+        "front": "38bf83d834e8fbdb556f37027370bc4436433069414d7bbf80ce852df797cc8b",
+        "angle": "6d6861a54f558a0e256605056a67f09225caa6bb5ad6a66e7e80d885983ee51a",
+        "back": "47de996c9d94dfd5174caa1ae4852283e087010fa64a7e11c493a3c3e9cc5966",
+        "fit": "b45344d07c052624ee5b364f6827964e0cc6f83118842319e594ef2e2d100ef4"
+      },
+      "presentation_views": {
+        "front": "renders/presentation/botanical-garland-front.png",
+        "angle": "renders/presentation/botanical-garland-angle.png",
+        "back": "renders/presentation/botanical-garland-back.png",
+        "fit": "renders/presentation/botanical-garland-fit.png"
+      },
+      "mat_height_mm": 0.36,
+      "mat_layers": 3,
+      "current_qualification": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "entry_side_front_view": "left",
+      "positioning_snap_count": 3,
+      "back_filament_grams": 5.58,
+      "front_estimate_scope": "Retained front native-trial estimate; editable fronts require re-slicing for the selected printer and filament.",
+      "back_estimate_scope": "Exact repaired P2S 0.4 mm, PLA 0.20 mm native slice; physical fit and finish pending.",
+      "presentation_bindings": {
+        "path": "renders/presentation/botanical-garland-bindings.json",
+        "sha256": "11df02768dd1c131ecc4254422d4264ea10aa4599611dadc42a0f6342875f8e7"
+      }
+    },
+    {
+      "name": "Acanthus Gallery",
+      "orientation": "landscape",
+      "id": "acanthus-gallery",
+      "slug": "acanthus-gallery",
+      "revision": "r46-three-low-continuous-returns-r01+slide-in-back-repair-2026-12-02",
+      "dimensions_mm": [
+        120.0,
+        105.75759138450364,
+        10.622429115215553
+      ],
+      "depth_mm": 14.262429115215554,
+      "image_visible_percent": 69.53757680260037,
+      "image_visibility_scope": "Saved projected image fraction for this exact digital pair; not physical measurement.",
+      "nominal_aperture_image_overlap_percent": null,
+      "front_minutes": 225.12330729166666,
+      "back_minutes": 26.5,
+      "download_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-acanthus-gallery.zip",
+      "handoff": {
+        "path": "deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json",
+        "sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7",
+        "design_id": "acanthus-gallery"
+      },
+      "editable_projects": {
+        "front": {
+          "path": "deliverables/slide-in-back-repair-2026-12-02/acanthus-gallery/Front-Existing.3mf",
+          "sha256": "b8f41f85761e1ffd025a1501d2f3a06dee0a089744b669858ea928cd21794b00"
+        },
+        "back": {
+          "path": "deliverables/slide-in-back-repair-2026-12-02/acanthus-gallery/Back-Editable.3mf",
+          "sha256": "06767d6f02f2ec99a0576966c1a4cf73fbec7a62a3ec1b01b04197b55f83756e"
+        }
+      },
+      "views": {
+        "front": "renders/presentation/acanthus-gallery-front.png",
+        "angle": "renders/presentation/acanthus-gallery-angle.png",
+        "back": "renders/presentation/acanthus-gallery-back.png",
+        "fit": "renders/presentation/acanthus-gallery-fit.png"
+      },
+      "view_sha256": {
+        "front": "ae70c67f7e8c7c3f7a8efffa37052ed3f73799ae5234d241707d61a25bddc625",
+        "angle": "bfe76c49d1f8f5e81ec5d8a6606118a0848084292f4389d5c4890de7503333de",
+        "back": "1b82ab3ee9ca3262151efdb960542241a7b7a2b2f92468bfe420b16392434599",
+        "fit": "cf08625c54a34fa951b886dd8f65ebac856d3b2801c19385cedbe6e6ff0210f1"
+      },
+      "presentation_views": {
+        "front": "renders/presentation/acanthus-gallery-front.png",
+        "angle": "renders/presentation/acanthus-gallery-angle.png",
+        "back": "renders/presentation/acanthus-gallery-back.png",
+        "fit": "renders/presentation/acanthus-gallery-fit.png"
+      },
+      "mat_height_mm": 0.36,
+      "mat_layers": 3,
+      "current_qualification": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "entry_side_front_view": "left",
+      "positioning_snap_count": 2,
+      "back_filament_grams": 5.31,
+      "front_estimate_scope": "Retained front native-trial estimate; editable fronts require re-slicing for the selected printer and filament.",
+      "back_estimate_scope": "Exact repaired P2S 0.4 mm, PLA 0.20 mm native slice; physical fit and finish pending.",
+      "presentation_bindings": {
+        "path": "renders/presentation/acanthus-gallery-bindings.json",
+        "sha256": "73c5c29d34e2822247b6d5a6c84a2dc980602657285776c34b6f8922fbe1febd"
+      }
+    },
+    {
+      "name": "Portrait Oval",
+      "orientation": "portrait",
+      "id": "portrait-oval",
+      "slug": "portrait-oval",
+      "revision": "current-r06-ten-front-327-back-digital-draft-r01+slide-in-back-repair-2026-12-02",
+      "dimensions_mm": [
+        121.0524837754601,
+        142.04257924714165,
+        12.375240315615972
+      ],
+      "depth_mm": 15.975240315615972,
+      "image_visible_percent": 71.32932768402128,
+      "image_visibility_scope": "Saved projected image fraction for this exact digital pair; not physical measurement.",
+      "nominal_aperture_image_overlap_percent": null,
+      "front_minutes": 402.23333333333335,
+      "back_minutes": 26.716666666666665,
+      "download_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-portrait-oval.zip",
+      "handoff": {
+        "path": "deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json",
+        "sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7",
+        "design_id": "portrait-oval"
+      },
+      "editable_projects": {
+        "front": {
+          "path": "deliverables/slide-in-back-repair-2026-12-02/portrait-oval/Front-Existing.3mf",
+          "sha256": "24c1e44da43c6cb782134a977efa4c4a8c1eef9639df62a3538e0a16a8988baf"
+        },
+        "back": {
+          "path": "deliverables/slide-in-back-repair-2026-12-02/portrait-oval/Back-Editable.3mf",
+          "sha256": "872d196683c92c0ef0e95741a4f522b7dcbe6b74dbea3db00bb63f8c52fccd90"
+        }
+      },
+      "views": {
+        "front": "renders/presentation/portrait-oval-front.png",
+        "angle": "renders/presentation/portrait-oval-angle.png",
+        "back": "renders/presentation/portrait-oval-back.png",
+        "fit": "renders/presentation/portrait-oval-fit.png"
+      },
+      "view_sha256": {
+        "front": "e92614ed5aff2c3cd462fbdcb448164468abf2b08bc8565e46e5c4b272e5b658",
+        "angle": "ddcce96b0a08e16b1444d72504dfaf657eb69d4e83c1509b1d5f8ceb525c873d",
+        "back": "f6f76a330a89fc48494dac75d03c951fa7df7560f40937adc38ddb23aaf4b2b1",
+        "fit": "ce935875710cab4fe44dec82496e54fbf57dfbc06122ca822d10c3674cd608c2"
+      },
+      "presentation_views": {
+        "front": "renders/presentation/portrait-oval-front.png",
+        "angle": "renders/presentation/portrait-oval-angle.png",
+        "back": "renders/presentation/portrait-oval-back.png",
+        "fit": "renders/presentation/portrait-oval-fit.png"
+      },
+      "mat_height_mm": 0.36,
+      "mat_layers": 3,
+      "current_qualification": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "entry_side_front_view": "bottom",
+      "positioning_snap_count": 3,
+      "back_filament_grams": 5.36,
+      "front_estimate_scope": "Retained front native-trial estimate; editable fronts require re-slicing for the selected printer and filament.",
+      "back_estimate_scope": "Exact repaired P2S 0.4 mm, PLA 0.20 mm native slice; physical fit and finish pending.",
+      "presentation_bindings": {
+        "path": "renders/presentation/portrait-oval-bindings.json",
+        "sha256": "a00a743f7b936fb528a1a8dfd052b41fbe4665accdd9712362ecbfaf66b62628"
+      }
+    },
+    {
+      "name": "Landscape Oval",
+      "orientation": "landscape",
+      "id": "landscape-oval",
+      "slug": "landscape-oval",
+      "revision": "r46-two-continuing-form-underside-returns-r01+slide-in-back-repair-2026-12-02",
+      "dimensions_mm": [
+        140.79868093917244,
+        123.26161510065982,
+        12.153136926510374
+      ],
+      "depth_mm": 15.793136926510375,
+      "image_visible_percent": 70.18762207977402,
+      "image_visibility_scope": "Saved projected image fraction for this exact digital pair; not physical measurement.",
+      "nominal_aperture_image_overlap_percent": null,
+      "front_minutes": 345.48492838541665,
+      "back_minutes": 26.35,
+      "download_url": "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-landscape-oval.zip",
+      "handoff": {
+        "path": "deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json",
+        "sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7",
+        "design_id": "landscape-oval"
+      },
+      "editable_projects": {
+        "front": {
+          "path": "deliverables/slide-in-back-repair-2026-12-02/landscape-oval/Front-Existing.3mf",
+          "sha256": "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360"
+        },
+        "back": {
+          "path": "deliverables/slide-in-back-repair-2026-12-02/landscape-oval/Back-Editable.3mf",
+          "sha256": "96d65a0d99e7c7cf07dab4c2bcc8ba8664781a1e6f57a31124de39c48fcb8216"
+        }
+      },
+      "views": {
+        "front": "renders/presentation/landscape-oval-front.png",
+        "angle": "renders/presentation/landscape-oval-angle.png",
+        "back": "renders/presentation/landscape-oval-back.png",
+        "fit": "renders/presentation/landscape-oval-fit.png"
+      },
+      "view_sha256": {
+        "front": "ee2254dc730895bb04aba8538744183e8d5489f0e4dcaf87f27f6be4d4858ac2",
+        "angle": "853dab63cefc0132b677b9e291193ed27ec29a3a15b15db3fe71c57312b5c7a1",
+        "back": "85eba27d1e29ef9ee27bf09bd89db5b79b89c6b7274fc39e1073be7954500688",
+        "fit": "7f3b92b265a38e659c5c2962fea920a585a81afb814218d3f64f2a03eb96bcc9"
+      },
+      "presentation_views": {
+        "front": "renders/presentation/landscape-oval-front.png",
+        "angle": "renders/presentation/landscape-oval-angle.png",
+        "back": "renders/presentation/landscape-oval-back.png",
+        "fit": "renders/presentation/landscape-oval-fit.png"
+      },
+      "mat_height_mm": 0.36,
+      "mat_layers": 3,
+      "current_qualification": "BACK_REPAIR_DIGITALLY_CHECKED_PHYSICAL_TEST_PENDING",
+      "entry_side_front_view": "left",
+      "positioning_snap_count": 3,
+      "back_filament_grams": 4.92,
+      "front_estimate_scope": "Retained front native-trial estimate; editable fronts require re-slicing for the selected printer and filament.",
+      "back_estimate_scope": "Exact repaired P2S 0.4 mm, PLA 0.20 mm native slice; physical fit and finish pending.",
+      "presentation_bindings": {
+        "path": "renders/presentation/landscape-oval-bindings.json",
+        "sha256": "eec958d7f6b700a06fa23a63ddb2b26284c52762be07b0cd69d3bb621fb0d76a"
+      }
+    }
+  ],
+  "downloadable_current_release": false,
+  "qualified_renewed_pairs": 0,
+  "release_scope": "Unchanged existing fronts with digitally checked repaired slide-in backs. Physical fit and finish pending.",
+  "package_handoff": {
+    "path": "deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json",
+    "sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7"
+  }
+}

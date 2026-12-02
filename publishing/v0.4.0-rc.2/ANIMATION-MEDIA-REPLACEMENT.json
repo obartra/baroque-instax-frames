@@ -1,0 +1,24 @@
+{
+  "scope": "Replace media only; approved pose/easing/crop/FPS/duration preserved. No CAD changes.",
+  "files": [
+    {
+      "path": "assets/demo/photo-insertion.mp4",
+      "previous_sha256": "f9628fafca1885c03b2ebb97c1f8c83e6ad263246128ad503160acabc32407ac",
+      "new_sha256": "8953c016f56a63cb515c829dddd0be9a84f2e3f767004852bf83d3d4f22d4d6e",
+      "new_bytes": 1810132
+    },
+    {
+      "path": "assets/demo/photo-insertion.webm",
+      "previous_sha256": "e34d665189238785cdb595c4be9714b55f14a87d503b56ececf5a61cc7b76298",
+      "new_sha256": "73ee549d76bec5778105396ec565006481485bffb33f7f2df6f935e4ba005519",
+      "new_bytes": 1660667
+    },
+    {
+      "path": "assets/demo/photo-insertion-poster.png",
+      "previous_sha256": "7c47a73ea26d1d34e00a8b64a1787d6e87b0af5bc894e908fedbf9a0071e4f19",
+      "new_sha256": "c8ee8a09dd3e604a5d3da4187c59cf42eb2fa2fdb0f0738a8e3636609df957cf",
+      "new_bytes": 566204
+    }
+  ],
+  "render_record_sha256": "a6a185135d0584de428855fd33edd7cdc25e9b186c44a9a1809b9cce6dce78d6"
+}

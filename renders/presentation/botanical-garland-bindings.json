@@ -1,0 +1,228 @@
+{
+  "design": "botanical-garland",
+  "bindings": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical0583-plus62fc-one-pure-union-2026-11-30/output/ACTUAL-BOTANICAL-0583-PLUS62FC-FOUR-FINITE-LOWER-JOINS-DIAGNOSTIC.npz",
+      "sha256": "5edb3e46b96c7abd72005929a2bbbdc0fb603a55364142ae5e4ae30b2a2056cc",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 48750499,
+      "actual_container_sha256": "5edb3e46b96c7abd72005929a2bbbdc0fb603a55364142ae5e4ae30b2a2056cc",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-5edb-one-fullnormal-native-2026-11-30/one-local-bud-stock-maquette/output-v02/ACTUAL-BUD-PL-UNDERSIDE-STOCK-UNAPPROVED.npz",
+      "sha256": "49a665e16637a9cf09555ac676b2774f7995b1a213a67477c28d4208844dc06f",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 3596,
+      "actual_container_sha256": "49a665e16637a9cf09555ac676b2774f7995b1a213a67477c28d4208844dc06f",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-5edb-one-fullnormal-native-2026-11-30/one-full-current1401-bank-column-maquette/output/ACTUAL-FULL-CURRENT1401-BANK-COLUMN-UNAPPROVED.npz",
+      "sha256": "2fde7de762d7502dcc80066c83e0391f487e3da318c92490862c6795c6a56966",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 1993,
+      "actual_container_sha256": "2fde7de762d7502dcc80066c83e0391f487e3da318c92490862c6795c6a56966",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-seven-basal-mask-correction-r01-2026-11-30/build-v2/output/ACTUAL-SEVEN-BASAL-PATCHES-SEPARATE-NORMAL-UNAPPROVED.npz",
+      "sha256": "4635d4afc07d67e2f53e6e10b25637bdfbd500bbaa535d05247580c59a8fc0c0",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 39010,
+      "actual_container_sha256": "4635d4afc07d67e2f53e6e10b25637bdfbd500bbaa535d05247580c59a8fc0c0",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-coherent-wholeform-root-preflight-2026-12-01/STANDALONE-3409-30DEG-BROADER-RIBBON-UNAPPROVED.npz",
+      "sha256": "6e5b142eab5af8a01a3ed182190d83a516416abe08ab0229626f250c0ceb1e41",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 3358,
+      "actual_container_sha256": "6e5b142eab5af8a01a3ed182190d83a516416abe08ab0229626f250c0ceb1e41",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/botanical-garland.npz",
+      "sha256": "d660cbce0ebc724dbfb24e03539125ea65504081df75b79f620a1cd2dc2cd358",
+      "bytes": 627522
+    }
+  ],
+  "registration": {
+    "design_id": "botanical-garland",
+    "sheet_center_xy_mm": [
+      -3.9,
+      0
+    ],
+    "image_center_xy_mm": [
+      0.1,
+      0
+    ],
+    "sheet_xy_mm": [
+      86,
+      54
+    ],
+    "image_xy_mm": [
+      62,
+      46
+    ],
+    "nominal_sheet_thickness_mm": 1.16,
+    "evaluated_photo_floor_installed_z_mm": -1.1990000000000003,
+    "evaluated_photo_top_installed_z_mm": -0.039000000000000146,
+    "working_room_xyz_mm": [
+      86.3,
+      54.3,
+      1.2
+    ],
+    "entry_side_front_view": "left",
+    "coordinate_contract": "Installed front/source coordinates, XY as source; front Z minimum0. Full sheet/image translates rigidly from entry direction. No generic photo-center sign rule.",
+    "sources": [
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/EXACT-PAIR-CONFIG.json",
+        "sha256": "9766a046c4f3c1afdac9d91a4c3df18d2b84b780b82af200bfb6cbbdbc4e9e6b",
+        "bytes": 5292
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/changed-entry-mask-scope/botanical-seat-registration-r02/EFFECTIVE-BOTANICAL-ASSEMBLY-REGISTRATION.json",
+        "sha256": "a894b6731ad777775a013db3aeca75a450f04ba95660fcfcfb476cf075c62af1",
+        "bytes": 2779
+      }
+    ],
+    "front_project": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/Front-Editable.3mf",
+      "sha256": "23acd2f4614a4d59015162e666dc12c79f4a37b3261503258e828a33a31e9f42",
+      "bytes": 56612614,
+      "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Front-Existing.3mf",
+      "front_geometry_changed": false
+    },
+    "back_editable": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Back-Editable.3mf",
+      "sha256": "9e007b4f7c76926d95f672ca3ebb47e897e9bf20de16dfca56c64c67b1305d2a",
+      "bytes": 947190
+    },
+    "back_sliced": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Back-Sliced.3mf",
+      "sha256": "5119a4439dd36e6aa0e2158b4a46dbbfbc207bf7f57e37944e0f4ae6a9db866c",
+      "bytes": 1197507
+    },
+    "important": "Measured seat override supersedes old[-4,0] sheet center only; source/native geometry/settings unchanged.",
+    "sheet_mm": [
+      86,
+      54
+    ],
+    "image_mm": [
+      62,
+      46
+    ],
+    "magnet_centers_xy_mm": [
+      [
+        -39.36391794668794,
+        39.19021533743829
+      ],
+      [
+        -5.173310694247073,
+        -35.58030498781037
+      ],
+      [
+        28.631251235574616,
+        -34.49999481965498
+      ]
+    ]
+  },
+  "views": [
+    {
+      "view": "front",
+      "path": "renders/presentation/botanical-garland-front.png",
+      "sha256": "38bf83d834e8fbdb556f37027370bc4436433069414d7bbf80ce852df797cc8b",
+      "camera": [
+        [
+          1.0,
+          -6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          -6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          1.0
+        ]
+      ]
+    },
+    {
+      "view": "angle",
+      "path": "renders/presentation/botanical-garland-angle.png",
+      "sha256": "6d6861a54f558a0e256605056a67f09225caa6bb5ad6a66e7e80d885983ee51a",
+      "camera": [
+        [
+          0.49999999999999994,
+          -3.0616169978683824e-17,
+          0.8660254037844387
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        [
+          -0.8660254037844387,
+          5.3028761936245346e-17,
+          0.49999999999999994
+        ]
+      ]
+    },
+    {
+      "view": "back",
+      "path": "renders/presentation/botanical-garland-back.png",
+      "sha256": "47de996c9d94dfd5174caa1ae4852283e087010fa64a7e11c493a3c3e9cc5966",
+      "camera": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "view": "fit",
+      "path": "renders/presentation/botanical-garland-fit.png",
+      "sha256": "b45344d07c052624ee5b364f6827964e0cc6f83118842319e594ef2e2d100ef4",
+      "camera": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ]
+    }
+  ],
+  "display_only": true,
+  "geometry_changes": 0
+}

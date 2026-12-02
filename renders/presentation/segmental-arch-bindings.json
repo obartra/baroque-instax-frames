@@ -1,0 +1,190 @@
+{
+  "design": "segmental-arch",
+  "bindings": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Segmental-Arch-Existing-N3-Front-Editable.3mf",
+      "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+      "bytes": 38270454,
+      "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Front-Existing.3mf",
+      "front_geometry_changed": false
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/segmental-arch.npz",
+      "sha256": "6777ff1fa3bfe5cdc30c890f7b9dabcbfd31169f3e49b34ba22ae308ba6b6c8c",
+      "bytes": 259845
+    }
+  ],
+  "registration": {
+    "design_id": "segmental-arch",
+    "sheet_center_xy_mm": [
+      -0.020479757911111562,
+      -1.4625610761621424
+    ],
+    "image_center_xy_mm": [
+      -0.020479757911111562,
+      -5.462561076162142
+    ],
+    "sheet_xy_mm": [
+      54,
+      86
+    ],
+    "image_xy_mm": [
+      46,
+      62
+    ],
+    "nominal_sheet_thickness_mm": 1.16,
+    "evaluated_photo_floor_installed_z_mm": -1.1990000000000003,
+    "evaluated_photo_top_installed_z_mm": -0.039000000000000146,
+    "working_room_xyz_mm": [
+      54.3,
+      86.3,
+      1.2
+    ],
+    "entry_side_front_view": "bottom",
+    "coordinate_contract": "Installed front/source coordinates, XY as source; front Z minimum0. Full sheet/image translates rigidly from entry direction. No generic photo-center sign rule.",
+    "sources": [
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-final-digital-handoff-draft-2026-12-01/r02-owner-and-image-label-correction/EXACT-PAIR-CONFIG.json",
+        "sha256": "68dcafa98364cffe55d4e5179719455db31e4739a0a24064774848dc623cf21a",
+        "bytes": 14689
+      },
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-N3-independent-manufacturing-2026-11-30/current-pair-qualification/native-mask-N3/CONFIG.json",
+        "sha256": "dd72d7656af809e380c133a0577a82aa2467f90d94c8130ac41e5db20f5dc3c0",
+        "bytes": 5154
+      }
+    ],
+    "front_project": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Segmental-Arch-Existing-N3-Front-Editable.3mf",
+      "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+      "bytes": 38270454,
+      "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Front-Existing.3mf",
+      "front_geometry_changed": false
+    },
+    "back_editable": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Back-Editable.3mf",
+      "sha256": "3c3e084633b9469282fba14ec73f477b66ab83f8bc52a0ec0232d752eaccf2e8",
+      "bytes": 408970
+    },
+    "back_sliced": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Back-Sliced.3mf",
+      "sha256": "2c737e9d4dfb302db44e24199495487ab19158afd969b2af0c66bcac0e5c6402",
+      "bytes": 651385
+    },
+    "important": "Image is sheet center minus4Y; old generic plus4Y is wrong by8mm.",
+    "sheet_mm": [
+      54,
+      86
+    ],
+    "image_mm": [
+      46,
+      62
+    ],
+    "magnet_centers_xy_mm": [
+      [
+        -36.874956769054045,
+        -5.082202446958542
+      ],
+      [
+        -35.65948262042319,
+        26.45809759438725
+      ],
+      [
+        37.96985001150547,
+        26.68874084887575
+      ]
+    ]
+  },
+  "views": [
+    {
+      "view": "front",
+      "path": "renders/presentation/segmental-arch-front.png",
+      "sha256": "792501a903ba3039ad1840ef1e41b42dd6727ef44a029c198620b1a9e09b393d",
+      "camera": [
+        [
+          1.0,
+          -6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          -6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          1.0
+        ]
+      ]
+    },
+    {
+      "view": "angle",
+      "path": "renders/presentation/segmental-arch-angle.png",
+      "sha256": "74c3349230dc9fed02fd2aa4b489c2c5d8b2ddee9823d0fd2acad0272906dfcf",
+      "camera": [
+        [
+          0.49999999999999994,
+          -3.0616169978683824e-17,
+          0.8660254037844387
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        [
+          -0.8660254037844387,
+          5.3028761936245346e-17,
+          0.49999999999999994
+        ]
+      ]
+    },
+    {
+      "view": "back",
+      "path": "renders/presentation/segmental-arch-back.png",
+      "sha256": "0600c41073e8a52436ab7fb9256243e05d8925fbf533b39badfe9dcd37cc59b0",
+      "camera": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "view": "fit",
+      "path": "renders/presentation/segmental-arch-fit.png",
+      "sha256": "f738d06dd281c39fd567bf0e289cf3495d61052c7b954ac99e8e0ffb3620c75e",
+      "camera": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ]
+    }
+  ],
+  "display_only": true,
+  "geometry_changes": 0
+}

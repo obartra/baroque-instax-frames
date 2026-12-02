@@ -1,0 +1,186 @@
+{
+  "design": "landscape-oval",
+  "bindings": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/one-batch-literal-body-r02-complete-vertex-hull/Landscape-R46-Front-Two-Continuous-Underside-Returns-Literal-UNAPPROVED.npz",
+      "sha256": "aa166f89556a931c66a2db84b59db3f1abd450152f1ddb9389225225585fbb4d",
+      "exists": true,
+      "is_symlink": false,
+      "bytes": 19965670,
+      "actual_container_sha256": "aa166f89556a931c66a2db84b59db3f1abd450152f1ddb9389225225585fbb4d",
+      "container_hash_matches_declared": true
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/landscape-oval.npz",
+      "sha256": "db741fdbc0f3d9dc704277f67ebbcb4b73ac32fe370d888b6c68bd22b259ecc5",
+      "bytes": 659488
+    }
+  ],
+  "registration": {
+    "design_id": "landscape-oval",
+    "sheet_center_xy_mm": [
+      -4.0,
+      0.0
+    ],
+    "image_center_xy_mm": [
+      0,
+      0
+    ],
+    "sheet_xy_mm": [
+      86.0,
+      54.0
+    ],
+    "image_xy_mm": [
+      62,
+      46
+    ],
+    "nominal_sheet_thickness_mm": 1.16,
+    "evaluated_photo_floor_installed_z_mm": -1.1990000000000003,
+    "evaluated_photo_top_installed_z_mm": -0.039000000000000146,
+    "working_room_xyz_mm": [
+      86.3,
+      54.3,
+      1.2
+    ],
+    "entry_side_front_view": "left",
+    "coordinate_contract": "Installed front/source coordinates, XY as source; front Z minimum0. Full sheet/image translates rigidly from entry direction. No generic photo-center sign rule.",
+    "sources": [
+      {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/digital-handoff-draft-r02/EXACT-PAIR-CONFIG.json",
+        "sha256": "da98b437b6a440ad79b4bd3efea762a741282b9ecadb8311255d258ac3511ff6",
+        "bytes": 9149
+      }
+    ],
+    "front_project": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Landscape-Oval-Existing-Front-Editable.3mf",
+      "sha256": "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360",
+      "bytes": 37889805,
+      "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/landscape-oval/Front-Existing.3mf",
+      "front_geometry_changed": false
+    },
+    "back_editable": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/landscape-oval/Back-Editable.3mf",
+      "sha256": "96d65a0d99e7c7cf07dab4c2bcc8ba8664781a1e6f57a31124de39c48fcb8216",
+      "bytes": 960271
+    },
+    "back_sliced": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/landscape-oval/Back-Sliced.3mf",
+      "sha256": "99599601dc8f7e8345f2f874e8f5f71e9897ac9092d112fe144f36eb5a52fbbe",
+      "bytes": 1235360
+    },
+    "sheet_mm": [
+      86.0,
+      54.0
+    ],
+    "image_mm": [
+      62,
+      46
+    ],
+    "magnet_centers_xy_mm": [
+      [
+        -9.49999653710075,
+        -34.49988896658554
+      ],
+      [
+        -9.49984217829283,
+        34.49946793883275
+      ],
+      [
+        9.499847959292063,
+        34.4995651381541
+      ]
+    ]
+  },
+  "views": [
+    {
+      "view": "front",
+      "path": "renders/presentation/landscape-oval-front.png",
+      "sha256": "ee2254dc730895bb04aba8538744183e8d5489f0e4dcaf87f27f6be4d4858ac2",
+      "camera": [
+        [
+          1.0,
+          -6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          -6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          1.0
+        ]
+      ]
+    },
+    {
+      "view": "angle",
+      "path": "renders/presentation/landscape-oval-angle.png",
+      "sha256": "853dab63cefc0132b677b9e291193ed27ec29a3a15b15db3fe71c57312b5c7a1",
+      "camera": [
+        [
+          0.49999999999999994,
+          -3.0616169978683824e-17,
+          0.8660254037844387
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        [
+          -0.8660254037844387,
+          5.3028761936245346e-17,
+          0.49999999999999994
+        ]
+      ]
+    },
+    {
+      "view": "back",
+      "path": "renders/presentation/landscape-oval-back.png",
+      "sha256": "85eba27d1e29ef9ee27bf09bd89db5b79b89c6b7274fc39e1073be7954500688",
+      "camera": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "view": "fit",
+      "path": "renders/presentation/landscape-oval-fit.png",
+      "sha256": "7f3b92b265a38e659c5c2962fea920a585a81afb814218d3f64f2a03eb96bcc9",
+      "camera": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ]
+    }
+  ],
+  "display_only": true,
+  "geometry_changes": 0
+}
