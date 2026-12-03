@@ -1,0 +1,76 @@
+{
+  "source_commit": "8cc9542bebf7b27a117b3ad2bfa4482a064b295e",
+  "parent_commit": "e908eb35a470f9442003e81ae43aa335cec21d56",
+  "source_tree": "2297927ac84204d2623520835968f81776587340",
+  "repo": "obartra/baroque-instax-frames",
+  "date_utc": "2026-12-02T23:57:16.840864+00:00",
+  "selected_files": 126,
+  "selected_bytes": 27435691,
+  "selected_file_plan_sha256": "d808868859f0820447d745f0c711ebc3ff4fc309d1451bf321adfecaf0fdb582",
+  "local_branch_pushed": false,
+  "geometry_uploaded_to_git": false,
+  "checks": {
+    "local_release_manifest": "PASS",
+    "local_current_catalog": "PASS",
+    "local_overflow_scope": "PASS",
+    "selected_python_compile": "PASS"
+  },
+  "release": {
+    "id": 467031522,
+    "published": true,
+    "prerelease": true,
+    "tag": "v0.4.0-rc.2",
+    "tag_commit": "8cc9542bebf7b27a117b3ad2bfa4482a064b295e",
+    "assets": 24,
+    "url": "https://github.com/obartra/baroque-instax-frames/releases/tag/v0.4.0-rc.2"
+  },
+  "actions": [
+    {
+      "conclusion": "success",
+      "databaseId": 46999186003,
+      "headSha": "8cc9542bebf7b27a117b3ad2bfa4482a064b295e",
+      "name": "Verify collection",
+      "status": "completed",
+      "url": "https://github.com/obartra/baroque-instax-frames/actions/runs/46999186003"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 46999181418,
+      "headSha": "8cc9542bebf7b27a117b3ad2bfa4482a064b295e",
+      "name": "Verify collection",
+      "status": "completed",
+      "url": "https://github.com/obartra/baroque-instax-frames/actions/runs/46999181418"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 46999181328,
+      "headSha": "8cc9542bebf7b27a117b3ad2bfa4482a064b295e",
+      "name": "Publish GitHub Pages",
+      "status": "completed",
+      "url": "https://github.com/obartra/baroque-instax-frames/actions/runs/46999181328"
+    }
+  ],
+  "original_style_preserved": {
+    "style.css": true,
+    "catalog.js": true,
+    "index.template.html": true,
+    "frame-notes.json": true
+  },
+  "live_pages": {
+    "url": "https://obartra.github.io/baroque-instax-frames/",
+    "http_status": 200,
+    "build_info": {
+      "readme_sha256": "0abb7f2baeb283a46ab1e40a9cefbac3ea1754c2c637c7758d8700333ea28280",
+      "catalog_sha256": "7047497b6392e4d88c68fc9ddc222e97c38e04a961b8a253245c346f6382ec02",
+      "frames": 8,
+      "image_count": 39
+    },
+    "source_readme_matches": true,
+    "source_catalog_matches": true,
+    "frame_count": 8,
+    "video_url": "https://obartra.github.io/baroque-instax-frames/media/assets/demo/photo-insertion-8953c016f56a.mp4",
+    "video_exact_sha256": "8953c016f56a63cb515c829dddd0be9a84f2e3f767004852bf83d3d4f22d4d6e",
+    "video_bytes": 1810132,
+    "index_mentions_rc2": true
+  }
+}

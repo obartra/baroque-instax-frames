@@ -1,0 +1,55 @@
+{
+  "release": "v0.4.0-rc.2",
+  "status": "GITHUB_PAGES_PRINTABLES_PUBLIC_MAKERWORLD_SUBMITTED_VERIFYING",
+  "date": "2026-12-03",
+  "print_started": false,
+  "front_geometry_changed": false,
+  "physical_validation_claimed": false,
+  "github": {
+    "url": "https://github.com/obartra/baroque-instax-frames/releases/tag/v0.4.0-rc.2",
+    "source_commit": "8cc9542bebf7b27a117b3ad2bfa4482a064b295e",
+    "assets_verified": 24,
+    "prerelease": true,
+    "ci": "PASS"
+  },
+  "pages": {
+    "url": "https://obartra.github.io/baroque-instax-frames/",
+    "deployed": true,
+    "desktop_review": "PASS",
+    "mobile_width": 390,
+    "mobile_scroll_width": 390,
+    "broken_images": 0,
+    "video_duration_seconds": 16,
+    "video_decoded": true,
+    "original_style_css_js_template_preserved": true
+  },
+  "printables": {
+    "url": "https://www.printables.com/model/1920140-rococo-instax-mini-magnetic-frames-8-designs",
+    "published": true,
+    "files_tab_verified": true,
+    "files_total": 86,
+    "new_archives": [
+      "Floral-Instax-Frames-v0.4.0-rc.2-Community-Part-1.zip",
+      "Floral-Instax-Frames-v0.4.0-rc.2-Community-Part-2.zip"
+    ],
+    "description_rc2_verified": true,
+    "current_cover_and_gallery_uploaded": true,
+    "real_print_photos_preserved": 3,
+    "legacy_model_files_retained": 84
+  },
+  "makerworld": {
+    "url": "https://makerworld.com/en/models/3636176-rococo-instax-mini-magnetic-frames-8-designs",
+    "submitted": true,
+    "status": "VERIFYING",
+    "public_revision_confirmed": false,
+    "verifying_count": 1,
+    "failed_count": 0,
+    "two_current_archives_uploaded": true,
+    "current_cover_and_gallery_uploaded": true,
+    "current_video_uploaded": true,
+    "real_print_photos_preserved": 3,
+    "separate_notifications_sent": false
+  },
+  "archive_identity_record": "ASSET-UPLOAD-VERIFICATION.json",
+  "printer_preset_scope": "Native P2S settings; ten process-only adaptations for P1S/P1P/X1C/A1/A1mini require target selection and re-slicing; no target-machine physical claims."
+}
