@@ -72,12 +72,6 @@ filament slot and ornament/back in the other.
 provide starting settings for P1S, P1P, X1 Carbon, A1 and A1 mini. Select the
 matching printer, nozzle and filament profiles, then re-slice.
 
-**{RELEASE} keeps the finished fronts and restores slide-in photo loading.**
-Use each front's matching repaired back. The back stays glued in place while
-the photograph slides in and out. [Release and compatibility notes](https://github.com/obartra/baroque-instax-frames/releases/tag/{RELEASE}) ·
-[Changelog](CHANGELOG.md). The repaired backs passed focused digital checks;
-physical insertion, retention and finish checks are pending.
-
 '''+readme[end:]
     start=readme.index('Each **3MF includes both matching parts on two plates**.')
     end=readme.index('<details>',start)
