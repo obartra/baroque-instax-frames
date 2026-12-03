@@ -1,0 +1,55 @@
+{
+  "scope": "User approved replacing exactly collection overview, photo-fit sheet and first two assembly sheets on Printables and MakerWorld",
+  "approved_user_response": "Replace those four images on both sites",
+  "files": [
+    {
+      "path": "renders/Eight-frames-current.png",
+      "sha256": "f2826e8898eb97fc84e1910026bd6ed16c4db1142fedc33fc7c5b99a28c64a96"
+    },
+    {
+      "path": "renders/Eight-frames-rear-film-fit.png",
+      "sha256": "83c06599cd3bbae7a220d24a517ac43a43b7dadb9fd16bd444daf64911226c78"
+    },
+    {
+      "path": "docs/assembly/01-print-and-magnets-v3.png",
+      "sha256": "297c2906a7633786165b7df4add6af5316e05925d9edc8e4bded38632374035e"
+    },
+    {
+      "path": "docs/assembly/02-snap-and-load-v3.png",
+      "sha256": "f863ac95f62521be25bbdc622591a1a9b2d9e8cb06b1ff1ff817c56465dbe516"
+    }
+  ],
+  "preserved": [
+    "Three real print photos on each platform",
+    "Covers",
+    "Other eight design images",
+    "Third assembly sheet",
+    "Video",
+    "All model files"
+  ],
+  "geometry_changes": 0,
+  "status": "Printables live; MakerWorld resubmitted and Verifying",
+  "verified_utc": "2026-12-03T12:52:14.189357+00:00",
+  "printables": {
+    "public_page": "https://www.printables.com/model/1920140-rococo-instax-mini-magnetic-frames-8-designs",
+    "new_image_ids": {
+      "overview": 14708469,
+      "assembly_1": 14708470,
+      "assembly_2": 14708471,
+      "photo_fit": 14708472
+    },
+    "old_four_removed": true,
+    "gallery_photo_count": 17,
+    "real_photos_preserved": 3,
+    "model_files_preserved": 86
+  },
+  "makerworld": {
+    "state": "Verifying (1), Failed (0), Draft (8)",
+    "model_id": 3636176,
+    "gallery_images": 13,
+    "real_photos": 3,
+    "only_selected_four_removed": true,
+    "geometry_change_question": "No",
+    "video_and_model_files_unchanged": true
+  }
+}

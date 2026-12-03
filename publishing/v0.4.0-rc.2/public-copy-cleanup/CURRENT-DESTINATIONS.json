@@ -8,8 +8,8 @@
   "plan_sha256": "67f8db62ba30018bfd03ee0fa7f14d4f3504830dba187389682984e2c86b6896",
   "external": {
     "github_release": "neutral title and current useful body saved; tag and assets unchanged",
-    "printables": "neutral description published and public text verified",
-    "makerworld": "neutral description and metadata plus three revised images saved to draft; image replacement confirmation pending"
+    "printables": "Neutral description and all four corrected illustrations published and verified on public page; existing real photos, video and model files retained",
+    "makerworld": "Neutral description, archive labels and four corrected illustrations resubmitted; dashboard Verifying (1), Failed (0), Draft (8); moderation pending"
   },
   "technical_identifiers_retained": "Immutable tags, download URLs, archive internals and evidence IDs",
   "temporary_viewport_restored": true,
@@ -29,5 +29,6 @@
     "scroll_before": 1760.5,
     "scroll_after": 1760.5,
     "version_chatter_in_main": false
-  }
+  },
+  "image_replacement_evidence": "publishing/v0.4.0-rc.2/public-copy-cleanup/PLATFORM-IMAGE-REPLACEMENT.json"
 }
