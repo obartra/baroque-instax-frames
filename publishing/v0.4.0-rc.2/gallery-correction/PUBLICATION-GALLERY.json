@@ -1,0 +1,391 @@
+{
+  "commit": "d3cbb9c7bf565ea320028e01d7fd7e1060a0a1c5",
+  "parent": "7a23c3c80c21c0ea5a0040d0307de81722fb01db",
+  "scope": "Gallery media,view hashes,bindings,smallreview/audit/promotionproofs and internalrebuilddoc only",
+  "files": [
+    {
+      "path": "renders/presentation/canted-octagon-angle.png",
+      "bytes": 179323,
+      "sha256": "a821bb28cfaf11dd94ced5f81d78daf9de54ef8debfbd308f00bf6ed48976007"
+    },
+    {
+      "path": "renders/presentation/canted-octagon-back.png",
+      "bytes": 10802,
+      "sha256": "21ce3245f431e757e1a75547011ec7064b0a0e246f2aad3303d8b822174872ec"
+    },
+    {
+      "path": "renders/presentation/canted-octagon-fit.png",
+      "bytes": 22563,
+      "sha256": "624b0738302f246edc17a59efd9bfebb732738374cb22491880f77655796ab21"
+    },
+    {
+      "path": "renders/presentation/canted-octagon-overview.png",
+      "bytes": 330566,
+      "sha256": "49f7cb654b4c91fcb7ab9fd4137e7edba36c19133ba0a61778d50434ff58119b"
+    },
+    {
+      "path": "renders/presentation/canted-octagon-bindings.json",
+      "bytes": 15995,
+      "sha256": "f12334491b6fa050d342b13ed52dfd84b10a24c812099119647b7ea4359b537a"
+    },
+    {
+      "path": "renders/presentation/segmental-arch-angle.png",
+      "bytes": 264071,
+      "sha256": "b6498d6a969dc3a156b84f89585fa07e19ff4962e9ad26b696c3c93ce2c943f4"
+    },
+    {
+      "path": "renders/presentation/segmental-arch-back.png",
+      "bytes": 6908,
+      "sha256": "fcfbcfcdc1af72bbcbf7f180898d7a03aa2e88f85ef12f08eec27800cd167170"
+    },
+    {
+      "path": "renders/presentation/segmental-arch-fit.png",
+      "bytes": 21783,
+      "sha256": "6000249445087115e861ac18fe041ab4e4048d649457822431af2ec8e16be311"
+    },
+    {
+      "path": "renders/presentation/segmental-arch-overview.png",
+      "bytes": 471662,
+      "sha256": "2ea245f9104a9bbaa911dae37a78208b49976266d7f34a9b71ce03c1b997e47d"
+    },
+    {
+      "path": "renders/presentation/segmental-arch-bindings.json",
+      "bytes": 12398,
+      "sha256": "12bafaff49e509cc550fc89c36b686bd503e93399fa16aab4131280985459f23"
+    },
+    {
+      "path": "renders/presentation/cushion-cartouche-angle.png",
+      "bytes": 317754,
+      "sha256": "8ae304dd221139d59503579f54d4ccfcd79480e8f33e5a31cde996d85e105695"
+    },
+    {
+      "path": "renders/presentation/cushion-cartouche-back.png",
+      "bytes": 6218,
+      "sha256": "508c7c90484af3fae6d5ddd3f5a281ebccf5eeb43b7f6b0ec32c1c788f363d0d"
+    },
+    {
+      "path": "renders/presentation/cushion-cartouche-fit.png",
+      "bytes": 18065,
+      "sha256": "2b2b5cecae035d0b4f9f1c6f16ea79370a2b251f9e9ac88507e2920a128129dd"
+    },
+    {
+      "path": "renders/presentation/cushion-cartouche-overview.png",
+      "bytes": 602852,
+      "sha256": "24354baafc195cfc5cd893fd6c3eda5ad8df946e5e7d6a4d119193a9bd7f4990"
+    },
+    {
+      "path": "renders/presentation/cushion-cartouche-bindings.json",
+      "bytes": 12068,
+      "sha256": "f80cbdbd2a71180c52528da01a1fb91af6de84ebc0f1047f12843e8dcd7a176c"
+    },
+    {
+      "path": "renders/presentation/floral-corners-angle.png",
+      "bytes": 354965,
+      "sha256": "a78da5e460f1c0be61b48ad6071620fd52e32b7c17fb27113fd8356c838ca3d0"
+    },
+    {
+      "path": "renders/presentation/floral-corners-back.png",
+      "bytes": 6516,
+      "sha256": "e45ae57985b4a2fdfbc0b61fb59a4c5871b59f9696942189af0d10484ab11957"
+    },
+    {
+      "path": "renders/presentation/floral-corners-fit.png",
+      "bytes": 31894,
+      "sha256": "6091f755dce248cd5b350ab3700c826be858913ac0d0cffe16b04c966044d6f0"
+    },
+    {
+      "path": "renders/presentation/floral-corners-overview.png",
+      "bytes": 601618,
+      "sha256": "6e6eb25561c71fe028b182370f997abcd3822dcaf7fb890ea70834a6af866b2c"
+    },
+    {
+      "path": "renders/presentation/floral-corners-bindings.json",
+      "bytes": 12045,
+      "sha256": "7d009d615e6456a08b24abb24ba47e55c19ceba813d7f894e7371046dca49a74"
+    },
+    {
+      "path": "renders/presentation/botanical-garland-angle.png",
+      "bytes": 234189,
+      "sha256": "dc7bed14f13ae2afe217be40a5294725b50c61d02bf947044c25116e2adc7b2f"
+    },
+    {
+      "path": "renders/presentation/botanical-garland-back.png",
+      "bytes": 6592,
+      "sha256": "809b5eaacbb55072626afdb3d638e36c374e8547d675066052b492e8c7e9caee"
+    },
+    {
+      "path": "renders/presentation/botanical-garland-fit.png",
+      "bytes": 21223,
+      "sha256": "dce7922b880cc6ad9e3fb6df6c5829f7b101fedf05c8882f7e64877046fb3573"
+    },
+    {
+      "path": "renders/presentation/botanical-garland-overview.png",
+      "bytes": 437058,
+      "sha256": "fc3424807cf4f43ecf007821eea1fa60100b6a2ba772865c30345111e965a28d"
+    },
+    {
+      "path": "renders/presentation/botanical-garland-bindings.json",
+      "bytes": 14500,
+      "sha256": "c7a5891b08b36f7a4bdfb331ee1624a4c28de8fad3ba51ac0080316dbc630c96"
+    },
+    {
+      "path": "renders/presentation/acanthus-gallery-angle.png",
+      "bytes": 229382,
+      "sha256": "b1d7ac1538c4a442cd6c91d6945cd793187a53aae73ccf66cde926962262434d"
+    },
+    {
+      "path": "renders/presentation/acanthus-gallery-back.png",
+      "bytes": 6727,
+      "sha256": "d16d2e6c78faa10390d22deaadabe3b78d21d220d6489eb991ab874a34bfb011"
+    },
+    {
+      "path": "renders/presentation/acanthus-gallery-fit.png",
+      "bytes": 22189,
+      "sha256": "9007c1ca9d4e55fbfb0af01549eda989c539c0a4b29b57d7440253e8898dfc04"
+    },
+    {
+      "path": "renders/presentation/acanthus-gallery-overview.png",
+      "bytes": 401573,
+      "sha256": "3012299958f9d59cbaa2ab9d0279ed3ff278ef4ad38c8d163cf484f662c8f2fa"
+    },
+    {
+      "path": "renders/presentation/acanthus-gallery-bindings.json",
+      "bytes": 12096,
+      "sha256": "920e89b569b592ac88ed7d0c9f9dacaabd1836c4dd2f50fad5588321207065e2"
+    },
+    {
+      "path": "renders/presentation/portrait-oval-angle.png",
+      "bytes": 280870,
+      "sha256": "6cba9a4444babbaef235e7aca2324b59455621197b3f7f8991f6334ad852465d"
+    },
+    {
+      "path": "renders/presentation/portrait-oval-back.png",
+      "bytes": 6959,
+      "sha256": "0a7bdabc7d96af1bd7fe0eee098a374131f5024315cf766a8c96e8d70bfe66bf"
+    },
+    {
+      "path": "renders/presentation/portrait-oval-fit.png",
+      "bytes": 23012,
+      "sha256": "8ca05d2e1e4f34e52969f96776744327b528d881fdbd366869b8fa874c556b57"
+    },
+    {
+      "path": "renders/presentation/portrait-oval-overview.png",
+      "bytes": 528144,
+      "sha256": "12f0452767292024e9835c1a4535a367518d0d8d68372507a17fdc7f8b386e66"
+    },
+    {
+      "path": "renders/presentation/portrait-oval-bindings.json",
+      "bytes": 16894,
+      "sha256": "aca5830e0951556f481cc2c8b530cd59f360693145d95a24d6eeaf2e7c33f740"
+    },
+    {
+      "path": "renders/presentation/landscape-oval-angle.png",
+      "bytes": 318984,
+      "sha256": "aad8081fba100c6773a3499ca4c3929e38fc0646b842c7e63302a8a5f09df37f"
+    },
+    {
+      "path": "renders/presentation/landscape-oval-back.png",
+      "bytes": 7167,
+      "sha256": "c529d8d178e9865712ede63d109a6447a0d2f9653f67228a1394c70cf4d04df0"
+    },
+    {
+      "path": "renders/presentation/landscape-oval-fit.png",
+      "bytes": 22719,
+      "sha256": "16002a90ecbcd0994a8aa88c05b140c119d31d854df1067b22cbe94f04117c64"
+    },
+    {
+      "path": "renders/presentation/landscape-oval-overview.png",
+      "bytes": 584211,
+      "sha256": "55929f01aa109287c050c18c5b54641f7ac892a584432af356645b83c6c8c0bd"
+    },
+    {
+      "path": "renders/presentation/landscape-oval-bindings.json",
+      "bytes": 12126,
+      "sha256": "11367a9dab6e21b3de807734f64574d26ca181fe6143633f6767a2f5154a591e"
+    },
+    {
+      "path": "renders/Eight-frames-current.png",
+      "bytes": 1814723,
+      "sha256": "f2826e8898eb97fc84e1910026bd6ed16c4db1142fedc33fc7c5b99a28c64a96"
+    },
+    {
+      "path": "renders/Eight-frames-rear-film-fit.png",
+      "bytes": 681917,
+      "sha256": "83c06599cd3bbae7a220d24a517ac43a43b7dadb9fd16bd444daf64911226c78"
+    },
+    {
+      "path": "catalog/current.json",
+      "bytes": 26644,
+      "sha256": "7d9001a2847b8c62be8f7fff00e967eb55ccc3ee670781411bc27199a70c0821"
+    },
+    {
+      "path": "source/frame_release_gallery.py",
+      "bytes": 7312,
+      "sha256": "6cc4f5dae41c755ac97e99d99ffab403d626064b20b3a87b9ad01a4c3d419b3b"
+    },
+    {
+      "path": "source/frame_release_fit_diagrams.py",
+      "bytes": 2339,
+      "sha256": "53028fd70247e4fdbd1c40619cfb61b82394ccb563a4124b1c39ba991b62e8d5"
+    },
+    {
+      "path": "website/README.md",
+      "bytes": 7096,
+      "sha256": "ecbe807fd0ed16d1864709841734b956a3f384f1d7de15848b8f40514cf36acb"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/promote_gallery.py",
+      "bytes": 6971,
+      "sha256": "5043eb40f9f951ccb4fc6675ea194dcd9328e1629edeca52617586d67023fe25"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/verify_back_assembly.py",
+      "bytes": 4684,
+      "sha256": "faca6e9e1b57224674c56da40205c395b9cd6c3d594d86e1de705e8738284852"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/BACK-ASSEMBLY-AUDIT.json",
+      "bytes": 92214,
+      "sha256": "0d08183db49f1fe38ae1b91ce934d81fc46e33f027c1b69f01e90cbf8e03b492"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/VISUAL-REVIEW.json",
+      "bytes": 15471,
+      "sha256": "0ad72d1ae6f39108254701d1efbbdc8240c7ae4291bdfa44c2d5a84b831b9f5b"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/GALLERY-PROMOTION.json",
+      "bytes": 15266,
+      "sha256": "fcd3e5625794e781568ff5402b3715722b28f1e0ea966d292f160cbe79b14d12"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/GALLERY-CANONICAL-EQUIVALENCE.json",
+      "bytes": 15175,
+      "sha256": "4c73915a9ae17faf9f16fa382502267b60a83ffb0e27a708e93f403d88ccc50f"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/DEPLOYMENT-PRECHECK.json",
+      "bytes": 1990,
+      "sha256": "aefc2ea27689e48ce921ed020c1d2b8ebdf36df97c4beeff98363d50899d6f45"
+    }
+  ],
+  "immutable_release_tag_commit": "8cc9542bebf7b27a117b3ad2bfa4482a064b295e",
+  "release_24_asset_identities_unchanged": true,
+  "protected_animation_site_copy_styles_and_releasemanifest": {
+    "README.md": "0abb7f2baeb283a46ab1e40a9cefbac3ea1754c2c637c7758d8700333ea28280",
+    "website/style.css": "2dca8512ba2cb1949f2d7b6cad4ee4ceae1a514a2c3fe52f2cfd7d43840a9857",
+    "website/catalog.js": "b539beb4caed74099905f58bf46141718a72bf1a5191f21e631c12b93f247921",
+    "website/index.template.html": "1c54eb6e1465e712271bc3b9cd0dc28a56c73f7c1e9a459a5635d481546e20b0",
+    "website/frame-notes.json": "64943fbf618768ea4a58e9313169838046bc08c9626238ca3def3d5f7bb5d3fb",
+    "source/frame_release_presentation.py": "8bb8a1e04165f1f7f7f599cad3b808c8d1831d5722d9fe1aa370fea646fd0743",
+    "source/render_insertion_animation.py": "5a1292b3d9b83587802f6e669c17bbe1de01f289e3da507763b92ef630618b91",
+    "assets/demo/photo-insertion.mp4": "53716a7e3b74ff15030bade654e62e17a08f26fde11c206db02ee0678efe1bc6",
+    "assets/demo/photo-insertion.webm": "eac275dc70c4d473a51411c565601ab1ebc24d824f8a271dba4b107e65b02f9a",
+    "assets/demo/photo-insertion-poster.png": "e2ad1ed0fab829234e7cccfcfb9b3e738fd57880e04e1e36db6acd6d2734a042",
+    "assets/demo/current-render-record.json": "d7119cd146bc17cecba08d5ad505096334968b86e88e663cbbc67278af7989e9",
+    "publishing/v0.4.0-rc.2/release-manifest.json": "f9732002b22227c85e433b799c1da1bf9e7d0cb2f03f8b2c3ae9f114c2c09639"
+  },
+  "local_checks": {
+    "scope": "Gallery-only display correction, no geometry/animation/style/prose/release changes",
+    "local_release_manifest": "PASS",
+    "local_current_catalog": "PASS",
+    "local_overflow_scope": "PASS",
+    "source_helpers_compile": "PASS",
+    "RAM_site_build": "PASS 9 pages,39optimizedimages,currentlinks/structureddata/sitemap",
+    "RAM_output_bytes": 26206615,
+    "RAM_output_maximum_bytes": 67108864,
+    "build_info": {
+      "readme_sha256": "0abb7f2baeb283a46ab1e40a9cefbac3ea1754c2c637c7758d8700333ea28280",
+      "catalog_sha256": "7d9001a2847b8c62be8f7fff00e967eb55ccc3ee670781411bc27199a70c0821",
+      "frames": 8,
+      "image_count": 39
+    },
+    "canonical_equivalence_rows": 50,
+    "animation_site_release_protected_sha": {
+      "README.md": "0abb7f2baeb283a46ab1e40a9cefbac3ea1754c2c637c7758d8700333ea28280",
+      "website/style.css": "2dca8512ba2cb1949f2d7b6cad4ee4ceae1a514a2c3fe52f2cfd7d43840a9857",
+      "website/catalog.js": "b539beb4caed74099905f58bf46141718a72bf1a5191f21e631c12b93f247921",
+      "website/index.template.html": "1c54eb6e1465e712271bc3b9cd0dc28a56c73f7c1e9a459a5635d481546e20b0",
+      "website/frame-notes.json": "64943fbf618768ea4a58e9313169838046bc08c9626238ca3def3d5f7bb5d3fb",
+      "source/frame_release_presentation.py": "8bb8a1e04165f1f7f7f599cad3b808c8d1831d5722d9fe1aa370fea646fd0743",
+      "source/render_insertion_animation.py": "5a1292b3d9b83587802f6e669c17bbe1de01f289e3da507763b92ef630618b91",
+      "assets/demo/photo-insertion.mp4": "53716a7e3b74ff15030bade654e62e17a08f26fde11c206db02ee0678efe1bc6",
+      "assets/demo/photo-insertion.webm": "eac275dc70c4d473a51411c565601ab1ebc24d824f8a271dba4b107e65b02f9a",
+      "assets/demo/photo-insertion-poster.png": "e2ad1ed0fab829234e7cccfcfb9b3e738fd57880e04e1e36db6acd6d2734a042",
+      "assets/demo/current-render-record.json": "d7119cd146bc17cecba08d5ad505096334968b86e88e663cbbc67278af7989e9",
+      "publishing/v0.4.0-rc.2/release-manifest.json": "f9732002b22227c85e433b799c1da1bf9e7d0cb2f03f8b2c3ae9f114c2c09639"
+    }
+  },
+  "actions": [
+    {
+      "conclusion": "success",
+      "databaseId": 47085464053,
+      "name": "Verify collection",
+      "status": "completed",
+      "url": "https://github.com/obartra/baroque-instax-frames/actions/runs/47085464053"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 47085463976,
+      "name": "Publish GitHub Pages",
+      "status": "completed",
+      "url": "https://github.com/obartra/baroque-instax-frames/actions/runs/47085463976"
+    }
+  ],
+  "live_pages": {
+    "url": "https://obartra.github.io/baroque-instax-frames/",
+    "status": "LIVE_VERIFIED",
+    "build_info": {
+      "readme_sha256": "0abb7f2baeb283a46ab1e40a9cefbac3ea1754c2c637c7758d8700333ea28280",
+      "catalog_sha256": "7d9001a2847b8c62be8f7fff00e967eb55ccc3ee670781411bc27199a70c0821",
+      "frames": 8,
+      "image_count": 39
+    },
+    "required_samples": [
+      {
+        "role_sample": "acanthus-gallery-angle",
+        "url": "https://obartra.github.io/baroque-instax-frames/media/renders/presentation/acanthus-gallery-angle-b1d7ac1538c4.webp",
+        "source_png_sha256": "b1d7ac1538c4a442cd6c91d6945cd793187a53aae73ccf66cde926962262434d",
+        "served_webp_sha256": "05acc224c76591ccdbd64b57b03f6aeec02ce289e7b2748838b1265c651aa3b7",
+        "bytes": 130924,
+        "exact_official_Pages_artifact_match": true
+      },
+      {
+        "role_sample": "floral-corners-back",
+        "url": "https://obartra.github.io/baroque-instax-frames/media/renders/presentation/floral-corners-back-e45ae57985b4.webp",
+        "source_png_sha256": "e45ae57985b4a2fdfbc0b61fb59a4c5871b59f9696942189af0d10484ab11957",
+        "served_webp_sha256": "7323d36f33eaf58eae99728e103cd1d689f8f5e19af391842d952b9ba4f68611",
+        "bytes": 920,
+        "exact_official_Pages_artifact_match": true
+      },
+      {
+        "role_sample": "portrait-oval-fit",
+        "url": "https://obartra.github.io/baroque-instax-frames/media/renders/presentation/portrait-oval-fit-8ca05d2e1e4f.webp",
+        "source_png_sha256": "8ca05d2e1e4f34e52969f96776744327b528d881fdbd366869b8fa874c556b57",
+        "served_webp_sha256": "3ffc080b5a31e378e6636901a43789d05298ca80b0b40750aca5351436b2e6c7",
+        "bytes": 9714,
+        "exact_official_Pages_artifact_match": true
+      },
+      {
+        "role_sample": "Eight-frames-current",
+        "url": "https://obartra.github.io/baroque-instax-frames/media/renders/Eight-frames-current-f2826e8898eb.webp",
+        "source_png_sha256": "f2826e8898eb97fc84e1910026bd6ed16c4db1142fedc33fc7c5b99a28c64a96",
+        "served_webp_sha256": "08fd35e5aead58bc2cd5601a62d7a8107808f0de654e82f8080be9b6c207e8bb",
+        "bytes": 805152,
+        "exact_official_Pages_artifact_match": true
+      }
+    ],
+    "official_artifact_id": 15707979901,
+    "official_artifact_sha256": "2e23b9fef93f03d7b982b48801b8ee43a2d18591bc7db5875ca7c8b148a6b760",
+    "encoding_note": "Local Mac and Linux CI WebP output bytes differ by encoder environment; exact live bytes were compared to the successful official Linux Pages artifact, and each filename also matches the canonical source PNG SHA fingerprint."
+  },
+  "root_browser_verification": {
+    "status": "PASS",
+    "scope": "Photo fit control switched all8designs to newsourcefingerprints and all8imagesloaded; complete83c06599cd3bfitoverview visuallyinspectedlive byroot.",
+    "capture": {
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/LIVE-FIT-GALLERY.png",
+      "sha256": "3ee3a1187833e2e1040b5e17bcb868120a582e5101523e0f412fe26fe02489fa",
+      "bytes": 73670
+    }
+  }
+}
