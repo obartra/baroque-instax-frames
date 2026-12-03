@@ -93,10 +93,7 @@
   },
   "views": [
     {
-      "view": "front",
-      "path": "renders/presentation/floral-corners-front.png",
-      "sha256": "4a03919865c6bd202a7c35eb5f7ac3b431092d97c0b9fa5aca43f599a8d201e5",
-      "camera": [
+      "camera_matrix": [
         [
           1.0,
           -6.123233995736766e-17,
@@ -112,13 +109,40 @@
           6.123233995736766e-17,
           1.0
         ]
-      ]
+      ],
+      "elev": 90,
+      "azim": -90,
+      "roll": 0,
+      "perspective_distance_mm": null,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -73.54975821689105,
+          -61.40578357593451
+        ],
+        [
+          74.45024178310895,
+          62.31913209633279
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "view": "front",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/floral-corners-front.png",
+      "sha256": "4a03919865c6bd202a7c35eb5f7ac3b431092d97c0b9fa5aca43f599a8d201e5",
+      "scene_role": "actual assembled pair and registered photo"
     },
     {
-      "view": "angle",
-      "path": "renders/presentation/floral-corners-angle.png",
-      "sha256": "5f8a6e4bd9924e47ac5b13adb3ebac12ba39e6e1c4e7a9d8191ab9412cfbf66a",
-      "camera": [
+      "camera_matrix": [
         [
           0.49999999999999994,
           -3.0616169978683824e-17,
@@ -134,35 +158,89 @@
           5.3028761936245346e-17,
           0.49999999999999994
         ]
-      ]
+      ],
+      "elev": 30,
+      "azim": 0,
+      "roll": 90,
+      "perspective_distance_mm": 220,
+      "limits_mm": [
+        [
+          -95,
+          -95
+        ],
+        [
+          95,
+          95
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -32.83492457253271,
+          -79.6692144977274
+        ],
+        [
+          52.58224805848373,
+          81.00816508584899
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "view": "angle",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/floral-corners-angle.png",
+      "sha256": "a78da5e460f1c0be61b48ad6071620fd52e32b7c17fb27113fd8356c838ca3d0",
+      "scene_role": "actual assembled pair and registered photo"
     },
     {
+      "camera_matrix": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ],
+      "elev": -90,
+      "azim": 90,
+      "roll": 0,
+      "perspective_distance_mm": null,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -56.590241783108944,
+          -38.85
+        ],
+        [
+          48.561028054111866,
+          41.996674260199136
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
       "view": "back",
-      "path": "renders/presentation/floral-corners-back.png",
-      "sha256": "83d4eaa3b0b69099adf3c7f44936a818bedfdb81ff5eb1a5f2bb1f693ea10790",
-      "camera": [
-        [
-          -1.0,
-          6.123233995736766e-17,
-          3.749399456654644e-33
-        ],
-        [
-          6.123233995736766e-17,
-          1.0,
-          6.123233995736766e-17
-        ],
-        [
-          0.0,
-          6.123233995736766e-17,
-          -1.0
-        ]
-      ]
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/floral-corners-back.png",
+      "sha256": "e45ae57985b4a2fdfbc0b61fb59a4c5871b59f9696942189af0d10484ab11957",
+      "scene_role": "back component with installed magnets only"
     },
     {
-      "view": "fit",
-      "path": "renders/presentation/floral-corners-fit.png",
-      "sha256": "14de768247ff3c33b9af2565742401847bae6b75d1880bb47a00696f20d91b82",
-      "camera": [
+      "camera_matrix": [
         [
           -1.0,
           6.123233995736766e-17,
@@ -178,9 +256,202 @@
           6.123233995736766e-17,
           -1.0
         ]
-      ]
+      ],
+      "elev": -90,
+      "azim": 90,
+      "roll": 0,
+      "perspective_distance_mm": null,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -74.45024178310895,
+          -61.40578357593451
+        ],
+        [
+          73.54975821689105,
+          62.31913209633279
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "technical_overlay": {
+        "carrier_edges": "Literal coplanar underside boundary, resolved actual back",
+        "film_outline": "54 x 86 mm registered whole film; dashed red overlay",
+        "entry_side_front_view": "left",
+        "overlay_is_not_printed": true
+      },
+      "view": "fit",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/floral-corners-fit.png",
+      "sha256": "6091f755dce248cd5b350ab3700c826be858913ac0d0cffe16b04c966044d6f0",
+      "scene_role": "actual assembled pair and registered photo",
+      "diagram_finish": "Uniform actual-front silhouette and literal depth-tested back/photo, original technical palette",
+      "finish_producer_sha256": "53028fd70247e4fdbd1c40619cfb61b82394ccb563a4124b1c39ba991b62e8d5",
+      "previous_binding_sha256": "f29149fbf36cbc1d54bdacc5a8f0eedfa4ce0e6b080ec976b84b9f584b31ede4",
+      "front_projection": {
+        "camera_matrix": [
+          [
+            -1.0,
+            6.123233995736766e-17,
+            3.749399456654644e-33
+          ],
+          [
+            6.123233995736766e-17,
+            1.0,
+            6.123233995736766e-17
+          ],
+          [
+            0.0,
+            6.123233995736766e-17,
+            -1.0
+          ]
+        ],
+        "elev": -90,
+        "azim": 90,
+        "roll": 0,
+        "perspective_distance_mm": null,
+        "limits_mm": [
+          [
+            -80,
+            -80
+          ],
+          [
+            80,
+            80
+          ]
+        ],
+        "projected_all_vertex_bounds_mm": [
+          [
+            -74.45024178310895,
+            -61.40578357593451
+          ],
+          [
+            73.54975821689105,
+            62.31913209633279
+          ]
+        ],
+        "pixels_per_world_mm_equal": true,
+        "whole_object_inside": true
+      },
+      "rear_projection": {
+        "camera_matrix": [
+          [
+            -1.0,
+            6.123233995736766e-17,
+            3.749399456654644e-33
+          ],
+          [
+            6.123233995736766e-17,
+            1.0,
+            6.123233995736766e-17
+          ],
+          [
+            0.0,
+            6.123233995736766e-17,
+            -1.0
+          ]
+        ],
+        "elev": -90,
+        "azim": 90,
+        "roll": 0,
+        "perspective_distance_mm": null,
+        "limits_mm": [
+          [
+            -80,
+            -80
+          ],
+          [
+            80,
+            80
+          ]
+        ],
+        "projected_all_vertex_bounds_mm": [
+          [
+            -56.590241783108944,
+            -38.85
+          ],
+          [
+            48.561028054111866,
+            41.996674260199136
+          ]
+        ],
+        "pixels_per_world_mm_equal": true,
+        "whole_object_inside": true
+      }
+    }
+  ],
+  "auxiliary_views": [
+    {
+      "camera_matrix": [
+        [
+          0.9063077870366499,
+          -5.549534652183772e-17,
+          0.42261826174069944
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        [
+          -0.42261826174069944,
+          2.5877905075098294e-17,
+          0.9063077870366499
+        ]
+      ],
+      "elev": 65,
+      "azim": 0,
+      "roll": 90,
+      "perspective_distance_mm": 400,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -63.26561552363226,
+          -64.79249843011272
+        ],
+        [
+          73.15514170034533,
+          66.53930793960488
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "view": "overview",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/floral-corners-overview.png",
+      "sha256": "6e6eb25561c71fe028b182370f997abcd3822dcaf7fb890ea70834a6af866b2c",
+      "scene_role": "actual assembled pair and registered photo"
     }
   ],
   "display_only": true,
-  "geometry_changes": 0
+  "geometry_changes": 0,
+  "animation_changed": false,
+  "producer_sha256": "6cc4f5dae41c755ac97e99d99ffab403d626064b20b3a87b9ad01a4c3d419b3b",
+  "original_scene_producer_sha256": "8bb8a1e04165f1f7f7f599cad3b808c8d1831d5722d9fe1aa370fea646fd0743",
+  "fit_diagram_finish": {
+    "producer": "source/frame_release_fit_diagrams.py",
+    "sha256": "53028fd70247e4fdbd1c40619cfb61b82394ccb563a4124b1c39ba991b62e8d5",
+    "no_geometry_changes": true,
+    "unchanged_other_view_hashes": {
+      "front": "4a03919865c6bd202a7c35eb5f7ac3b431092d97c0b9fa5aca43f599a8d201e5",
+      "angle": "a78da5e460f1c0be61b48ad6071620fd52e32b7c17fb27113fd8356c838ca3d0",
+      "back": "e45ae57985b4a2fdfbc0b61fb59a4c5871b59f9696942189af0d10484ab11957"
+    }
+  }
 }

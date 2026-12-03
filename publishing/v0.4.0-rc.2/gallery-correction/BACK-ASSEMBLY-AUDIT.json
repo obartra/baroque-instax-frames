@@ -1,0 +1,2043 @@
+{
+  "schema": "independent-current-back-assembly-section-audit/v1",
+  "status": "NO_FLOATING_FUNCTIONAL_BACK_FOUND__BOUNDED_NOMINAL_ASSEMBLY_EVIDENCE",
+  "bindings": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json",
+      "sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7",
+      "bytes": 44776
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/EXISTING-EIGHT-FRONTS-FREEZE.json",
+      "sha256": "a220e362867484bd88d38d025169a0bbafabfd08c4be0af4b311bb67a48724ff",
+      "bytes": 67060
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/original-working-back-compatibility-2026-12-01/REPORT.json",
+      "sha256": "7f0ac2e1a61fdf27f296c4be36c9a97983d3e88fdaa212d10cec8e6b87bc40a0",
+      "bytes": 98381
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/PHOTO-REGISTRATION.json",
+      "sha256": "ef2cfa85ef2f6fa0e56e84296b9e4cc87842771f5eb4dbbf5d884a600eae3b1f",
+      "bytes": 21221
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/gallery-correction/verify_back_assembly.py",
+      "sha256": "faca6e9e1b57224674c56da40205c395b9cd6c3d594d86e1de705e8738284852",
+      "bytes": 4684
+    }
+  ],
+  "rows": [
+    {
+      "design_id": "acanthus-gallery",
+      "front_bindings": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/Production-Gray-Black-Literal-All-Faces.npz",
+          "sha256": "faaf86b3c94c6b5c8903dafc86fe35bfd655216deb78afd30661c3c3e7785cbf",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 16976723,
+          "actual_container_sha256": "faaf86b3c94c6b5c8903dafc86fe35bfd655216deb78afd30661c3c3e7785cbf",
+          "container_hash_matches_declared": true
+        }
+      ],
+      "back_parts": [
+        {
+          "role": "normal_part",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/acanthus-gallery.npz",
+            "sha256": "312b61e7bccb3318a5ce1a07934d0efc099d6ddb0ffad6608118c265a6ff4859",
+            "bytes": 517685
+          }
+        }
+      ],
+      "installed_translation_mm": [
+        0.0,
+        0.0,
+        -0.04
+      ],
+      "print_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -3.64
+      ],
+      "connected_back_components": [
+        {
+          "volume_mm3": 4364.38486891839,
+          "bounds_mm": [
+            -53.1,
+            -41.55527242506298,
+            -3.64,
+            50.1,
+            34.61929538932134,
+            4.36
+          ],
+          "triangles": 73122
+        }
+      ],
+      "back_total_volume_mm3": 4364.38486891839,
+      "source_bearing_plane_installed_z_mm": -0.04,
+      "projected_back_bearing_at_z_minus_0p001_vs_front_at_z0p001_overlap_mm2": 75.73499965421875,
+      "snap_count": 2,
+      "snap_sections": [
+        {
+          "center_xy_mm": [
+            46.5,
+            10.62120430774818
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.199999988079073,
+              "front_stock_in_10mm_window_mm2": 90.19492585783637,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.8578167169210005,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 90.69821468515246,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102400233583,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 90.67289275145383,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.37210240023359,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.199999988079074,
+              "front_stock_in_10mm_window_mm2": 90.10042505892032,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.37210240023359,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.1265999972820286,
+              "front_stock_in_10mm_window_mm2": 64.33392977856761,
+              "front_stock_within_0p8mm_of_peg_mm2": 4.87998243842541,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        },
+        {
+          "center_xy_mm": [
+            3.5,
+            -34.37879569225182
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.199999988079075,
+              "front_stock_in_10mm_window_mm2": 90.72571430782124,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.857816716920993,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 91.2399999911338,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102400233558,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 91.23999999113381,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102400233569,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.199999988079075,
+              "front_stock_in_10mm_window_mm2": 91.23999999113381,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.37210240023357,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.1265999972820273,
+              "front_stock_in_10mm_window_mm2": 63.044152752065266,
+              "front_stock_within_0p8mm_of_peg_mm2": 4.879982438425369,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        }
+      ],
+      "photo_plane": {
+        "sheet_center_xy_mm": [
+          -2.8170572427912965,
+          -2.705272425062981
+        ],
+        "floor_mm": -1.1990000000000003,
+        "top_mm": -0.039000000000000146
+      },
+      "native_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/acanthus-gallery/REVIEW.json",
+        "sha256": "66a51c7edb15c417c8a16b13b48bfec6fded317256f18c11ee234fe4f4f8255d",
+        "bytes": 12774
+      },
+      "physical_validation": false,
+      "front_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/acanthus-gallery/r46-three-low-continuous-returns-r01/native-one-trial-r01/Process-Trial-Sliced-UNAPPROVED.3mf",
+        "sha256": "b8f41f85761e1ffd025a1501d2f3a06dee0a089744b669858ea928cd21794b00",
+        "bytes": 25139659,
+        "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/acanthus-gallery/Front-Existing.3mf",
+        "front_geometry_changed": false
+      },
+      "back_editable_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/acanthus-gallery/Back-Editable.3mf",
+        "sha256": "06767d6f02f2ec99a0576966c1a4cf73fbec7a62a3ec1b01b04197b55f83756e",
+        "bytes": 770946
+      },
+      "back_sliced_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/acanthus-gallery/Back-Sliced.3mf",
+        "sha256": "84f6d2c187dcb3d23c77943c2a488ee03a8486b462fe1c9112a6bf760074c3e1",
+        "bytes": 1075141
+      },
+      "answer": "The functional back is not floating: its connected main body carries the retained pegs into stock-backed front blind sockets. Its rear bearing footprint overlaps the unchanged front.",
+      "nominal_bearing_gap_mm": 0.04,
+      "bearing_interpretation": "Near-seat projected overlap, measured from actual source triangles at back bearing Z\u22120.001 and front Z+0.001. This area is not a glue-strength or perfectly coplanar contact-area measurement.",
+      "attachment_interpretation": "Peg slices are present and collision-free inside local front socket regions at all five stated heights. Local front stock within 0.8 mm is positive at each site. This establishes geometry alignment, not measured snap retention force.",
+      "adhesive_limit": "Permanent gluing is the intended assembly. No adhesive solid is represented in the render. The nominal 0.04 mm seat offset must be bridged by the adhesive at Acanthus, Landscape and Cushion; force, bond thickness/strength and print tolerances remain physically untested.",
+      "not_fused_by_design": true,
+      "classification": "NO_DETACHED_FUNCTIONAL_BACK_OR_PEG_FOUND__NOMINAL_ATTACHMENT_ONLY",
+      "connectivity_note": "The complete current back CSG result is one connected manifold component."
+    },
+    {
+      "design_id": "landscape-oval",
+      "front_bindings": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/landscape-oval/r46-two-continuing-form-underside-returns-r01/one-batch-literal-body-r02-complete-vertex-hull/Landscape-R46-Front-Two-Continuous-Underside-Returns-Literal-UNAPPROVED.npz",
+          "sha256": "aa166f89556a931c66a2db84b59db3f1abd450152f1ddb9389225225585fbb4d",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 19965670,
+          "actual_container_sha256": "aa166f89556a931c66a2db84b59db3f1abd450152f1ddb9389225225585fbb4d",
+          "container_hash_matches_declared": true
+        }
+      ],
+      "back_parts": [
+        {
+          "role": "normal_part",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/landscape-oval.npz",
+            "sha256": "db741fdbc0f3d9dc704277f67ebbcb4b73ac32fe370d888b6c68bd22b259ecc5",
+            "bytes": 659488
+          }
+        }
+      ],
+      "installed_translation_mm": [
+        0.0,
+        0.0,
+        -0.04
+      ],
+      "print_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -3.64
+      ],
+      "connected_back_components": [
+        {
+          "volume_mm3": 4060.578464423196,
+          "bounds_mm": [
+            -47.6,
+            -41.8,
+            -3.64,
+            48.41464230016056,
+            39.8,
+            4.36
+          ],
+          "triangles": 78710
+        }
+      ],
+      "back_total_volume_mm3": 4060.578464423196,
+      "source_bearing_plane_installed_z_mm": -0.04,
+      "projected_back_bearing_at_z_minus_0p001_vs_front_at_z0p001_overlap_mm2": 351.79280655534535,
+      "snap_count": 3,
+      "snap_sections": [
+        {
+          "center_xy_mm": [
+            -19.0,
+            -38.0
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 88.02303355477844,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.8578166640542015,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 88.537319240017,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102348963377,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 88.53731924182948,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102348963377,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 87.38886285114017,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102348963338,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.126599997282028,
+              "front_stock_in_10mm_window_mm2": 71.02587440929567,
+              "front_stock_within_0p8mm_of_peg_mm2": 4.879982386311076,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        },
+        {
+          "center_xy_mm": [
+            0.0,
+            36.0
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 90.72571427903004,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.857816664054219,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 91.23999996393923,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102348963395,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 91.23999996393918,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.37210234896336,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 90.63010535548342,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102348963356,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.126599997282028,
+              "front_stock_in_10mm_window_mm2": 73.79575484740877,
+              "front_stock_within_0p8mm_of_peg_mm2": 4.879982386311065,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        },
+        {
+          "center_xy_mm": [
+            17.0,
+            -38.0
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 89.03743961854674,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.8578166640542015,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 89.55172530485027,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.37210234896335,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 89.55172530481934,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102348963335,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 88.57473868975929,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102348963338,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.126599997282028,
+              "front_stock_in_10mm_window_mm2": 79.88383493378471,
+              "front_stock_within_0p8mm_of_peg_mm2": 4.879982386311076,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        }
+      ],
+      "photo_plane": {
+        "sheet_center_xy_mm": [
+          -4.0,
+          0.0
+        ],
+        "floor_mm": -1.1990000000000003,
+        "top_mm": -0.039000000000000146
+      },
+      "native_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/landscape-oval/REVIEW.json",
+        "sha256": "64097b51b6bff7d4b54031b3567b1aaeb589b472f11f1d8c4f6060b70416c909",
+        "bytes": 13884
+      },
+      "physical_validation": false,
+      "front_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Landscape-Oval-Existing-Front-Editable.3mf",
+        "sha256": "698a35dfb2f30e5af9760cb19319a116a501e87b18bc7887745d38e641b58360",
+        "bytes": 37889805,
+        "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/landscape-oval/Front-Existing.3mf",
+        "front_geometry_changed": false
+      },
+      "back_editable_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/landscape-oval/Back-Editable.3mf",
+        "sha256": "96d65a0d99e7c7cf07dab4c2bcc8ba8664781a1e6f57a31124de39c48fcb8216",
+        "bytes": 960271
+      },
+      "back_sliced_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/landscape-oval/Back-Sliced.3mf",
+        "sha256": "99599601dc8f7e8345f2f874e8f5f71e9897ac9092d112fe144f36eb5a52fbbe",
+        "bytes": 1235360
+      },
+      "answer": "The functional back is not floating: its connected main body carries the retained pegs into stock-backed front blind sockets. Its rear bearing footprint overlaps the unchanged front.",
+      "nominal_bearing_gap_mm": 0.04,
+      "bearing_interpretation": "Near-seat projected overlap, measured from actual source triangles at back bearing Z\u22120.001 and front Z+0.001. This area is not a glue-strength or perfectly coplanar contact-area measurement.",
+      "attachment_interpretation": "Peg slices are present and collision-free inside local front socket regions at all five stated heights. Local front stock within 0.8 mm is positive at each site. This establishes geometry alignment, not measured snap retention force.",
+      "adhesive_limit": "Permanent gluing is the intended assembly. No adhesive solid is represented in the render. The nominal 0.04 mm seat offset must be bridged by the adhesive at Acanthus, Landscape and Cushion; force, bond thickness/strength and print tolerances remain physically untested.",
+      "not_fused_by_design": true,
+      "classification": "NO_DETACHED_FUNCTIONAL_BACK_OR_PEG_FOUND__NOMINAL_ATTACHMENT_ONLY",
+      "connectivity_note": "The complete current back CSG result is one connected manifold component."
+    },
+    {
+      "design_id": "floral-corners",
+      "front_bindings": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/pair/Front.npz",
+          "sha256": "c648966083754188806077435b46e41d3dc0184f86cad8cd69258be806dfcbdd",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 18875565,
+          "actual_container_sha256": "c648966083754188806077435b46e41d3dc0184f86cad8cd69258be806dfcbdd",
+          "container_hash_matches_declared": true
+        }
+      ],
+      "back_parts": [
+        {
+          "role": "normal_part",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/floral-corners.npz",
+            "sha256": "fe479bb545b81854eeee6929b0218587ea49e0fbaafea19b64ce82f0618c46e4",
+            "bytes": 542373
+          }
+        }
+      ],
+      "installed_translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "print_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -3.6
+      ],
+      "connected_back_components": [
+        {
+          "volume_mm3": 4480.8925425284615,
+          "bounds_mm": [
+            -48.561028054111866,
+            -38.85,
+            -3.6,
+            56.590241783108944,
+            41.996674260199136,
+            4.4
+          ],
+          "triangles": 73578
+        }
+      ],
+      "back_total_volume_mm3": 4480.8925425284615,
+      "source_bearing_plane_installed_z_mm": 0.0,
+      "projected_back_bearing_at_z_minus_0p001_vs_front_at_z0p001_overlap_mm2": 351.0159131891051,
+      "snap_count": 3,
+      "snap_sections": [
+        {
+          "center_xy_mm": [
+            -43.949758216891055,
+            32.27667426019914
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.199999997537253,
+              "front_stock_in_10mm_window_mm2": 90.6979578002876,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.8578166937135805,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.199999994598247,
+              "front_stock_in_10mm_window_mm2": 91.2400000006521,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102387704755,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.199999999578054,
+              "front_stock_in_10mm_window_mm2": 91.2400000006521,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.3721023910426,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.199999999000962,
+              "front_stock_in_10mm_window_mm2": 91.24000000065209,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102412318743,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.208999995788261,
+              "front_stock_in_10mm_window_mm2": 78.00349509748689,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.028302444989388,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        },
+        {
+          "center_xy_mm": [
+            38.93024178310895,
+            -31.659325739800867
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.200000002980236,
+              "front_stock_in_10mm_window_mm2": 90.72571428993983,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.857816708725352,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.200000002980229,
+              "front_stock_in_10mm_window_mm2": 91.24000000901519,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102427800712,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.200000002980232,
+              "front_stock_in_10mm_window_mm2": 91.2400000090152,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.37210242780073,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.200000002980225,
+              "front_stock_in_10mm_window_mm2": 91.24000000901519,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102427800712,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.2090000063180995,
+              "front_stock_in_10mm_window_mm2": 60.36338292717514,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.028302418499518,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        },
+        {
+          "center_xy_mm": [
+            52.99024178310894,
+            38.19667426019914
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.200000002980225,
+              "front_stock_in_10mm_window_mm2": 90.6098792517729,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.857816732558128,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.200000002980225,
+              "front_stock_in_10mm_window_mm2": 91.23911329068295,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102451633499,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.200000002980229,
+              "front_stock_in_10mm_window_mm2": 91.24000000901519,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102451633491,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.200000002980225,
+              "front_stock_in_10mm_window_mm2": 91.24000000901519,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102451633486,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.2090000063180972,
+              "front_stock_in_10mm_window_mm2": 78.15544990668425,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.028302442332315,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        }
+      ],
+      "photo_plane": {
+        "sheet_center_xy_mm": [
+          -4.0,
+          0.0
+        ],
+        "floor_mm": -1.2000000000000002,
+        "top_mm": -0.04000000000000048
+      },
+      "native_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/floral-corners/REVIEW.json",
+        "sha256": "400639b56f4fb1e048ed0e8577bab8fb6156f12f0c5edc792910d36cb2792672",
+        "bytes": 13221
+      },
+      "physical_validation": false,
+      "front_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/native-factory-r01/native/Process-Trial-Editable-UNAPPROVED.3mf",
+        "sha256": "4ee165cb54ed359e184d3d9417fabe4d8bea65368b15dc33d153006a12af11c4",
+        "bytes": 27131277,
+        "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/floral-corners/Front-Existing.3mf",
+        "front_geometry_changed": false
+      },
+      "back_editable_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/floral-corners/Back-Editable.3mf",
+        "sha256": "6e664f0b02d116534f5c1f338e95f40e9b927a00f4716ef8d312766089e3fecb",
+        "bytes": 813975
+      },
+      "back_sliced_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/floral-corners/Back-Sliced.3mf",
+        "sha256": "8fea5aad41789169eccc4787bcca61599c95243a2983a465c3668b7077f9beda",
+        "bytes": 1091430
+      },
+      "answer": "The functional back is not floating: its connected main body carries the retained pegs into stock-backed front blind sockets. Its rear bearing footprint overlaps the unchanged front.",
+      "nominal_bearing_gap_mm": -0.0,
+      "bearing_interpretation": "Near-seat projected overlap, measured from actual source triangles at back bearing Z\u22120.001 and front Z+0.001. This area is not a glue-strength or perfectly coplanar contact-area measurement.",
+      "attachment_interpretation": "Peg slices are present and collision-free inside local front socket regions at all five stated heights. Local front stock within 0.8 mm is positive at each site. This establishes geometry alignment, not measured snap retention force.",
+      "adhesive_limit": "Permanent gluing is the intended assembly. No adhesive solid is represented in the render. The nominal 0.04 mm seat offset must be bridged by the adhesive at Acanthus, Landscape and Cushion; force, bond thickness/strength and print tolerances remain physically untested.",
+      "not_fused_by_design": true,
+      "classification": "NO_DETACHED_FUNCTIONAL_BACK_OR_PEG_FOUND__NOMINAL_ATTACHMENT_ONLY",
+      "connectivity_note": "The complete current back CSG result is one connected manifold component."
+    },
+    {
+      "design_id": "canted-octagon",
+      "front_bindings": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/body/RAW-ONE-MICRON-REGULARIZED-FRONT.npz",
+          "sha256": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 16712987,
+          "actual_container_sha256": "bccbf55a3bdd198d1afb7ae0b11177946ab85818a3ea0449bea044f3058ce307",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/two-local-bedward-closure-trial/output/UR-leaf-ACTUAL-NEW-LOCAL-STOCK-UNAPPROVED.npz",
+          "sha256": "7775922ac53a818091b264cfb83a1b9a7b00dc334d2c942af8a595358586841d",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 108693,
+          "actual_container_sha256": "7775922ac53a818091b264cfb83a1b9a7b00dc334d2c942af8a595358586841d",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/two-local-bedward-closure-trial/output/UL-spray-ACTUAL-NEW-LOCAL-STOCK-UNAPPROVED.npz",
+          "sha256": "9970f68a59edae3ae494f532455c098954ea351ed19ae1e8844e92d2ddea6457",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 268585,
+          "actual_container_sha256": "9970f68a59edae3ae494f532455c098954ea351ed19ae1e8844e92d2ddea6457",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/unjoined-stock-maquette/BOTTOM-volute-ACTUAL-UNJOINED-UNDERLEAF-STOCK.npz",
+          "sha256": "f011e4e0fdabd4671dadc4e98f637ddbc0b029486a3392365413ebcf69662a02",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 327566,
+          "actual_container_sha256": "f011e4e0fdabd4671dadc4e98f637ddbc0b029486a3392365413ebcf69662a02",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-bccbf-grouped-underleaf-preflight-2026-11-30/unjoined-stock-maquette/LR-leaf-ACTUAL-UNJOINED-UNDERLEAF-STOCK.npz",
+          "sha256": "819470871f7b92351806e84972d8e79d2d1bcb4d934125080c32ffdcf2b342fd",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 137873,
+          "actual_container_sha256": "819470871f7b92351806e84972d8e79d2d1bcb4d934125080c32ffdcf2b342fd",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/canted-418c67-one-micron-regularization-proposal-2026-11-30/released-one-candidate/saved-body-guard-stage/output/ACTUAL-CANONICAL-WALL-1.npz",
+          "sha256": "99ba8383881f0162763927ce726178b9a441bbc4fc4fbd158c898b0b8b80c0d6",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 1798,
+          "actual_container_sha256": "99ba8383881f0162763927ce726178b9a441bbc4fc4fbd158c898b0b8b80c0d6",
+          "container_hash_matches_declared": true
+        }
+      ],
+      "back_parts": [
+        {
+          "role": "normal_part",
+          "id": 1,
+          "name": "canted-octagon-Repaired-Slide-In-Back-r04",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/canted-octagon.npz",
+            "sha256": "6f06009484a44615dbeb419833fa3f3811ed3f96af123c46b30ce300830364f6",
+            "bytes": 654927
+          }
+        },
+        {
+          "role": "normal_part",
+          "id": 2,
+          "name": "Canted-Left-Source-Owned-Bed-Foot",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/canted-octagon-part-2.npz",
+            "sha256": "7f61e9617c5e7767c1f240110a3b83abdfc4b949fddfceedf7c11b355b10ddfe",
+            "bytes": 5000
+          }
+        },
+        {
+          "role": "normal_part",
+          "id": 3,
+          "name": "Canted-Right-Source-Owned-Bed-Foot",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/canted-octagon-part-3.npz",
+            "sha256": "bccff53292acbfcd10f6421e50a20a47990d663353fad0bd49e89b3ee8167405",
+            "bytes": 4984
+          }
+        },
+        {
+          "role": "negative_part",
+          "id": 4,
+          "name": "canted-octagon-Plus-X-Entry-Negative",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/canted-octagon-entry-negative.npz",
+            "sha256": "8a76be8a1db4e29c6c9eccab19e991c123ebd25cb4acf1c65655c95b5c956093",
+            "bytes": 502
+          }
+        },
+        {
+          "role": "negative_part",
+          "id": 5,
+          "name": "Canted-South-Right-Local-Moat-Lip-Relief",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/canted-octagon-part-5.npz",
+            "sha256": "97baf74e1aa29bb429e37ea0016613d6e85d2d3e472abb7e0e1eca8739385fab",
+            "bytes": 502
+          }
+        }
+      ],
+      "installed_translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "print_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -3.6
+      ],
+      "connected_back_components": [
+        {
+          "volume_mm3": 2700.8148000909277,
+          "bounds_mm": [
+            -54.11620558318719,
+            -41.642256070795426,
+            -3.6,
+            40.864391304552555,
+            45.250345045200255,
+            4.4
+          ],
+          "triangles": 65022
+        },
+        {
+          "volume_mm3": 6.154120359817957e-21,
+          "bounds_mm": [
+            -21.294811161624207,
+            38.340419659824896,
+            -1.300000002200352,
+            -21.26815358479038,
+            38.350953966379166,
+            -1.3000000000000003
+          ],
+          "triangles": 4
+        },
+        {
+          "volume_mm3": 1.3487826122530673e-21,
+          "bounds_mm": [
+            -1.9443910047411925,
+            43.98110073793279,
+            -1.3000000008171826,
+            -1.9409858464063832,
+            44.00172546465405,
+            -1.3000000000000003
+          ],
+          "triangles": 4
+        }
+      ],
+      "back_total_volume_mm3": 2700.8148000909277,
+      "source_bearing_plane_installed_z_mm": 0.0,
+      "projected_back_bearing_at_z_minus_0p001_vs_front_at_z0p001_overlap_mm2": 219.68797823634085,
+      "snap_count": 3,
+      "snap_sections": [
+        {
+          "center_xy_mm": [
+            -50.51620558318719,
+            4.204884291860215
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.200000002980232,
+              "front_stock_in_10mm_window_mm2": 67.91812782483844,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.768004968932049,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.200000002980232,
+              "front_stock_in_10mm_window_mm2": 77.98953172948038,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.350192058795324,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.200000002980232,
+              "front_stock_in_10mm_window_mm2": 79.62398570243835,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.37210240894054,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.200000002980232,
+              "front_stock_in_10mm_window_mm2": 83.77872376939783,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102408940538,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.208999991416931,
+              "front_stock_in_10mm_window_mm2": 67.22642382484393,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.028302356881852,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        },
+        {
+          "center_xy_mm": [
+            1.6370033127602475,
+            41.45034504520026
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.200000002980236,
+              "front_stock_in_10mm_window_mm2": 54.300814170549245,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.385217645887607,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.200000002980229,
+              "front_stock_in_10mm_window_mm2": 49.51743392997514,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.487062017817735,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.200000002980236,
+              "front_stock_in_10mm_window_mm2": 55.251096952079294,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.17797075456231,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.200000002980234,
+              "front_stock_in_10mm_window_mm2": 85.61387680800172,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102406939085,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.2090000063180915,
+              "front_stock_in_10mm_window_mm2": 83.70249324128648,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.028302398872427,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        },
+        {
+          "center_xy_mm": [
+            8.9021269400564,
+            -37.84225607079543
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.200000002980236,
+              "front_stock_in_10mm_window_mm2": 64.19860340860772,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.656492505511357,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.200000002980236,
+              "front_stock_in_10mm_window_mm2": 59.893672981678016,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.308939724417808,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.200000002980236,
+              "front_stock_in_10mm_window_mm2": 60.90280364562479,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.38149798991682,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.200000002980236,
+              "front_stock_in_10mm_window_mm2": 69.40856865206636,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.028644778467722,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.2090000063180923,
+              "front_stock_in_10mm_window_mm2": 37.692650115836685,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.028302442830819,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        }
+      ],
+      "photo_plane": {
+        "sheet_center_xy_mm": [
+          -4,
+          0
+        ],
+        "floor_mm": -1.1990000000000003,
+        "top_mm": -0.039000000000000146
+      },
+      "native_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/canted-octagon-r04/REVIEW.json",
+        "sha256": "f6cac76a5da506db4becfdd547ae245d1594cbb99effb824c887d7f5844b4627",
+        "bytes": 21716
+      },
+      "physical_validation": false,
+      "front_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/canted-six-normal-compact-editable-reconstruction-2026-12-01/preparation/Exact-Positive-Volumes-Editable-UNAPPROVED.3mf",
+        "sha256": "8adfc51dd753e87d0875708a609cf59e2bb142ce169932bb6a1666f8cc8be7a3",
+        "bytes": 15850831,
+        "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Front-Existing.3mf",
+        "front_geometry_changed": false
+      },
+      "back_editable_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Back-Editable.3mf",
+        "sha256": "d9630cddc2009fb4ff860261f21582161e038e0853f327ed1fdc52145de818bf",
+        "bytes": 991285
+      },
+      "back_sliced_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/canted-octagon/Back-Sliced.3mf",
+        "sha256": "13c882c60614cbd13204519a885f092ac7aba57ada366c7900cb794ecf9d64e8",
+        "bytes": 1151932
+      },
+      "answer": "The functional back is not floating: its connected main body carries the retained pegs into stock-backed front blind sockets. Its rear bearing footprint overlaps the unchanged front.",
+      "nominal_bearing_gap_mm": -0.0,
+      "bearing_interpretation": "Near-seat projected overlap, measured from actual source triangles at back bearing Z\u22120.001 and front Z+0.001. This area is not a glue-strength or perfectly coplanar contact-area measurement.",
+      "attachment_interpretation": "Peg slices are present and collision-free inside local front socket regions at all five stated heights. Local front stock within 0.8 mm is positive at each site. This establishes geometry alignment, not measured snap retention force.",
+      "adhesive_limit": "Permanent gluing is the intended assembly. No adhesive solid is represented in the render. The nominal 0.04 mm seat offset must be bridged by the adhesive at Acanthus, Landscape and Cushion; force, bond thickness/strength and print tolerances remain physically untested.",
+      "not_fused_by_design": true,
+      "classification": "NO_DETACHED_FUNCTIONAL_BACK_OR_PEG_FOUND__NOMINAL_ATTACHMENT_ONLY",
+      "connectivity_note": "All functional carrier and pegs belong to the 2700.8148 mm3 main connected component. Two separate four-triangle CSG remnants are explicitly retained in this audit (6.154e-21 and 1.349e-21 mm3; thickness about 2.2e-9 and 8.2e-10 mm at the existing relief plane). They are not a second back or a disconnected peg. No geometry was deleted or waived as proof of native fidelity."
+    },
+    {
+      "design_id": "segmental-arch",
+      "front_bindings": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Segmental-Arch-Existing-N3-Front-Editable.3mf",
+          "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+          "bytes": 38270454,
+          "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Front-Existing.3mf",
+          "front_geometry_changed": false
+        }
+      ],
+      "back_parts": [
+        {
+          "role": "normal_part",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/segmental-arch.npz",
+            "sha256": "6777ff1fa3bfe5cdc30c890f7b9dabcbfd31169f3e49b34ba22ae308ba6b6c8c",
+            "bytes": 259845
+          }
+        }
+      ],
+      "installed_translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "print_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -3.6
+      ],
+      "connected_back_components": [
+        {
+          "volume_mm3": 2913.064383683808,
+          "bounds_mm": [
+            -41.024899837342424,
+            -45.06256107616214,
+            -3.6,
+            42.119792954702305,
+            50.3,
+            4.4
+          ],
+          "triangles": 31962
+        }
+      ],
+      "back_total_volume_mm3": 2913.064383683808,
+      "source_bearing_plane_installed_z_mm": 0.0,
+      "projected_back_bearing_at_z_minus_0p001_vs_front_at_z0p001_overlap_mm2": 300.78141327297027,
+      "snap_count": 3,
+      "snap_sections": [
+        {
+          "center_xy_mm": [
+            -37.0,
+            -35.0
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.1999999880790675,
+              "front_stock_in_10mm_window_mm2": 61.2131462798884,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.2850464603490295,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 51.302598407046275,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.461102200702882,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.199999988079075,
+              "front_stock_in_10mm_window_mm2": 53.15220483941448,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.461102200702879,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 79.8209946816146,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372092702694133,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.208999991416931,
+              "front_stock_in_10mm_window_mm2": 79.2474430120734,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.028288295396287,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        },
+        {
+          "center_xy_mm": [
+            0.0,
+            46.5
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 15.60138855323408,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.530930034143481,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 5.479979890287421,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.368753189364309,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 5.479979890287439,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.368753189364291,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 13.59495480002132,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.368753189364291,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.208999991416931,
+              "front_stock_in_10mm_window_mm2": 89.67999262481898,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.028295018804728,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        },
+        {
+          "center_xy_mm": [
+            37.0,
+            -35.0
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.1999999880790675,
+              "front_stock_in_10mm_window_mm2": 61.11027095808327,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.2850464603490295,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 51.60930705614544,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.461102200702847,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.199999988079075,
+              "front_stock_in_10mm_window_mm2": 53.45654429423723,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.461102200702847,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 79.52544967924544,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372092702694118,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.208999991416931,
+              "front_stock_in_10mm_window_mm2": 79.92305583226721,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.028288295396301,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        }
+      ],
+      "photo_plane": {
+        "sheet_center_xy_mm": [
+          -0.020479757911111562,
+          -1.4625610761621424
+        ],
+        "floor_mm": -1.1990000000000003,
+        "top_mm": -0.039000000000000146
+      },
+      "native_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/segmental-arch/REVIEW.json",
+        "sha256": "5a8230529675a55f4d33d45018eec6d749831393bffa2f8305514e7c8b6225d6",
+        "bytes": 11478
+      },
+      "physical_validation": false,
+      "front_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Segmental-Arch-Existing-N3-Front-Editable.3mf",
+        "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+        "bytes": 38270454,
+        "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Front-Existing.3mf",
+        "front_geometry_changed": false
+      },
+      "back_editable_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Back-Editable.3mf",
+        "sha256": "3c3e084633b9469282fba14ec73f477b66ab83f8bc52a0ec0232d752eaccf2e8",
+        "bytes": 408970
+      },
+      "back_sliced_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Back-Sliced.3mf",
+        "sha256": "2c737e9d4dfb302db44e24199495487ab19158afd969b2af0c66bcac0e5c6402",
+        "bytes": 651385
+      },
+      "answer": "The functional back is not floating: its connected main body carries the retained pegs into stock-backed front blind sockets. Its rear bearing footprint overlaps the unchanged front.",
+      "nominal_bearing_gap_mm": -0.0,
+      "bearing_interpretation": "Near-seat projected overlap, measured from actual source triangles at back bearing Z\u22120.001 and front Z+0.001. This area is not a glue-strength or perfectly coplanar contact-area measurement.",
+      "attachment_interpretation": "Peg slices are present and collision-free inside local front socket regions at all five stated heights. Local front stock within 0.8 mm is positive at each site. This establishes geometry alignment, not measured snap retention force.",
+      "adhesive_limit": "Permanent gluing is the intended assembly. No adhesive solid is represented in the render. The nominal 0.04 mm seat offset must be bridged by the adhesive at Acanthus, Landscape and Cushion; force, bond thickness/strength and print tolerances remain physically untested.",
+      "not_fused_by_design": true,
+      "classification": "NO_DETACHED_FUNCTIONAL_BACK_OR_PEG_FOUND__NOMINAL_ATTACHMENT_ONLY",
+      "connectivity_note": "The complete current back CSG result is one connected manifold component."
+    },
+    {
+      "design_id": "botanical-garland",
+      "front_bindings": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/botanical0583-plus62fc-one-pure-union-2026-11-30/output/ACTUAL-BOTANICAL-0583-PLUS62FC-FOUR-FINITE-LOWER-JOINS-DIAGNOSTIC.npz",
+          "sha256": "5edb3e46b96c7abd72005929a2bbbdc0fb603a55364142ae5e4ae30b2a2056cc",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 48750499,
+          "actual_container_sha256": "5edb3e46b96c7abd72005929a2bbbdc0fb603a55364142ae5e4ae30b2a2056cc",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-5edb-one-fullnormal-native-2026-11-30/one-local-bud-stock-maquette/output-v02/ACTUAL-BUD-PL-UNDERSIDE-STOCK-UNAPPROVED.npz",
+          "sha256": "49a665e16637a9cf09555ac676b2774f7995b1a213a67477c28d4208844dc06f",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 3596,
+          "actual_container_sha256": "49a665e16637a9cf09555ac676b2774f7995b1a213a67477c28d4208844dc06f",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-5edb-one-fullnormal-native-2026-11-30/one-full-current1401-bank-column-maquette/output/ACTUAL-FULL-CURRENT1401-BANK-COLUMN-UNAPPROVED.npz",
+          "sha256": "2fde7de762d7502dcc80066c83e0391f487e3da318c92490862c6795c6a56966",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 1993,
+          "actual_container_sha256": "2fde7de762d7502dcc80066c83e0391f487e3da318c92490862c6795c6a56966",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-seven-basal-mask-correction-r01-2026-11-30/build-v2/output/ACTUAL-SEVEN-BASAL-PATCHES-SEPARATE-NORMAL-UNAPPROVED.npz",
+          "sha256": "4635d4afc07d67e2f53e6e10b25637bdfbd500bbaa535d05247580c59a8fc0c0",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 39010,
+          "actual_container_sha256": "4635d4afc07d67e2f53e6e10b25637bdfbd500bbaa535d05247580c59a8fc0c0",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/botanical-coherent-wholeform-root-preflight-2026-12-01/STANDALONE-3409-30DEG-BROADER-RIBBON-UNAPPROVED.npz",
+          "sha256": "6e5b142eab5af8a01a3ed182190d83a516416abe08ab0229626f250c0ceb1e41",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 3358,
+          "actual_container_sha256": "6e5b142eab5af8a01a3ed182190d83a516416abe08ab0229626f250c0ceb1e41",
+          "container_hash_matches_declared": true
+        }
+      ],
+      "back_parts": [
+        {
+          "role": "normal_part",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/botanical-garland.npz",
+            "sha256": "d660cbce0ebc724dbfb24e03539125ea65504081df75b79f620a1cd2dc2cd358",
+            "bytes": 627522
+          }
+        }
+      ],
+      "installed_translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "print_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -3.6
+      ],
+      "connected_back_components": [
+        {
+          "volume_mm3": 4585.402640022106,
+          "bounds_mm": [
+            -47.6,
+            -39.7303032221,
+            -3.6,
+            51.949724319161355,
+            43.3402153272,
+            4.4
+          ],
+          "triangles": 86436
+        }
+      ],
+      "back_total_volume_mm3": 4585.402640022106,
+      "source_bearing_plane_installed_z_mm": 0.0,
+      "projected_back_bearing_at_z_minus_0p001_vs_front_at_z0p001_overlap_mm2": 260.75470736047026,
+      "snap_count": 3,
+      "snap_sections": [
+        {
+          "center_xy_mm": [
+            -38.06480449140931,
+            31.537993251402824
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.200000002980232,
+              "front_stock_in_10mm_window_mm2": 78.17888631897453,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.857816717101786,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.200000002980236,
+              "front_stock_in_10mm_window_mm2": 75.1476354605569,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102436177151,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.200000002980238,
+              "front_stock_in_10mm_window_mm2": 85.73733717995464,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102436177123,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.200000002980235,
+              "front_stock_in_10mm_window_mm2": 89.80266591214053,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102436177157,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.2089999914169267,
+              "front_stock_in_10mm_window_mm2": 51.903804497799136,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.028302426364641,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        },
+        {
+          "center_xy_mm": [
+            21.904942083755483,
+            -30.996680358651926
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.1999999949597955,
+              "front_stock_in_10mm_window_mm2": 90.725714294501,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.857816759371806,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.199999999430079,
+              "front_stock_in_10mm_window_mm2": 63.46072141276504,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102489483488,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.200000004864145,
+              "front_stock_in_10mm_window_mm2": 58.37032079581425,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.198202740413835,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.200000011235648,
+              "front_stock_in_10mm_window_mm2": 63.47954514180748,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.481717049600315,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.2090000012965225,
+              "front_stock_in_10mm_window_mm2": 54.74626998272147,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.028302425985597,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        },
+        {
+          "center_xy_mm": [
+            47.407865890457145,
+            -24.68004666066659
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.199999990313504,
+              "front_stock_in_10mm_window_mm2": 49.388520850462655,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.5076669418687985,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.199999993335037,
+              "front_stock_in_10mm_window_mm2": 51.57312700930638,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.772339309265178,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.199999999908453,
+              "front_stock_in_10mm_window_mm2": 68.37980789128463,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.351083815239637,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.199999992810817,
+              "front_stock_in_10mm_window_mm2": 71.06111173701514,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.724026083028102,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.208999999134079,
+              "front_stock_in_10mm_window_mm2": 52.06127282049323,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.019018064809568,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        }
+      ],
+      "photo_plane": {
+        "sheet_center_xy_mm": [
+          -3.9,
+          0
+        ],
+        "floor_mm": -1.1990000000000003,
+        "top_mm": -0.039000000000000146
+      },
+      "native_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/botanical-garland/REVIEW.json",
+        "sha256": "0f13ba3d265eae2b583c3f040de83574f9af43372590dd4de5afc9ebdab31fdd",
+        "bytes": 12056
+      },
+      "physical_validation": false,
+      "front_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/botanical-garland/Front-Editable.3mf",
+        "sha256": "23acd2f4614a4d59015162e666dc12c79f4a37b3261503258e828a33a31e9f42",
+        "bytes": 56612614,
+        "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Front-Existing.3mf",
+        "front_geometry_changed": false
+      },
+      "back_editable_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Back-Editable.3mf",
+        "sha256": "9e007b4f7c76926d95f672ca3ebb47e897e9bf20de16dfca56c64c67b1305d2a",
+        "bytes": 947190
+      },
+      "back_sliced_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/botanical-garland/Back-Sliced.3mf",
+        "sha256": "5119a4439dd36e6aa0e2158b4a46dbbfbc207bf7f57e37944e0f4ae6a9db866c",
+        "bytes": 1197507
+      },
+      "answer": "The functional back is not floating: its connected main body carries the retained pegs into stock-backed front blind sockets. Its rear bearing footprint overlaps the unchanged front.",
+      "nominal_bearing_gap_mm": -0.0,
+      "bearing_interpretation": "Near-seat projected overlap, measured from actual source triangles at back bearing Z\u22120.001 and front Z+0.001. This area is not a glue-strength or perfectly coplanar contact-area measurement.",
+      "attachment_interpretation": "Peg slices are present and collision-free inside local front socket regions at all five stated heights. Local front stock within 0.8 mm is positive at each site. This establishes geometry alignment, not measured snap retention force.",
+      "adhesive_limit": "Permanent gluing is the intended assembly. No adhesive solid is represented in the render. The nominal 0.04 mm seat offset must be bridged by the adhesive at Acanthus, Landscape and Cushion; force, bond thickness/strength and print tolerances remain physically untested.",
+      "not_fused_by_design": true,
+      "classification": "NO_DETACHED_FUNCTIONAL_BACK_OR_PEG_FOUND__NOMINAL_ATTACHMENT_ONLY",
+      "connectivity_note": "The complete current back CSG result is one connected manifold component."
+    },
+    {
+      "design_id": "cushion-cartouche",
+      "front_bindings": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/cushion-cartouche/r64-native-owned-g1-short-foot-r01/one-actual-body-r01/Full-Front-R64-UNAPPROVED.npz",
+          "sha256": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 29070852,
+          "actual_container_sha256": "3616e3bfda6bf87eddf3bb09571684468c9e8afb7a5719900e28474e4a6e9a57",
+          "container_hash_matches_declared": true
+        }
+      ],
+      "back_parts": [
+        {
+          "role": "normal_part",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/cushion-cartouche.npz",
+            "sha256": "63402583b797eb890fa92687f4ab10d69b06e3684c9a50da6b6f31822eb5de6a",
+            "bytes": 549979
+          }
+        }
+      ],
+      "installed_translation_mm": [
+        0.0,
+        0.0,
+        -0.04
+      ],
+      "print_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -3.64
+      ],
+      "connected_back_components": [
+        {
+          "volume_mm3": 4634.864989784694,
+          "bounds_mm": [
+            -47.6,
+            -38.65,
+            -3.64,
+            43.6,
+            45.8,
+            4.36
+          ],
+          "triangles": 79026
+        }
+      ],
+      "back_total_volume_mm3": 4634.864989784694,
+      "source_bearing_plane_installed_z_mm": -0.04,
+      "projected_back_bearing_at_z_minus_0p001_vs_front_at_z0p001_overlap_mm2": 217.5915744525169,
+      "snap_count": 3,
+      "snap_sections": [
+        {
+          "center_xy_mm": [
+            -42.5,
+            -33.0
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 84.18014989869616,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.857816664054209,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 89.7181195233708,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102348963349,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 91.23999996393917,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102348963335,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 91.2399999639392,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102348963352,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.126599997282028,
+              "front_stock_in_10mm_window_mm2": 84.99221861199466,
+              "front_stock_within_0p8mm_of_peg_mm2": 4.879982386311072,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        },
+        {
+          "center_xy_mm": [
+            -2.0,
+            42.0
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 88.4009771290246,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.857816664054205,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 90.31579531146566,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102348963411,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 91.236541072601,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102348963367,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 91.2399999639392,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.37210234896337,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.126599997282028,
+              "front_stock_in_10mm_window_mm2": 89.20292970742331,
+              "front_stock_within_0p8mm_of_peg_mm2": 4.879982386311065,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        },
+        {
+          "center_xy_mm": [
+            37.0,
+            -31.0
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 60.65606027947072,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.85781666405423,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 69.3579194341913,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102348963356,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 82.65785038239824,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102348963335,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 91.2399999639392,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102348963367,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.126599997282028,
+              "front_stock_in_10mm_window_mm2": 66.38460292470833,
+              "front_stock_within_0p8mm_of_peg_mm2": 4.879982386311072,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        }
+      ],
+      "photo_plane": {
+        "sheet_center_xy_mm": [
+          -4.0,
+          0.0
+        ],
+        "floor_mm": -1.1990000000000003,
+        "top_mm": -0.039000000000000146
+      },
+      "native_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/cushion-cartouche/REVIEW.json",
+        "sha256": "7481681782ddebeab59cdf82c2c9f6f03606cab7087f73579b953df9c354e394",
+        "bytes": 11499
+      },
+      "physical_validation": false,
+      "front_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Cushion-Cartouche-Existing-Front-Editable.3mf",
+        "sha256": "7d57264f793e06aa76461909717edc2eb624cdf956243354455f80eb83d7c17a",
+        "bytes": 44956593,
+        "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/cushion-cartouche/Front-Existing.3mf",
+        "front_geometry_changed": false
+      },
+      "back_editable_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/cushion-cartouche/Back-Editable.3mf",
+        "sha256": "1c52570cacf81f5a4bc0c846d51535c56873031f35666e2ad67352871436826c",
+        "bytes": 806996
+      },
+      "back_sliced_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/cushion-cartouche/Back-Sliced.3mf",
+        "sha256": "65cda160d7a9c96f9c691c4334cc73e3cf22ad3d7cb6fca3497d80f8421e0b43",
+        "bytes": 1105970
+      },
+      "answer": "The functional back is not floating: its connected main body carries the retained pegs into stock-backed front blind sockets. Its rear bearing footprint overlaps the unchanged front.",
+      "nominal_bearing_gap_mm": 0.04,
+      "bearing_interpretation": "Near-seat projected overlap, measured from actual source triangles at back bearing Z\u22120.001 and front Z+0.001. This area is not a glue-strength or perfectly coplanar contact-area measurement.",
+      "attachment_interpretation": "Peg slices are present and collision-free inside local front socket regions at all five stated heights. Local front stock within 0.8 mm is positive at each site. This establishes geometry alignment, not measured snap retention force.",
+      "adhesive_limit": "Permanent gluing is the intended assembly. No adhesive solid is represented in the render. The nominal 0.04 mm seat offset must be bridged by the adhesive at Acanthus, Landscape and Cushion; force, bond thickness/strength and print tolerances remain physically untested.",
+      "not_fused_by_design": true,
+      "classification": "NO_DETACHED_FUNCTIONAL_BACK_OR_PEG_FOUND__NOMINAL_ATTACHMENT_ONLY",
+      "connectivity_note": "The complete current back CSG result is one connected manifold component."
+    },
+    {
+      "design_id": "portrait-oval",
+      "front_bindings": [
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-whole-annular-course-r04-2026-12-01/body-output/PORTRAIT-WHOLE-ANNULAR-COURSE-R04-UNQUALIFIED.npz",
+          "sha256": "cfd2d050941f0a7cec2e6827da7cdad9bd7d18a613ee97ada63479b5c1ef5ee0",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 34220709,
+          "actual_container_sha256": "cfd2d050941f0a7cec2e6827da7cdad9bd7d18a613ee97ada63479b5c1ef5ee0",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1877-CONE-ALL-RAW-MESH.npz",
+          "sha256": "5eeea3cb4d9ed54966c81d0ff7d8aca347a99cd9634068f03a9009b5c497c930",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 11606,
+          "actual_container_sha256": "5eeea3cb4d9ed54966c81d0ff7d8aca347a99cd9634068f03a9009b5c497c930",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1877-ROOT-COLUMNS-ALL-RAW-MESH.npz",
+          "sha256": "18e795ba6e342304e010de5c4644ae4cbfaac377fdecff3b2a239ad498b383e6",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 2846,
+          "actual_container_sha256": "18e795ba6e342304e010de5c4644ae4cbfaac377fdecff3b2a239ad498b383e6",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1878-CONE-ALL-RAW-MESH.npz",
+          "sha256": "f70664817101c972416b92cc9c1482dd7127a5ffe6dc44d6497f631117be3510",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 10154,
+          "actual_container_sha256": "f70664817101c972416b92cc9c1482dd7127a5ffe6dc44d6497f631117be3510",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1878-ROOT-COLUMNS-ALL-RAW-MESH.npz",
+          "sha256": "129826a2c53d8edb11393698bc832412a934b3cb73db359d6767c8a3594ef40a",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 2696,
+          "actual_container_sha256": "129826a2c53d8edb11393698bc832412a934b3cb73db359d6767c8a3594ef40a",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1879-CONE-ALL-RAW-MESH.npz",
+          "sha256": "420b0f39b82878c2965f0604e3c047afe03109a118197034949034b75f8d2aef",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 9091,
+          "actual_container_sha256": "420b0f39b82878c2965f0604e3c047afe03109a118197034949034b75f8d2aef",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1879-ROOT-COLUMNS-ALL-RAW-MESH.npz",
+          "sha256": "3ddd1f9f8515ce41e838d3f01648098b5f4c2553218028308f886196268405e5",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 2692,
+          "actual_container_sha256": "3ddd1f9f8515ce41e838d3f01648098b5f4c2553218028308f886196268405e5",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1882-CONE-ALL-RAW-MESH.npz",
+          "sha256": "bb0eaa8fb21b43897f9c16b774ec6fa0e51990beac73b54c1493a751df2111f1",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 12268,
+          "actual_container_sha256": "bb0eaa8fb21b43897f9c16b774ec6fa0e51990beac73b54c1493a751df2111f1",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/portrait72eaaf-narrow-own-return-route-screen-2026-11-30/one-actual-stock-from-saved-original-fields/output/FAMILY1882-ROOT-COLUMNS-ALL-RAW-MESH.npz",
+          "sha256": "847e7b3a7a1f4b55ee9752a26500d6cd263e07a51ba0f77fb4ed49684fc9a409",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 2856,
+          "actual_container_sha256": "847e7b3a7a1f4b55ee9752a26500d6cd263e07a51ba0f77fb4ed49684fc9a409",
+          "container_hash_matches_declared": true
+        },
+        {
+          "path": "/Users/os/repos/baroque-instax-frames/quality/portrait-five-A-exact-shadow-skin-r06-2026-12-01/FIVE-A-CONTINUOUS-UNDERSIDE-SKIN-R06-UNQUALIFIED.npz",
+          "sha256": "c651c7a7f1475531f9fb0ce80b5738e161cc2562a5dc32c4219cca4b4ed22f80",
+          "exists": true,
+          "is_symlink": false,
+          "bytes": 33976,
+          "actual_container_sha256": "c651c7a7f1475531f9fb0ce80b5738e161cc2562a5dc32c4219cca4b4ed22f80",
+          "container_hash_matches_declared": true
+        }
+      ],
+      "back_parts": [
+        {
+          "role": "normal_part",
+          "source": {
+            "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/portrait-oval.npz",
+            "sha256": "4f432403edb812e5469286bd59ad71e5dda3147d60eb7667aae645d2801634c6",
+            "bytes": 556590
+          }
+        }
+      ],
+      "installed_translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "print_to_installed_translation_mm": [
+        0.0,
+        0.0,
+        -3.6
+      ],
+      "connected_back_components": [
+        {
+          "volume_mm3": 4415.815447307093,
+          "bounds_mm": [
+            -43.8880051994462,
+            -47.6,
+            -3.6,
+            41.30748525402419,
+            53.27527141531549,
+            4.4
+          ],
+          "triangles": 75708
+        }
+      ],
+      "back_total_volume_mm3": 4415.815447307093,
+      "source_bearing_plane_installed_z_mm": 0.0,
+      "projected_back_bearing_at_z_minus_0p001_vs_front_at_z0p001_overlap_mm2": 320.7385048498377,
+      "snap_count": 3,
+      "snap_sections": [
+        {
+          "center_xy_mm": [
+            -40.0880051994462,
+            -0.9071653426627675
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.200000002980232,
+              "front_stock_in_10mm_window_mm2": 90.72571426114865,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.857816679691364,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.200000002980232,
+              "front_stock_in_10mm_window_mm2": 91.23999998182059,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102400363291,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.200000002980232,
+              "front_stock_in_10mm_window_mm2": 91.23999998182059,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102400363291,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.200000002980232,
+              "front_stock_in_10mm_window_mm2": 91.12717164612407,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102400363291,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.2090000063180923,
+              "front_stock_in_10mm_window_mm2": 67.06687077741763,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.02830238991098,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        },
+        {
+          "center_xy_mm": [
+            -4.437581263600452,
+            49.47527141531549
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.1999999880790675,
+              "front_stock_in_10mm_window_mm2": 70.29568741720655,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.138774609999842,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.199999988079071,
+              "front_stock_in_10mm_window_mm2": 74.46390332417039,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.758304770885985,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.1999999880790675,
+              "front_stock_in_10mm_window_mm2": 80.73905656636965,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.104274066525072,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.1999999880790675,
+              "front_stock_in_10mm_window_mm2": 89.59716455556554,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102407225725,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.2089999914169316,
+              "front_stock_in_10mm_window_mm2": 80.47677361692863,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.028302433176023,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        },
+        {
+          "center_xy_mm": [
+            31.49578254475202,
+            -29.91952358812777
+          ],
+          "sections": [
+            {
+              "z_mm": 0.2,
+              "back_peg_area_mm2": 4.200000002980229,
+              "front_stock_in_10mm_window_mm2": 86.61922870853823,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.857816689865167,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 0.5,
+              "back_peg_area_mm2": 4.200000002980227,
+              "front_stock_in_10mm_window_mm2": 89.40673178941333,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102408940528,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 1.0,
+              "back_peg_area_mm2": 4.200000002980229,
+              "front_stock_in_10mm_window_mm2": 90.82990904913653,
+              "front_stock_within_0p8mm_of_peg_mm2": 8.372102408940513,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 2.0,
+              "back_peg_area_mm2": 4.200000002980236,
+              "front_stock_in_10mm_window_mm2": 78.48848118610725,
+              "front_stock_within_0p8mm_of_peg_mm2": 7.806721566959737,
+              "peg_front_interference_area_mm2": 0.0
+            },
+            {
+              "z_mm": 4.25,
+              "back_peg_area_mm2": 3.209000006318094,
+              "front_stock_in_10mm_window_mm2": 77.61626451021594,
+              "front_stock_within_0p8mm_of_peg_mm2": 5.0283024207011735,
+              "peg_front_interference_area_mm2": 0.0
+            }
+          ]
+        }
+      ],
+      "photo_plane": {
+        "sheet_center_xy_mm": [
+          0,
+          -4
+        ],
+        "floor_mm": -1.1990000000000003,
+        "top_mm": -0.039000000000000146
+      },
+      "native_review": {
+        "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/native-review/portrait-oval/REVIEW.json",
+        "sha256": "4b55151b671b833f906d1478bbb6fa59abca3fddec9b6f7d23e889406cfcf948",
+        "bytes": 12728
+      },
+      "physical_validation": false,
+      "front_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/current/portrait-oval/Portrait-R06-Ten-Normal-FVSoff-Editable-UNAPPROVED.3mf",
+        "sha256": "24c1e44da43c6cb782134a977efa4c4a8c1eef9639df62a3538e0a16a8988baf",
+        "bytes": 34970348,
+        "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/portrait-oval/Front-Existing.3mf",
+        "front_geometry_changed": false
+      },
+      "back_editable_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/portrait-oval/Back-Editable.3mf",
+        "sha256": "872d196683c92c0ef0e95741a4f522b7dcbe6b74dbea3db00bb63f8c52fccd90",
+        "bytes": 838443
+      },
+      "back_sliced_binding": {
+        "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/portrait-oval/Back-Sliced.3mf",
+        "sha256": "a6596edeb324315dd95af186d0affd0b1080ef11fdcb4e64745d4ff672e4bb5e",
+        "bytes": 1098960
+      },
+      "answer": "The functional back is not floating: its connected main body carries the retained pegs into stock-backed front blind sockets. Its rear bearing footprint overlaps the unchanged front.",
+      "nominal_bearing_gap_mm": -0.0,
+      "bearing_interpretation": "Near-seat projected overlap, measured from actual source triangles at back bearing Z\u22120.001 and front Z+0.001. This area is not a glue-strength or perfectly coplanar contact-area measurement.",
+      "attachment_interpretation": "Peg slices are present and collision-free inside local front socket regions at all five stated heights. Local front stock within 0.8 mm is positive at each site. This establishes geometry alignment, not measured snap retention force.",
+      "adhesive_limit": "Permanent gluing is the intended assembly. No adhesive solid is represented in the render. The nominal 0.04 mm seat offset must be bridged by the adhesive at Acanthus, Landscape and Cushion; force, bond thickness/strength and print tolerances remain physically untested.",
+      "not_fused_by_design": true,
+      "classification": "NO_DETACHED_FUNCTIONAL_BACK_OR_PEG_FOUND__NOMINAL_ATTACHMENT_ONLY",
+      "connectivity_note": "The complete current back CSG result is one connected manifold component."
+    }
+  ],
+  "utc": "2026-12-03T10:11:54.935752+00:00",
+  "reviewer": "/root/release_preset_audit",
+  "scope": "Eight exact frozen fronts and repaired backs, with all current back positive and negative parts and declared installed poses. Source geometry sections/connectivity and binding verification, not physical acceptance.",
+  "summary": {
+    "designs": 8,
+    "functionally_connected_backs": 8,
+    "back_bodies_with_exactly_one_component": 7,
+    "canted_CSG_four_triangle_degenerate_remnants_disclosed": 2,
+    "retained_peg_sites_checked": 23,
+    "actual_section_heights_mm": [
+      0.2,
+      0.5,
+      1.0,
+      2.0,
+      4.25
+    ],
+    "actual_retained_peg_front_interference_at_checked_sections_mm2": 0,
+    "bearing_projection_overlap_range_mm2": [
+      75.73499965421875,
+      351.79280655534535
+    ],
+    "deliberate_film_channel": "Photo slab sits approximately Z\u22121.199..\u22120.039 mm (Floral \u22121.20..\u22120.04); this is the opening between holder floor and front, not an exploded back pose. Pegs rise to approximately Z4.4 mm (4.36 for \u22120.04 shifted backs) into blind sockets.",
+    "three_nominal_0p04mm_adhesive_seats": [
+      "acanthus-gallery",
+      "landscape-oval",
+      "cushion-cartouche"
+    ]
+  },
+  "presentation_source": {
+    "path": "/Users/os/repos/baroque-instax-frames/source/frame_release_presentation.py",
+    "sha256": "8bb8a1e04165f1f7f7f599cad3b808c8d1831d5722d9fe1aa370fea646fd0743",
+    "bytes": 14522
+  },
+  "presentation_observation": "Current scene() adds the exact per-design source_to_installed_translation_mm to every positive/negative back source. It does not explode or visually detach the back. The neutral/light rear, lack of a rendered adhesive seam and exposed photo channel can give an apparent gap; a specific user screenshot is not bound by this source-only audit.",
+  "limits": [
+    "No new geometry, native slices, media, print, or publication actions.",
+    "These are local horizontal sections plus complete back connectivity and exact existing native pose bindings; not a fresh exhaustive full 3D assembly collision or closed-roof qualification. Reuse exact existing pair evidence only within its recorded scope.",
+    "Actual glue strength, snap force/fatigue, tolerances and insertion/removal need physical verification.",
+    "No new historical/sculptural approval inferred.",
+    "No actual-mesh defect requiring a new oblique defect witness was found; the exact numerical section witnesses are retained per design."
+  ],
+  "geometry_changes": 0,
+  "printing_actions": 0,
+  "new_spending": 0,
+  "storage": {
+    "before_allocated_bytes": 2234925056,
+    "reserved_bytes": 10485760,
+    "hard_limit_bytes": 2500000000,
+    "audit_output_budget_bytes": 10485760
+  },
+  "replay_note": "The read-only producer recreates raw BACK-ASSEMBLY-MEASUREMENTS.json, not this completed interpretation. The only post-run producer change was its output filename to preserve this independent record."
+}

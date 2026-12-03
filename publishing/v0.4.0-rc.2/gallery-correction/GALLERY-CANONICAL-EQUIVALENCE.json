@@ -1,0 +1,309 @@
+{
+  "scope": "All40 independently reviewed images,2collectionviews and8bindingrecords map byte-for-byte to permanent canonical files; preview duplicates need not be published.",
+  "review": {
+    "path": "publishing/v0.4.0-rc.2/gallery-correction/VISUAL-REVIEW.json",
+    "sha256": "0ad72d1ae6f39108254701d1efbbdc8240c7ae4291bdfa44c2d5a84b831b9f5b"
+  },
+  "rows": [
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/acanthus-gallery-front.png",
+      "canonical_path": "renders/presentation/acanthus-gallery-front.png",
+      "sha256": "ae70c67f7e8c7c3f7a8efffa37052ed3f73799ae5234d241707d61a25bddc625",
+      "bytes": 413386
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/acanthus-gallery-angle.png",
+      "canonical_path": "renders/presentation/acanthus-gallery-angle.png",
+      "sha256": "b1d7ac1538c4a442cd6c91d6945cd793187a53aae73ccf66cde926962262434d",
+      "bytes": 229382
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/acanthus-gallery-back.png",
+      "canonical_path": "renders/presentation/acanthus-gallery-back.png",
+      "sha256": "d16d2e6c78faa10390d22deaadabe3b78d21d220d6489eb991ab874a34bfb011",
+      "bytes": 6727
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/acanthus-gallery-fit.png",
+      "canonical_path": "renders/presentation/acanthus-gallery-fit.png",
+      "sha256": "9007c1ca9d4e55fbfb0af01549eda989c539c0a4b29b57d7440253e8898dfc04",
+      "bytes": 22189
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/acanthus-gallery-overview.png",
+      "canonical_path": "renders/presentation/acanthus-gallery-overview.png",
+      "sha256": "3012299958f9d59cbaa2ab9d0279ed3ff278ef4ad38c8d163cf484f662c8f2fa",
+      "bytes": 401573
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/botanical-garland-front.png",
+      "canonical_path": "renders/presentation/botanical-garland-front.png",
+      "sha256": "38bf83d834e8fbdb556f37027370bc4436433069414d7bbf80ce852df797cc8b",
+      "bytes": 445280
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/botanical-garland-angle.png",
+      "canonical_path": "renders/presentation/botanical-garland-angle.png",
+      "sha256": "dc7bed14f13ae2afe217be40a5294725b50c61d02bf947044c25116e2adc7b2f",
+      "bytes": 234189
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/botanical-garland-back.png",
+      "canonical_path": "renders/presentation/botanical-garland-back.png",
+      "sha256": "809b5eaacbb55072626afdb3d638e36c374e8547d675066052b492e8c7e9caee",
+      "bytes": 6592
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/botanical-garland-fit.png",
+      "canonical_path": "renders/presentation/botanical-garland-fit.png",
+      "sha256": "dce7922b880cc6ad9e3fb6df6c5829f7b101fedf05c8882f7e64877046fb3573",
+      "bytes": 21223
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/botanical-garland-overview.png",
+      "canonical_path": "renders/presentation/botanical-garland-overview.png",
+      "sha256": "fc3424807cf4f43ecf007821eea1fa60100b6a2ba772865c30345111e965a28d",
+      "bytes": 437058
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/canted-octagon-front.png",
+      "canonical_path": "renders/presentation/canted-octagon-front.png",
+      "sha256": "2fb535483937c895be257e65c8575d5c73214216ff62245a72be3c21885fb578",
+      "bytes": 340267
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/canted-octagon-angle.png",
+      "canonical_path": "renders/presentation/canted-octagon-angle.png",
+      "sha256": "a821bb28cfaf11dd94ced5f81d78daf9de54ef8debfbd308f00bf6ed48976007",
+      "bytes": 179323
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/canted-octagon-back.png",
+      "canonical_path": "renders/presentation/canted-octagon-back.png",
+      "sha256": "21ce3245f431e757e1a75547011ec7064b0a0e246f2aad3303d8b822174872ec",
+      "bytes": 10802
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/canted-octagon-fit.png",
+      "canonical_path": "renders/presentation/canted-octagon-fit.png",
+      "sha256": "624b0738302f246edc17a59efd9bfebb732738374cb22491880f77655796ab21",
+      "bytes": 22563
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/canted-octagon-overview.png",
+      "canonical_path": "renders/presentation/canted-octagon-overview.png",
+      "sha256": "49f7cb654b4c91fcb7ab9fd4137e7edba36c19133ba0a61778d50434ff58119b",
+      "bytes": 330566
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/cushion-cartouche-front.png",
+      "canonical_path": "renders/presentation/cushion-cartouche-front.png",
+      "sha256": "cda151af091cacad8be56194ef623a66822bbcf748932056f19cd347479c905e",
+      "bytes": 626873
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/cushion-cartouche-angle.png",
+      "canonical_path": "renders/presentation/cushion-cartouche-angle.png",
+      "sha256": "8ae304dd221139d59503579f54d4ccfcd79480e8f33e5a31cde996d85e105695",
+      "bytes": 317754
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/cushion-cartouche-back.png",
+      "canonical_path": "renders/presentation/cushion-cartouche-back.png",
+      "sha256": "508c7c90484af3fae6d5ddd3f5a281ebccf5eeb43b7f6b0ec32c1c788f363d0d",
+      "bytes": 6218
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/cushion-cartouche-fit.png",
+      "canonical_path": "renders/presentation/cushion-cartouche-fit.png",
+      "sha256": "2b2b5cecae035d0b4f9f1c6f16ea79370a2b251f9e9ac88507e2920a128129dd",
+      "bytes": 18065
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/cushion-cartouche-overview.png",
+      "canonical_path": "renders/presentation/cushion-cartouche-overview.png",
+      "sha256": "24354baafc195cfc5cd893fd6c3eda5ad8df946e5e7d6a4d119193a9bd7f4990",
+      "bytes": 602852
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/floral-corners-front.png",
+      "canonical_path": "renders/presentation/floral-corners-front.png",
+      "sha256": "4a03919865c6bd202a7c35eb5f7ac3b431092d97c0b9fa5aca43f599a8d201e5",
+      "bytes": 615577
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/floral-corners-angle.png",
+      "canonical_path": "renders/presentation/floral-corners-angle.png",
+      "sha256": "a78da5e460f1c0be61b48ad6071620fd52e32b7c17fb27113fd8356c838ca3d0",
+      "bytes": 354965
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/floral-corners-back.png",
+      "canonical_path": "renders/presentation/floral-corners-back.png",
+      "sha256": "e45ae57985b4a2fdfbc0b61fb59a4c5871b59f9696942189af0d10484ab11957",
+      "bytes": 6516
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/floral-corners-fit.png",
+      "canonical_path": "renders/presentation/floral-corners-fit.png",
+      "sha256": "6091f755dce248cd5b350ab3700c826be858913ac0d0cffe16b04c966044d6f0",
+      "bytes": 31894
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/floral-corners-overview.png",
+      "canonical_path": "renders/presentation/floral-corners-overview.png",
+      "sha256": "6e6eb25561c71fe028b182370f997abcd3822dcaf7fb890ea70834a6af866b2c",
+      "bytes": 601618
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/landscape-oval-front.png",
+      "canonical_path": "renders/presentation/landscape-oval-front.png",
+      "sha256": "ee2254dc730895bb04aba8538744183e8d5489f0e4dcaf87f27f6be4d4858ac2",
+      "bytes": 595205
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/landscape-oval-angle.png",
+      "canonical_path": "renders/presentation/landscape-oval-angle.png",
+      "sha256": "aad8081fba100c6773a3499ca4c3929e38fc0646b842c7e63302a8a5f09df37f",
+      "bytes": 318984
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/landscape-oval-back.png",
+      "canonical_path": "renders/presentation/landscape-oval-back.png",
+      "sha256": "c529d8d178e9865712ede63d109a6447a0d2f9653f67228a1394c70cf4d04df0",
+      "bytes": 7167
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/landscape-oval-fit.png",
+      "canonical_path": "renders/presentation/landscape-oval-fit.png",
+      "sha256": "16002a90ecbcd0994a8aa88c05b140c119d31d854df1067b22cbe94f04117c64",
+      "bytes": 22719
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/landscape-oval-overview.png",
+      "canonical_path": "renders/presentation/landscape-oval-overview.png",
+      "sha256": "55929f01aa109287c050c18c5b54641f7ac892a584432af356645b83c6c8c0bd",
+      "bytes": 584211
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/portrait-oval-front.png",
+      "canonical_path": "renders/presentation/portrait-oval-front.png",
+      "sha256": "e92614ed5aff2c3cd462fbdcb448164468abf2b08bc8565e46e5c4b272e5b658",
+      "bytes": 544590
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/portrait-oval-angle.png",
+      "canonical_path": "renders/presentation/portrait-oval-angle.png",
+      "sha256": "6cba9a4444babbaef235e7aca2324b59455621197b3f7f8991f6334ad852465d",
+      "bytes": 280870
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/portrait-oval-back.png",
+      "canonical_path": "renders/presentation/portrait-oval-back.png",
+      "sha256": "0a7bdabc7d96af1bd7fe0eee098a374131f5024315cf766a8c96e8d70bfe66bf",
+      "bytes": 6959
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/portrait-oval-fit.png",
+      "canonical_path": "renders/presentation/portrait-oval-fit.png",
+      "sha256": "8ca05d2e1e4f34e52969f96776744327b528d881fdbd366869b8fa874c556b57",
+      "bytes": 23012
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/portrait-oval-overview.png",
+      "canonical_path": "renders/presentation/portrait-oval-overview.png",
+      "sha256": "12f0452767292024e9835c1a4535a367518d0d8d68372507a17fdc7f8b386e66",
+      "bytes": 528144
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/segmental-arch-front.png",
+      "canonical_path": "renders/presentation/segmental-arch-front.png",
+      "sha256": "792501a903ba3039ad1840ef1e41b42dd6727ef44a029c198620b1a9e09b393d",
+      "bytes": 482005
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/segmental-arch-angle.png",
+      "canonical_path": "renders/presentation/segmental-arch-angle.png",
+      "sha256": "b6498d6a969dc3a156b84f89585fa07e19ff4962e9ad26b696c3c93ce2c943f4",
+      "bytes": 264071
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/segmental-arch-back.png",
+      "canonical_path": "renders/presentation/segmental-arch-back.png",
+      "sha256": "fcfbcfcdc1af72bbcbf7f180898d7a03aa2e88f85ef12f08eec27800cd167170",
+      "bytes": 6908
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/segmental-arch-fit.png",
+      "canonical_path": "renders/presentation/segmental-arch-fit.png",
+      "sha256": "6000249445087115e861ac18fe041ab4e4048d649457822431af2ec8e16be311",
+      "bytes": 21783
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/segmental-arch-overview.png",
+      "canonical_path": "renders/presentation/segmental-arch-overview.png",
+      "sha256": "2ea245f9104a9bbaa911dae37a78208b49976266d7f34a9b71ce03c1b997e47d",
+      "bytes": 471662
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/Eight-frames-current.png",
+      "canonical_path": "renders/Eight-frames-current.png",
+      "sha256": "f2826e8898eb97fc84e1910026bd6ed16c4db1142fedc33fc7c5b99a28c64a96",
+      "bytes": 1814723
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/Eight-frames-rear-film-fit.png",
+      "canonical_path": "renders/Eight-frames-rear-film-fit.png",
+      "sha256": "83c06599cd3bbae7a220d24a517ac43a43b7dadb9fd16bd444daf64911226c78",
+      "bytes": 681917
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/acanthus-gallery-bindings.json",
+      "canonical_path": "renders/presentation/acanthus-gallery-bindings.json",
+      "sha256": "920e89b569b592ac88ed7d0c9f9dacaabd1836c4dd2f50fad5588321207065e2",
+      "bytes": 12096
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/botanical-garland-bindings.json",
+      "canonical_path": "renders/presentation/botanical-garland-bindings.json",
+      "sha256": "c7a5891b08b36f7a4bdfb331ee1624a4c28de8fad3ba51ac0080316dbc630c96",
+      "bytes": 14500
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/canted-octagon-bindings.json",
+      "canonical_path": "renders/presentation/canted-octagon-bindings.json",
+      "sha256": "f12334491b6fa050d342b13ed52dfd84b10a24c812099119647b7ea4359b537a",
+      "bytes": 15995
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/cushion-cartouche-bindings.json",
+      "canonical_path": "renders/presentation/cushion-cartouche-bindings.json",
+      "sha256": "f80cbdbd2a71180c52528da01a1fb91af6de84ebc0f1047f12843e8dcd7a176c",
+      "bytes": 12068
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/floral-corners-bindings.json",
+      "canonical_path": "renders/presentation/floral-corners-bindings.json",
+      "sha256": "7d009d615e6456a08b24abb24ba47e55c19ceba813d7f894e7371046dca49a74",
+      "bytes": 12045
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/landscape-oval-bindings.json",
+      "canonical_path": "renders/presentation/landscape-oval-bindings.json",
+      "sha256": "11367a9dab6e21b3de807734f64574d26ca181fe6143633f6767a2f5154a591e",
+      "bytes": 12126
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/portrait-oval-bindings.json",
+      "canonical_path": "renders/presentation/portrait-oval-bindings.json",
+      "sha256": "aca5830e0951556f481cc2c8b530cd59f360693145d95a24d6eeaf2e7c33f740",
+      "bytes": 16894
+    },
+    {
+      "reviewed_path": "publishing/v0.4.0-rc.2/gallery-correction/previews/segmental-arch-bindings.json",
+      "canonical_path": "renders/presentation/segmental-arch-bindings.json",
+      "sha256": "12bafaff49e509cc550fc89c36b686bd503e93399fa16aab4131280985459f23",
+      "bytes": 12398
+    }
+  ]
+}

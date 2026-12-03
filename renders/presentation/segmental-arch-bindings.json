@@ -97,10 +97,7 @@
   },
   "views": [
     {
-      "view": "front",
-      "path": "renders/presentation/segmental-arch-front.png",
-      "sha256": "792501a903ba3039ad1840ef1e41b42dd6727ef44a029c198620b1a9e09b393d",
-      "camera": [
+      "camera_matrix": [
         [
           1.0,
           -6.123233995736766e-17,
@@ -116,13 +113,40 @@
           6.123233995736766e-17,
           1.0
         ]
-      ]
+      ],
+      "elev": 90,
+      "azim": -90,
+      "roll": 0,
+      "perspective_distance_mm": null,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -62.5,
+          -62.5294685
+        ],
+        [
+          62.5,
+          62.5294685
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "view": "front",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/segmental-arch-front.png",
+      "sha256": "792501a903ba3039ad1840ef1e41b42dd6727ef44a029c198620b1a9e09b393d",
+      "scene_role": "actual assembled pair and registered photo"
     },
     {
-      "view": "angle",
-      "path": "renders/presentation/segmental-arch-angle.png",
-      "sha256": "74c3349230dc9fed02fd2aa4b489c2c5d8b2ddee9823d0fd2acad0272906dfcf",
-      "camera": [
+      "camera_matrix": [
         [
           0.49999999999999994,
           -3.0616169978683824e-17,
@@ -138,35 +162,89 @@
           5.3028761936245346e-17,
           0.49999999999999994
         ]
-      ]
+      ],
+      "elev": 30,
+      "azim": 0,
+      "roll": 90,
+      "perspective_distance_mm": 220,
+      "limits_mm": [
+        [
+          -95,
+          -95
+        ],
+        [
+          95,
+          95
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -31.39582451048713,
+          -78.39006512893093
+        ],
+        [
+          38.771357261872524,
+          68.89483895669196
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "view": "angle",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/segmental-arch-angle.png",
+      "sha256": "b6498d6a969dc3a156b84f89585fa07e19ff4962e9ad26b696c3c93ce2c943f4",
+      "scene_role": "actual assembled pair and registered photo"
     },
     {
+      "camera_matrix": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ],
+      "elev": -90,
+      "azim": 90,
+      "roll": 0,
+      "perspective_distance_mm": null,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -42.119792954702305,
+          -45.06256107616214
+        ],
+        [
+          41.024899837342424,
+          50.3
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
       "view": "back",
-      "path": "renders/presentation/segmental-arch-back.png",
-      "sha256": "0600c41073e8a52436ab7fb9256243e05d8925fbf533b39badfe9dcd37cc59b0",
-      "camera": [
-        [
-          -1.0,
-          6.123233995736766e-17,
-          3.749399456654644e-33
-        ],
-        [
-          6.123233995736766e-17,
-          1.0,
-          6.123233995736766e-17
-        ],
-        [
-          0.0,
-          6.123233995736766e-17,
-          -1.0
-        ]
-      ]
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/segmental-arch-back.png",
+      "sha256": "fcfbcfcdc1af72bbcbf7f180898d7a03aa2e88f85ef12f08eec27800cd167170",
+      "scene_role": "back component with installed magnets only"
     },
     {
-      "view": "fit",
-      "path": "renders/presentation/segmental-arch-fit.png",
-      "sha256": "f738d06dd281c39fd567bf0e289cf3495d61052c7b954ac99e8e0ffb3620c75e",
-      "camera": [
+      "camera_matrix": [
         [
           -1.0,
           6.123233995736766e-17,
@@ -182,9 +260,202 @@
           6.123233995736766e-17,
           -1.0
         ]
-      ]
+      ],
+      "elev": -90,
+      "azim": 90,
+      "roll": 0,
+      "perspective_distance_mm": null,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -62.5,
+          -62.5294685
+        ],
+        [
+          62.5,
+          62.5294685
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "technical_overlay": {
+        "carrier_edges": "Literal coplanar underside boundary, resolved actual back",
+        "film_outline": "54 x 86 mm registered whole film; dashed red overlay",
+        "entry_side_front_view": "bottom",
+        "overlay_is_not_printed": true
+      },
+      "view": "fit",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/segmental-arch-fit.png",
+      "sha256": "6000249445087115e861ac18fe041ab4e4048d649457822431af2ec8e16be311",
+      "scene_role": "actual assembled pair and registered photo",
+      "diagram_finish": "Uniform actual-front silhouette and literal depth-tested back/photo, original technical palette",
+      "finish_producer_sha256": "53028fd70247e4fdbd1c40619cfb61b82394ccb563a4124b1c39ba991b62e8d5",
+      "previous_binding_sha256": "cec780575139c72cc6d85ac54db52c90ddae3525962aa02c7246b51fca8f8923",
+      "front_projection": {
+        "camera_matrix": [
+          [
+            -1.0,
+            6.123233995736766e-17,
+            3.749399456654644e-33
+          ],
+          [
+            6.123233995736766e-17,
+            1.0,
+            6.123233995736766e-17
+          ],
+          [
+            0.0,
+            6.123233995736766e-17,
+            -1.0
+          ]
+        ],
+        "elev": -90,
+        "azim": 90,
+        "roll": 0,
+        "perspective_distance_mm": null,
+        "limits_mm": [
+          [
+            -80,
+            -80
+          ],
+          [
+            80,
+            80
+          ]
+        ],
+        "projected_all_vertex_bounds_mm": [
+          [
+            -62.5,
+            -62.5294685
+          ],
+          [
+            62.5,
+            62.5294685
+          ]
+        ],
+        "pixels_per_world_mm_equal": true,
+        "whole_object_inside": true
+      },
+      "rear_projection": {
+        "camera_matrix": [
+          [
+            -1.0,
+            6.123233995736766e-17,
+            3.749399456654644e-33
+          ],
+          [
+            6.123233995736766e-17,
+            1.0,
+            6.123233995736766e-17
+          ],
+          [
+            0.0,
+            6.123233995736766e-17,
+            -1.0
+          ]
+        ],
+        "elev": -90,
+        "azim": 90,
+        "roll": 0,
+        "perspective_distance_mm": null,
+        "limits_mm": [
+          [
+            -80,
+            -80
+          ],
+          [
+            80,
+            80
+          ]
+        ],
+        "projected_all_vertex_bounds_mm": [
+          [
+            -42.119792954702305,
+            -45.06256107616214
+          ],
+          [
+            41.024899837342424,
+            50.3
+          ]
+        ],
+        "pixels_per_world_mm_equal": true,
+        "whole_object_inside": true
+      }
+    }
+  ],
+  "auxiliary_views": [
+    {
+      "camera_matrix": [
+        [
+          0.9063077870366499,
+          -5.549534652183772e-17,
+          0.42261826174069944
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        [
+          -0.42261826174069944,
+          2.5877905075098294e-17,
+          0.9063077870366499
+        ]
+      ],
+      "elev": 65,
+      "azim": 0,
+      "roll": 90,
+      "perspective_distance_mm": 400,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -55.00400844844438,
+          -66.61535764445745
+        ],
+        [
+          59.60359433520671,
+          63.54588242888543
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "view": "overview",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/segmental-arch-overview.png",
+      "sha256": "2ea245f9104a9bbaa911dae37a78208b49976266d7f34a9b71ce03c1b997e47d",
+      "scene_role": "actual assembled pair and registered photo"
     }
   ],
   "display_only": true,
-  "geometry_changes": 0
+  "geometry_changes": 0,
+  "animation_changed": false,
+  "producer_sha256": "6cc4f5dae41c755ac97e99d99ffab403d626064b20b3a87b9ad01a4c3d419b3b",
+  "original_scene_producer_sha256": "8bb8a1e04165f1f7f7f599cad3b808c8d1831d5722d9fe1aa370fea646fd0743",
+  "fit_diagram_finish": {
+    "producer": "source/frame_release_fit_diagrams.py",
+    "sha256": "53028fd70247e4fdbd1c40619cfb61b82394ccb563a4124b1c39ba991b62e8d5",
+    "no_geometry_changes": true,
+    "unchanged_other_view_hashes": {
+      "front": "792501a903ba3039ad1840ef1e41b42dd6727ef44a029c198620b1a9e09b393d",
+      "angle": "b6498d6a969dc3a156b84f89585fa07e19ff4962e9ad26b696c3c93ce2c943f4",
+      "back": "fcfbcfcdc1af72bbcbf7f180898d7a03aa2e88f85ef12f08eec27800cd167170"
+    }
+  }
 }

@@ -179,10 +179,7 @@
   },
   "views": [
     {
-      "view": "front",
-      "path": "renders/presentation/portrait-oval-front.png",
-      "sha256": "e92614ed5aff2c3cd462fbdcb448164468abf2b08bc8565e46e5c4b272e5b658",
-      "camera": [
+      "camera_matrix": [
         [
           1.0,
           -6.123233995736766e-17,
@@ -198,13 +195,40 @@
           6.123233995736766e-17,
           1.0
         ]
-      ]
+      ],
+      "elev": 90,
+      "azim": -90,
+      "roll": 0,
+      "perspective_distance_mm": null,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -58.70556652601347,
+          -70.52334022998808
+        ],
+        [
+          62.34691724944664,
+          71.51923901715357
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "view": "front",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/portrait-oval-front.png",
+      "sha256": "e92614ed5aff2c3cd462fbdcb448164468abf2b08bc8565e46e5c4b272e5b658",
+      "scene_role": "actual assembled pair and registered photo"
     },
     {
-      "view": "angle",
-      "path": "renders/presentation/portrait-oval-angle.png",
-      "sha256": "ddcce96b0a08e16b1444d72504dfaf657eb69d4e83c1509b1d5f8ceb525c873d",
-      "camera": [
+      "camera_matrix": [
         [
           0.49999999999999994,
           -3.0616169978683824e-17,
@@ -220,35 +244,89 @@
           5.3028761936245346e-17,
           0.49999999999999994
         ]
-      ]
+      ],
+      "elev": 30,
+      "azim": 0,
+      "roll": 90,
+      "perspective_distance_mm": 220,
+      "limits_mm": [
+        [
+          -95,
+          -95
+        ],
+        [
+          95,
+          95
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -29.642930862051536,
+          -71.19517707077908
+        ],
+        [
+          38.48320752483783,
+          74.31445628945231
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "view": "angle",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/portrait-oval-angle.png",
+      "sha256": "6cba9a4444babbaef235e7aca2324b59455621197b3f7f8991f6334ad852465d",
+      "scene_role": "actual assembled pair and registered photo"
     },
     {
+      "camera_matrix": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ],
+      "elev": -90,
+      "azim": 90,
+      "roll": 0,
+      "perspective_distance_mm": null,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -41.30748525402419,
+          -47.6
+        ],
+        [
+          43.8880051994462,
+          53.27527141531549
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
       "view": "back",
-      "path": "renders/presentation/portrait-oval-back.png",
-      "sha256": "f6f76a330a89fc48494dac75d03c951fa7df7560f40937adc38ddb23aaf4b2b1",
-      "camera": [
-        [
-          -1.0,
-          6.123233995736766e-17,
-          3.749399456654644e-33
-        ],
-        [
-          6.123233995736766e-17,
-          1.0,
-          6.123233995736766e-17
-        ],
-        [
-          0.0,
-          6.123233995736766e-17,
-          -1.0
-        ]
-      ]
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/portrait-oval-back.png",
+      "sha256": "0a7bdabc7d96af1bd7fe0eee098a374131f5024315cf766a8c96e8d70bfe66bf",
+      "scene_role": "back component with installed magnets only"
     },
     {
-      "view": "fit",
-      "path": "renders/presentation/portrait-oval-fit.png",
-      "sha256": "ce935875710cab4fe44dec82496e54fbf57dfbc06122ca822d10c3674cd608c2",
-      "camera": [
+      "camera_matrix": [
         [
           -1.0,
           6.123233995736766e-17,
@@ -264,9 +342,202 @@
           6.123233995736766e-17,
           -1.0
         ]
-      ]
+      ],
+      "elev": -90,
+      "azim": 90,
+      "roll": 0,
+      "perspective_distance_mm": null,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -62.34691724944664,
+          -70.52334022998808
+        ],
+        [
+          58.70556652601347,
+          71.51923901715357
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "technical_overlay": {
+        "carrier_edges": "Literal coplanar underside boundary, resolved actual back",
+        "film_outline": "54 x 86 mm registered whole film; dashed red overlay",
+        "entry_side_front_view": "bottom",
+        "overlay_is_not_printed": true
+      },
+      "view": "fit",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/portrait-oval-fit.png",
+      "sha256": "8ca05d2e1e4f34e52969f96776744327b528d881fdbd366869b8fa874c556b57",
+      "scene_role": "actual assembled pair and registered photo",
+      "diagram_finish": "Uniform actual-front silhouette and literal depth-tested back/photo, original technical palette",
+      "finish_producer_sha256": "53028fd70247e4fdbd1c40619cfb61b82394ccb563a4124b1c39ba991b62e8d5",
+      "previous_binding_sha256": "e23ac39adda8ca42b25bb30e390dc1c4618d927d0d100e16fa606002b700176b",
+      "front_projection": {
+        "camera_matrix": [
+          [
+            -1.0,
+            6.123233995736766e-17,
+            3.749399456654644e-33
+          ],
+          [
+            6.123233995736766e-17,
+            1.0,
+            6.123233995736766e-17
+          ],
+          [
+            0.0,
+            6.123233995736766e-17,
+            -1.0
+          ]
+        ],
+        "elev": -90,
+        "azim": 90,
+        "roll": 0,
+        "perspective_distance_mm": null,
+        "limits_mm": [
+          [
+            -80,
+            -80
+          ],
+          [
+            80,
+            80
+          ]
+        ],
+        "projected_all_vertex_bounds_mm": [
+          [
+            -62.34691724944664,
+            -70.52334022998808
+          ],
+          [
+            58.70556652601347,
+            71.51923901715357
+          ]
+        ],
+        "pixels_per_world_mm_equal": true,
+        "whole_object_inside": true
+      },
+      "rear_projection": {
+        "camera_matrix": [
+          [
+            -1.0,
+            6.123233995736766e-17,
+            3.749399456654644e-33
+          ],
+          [
+            6.123233995736766e-17,
+            1.0,
+            6.123233995736766e-17
+          ],
+          [
+            0.0,
+            6.123233995736766e-17,
+            -1.0
+          ]
+        ],
+        "elev": -90,
+        "azim": 90,
+        "roll": 0,
+        "perspective_distance_mm": null,
+        "limits_mm": [
+          [
+            -80,
+            -80
+          ],
+          [
+            80,
+            80
+          ]
+        ],
+        "projected_all_vertex_bounds_mm": [
+          [
+            -41.30748525402419,
+            -47.6
+          ],
+          [
+            43.8880051994462,
+            53.27527141531549
+          ]
+        ],
+        "pixels_per_world_mm_equal": true,
+        "whole_object_inside": true
+      }
+    }
+  ],
+  "auxiliary_views": [
+    {
+      "camera_matrix": [
+        [
+          0.9063077870366499,
+          -5.549534652183772e-17,
+          0.42261826174069944
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        [
+          -0.42261826174069944,
+          2.5877905075098294e-17,
+          0.9063077870366499
+        ]
+      ],
+      "elev": 65,
+      "azim": 0,
+      "roll": 90,
+      "perspective_distance_mm": 400,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -52.00311973566702,
+          -71.08158044994846
+        ],
+        [
+          58.16679449173192,
+          72.38567707859168
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "view": "overview",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/portrait-oval-overview.png",
+      "sha256": "12f0452767292024e9835c1a4535a367518d0d8d68372507a17fdc7f8b386e66",
+      "scene_role": "actual assembled pair and registered photo"
     }
   ],
   "display_only": true,
-  "geometry_changes": 0
+  "geometry_changes": 0,
+  "animation_changed": false,
+  "producer_sha256": "6cc4f5dae41c755ac97e99d99ffab403d626064b20b3a87b9ad01a4c3d419b3b",
+  "original_scene_producer_sha256": "8bb8a1e04165f1f7f7f599cad3b808c8d1831d5722d9fe1aa370fea646fd0743",
+  "fit_diagram_finish": {
+    "producer": "source/frame_release_fit_diagrams.py",
+    "sha256": "53028fd70247e4fdbd1c40619cfb61b82394ccb563a4124b1c39ba991b62e8d5",
+    "no_geometry_changes": true,
+    "unchanged_other_view_hashes": {
+      "front": "e92614ed5aff2c3cd462fbdcb448164468abf2b08bc8565e46e5c4b272e5b658",
+      "angle": "6cba9a4444babbaef235e7aca2324b59455621197b3f7f8991f6334ad852465d",
+      "back": "0a7bdabc7d96af1bd7fe0eee098a374131f5024315cf766a8c96e8d70bfe66bf"
+    }
+  }
 }

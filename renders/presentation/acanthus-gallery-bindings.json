@@ -93,10 +93,7 @@
   },
   "views": [
     {
-      "view": "front",
-      "path": "renders/presentation/acanthus-gallery-front.png",
-      "sha256": "ae70c67f7e8c7c3f7a8efffa37052ed3f73799ae5234d241707d61a25bddc625",
-      "camera": [
+      "camera_matrix": [
         [
           1.0,
           -6.123233995736766e-17,
@@ -112,13 +109,40 @@
           6.123233995736766e-17,
           1.0
         ]
-      ]
+      ],
+      "elev": 90,
+      "azim": -90,
+      "roll": 0,
+      "perspective_distance_mm": null,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -60.0,
+          -52.87879569225182
+        ],
+        [
+          60.0,
+          52.87879569225182
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "view": "front",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/acanthus-gallery-front.png",
+      "sha256": "ae70c67f7e8c7c3f7a8efffa37052ed3f73799ae5234d241707d61a25bddc625",
+      "scene_role": "actual assembled pair and registered photo"
     },
     {
-      "view": "angle",
-      "path": "renders/presentation/acanthus-gallery-angle.png",
-      "sha256": "bfe76c49d1f8f5e81ec5d8a6606118a0848084292f4389d5c4890de7503333de",
-      "camera": [
+      "camera_matrix": [
         [
           0.49999999999999994,
           -3.0616169978683824e-17,
@@ -134,35 +158,89 @@
           5.3028761936245346e-17,
           0.49999999999999994
         ]
-      ]
+      ],
+      "elev": 30,
+      "azim": 0,
+      "roll": 90,
+      "perspective_distance_mm": 220,
+      "limits_mm": [
+        [
+          -95,
+          -95
+        ],
+        [
+          95,
+          95
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -27.922518746245434,
+          -63.8059493906101
+        ],
+        [
+          39.17816611560748,
+          60.88363255130693
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "view": "angle",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/acanthus-gallery-angle.png",
+      "sha256": "b1d7ac1538c4a442cd6c91d6945cd793187a53aae73ccf66cde926962262434d",
+      "scene_role": "actual assembled pair and registered photo"
     },
     {
+      "camera_matrix": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ],
+      "elev": -90,
+      "azim": 90,
+      "roll": 0,
+      "perspective_distance_mm": null,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -50.1,
+          -41.55527242506298
+        ],
+        [
+          53.1,
+          34.61929538932134
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
       "view": "back",
-      "path": "renders/presentation/acanthus-gallery-back.png",
-      "sha256": "1b82ab3ee9ca3262151efdb960542241a7b7a2b2f92468bfe420b16392434599",
-      "camera": [
-        [
-          -1.0,
-          6.123233995736766e-17,
-          3.749399456654644e-33
-        ],
-        [
-          6.123233995736766e-17,
-          1.0,
-          6.123233995736766e-17
-        ],
-        [
-          0.0,
-          6.123233995736766e-17,
-          -1.0
-        ]
-      ]
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/acanthus-gallery-back.png",
+      "sha256": "d16d2e6c78faa10390d22deaadabe3b78d21d220d6489eb991ab874a34bfb011",
+      "scene_role": "back component with installed magnets only"
     },
     {
-      "view": "fit",
-      "path": "renders/presentation/acanthus-gallery-fit.png",
-      "sha256": "cf08625c54a34fa951b886dd8f65ebac856d3b2801c19385cedbe6e6ff0210f1",
-      "camera": [
+      "camera_matrix": [
         [
           -1.0,
           6.123233995736766e-17,
@@ -178,9 +256,202 @@
           6.123233995736766e-17,
           -1.0
         ]
-      ]
+      ],
+      "elev": -90,
+      "azim": 90,
+      "roll": 0,
+      "perspective_distance_mm": null,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -60.0,
+          -52.87879569225182
+        ],
+        [
+          60.0,
+          52.87879569225182
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "technical_overlay": {
+        "carrier_edges": "Literal coplanar underside boundary, resolved actual back",
+        "film_outline": "54 x 86 mm registered whole film; dashed red overlay",
+        "entry_side_front_view": "left",
+        "overlay_is_not_printed": true
+      },
+      "view": "fit",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/acanthus-gallery-fit.png",
+      "sha256": "9007c1ca9d4e55fbfb0af01549eda989c539c0a4b29b57d7440253e8898dfc04",
+      "scene_role": "actual assembled pair and registered photo",
+      "diagram_finish": "Uniform actual-front silhouette and literal depth-tested back/photo, original technical palette",
+      "finish_producer_sha256": "53028fd70247e4fdbd1c40619cfb61b82394ccb563a4124b1c39ba991b62e8d5",
+      "previous_binding_sha256": "ccf8c0431e85b0c6546ae86f5b4aa9bd41ce07291a7f1b63b47be05f9248a4f1",
+      "front_projection": {
+        "camera_matrix": [
+          [
+            -1.0,
+            6.123233995736766e-17,
+            3.749399456654644e-33
+          ],
+          [
+            6.123233995736766e-17,
+            1.0,
+            6.123233995736766e-17
+          ],
+          [
+            0.0,
+            6.123233995736766e-17,
+            -1.0
+          ]
+        ],
+        "elev": -90,
+        "azim": 90,
+        "roll": 0,
+        "perspective_distance_mm": null,
+        "limits_mm": [
+          [
+            -80,
+            -80
+          ],
+          [
+            80,
+            80
+          ]
+        ],
+        "projected_all_vertex_bounds_mm": [
+          [
+            -60.0,
+            -52.87879569225182
+          ],
+          [
+            60.0,
+            52.87879569225182
+          ]
+        ],
+        "pixels_per_world_mm_equal": true,
+        "whole_object_inside": true
+      },
+      "rear_projection": {
+        "camera_matrix": [
+          [
+            -1.0,
+            6.123233995736766e-17,
+            3.749399456654644e-33
+          ],
+          [
+            6.123233995736766e-17,
+            1.0,
+            6.123233995736766e-17
+          ],
+          [
+            0.0,
+            6.123233995736766e-17,
+            -1.0
+          ]
+        ],
+        "elev": -90,
+        "azim": 90,
+        "roll": 0,
+        "perspective_distance_mm": null,
+        "limits_mm": [
+          [
+            -80,
+            -80
+          ],
+          [
+            80,
+            80
+          ]
+        ],
+        "projected_all_vertex_bounds_mm": [
+          [
+            -50.1,
+            -41.55527242506298
+          ],
+          [
+            53.1,
+            34.61929538932134
+          ]
+        ],
+        "pixels_per_world_mm_equal": true,
+        "whole_object_inside": true
+      }
+    }
+  ],
+  "auxiliary_views": [
+    {
+      "camera_matrix": [
+        [
+          0.9063077870366499,
+          -5.549534652183772e-17,
+          0.42261826174069944
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        [
+          -0.42261826174069944,
+          2.5877905075098294e-17,
+          0.9063077870366499
+        ]
+      ],
+      "elev": 65,
+      "azim": 0,
+      "roll": 90,
+      "perspective_distance_mm": 400,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -52.553989057219134,
+          -54.284223854672895
+        ],
+        [
+          57.990137442100476,
+          54.28600194700574
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "view": "overview",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/acanthus-gallery-overview.png",
+      "sha256": "3012299958f9d59cbaa2ab9d0279ed3ff278ef4ad38c8d163cf484f662c8f2fa",
+      "scene_role": "actual assembled pair and registered photo"
     }
   ],
   "display_only": true,
-  "geometry_changes": 0
+  "geometry_changes": 0,
+  "animation_changed": false,
+  "producer_sha256": "6cc4f5dae41c755ac97e99d99ffab403d626064b20b3a87b9ad01a4c3d419b3b",
+  "original_scene_producer_sha256": "8bb8a1e04165f1f7f7f599cad3b808c8d1831d5722d9fe1aa370fea646fd0743",
+  "fit_diagram_finish": {
+    "producer": "source/frame_release_fit_diagrams.py",
+    "sha256": "53028fd70247e4fdbd1c40619cfb61b82394ccb563a4124b1c39ba991b62e8d5",
+    "no_geometry_changes": true,
+    "unchanged_other_view_hashes": {
+      "front": "ae70c67f7e8c7c3f7a8efffa37052ed3f73799ae5234d241707d61a25bddc625",
+      "angle": "b1d7ac1538c4a442cd6c91d6945cd793187a53aae73ccf66cde926962262434d",
+      "back": "d16d2e6c78faa10390d22deaadabe3b78d21d220d6489eb991ab874a34bfb011"
+    }
+  }
 }

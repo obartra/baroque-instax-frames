@@ -163,10 +163,7 @@
   },
   "views": [
     {
-      "view": "front",
-      "path": "renders/presentation/canted-octagon-front.png",
-      "sha256": "2fb535483937c895be257e65c8575d5c73214216ff62245a72be3c21885fb578",
-      "camera": [
+      "camera_matrix": [
         [
           1.0,
           -6.123233995736766e-17,
@@ -182,13 +179,40 @@
           6.123233995736766e-17,
           1.0
         ]
-      ]
+      ],
+      "elev": 90,
+      "azim": -90,
+      "roll": 0,
+      "perspective_distance_mm": null,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -59.943710858636344,
+          -46.81600535583497
+        ],
+        [
+          61.79063962879506,
+          60.3556545328815
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "view": "front",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/canted-octagon-front.png",
+      "sha256": "2fb535483937c895be257e65c8575d5c73214216ff62245a72be3c21885fb578",
+      "scene_role": "actual assembled pair and registered photo"
     },
     {
-      "view": "angle",
-      "path": "renders/presentation/canted-octagon-angle.png",
-      "sha256": "d6ea5a62e842f9fa30e81af80c657f41572deaabf7ab070fec5cbd69de3cf2a6",
-      "camera": [
+      "camera_matrix": [
         [
           0.49999999999999994,
           -3.0616169978683824e-17,
@@ -204,35 +228,89 @@
           5.3028761936245346e-17,
           0.49999999999999994
         ]
-      ]
+      ],
+      "elev": 30,
+      "azim": 0,
+      "roll": 90,
+      "perspective_distance_mm": 220,
+      "limits_mm": [
+        [
+          -95,
+          -95
+        ],
+        [
+          95,
+          95
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -29.361863982120468,
+          -47.80883046584248
+        ],
+        [
+          38.06501122832334,
+          62.13450849617534
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "view": "angle",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/canted-octagon-angle.png",
+      "sha256": "a821bb28cfaf11dd94ced5f81d78daf9de54ef8debfbd308f00bf6ed48976007",
+      "scene_role": "actual assembled pair and registered photo"
     },
     {
+      "camera_matrix": [
+        [
+          -1.0,
+          6.123233995736766e-17,
+          3.749399456654644e-33
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          6.123233995736766e-17
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0
+        ]
+      ],
+      "elev": -90,
+      "azim": 90,
+      "roll": 0,
+      "perspective_distance_mm": null,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -40.864391304552555,
+          -41.642256070795426
+        ],
+        [
+          54.11620558318719,
+          45.250345045200255
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
       "view": "back",
-      "path": "renders/presentation/canted-octagon-back.png",
-      "sha256": "84d87b6d383f07f31304e5cfa9fea044520454ad90cff3eb9966e47dc84702e8",
-      "camera": [
-        [
-          -1.0,
-          6.123233995736766e-17,
-          3.749399456654644e-33
-        ],
-        [
-          6.123233995736766e-17,
-          1.0,
-          6.123233995736766e-17
-        ],
-        [
-          0.0,
-          6.123233995736766e-17,
-          -1.0
-        ]
-      ]
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/canted-octagon-back.png",
+      "sha256": "21ce3245f431e757e1a75547011ec7064b0a0e246f2aad3303d8b822174872ec",
+      "scene_role": "back component with installed magnets only"
     },
     {
-      "view": "fit",
-      "path": "renders/presentation/canted-octagon-fit.png",
-      "sha256": "da4aa71156adec12c105adfaa7a3f1713b1519769b4c2558118575486980f9fc",
-      "camera": [
+      "camera_matrix": [
         [
           -1.0,
           6.123233995736766e-17,
@@ -248,9 +326,202 @@
           6.123233995736766e-17,
           -1.0
         ]
-      ]
+      ],
+      "elev": -90,
+      "azim": 90,
+      "roll": 0,
+      "perspective_distance_mm": null,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -61.79063962879506,
+          -46.81600535583497
+        ],
+        [
+          59.943710858636344,
+          60.3556545328815
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "technical_overlay": {
+        "carrier_edges": "Literal coplanar underside boundary, resolved actual back",
+        "film_outline": "54 x 86 mm registered whole film; dashed red overlay",
+        "entry_side_front_view": "right",
+        "overlay_is_not_printed": true
+      },
+      "view": "fit",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/canted-octagon-fit.png",
+      "sha256": "624b0738302f246edc17a59efd9bfebb732738374cb22491880f77655796ab21",
+      "scene_role": "actual assembled pair and registered photo",
+      "diagram_finish": "Uniform actual-front silhouette and literal depth-tested back/photo, original technical palette",
+      "finish_producer_sha256": "53028fd70247e4fdbd1c40619cfb61b82394ccb563a4124b1c39ba991b62e8d5",
+      "previous_binding_sha256": "e47133ca6fc47ea8b1c2f5b4028c710e7a485da2c61d9182006a538eefee8fb9",
+      "front_projection": {
+        "camera_matrix": [
+          [
+            -1.0,
+            6.123233995736766e-17,
+            3.749399456654644e-33
+          ],
+          [
+            6.123233995736766e-17,
+            1.0,
+            6.123233995736766e-17
+          ],
+          [
+            0.0,
+            6.123233995736766e-17,
+            -1.0
+          ]
+        ],
+        "elev": -90,
+        "azim": 90,
+        "roll": 0,
+        "perspective_distance_mm": null,
+        "limits_mm": [
+          [
+            -80,
+            -80
+          ],
+          [
+            80,
+            80
+          ]
+        ],
+        "projected_all_vertex_bounds_mm": [
+          [
+            -61.79063962879506,
+            -46.81600535583497
+          ],
+          [
+            59.943710858636344,
+            60.3556545328815
+          ]
+        ],
+        "pixels_per_world_mm_equal": true,
+        "whole_object_inside": true
+      },
+      "rear_projection": {
+        "camera_matrix": [
+          [
+            -1.0,
+            6.123233995736766e-17,
+            3.749399456654644e-33
+          ],
+          [
+            6.123233995736766e-17,
+            1.0,
+            6.123233995736766e-17
+          ],
+          [
+            0.0,
+            6.123233995736766e-17,
+            -1.0
+          ]
+        ],
+        "elev": -90,
+        "azim": 90,
+        "roll": 0,
+        "perspective_distance_mm": null,
+        "limits_mm": [
+          [
+            -80,
+            -80
+          ],
+          [
+            80,
+            80
+          ]
+        ],
+        "projected_all_vertex_bounds_mm": [
+          [
+            -40.864391304552555,
+            -41.642256070795426
+          ],
+          [
+            54.11620558318719,
+            45.250345045200255
+          ]
+        ],
+        "pixels_per_world_mm_equal": true,
+        "whole_object_inside": true
+      }
+    }
+  ],
+  "auxiliary_views": [
+    {
+      "camera_matrix": [
+        [
+          0.9063077870366499,
+          -5.549534652183772e-17,
+          0.42261826174069944
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        [
+          -0.42261826174069944,
+          2.5877905075098294e-17,
+          0.9063077870366499
+        ]
+      ],
+      "elev": 65,
+      "azim": 0,
+      "roll": 90,
+      "perspective_distance_mm": 400,
+      "limits_mm": [
+        [
+          -80,
+          -80
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "projected_all_vertex_bounds_mm": [
+        [
+          -52.30806871707757,
+          -47.149579669636104
+        ],
+        [
+          58.98319593276478,
+          61.274022062784624
+        ]
+      ],
+      "pixels_per_world_mm_equal": true,
+      "whole_object_inside": true,
+      "view": "overview",
+      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/canted-octagon-overview.png",
+      "sha256": "49f7cb654b4c91fcb7ab9fd4137e7edba36c19133ba0a61778d50434ff58119b",
+      "scene_role": "actual assembled pair and registered photo"
     }
   ],
   "display_only": true,
-  "geometry_changes": 0
+  "geometry_changes": 0,
+  "animation_changed": false,
+  "producer_sha256": "6cc4f5dae41c755ac97e99d99ffab403d626064b20b3a87b9ad01a4c3d419b3b",
+  "original_scene_producer_sha256": "8bb8a1e04165f1f7f7f599cad3b808c8d1831d5722d9fe1aa370fea646fd0743",
+  "fit_diagram_finish": {
+    "producer": "source/frame_release_fit_diagrams.py",
+    "sha256": "53028fd70247e4fdbd1c40619cfb61b82394ccb563a4124b1c39ba991b62e8d5",
+    "no_geometry_changes": true,
+    "unchanged_other_view_hashes": {
+      "front": "2fb535483937c895be257e65c8575d5c73214216ff62245a72be3c21885fb578",
+      "angle": "a821bb28cfaf11dd94ced5f81d78daf9de54ef8debfbd308f00bf6ed48976007",
+      "back": "21ce3245f431e757e1a75547011ec7064b0a0e246f2aad3303d8b822174872ec"
+    }
+  }
 }

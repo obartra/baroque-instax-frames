@@ -8,10 +8,7 @@ images. It has no framework, hosted database, tracking or external fonts.
 
 `tools/build_pages.py` reads the README on every build. The frame table, model
 links, print settings, illustrated steps, photo-fit explanation and license
-sections are not copied into a second set of page content. Edit
-`source/write_current_readme.py` and regenerate the README when changing this
-project's generated documentation; a direct README edit is also reflected in
-the next site build.
+sections are not copied into a second set of page content. `source/write_current_readme.py` refreshes the marked model table from the catalog while preserving the original README prose. Direct README edits are reflected in the next site build.
 
 The theme and navigation live here. The hero uses a small pre-rendered actual-mesh
 video: it starts on the still poster, pulls back and turns around, removes and
@@ -26,7 +23,7 @@ and their enlargement links together. Native radio controls support keyboard
 navigation. Without JavaScript, the individual image links and downloads remain
 available. JavaScript attaches the video sources only when the intro is visible and reduced
 motion is not requested. The still has a high-priority image preload; offscreen
-and reduced-motion visits do not fetch the video. The animation remains unchanged.
+and reduced-motion visits do not fetch the video. The animation uses the current front and matching back.
 
 The assembly guide and each design page link to public print-sharing pages
 and the repository print/fit template. Design-specific report links prefill
@@ -36,7 +33,7 @@ the issue title; opening a link does not submit anything.
 
 The collection has a descriptive Instax Mini search title, a canonical URL,
 Open Graph and large-card sharing metadata, and CollectionPage / ItemList
-structured data. The wide sharing preview is rendered from the unchanged
+structured data. The wide sharing preview is rendered from the current
 Segmental Arch model by `source/render_social_preview.py`.
 
 The README's shape guide compares the visible image area for rectangles, shaped
@@ -62,8 +59,7 @@ The Google Search Console verification meta tag lives in the home template and
 must remain present after verification. The site's project-directory
 `robots.txt` is not the host-root robots file; submit the sitemap in Search
 Console to make discovery explicit. The site adds no visitor-tracking script.
-3MF downloads always point to `models/current/` on `main`; the matching STL ZIPs
-point to `models/current/stl/`. Both use direct file links. Source and detailed
+3MF downloads point to versioned release ZIPs containing the front and matching back projects. The catalog separates `presentation_views` (original gold/white gallery styling) from the unchanged engineering review views. Source and detailed
 documentation links open the corresponding repository files.
 
 ## Build locally
@@ -89,6 +85,23 @@ renders and model files remain unchanged. The page paper is the same
 have their own matching surrounds. No image is recolored to match the theme.
 
 ## Automatic publishing
+
+The current gallery is rendered from frozen front meshes, Boolean-resolved
+matching backs and the bound RC2 photo registration. Rebuild display candidates
+in the existing CAD environment with `source/frame_release_gallery.py --output
+<candidate-folder>`, then run `source/frame_release_fit_diagrams.py --output
+<candidate-folder>` and the gallery command again with `--contact`. Do not
+regenerate models or the insertion animation for this operation.
+
+Front remains the unchanged orthographic view. Angled uses the original 220 mm
+perspective camera with equal physical axes and a whole-object crop check.
+Back shows the separate matching back and its installed magnets. Photo fit is
+an assembled rear technical diagram: subdued actual-front silhouette, literal
+carrier contours, dashed whole-film boundary and the registered entry arrow.
+The collection overview uses its own shallow perspective view. Review all eight
+at card and full sizes before promoting the images and catalog view hashes;
+`publishing/v0.4.0-rc.2/gallery-correction/promote_gallery.py` checks the scoped
+review and preserves all non-view catalog fields, site copy/style and animation.
 
 [The Pages workflow](../.github/workflows/pages.yml) builds on every push to
 `main` and deploys the static output to
