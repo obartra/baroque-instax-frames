@@ -1,0 +1,33 @@
+{
+  "scope": "Video-only correction: fixed white rear-facing facets/carrier; gold front and white mat. Nominal bottom-entry path verified. Display finish is independent of saved print material assignments.",
+  "independent_review": {
+    "path": "publishing/v0.4.0-rc.2/video-correction/NEW-CORRECTED-VIDEO-REVIEW.json",
+    "sha256": "a369b8d5f4397e0c0a7741d836c5af366cb0b8a32fec726b534ae83a7792a0ed"
+  },
+  "promotions": [
+    {
+      "source": "publishing/v0.4.0-rc.2/video-correction/corrected/photo-insertion.mp4",
+      "target": "assets/demo/photo-insertion.mp4",
+      "sha256": "53716a7e3b74ff15030bade654e62e17a08f26fde11c206db02ee0678efe1bc6"
+    },
+    {
+      "source": "publishing/v0.4.0-rc.2/video-correction/corrected/photo-insertion.webm",
+      "target": "assets/demo/photo-insertion.webm",
+      "sha256": "eac275dc70c4d473a51411c565601ab1ebc24d824f8a271dba4b107e65b02f9a"
+    },
+    {
+      "source": "publishing/v0.4.0-rc.2/video-correction/corrected/photo-insertion-poster.png",
+      "target": "assets/demo/photo-insertion-poster.png",
+      "sha256": "e2ad1ed0fab829234e7cccfcfb9b3e738fd57880e04e1e36db6acd6d2734a042"
+    },
+    {
+      "source": "publishing/v0.4.0-rc.2/video-correction/corrected/render-record.json",
+      "target": "assets/demo/current-render-record.json",
+      "sha256": "d7119cd146bc17cecba08d5ad505096334968b86e88e663cbbc67278af7989e9"
+    }
+  ],
+  "geometry_changes": 0,
+  "release_or_tag_changes": false,
+  "original_motion_timing_cameras_preserved": true,
+  "platform_status_updated": false
+}

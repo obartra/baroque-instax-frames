@@ -1,0 +1,20 @@
+{
+  "status": "USER_REJECTED_VIDEO_REOPENED",
+  "date": "2026-12-03",
+  "user_defects": [
+    "Photo sliding in wrong way",
+    "Reverse colors inconsistent"
+  ],
+  "scope": "Video/display correction only; no frame CAD, print presets or Meshy operations changed.",
+  "previous_video_review_status": "Withdrawn for material-ownership and film-orientation semantics; retain old report as history, not current approval.",
+  "findings": {
+    "global_Z_material_split": "Incorrect substitute for semantic mat/ornament ownership in presentation; creates patchy reverse.",
+    "bottom_travel": "Source corridor open at -Y and stop at +Y; negative withdrawal / positive insertion matches actual back.",
+    "film_registration": "Current Segmental image center is sheet center minus4Y, leading wide edge; baseline image plus4Y led narrow edge. Reversing travel alone would cross closed stop."
+  },
+  "pending_user_detail": [
+    "Reverse color intention",
+    "Wrong entry edge vs wrong photo/leading border"
+  ],
+  "next": "Bind corrected film orientation/path and display-material ownership, render actual intermediate poses, then encode and verify full sequence before replacing public media."
+}

@@ -1,0 +1,1438 @@
+{
+  "schema": "independent-current-segmental-full-sheet-continuous-sweep/v1",
+  "date": "2026-12-03",
+  "reviewer": "release_preset_audit",
+  "status": "PASS_NOMINAL_CONTINUOUS_ROUTE_WITH_FOUR_INTENDED_SPRING_CONTACTS",
+  "scope": "Actual full nominal54x86x1.16mm rigid-stock translationY[-105,0], unchanged recovered three-normal front, retained repaired back, and three fixed6x3magnets. This is source-geometry/kinematic evidence, not physical insertion-force or spring-flex certification.",
+  "bindings": {
+    "current_handoff": {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json",
+      "sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7",
+      "bytes": 44776
+    },
+    "registration": {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/PHOTO-REGISTRATION.json",
+      "sha256": "ef2cfa85ef2f6fa0e56e84296b9e4cc87842771f5eb4dbbf5d884a600eae3b1f",
+      "bytes": 21221
+    },
+    "front_project": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/recovered-existing-fronts/Segmental-Arch-Existing-N3-Front-Editable.3mf",
+      "sha256": "bd90680dac3f9c248e16455c2bb8f8ddecde339a6c9db40661f72e983a7d04a3",
+      "bytes": 38270454,
+      "delivery_link": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/segmental-arch/Front-Existing.3mf",
+      "front_geometry_changed": false
+    },
+    "repaired_back": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/segmental-arch.npz",
+      "sha256": "6777ff1fa3bfe5cdc30c890f7b9dabcbfd31169f3e49b34ba22ae308ba6b6c8c",
+      "bytes": 259845
+    },
+    "original_seated_reference": {
+      "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/segmental-arch/r27-even-mat-ray-derived-inset-r01/one-actual-current-pair-r01/Matching-Back-Assembled-UNAPPROVED.npz",
+      "sha256": "6468227a48b750a4b75956a0a43c590e71a24dc65d662b13c351a84ea64a9180"
+    },
+    "whole_front_Z_proof": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/UNCHANGED-FRONTS-GLUED-SLIDE-CLEARANCE.json",
+      "sha256": "5fdf46b2e1a55fbcffa324315e43a324e2496b48cf04a6013ac43b3b9c78a159",
+      "bytes": 14975
+    },
+    "original_full_sheet_proof": {
+      "path": "/Volumes/FrameFactoryQualificationRAM/frozen-front-six-back-entry-repairs-r01/segmental-arch/result/STRICT-ENTRY-AND-GLUED-FRONT-PROOF.json",
+      "sha256": "e6d757a1877bdbd854e33c17292fd58c22df48e37f1c6870afc478b0ebb8f3d5",
+      "bytes": 40990
+    },
+    "magnet_datums": {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/current-eight-photo-entry-audit-2026-12-01/REPORT.json",
+      "sha256": "72ce26579e5b6501edec5c443ed9952c8f6069ce9bc9e9bae91f4c1f645ce7ae",
+      "bytes": 88634
+    },
+    "read_only_producer": {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/video-correction/VERIFY-CURRENT-SEGMENTAL-SWEEP.py",
+      "sha256": "b98f7d7017bb6b9cd04c6b416a5cd6bf680c3d9d5ffb04211127981304bfd0c5",
+      "bytes": 6931
+    },
+    "animation_source": {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_release_presentation.py",
+      "sha256": "8bb8a1e04165f1f7f7f599cad3b808c8d1831d5722d9fe1aa370fea646fd0743",
+      "bytes": 14522
+    }
+  },
+  "photo": {
+    "sheet_center_xy_mm": [
+      -0.020479757911111562,
+      -1.4625610761621424
+    ],
+    "sheet_xy_mm": [
+      54,
+      86
+    ],
+    "installed_z_mm": [
+      -1.1990000000000003,
+      -0.039000000000000146
+    ],
+    "translation_y_mm": [
+      -105,
+      0
+    ],
+    "exact_continuous_sweep_bounds_mm": [
+      [
+        -27.02047975791111,
+        -149.46256107616216,
+        -1.1990000000000003
+      ],
+      [
+        26.97952024208889,
+        41.537438923837854,
+        -0.039000000000000146
+      ]
+    ]
+  },
+  "whole_frozen_front": {
+    "exact_three_normal_components": [
+      {
+        "member_object": "1",
+        "minimum_installed_z_mm": 0.0,
+        "vertices": 937000
+      },
+      {
+        "member_object": "2",
+        "minimum_installed_z_mm": 0.008705049999999881,
+        "vertices": 12508
+      },
+      {
+        "member_object": "3",
+        "minimum_installed_z_mm": 1.5200000400000002,
+        "vertices": 435
+      }
+    ],
+    "minimum_clearance_mm": 0.039000000000000146,
+    "proof": "Every source front triangle point lies at or above its minimum vertexZ; entire film sweep top is below all three minima. This proves the full translation, not a finite ray sample."
+  },
+  "back": {
+    "complete_swept_contact": {
+      "EMPTY": false,
+      "volume_mm3": 0.5457907753358019,
+      "triangles": 416,
+      "bounds_mm": [
+        -27.02047975791111,
+        -17.632441841078563,
+        -1.1990000000000003,
+        26.97952024208889,
+        6.707319688754278,
+        -0.20000000000000018
+      ]
+    },
+    "original_seated_contact": {
+      "EMPTY": false,
+      "volume_mm3": 0.5457907753358019,
+      "triangles": 416,
+      "bounds_mm": [
+        -27.02047975791111,
+        -17.632441841078563,
+        -1.1990000000000003,
+        26.97952024208889,
+        6.707319688754278,
+        -0.20000000000000018
+      ]
+    },
+    "extra_beyond_original_seated": {
+      "EMPTY": true,
+      "volume_mm3": 0.0,
+      "triangles": 0,
+      "bounds_mm": null
+    },
+    "original_seated_not_in_sweep": {
+      "EMPTY": true,
+      "volume_mm3": 0.0,
+      "triangles": 0,
+      "bounds_mm": null
+    },
+    "contact_components": [
+      {
+        "EMPTY": false,
+        "volume_mm3": 0.13644769383395094,
+        "triangles": 104,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          -26.87047975791111,
+          -16.29268031124572,
+          -0.20000000000000018
+        ]
+      },
+      {
+        "EMPTY": false,
+        "volume_mm3": 0.13644769383395075,
+        "triangles": 104,
+        "bounds_mm": [
+          -27.02047975791111,
+          5.367558158921436,
+          -1.1990000000000003,
+          -26.87047975791111,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      {
+        "EMPTY": false,
+        "volume_mm3": 0.13644769383395092,
+        "triangles": 104,
+        "bounds_mm": [
+          26.829520242088886,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          -16.29268031124572,
+          -0.20000000000000018
+        ]
+      },
+      {
+        "EMPTY": false,
+        "volume_mm3": 0.1364476938339494,
+        "triangles": 104,
+        "bounds_mm": [
+          26.829520242088886,
+          5.367558158921435,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      }
+    ],
+    "role_interpretation": "The four contacts are the unchanged original opposed side spring-tip contacts, not an accepted wall overlap: each component lies in a0.15mm lateral tip penetration zone, matching the retained old seated solid exactly. All complete swept contact equals that original contact set. No area/volume waiver, visual hiding, or new spring geometry.",
+    "physical_limit": "The rigid film intersects the four nominal undeformed spring tips; physical insertion relies on their intended elastic deflection. The animation does not model that deflection. Force, fatigue, bead finish and actual film tolerances remain untested."
+  },
+  "magnets": [
+    {
+      "center_xy_mm": [
+        -36.874956769054045,
+        -5.082202446958542
+      ],
+      "radius_mm": 3,
+      "z_mm": [
+        -3.6,
+        -0.6
+      ],
+      "analytic_X_separation_mm": 6.854477011142933,
+      "polygonal_cylinder_sweep_intersection": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "center_xy_mm": [
+        -35.65948262042319,
+        26.45809759438725
+      ],
+      "radius_mm": 3,
+      "z_mm": [
+        -3.6,
+        -0.6
+      ],
+      "analytic_X_separation_mm": 5.639002862512079,
+      "polygonal_cylinder_sweep_intersection": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "center_xy_mm": [
+        37.96985001150547,
+        26.68874084887575
+      ],
+      "radius_mm": 3,
+      "z_mm": [
+        -3.6,
+        -0.6
+      ],
+      "analytic_X_separation_mm": 7.990329769416583,
+      "polygonal_cylinder_sweep_intersection": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    }
+  ],
+  "samples61": [
+    {
+      "offset_y_mm": -105.0,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -103.25,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -101.5,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -99.75,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -98.0,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -96.25,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -94.5,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -92.75,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -91.0,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -89.25,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -87.5,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -85.75,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -84.0,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -82.25,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -80.5,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -78.75,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -77.0,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -75.25,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -73.5,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -71.75,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -70.0,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -68.25,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -66.5,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -64.75,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -63.0,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -61.25,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -59.5,
+      "contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -57.75,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.2728953876679016,
+        "triangles": 208,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          -16.29268031124572,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -56.0,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.2728953876679016,
+        "triangles": 208,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          -16.29268031124572,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -54.25,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.2728953876679016,
+        "triangles": 208,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          -16.29268031124572,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -52.5,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.2728953876679016,
+        "triangles": 208,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          -16.29268031124572,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -50.75,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.2728953876679016,
+        "triangles": 208,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          -16.29268031124572,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -49.0,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.2728953876679016,
+        "triangles": 208,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          -16.29268031124572,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -47.25,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.2728953876679016,
+        "triangles": 208,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          -16.29268031124572,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -45.5,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.2728953876679015,
+        "triangles": 208,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          -16.29268031124572,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -43.75,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.2728953876679015,
+        "triangles": 208,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          -16.29268031124572,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -42.0,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.2728953876679015,
+        "triangles": 208,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          -16.29268031124572,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -40.25,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.2728953876679015,
+        "triangles": 208,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          -16.29268031124572,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -38.5,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.2728953876679015,
+        "triangles": 208,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          -16.29268031124572,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -36.75,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.2728953876679015,
+        "triangles": 208,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          -16.29268031124572,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -35.0,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.5330819977319814,
+        "triangles": 400,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.537438923837854,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -33.25,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.545790775335801,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -31.5,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.545790775335801,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -29.75,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.545790775335801,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -28.0,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.545790775335801,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -26.25,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.545790775335801,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -24.5,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.545790775335801,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -22.75,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.5457907753358019,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -21.0,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.5457907753358019,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -19.25,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.5457907753358019,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -17.5,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.5457907753358019,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -15.75,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.5457907753358019,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -14.0,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.5457907753358019,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -12.25,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.5457907753358019,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -10.5,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.5457907753358019,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -8.75,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.5457907753358019,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -7.0,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.5457907753358019,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -5.25,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.5457907753358019,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -3.5,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.5457907753358019,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": -1.75,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.5457907753358019,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    },
+    {
+      "offset_y_mm": 0.0,
+      "contact": {
+        "EMPTY": false,
+        "volume_mm3": 0.5457907753358019,
+        "triangles": 416,
+        "bounds_mm": [
+          -27.02047975791111,
+          -17.632441841078563,
+          -1.1990000000000003,
+          26.97952024208889,
+          6.707319688754278,
+          -0.20000000000000018
+        ]
+      },
+      "extra_beyond_original_seated_contact": {
+        "EMPTY": true,
+        "volume_mm3": 0.0,
+        "triangles": 0,
+        "bounds_mm": null
+      }
+    }
+  ],
+  "compose_review": {
+    "current_ray_formula": "Camera u=(cos\u03b8,0,-sin\u03b8),v=(0,1,0),eye=(sin\u03b8,0,cos\u03b8). Ray origin=(Ucos\u03b8,Y,-Usin\u03b8),direction=eye. These are exact inverses of the rolled orthographic camera.",
+    "Y_slab": "EyeY=0; local_y=Y-offset interval is the complete Y-ray slab.",
+    "photo_display_z_mm": [
+      2.401,
+      3.561
+    ],
+    "common_translation_mm": [
+      0,
+      0,
+      3.6
+    ],
+    "z_matches_source": true,
+    "motion": "Offset -105 is fully outside the real bottom entry; offset0 is current seated registration. Increasing offset moves +Y into the open lower corridor; fixed positive-Y stop remains beyond seated upper edge.",
+    "direction_disposition": "User permits either up/down if physically sensible. Current bottom-entry direction is source-compatible; do not reverse it or alter image orientation on this basis.",
+    "limits": "Source solid/kinematic route with intended elastic contacts; no new rendered-video approval, physical test, geometry/native changes or print/publication action."
+  },
+  "critical_new_wall_collision_found": false,
+  "geometry_changes": 0,
+  "printing_actions": 0
+}

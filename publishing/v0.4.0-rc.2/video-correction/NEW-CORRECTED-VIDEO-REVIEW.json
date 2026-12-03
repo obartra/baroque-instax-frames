@@ -1,0 +1,320 @@
+{
+  "schema": "independent-corrected-video-review/v1",
+  "date": "2026-12-03",
+  "reviewer": "release_preset_audit",
+  "status": "PASS_BOUNDED_CORRECTED_PRESENTATION_AND_NOMINAL_ENTRY_REVIEW",
+  "scope": "New independent review of corrected encoded video, source, and exact current nominal continuous full-paper sweep. Supersedes no geometry/physical gates and does not revive withdrawn old video PASS. No media/geometry authored or modified during review; review contact sheets are decoded frame extracts only.",
+  "bindings": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_release_presentation.py",
+      "sha256": "8bb8a1e04165f1f7f7f599cad3b808c8d1831d5722d9fe1aa370fea646fd0743",
+      "bytes": 14522
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/render_insertion_animation.py",
+      "sha256": "5a1292b3d9b83587802f6e669c17bbe1de01f289e3da507763b92ef630618b91",
+      "bytes": 9659
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/video-correction/corrected/photo-insertion.mp4",
+      "sha256": "53716a7e3b74ff15030bade654e62e17a08f26fde11c206db02ee0678efe1bc6",
+      "bytes": 1848807
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/video-correction/corrected/photo-insertion.webm",
+      "sha256": "eac275dc70c4d473a51411c565601ab1ebc24d824f8a271dba4b107e65b02f9a",
+      "bytes": 1703677
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/video-correction/corrected/photo-insertion-poster.png",
+      "sha256": "e2ad1ed0fab829234e7cccfcfb9b3e738fd57880e04e1e36db6acd6d2734a042",
+      "bytes": 570107
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/video-correction/corrected/render-record.json",
+      "sha256": "d7119cd146bc17cecba08d5ad505096334968b86e88e663cbbc67278af7989e9",
+      "bytes": 4949
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/video-correction/corrected/animation-review.webp",
+      "sha256": "f5483781ca88b3ecd5a9476cf0d759b5dcb5d8d8f33fd7b8e9c440a136dddc84",
+      "bytes": 465464
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/video-correction/CORRECTED-ENCODED-16-POSES.webp",
+      "sha256": "9fcc121c5f8c2d4fb5eb926d18501400f805c085ba24301081864f79363c27cd",
+      "bytes": 143558
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/video-correction/CORRECTED-ENCODED-DENSE64.webp",
+      "sha256": "2e5326899dd58db81a8ed254dc12a6bd3edecd07030de3492c4955c3ffcdd22e",
+      "bytes": 377238
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/video-correction/CURRENT-SEGMENTAL-SWEEP-PROOF.json",
+      "sha256": "f8fca529aa44b944e9a7aefa5067147932cc8764d16916ddefe839a2e2fff9d8",
+      "bytes": 36822
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/video-correction/INDEPENDENT-DIAGNOSIS.json",
+      "sha256": "1f0bf4d6f5ce0374cebf178a2a63fe4a1a81a090a7f97b528a50d443c5b0e9e2",
+      "bytes": 9541
+    }
+  ],
+  "video_facts": {
+    "mp4": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 720,
+          "height": 720,
+          "r_frame_rate": "30/1",
+          "duration": "16.000000",
+          "nb_read_frames": "480"
+        }
+      ],
+      "format": {
+        "duration": "16.000000"
+      }
+    },
+    "webm": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "width": 720,
+          "height": 720,
+          "r_frame_rate": "30/1",
+          "nb_read_frames": "480"
+        }
+      ],
+      "format": {
+        "duration": "16.000000"
+      }
+    }
+  },
+  "actual_decode": "All480MP4 frames decoded with FFmpeg without error;64 distributed encoded poses and16 selected entry/exit/orbit poses visually inspected. Both encoded formats independently counted/probed.",
+  "sixteen_inspected_poses": [
+    {
+      "frame": 0,
+      "time_seconds": 0.0,
+      "angle_degrees": 15.0,
+      "sheet_offset_y_mm": 0,
+      "zoom": 1.0
+    },
+    {
+      "frame": 90,
+      "time_seconds": 3.0,
+      "angle_degrees": 15.0,
+      "sheet_offset_y_mm": 0,
+      "zoom": 0.0
+    },
+    {
+      "frame": 120,
+      "time_seconds": 4.0,
+      "angle_degrees": 82.5,
+      "sheet_offset_y_mm": 0,
+      "zoom": 0.0
+    },
+    {
+      "frame": 150,
+      "time_seconds": 5.0,
+      "angle_degrees": 150.0,
+      "sheet_offset_y_mm": 0,
+      "zoom": 0.0
+    },
+    {
+      "frame": 162,
+      "time_seconds": 5.4,
+      "angle_degrees": 150.0,
+      "sheet_offset_y_mm": -0.0,
+      "zoom": 0.0
+    },
+    {
+      "frame": 180,
+      "time_seconds": 6.0,
+      "angle_degrees": 150.0,
+      "sheet_offset_y_mm": -22.67999999999998,
+      "zoom": 0.0
+    },
+    {
+      "frame": 195,
+      "time_seconds": 6.5,
+      "angle_degrees": 150.0,
+      "sheet_offset_y_mm": -60.348749999999974,
+      "zoom": 0.0
+    },
+    {
+      "frame": 210,
+      "time_seconds": 7.0,
+      "angle_degrees": 150.0,
+      "sheet_offset_y_mm": -94.07999999999998,
+      "zoom": 0.0
+    },
+    {
+      "frame": 222,
+      "time_seconds": 7.4,
+      "angle_degrees": 150.0,
+      "sheet_offset_y_mm": -105,
+      "zoom": 0.0
+    },
+    {
+      "frame": 235,
+      "time_seconds": 7.833333333333333,
+      "angle_degrees": 150.0,
+      "sheet_offset_y_mm": -104.92841639535855,
+      "zoom": 0.0
+    },
+    {
+      "frame": 255,
+      "time_seconds": 8.5,
+      "angle_degrees": 150.0,
+      "sheet_offset_y_mm": -79.87415477084897,
+      "zoom": 0.0
+    },
+    {
+      "frame": 270,
+      "time_seconds": 9.0,
+      "angle_degrees": 150.0,
+      "sheet_offset_y_mm": -45.36063110443275,
+      "zoom": 0.0
+    },
+    {
+      "frame": 285,
+      "time_seconds": 9.5,
+      "angle_degrees": 150.0,
+      "sheet_offset_y_mm": -13.805409466566498,
+      "zoom": 0.0
+    },
+    {
+      "frame": 300,
+      "time_seconds": 10.0,
+      "angle_degrees": 150.0,
+      "sheet_offset_y_mm": 0,
+      "zoom": 0.0
+    },
+    {
+      "frame": 375,
+      "time_seconds": 12.5,
+      "angle_degrees": 15.0,
+      "sheet_offset_y_mm": 0,
+      "zoom": 0.0
+    },
+    {
+      "frame": 479,
+      "time_seconds": 15.966666666666667,
+      "angle_degrees": 15.0,
+      "sheet_offset_y_mm": 0,
+      "zoom": 1.0
+    }
+  ],
+  "observations": [
+    {
+      "criterion": "gold_front_white_mat",
+      "status": "PASS_SCOPED",
+      "evidence": "Initial/final posters and close front holds retain gold carving, white mat and registered coastal photo. No major front color loss, crop or carving change observed."
+    },
+    {
+      "criterion": "white_reverse",
+      "status": "PASS_WITH_DISCLOSED_SIDE_EDGES",
+      "evidence": "Rear-facing ornament and white carrier now read as one pale reverse finish. Prior broad patchyGOLD height bands are gone. A few tiny gold side-edge glints remain at silhouette/slot edges where facets are not rear-facing; these are boundary side faces, not blanket gold reverse panels."
+    },
+    {
+      "criterion": "material_stability",
+      "status": "PASS_SOURCE_AND_DENSE_SAMPLE",
+      "evidence": "Rear coating uses fixed source face normalZ<\u22121e\u22126, independent of camera. No view-dependent recolor or added covering plate. Side/on-edge shaded faces get dark under raking illumination; dense orbit reveals normal continuous turn, not material swapping."
+    },
+    {
+      "criterion": "actual_entry",
+      "status": "PASS_NOMINAL_WITH_ELASTIC_CONTACT_LIMIT",
+      "evidence": "Retained full-sweep proof tests entire54\u00d786\u00d71.16paper translationY[-105,0], actual three-normal front, repaired back and all magnets. No added wall/peg contact. Contact equals four original0.15mm spring-tip zones. Source camera inverse/Y slab/registeredZ are correct. Encoded sheet is depth-occluded by lower retaining lip and becomes fully outside before reinsertion."
+    },
+    {
+      "criterion": "motion_crop",
+      "status": "PASS_SCOPED",
+      "evidence": "Original cubic easing, orbit angles,30fps16s480poses and crop are reused. Dense64samples and16entryposes show seated\u2192continuouswithdrawal\u2192outsidepause\u2192continuousreinsertion\u2192frontreturn; no teleport, clipping or easing reset observed."
+    },
+    {
+      "criterion": "film_orientation",
+      "status": "USER_CLARIFICATION_APPLIED",
+      "evidence": "User permits either direction when physically sensible. Current bottom-entry and image datum remain unchanged, without gratuitous texture/seat reversal or a new back. The edge orientation is not used as a blocker after that clarification."
+    }
+  ],
+  "source_endpoint_equality": "The producer asserts first/last source RGB array equality before encoding; completed480frame record confirms that path ran. Lossy encoded frames are expected to differ slightly.",
+  "encoded_endpoint_comparison": {
+    "mp4": {
+      "mean_abs_rgb": [
+        1.5568306327160495,
+        1.2601967592592593,
+        1.853449074074074
+      ],
+      "max_abs_rgb": [
+        43,
+        41,
+        44
+      ],
+      "encoded_pixels_identical": false
+    },
+    "webm": {
+      "mean_abs_rgb": [
+        1.9512422839506174,
+        1.5430574845679013,
+        2.403983410493827
+      ],
+      "max_abs_rgb": [
+        28,
+        20,
+        30
+      ],
+      "encoded_pixels_identical": false
+    }
+  },
+  "largest_adjacent_frame_mean_abs_rgb_at90px": [
+    {
+      "frame": 49,
+      "mean_abs_rgb": 10.305761316872427
+    },
+    {
+      "frame": 50,
+      "mean_abs_rgb": 10.206831275720164
+    },
+    {
+      "frame": 48,
+      "mean_abs_rgb": 10.2040329218107
+    },
+    {
+      "frame": 47,
+      "mean_abs_rgb": 10.162798353909466
+    },
+    {
+      "frame": 51,
+      "mean_abs_rgb": 10.049670781893004
+    },
+    {
+      "frame": 46,
+      "mean_abs_rgb": 9.866008230452676
+    },
+    {
+      "frame": 52,
+      "mean_abs_rgb": 9.833333333333334
+    },
+    {
+      "frame": 53,
+      "mean_abs_rgb": 9.699835390946502
+    }
+  ],
+  "adjacent_frame_scope": "Numerical motion audit only, no arbitrary threshold used to approve. Highest changes occur at frames46..53 during the middle of the original close-to-wide crop/zoom movement, while camera angle remains15degrees. The dense visual sequence and exact original easing/crop source were assessed for continuity; the metric is not mistaken for an orbit-only change.",
+  "limits": [
+    "Fixed-finish presentation is independent of manufacturing gray/black layer assignments; it is not a changed print-material prescription.",
+    "Rigid paper compositor does not animate intended spring-tip deflection. Physical insertion force, bead finish, real film dimensional variance and spring fatigue remain untested.",
+    "Exact current nominal source sweep and fixed magnitudes do not establish every tolerance, other printer, historical, sculptural or final physical acceptance.",
+    "This new review applies only to the bound corrected files. The previous VIDEO-REVIEW.json remains withdrawn by INDEPENDENT-DIAGNOSIS.json."
+  ],
+  "unresolved_visual_blockers_found": [],
+  "geometry_changes": 0,
+  "media_changes": 0,
+  "review_images_total_bytes": 520796
+}

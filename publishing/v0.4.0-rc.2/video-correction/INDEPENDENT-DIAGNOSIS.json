@@ -1,0 +1,197 @@
+{
+  "schema": "independent-video-correction-diagnosis/v1",
+  "reviewer": "release_preset_audit",
+  "date": "2026-12-03",
+  "status": "REVISE_PRESENTATION_PRIOR_PASS_WITHDRAWN",
+  "previous_review": {
+    "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/VIDEO-REVIEW.json",
+    "sha256": "66f3dd705a7f7e6e27df06b8504592e1e379238884feb828697eb872dbeb7904",
+    "bytes": 6391
+  },
+  "withdrawal": "The previous unconditional presentation PASS did not enforce preservation of explicit mat/ornament material ownership or the original wide-border-trailing paper orientation. Timing/codec observations remain factual, but that verdict cannot approve the rejected presentation. Original review bytes remain unchanged.",
+  "scope": "Read-only independent camera algebra, bound source channel samples, current registration/material source and inspected existing actual-mesh images. No geometry, materials, render source, printer, animation or publication files edited.",
+  "bindings": [
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/frame_release_presentation.py",
+      "sha256": "34443d9ce64b16406fcab3bbfdcc878b711af3529aa05c3984d3ea75fa08936d",
+      "bytes": 13416
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/source/render_insertion_animation.py",
+      "sha256": "5a1292b3d9b83587802f6e669c17bbe1de01f289e3da507763b92ef630618b91",
+      "bytes": 9659
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/publishing/v0.4.0-rc.2/PHOTO-REGISTRATION.json",
+      "sha256": "ef2cfa85ef2f6fa0e56e84296b9e4cc87842771f5eb4dbbf5d884a600eae3b1f",
+      "bytes": 21221
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json",
+      "sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7",
+      "bytes": 44776
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/existing-eight-back-repair-2026-12-02/retained-repaired-back-sources/segmental-arch.npz",
+      "sha256": "6777ff1fa3bfe5cdc30c890f7b9dabcbfd31169f3e49b34ba22ae308ba6b6c8c",
+      "bytes": 259845
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/gold-white-fronts-2026-12-03/segmental-arch.png",
+      "sha256": "2def30ef2ff18cbd2d5dae659e1feb69ab186ff833dc387f400ced410acd5800",
+      "bytes": 454231
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/gold-white-fronts-2026-12-03/RENDER-BINDINGS.json",
+      "sha256": "7f7d3307989dd71ed02ad3d8f79457c94de7367caaed61906c75f44f71c5d113",
+      "bytes": 24489
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/mask/VIEW-0-REPORT.json",
+      "sha256": "8ba1f7b433380d70389c9775d62d84623cc99d5070e3b571f0be49b312a95028",
+      "bytes": 94053
+    },
+    {
+      "path": "/Users/os/repos/baroque-instax-frames/quality/segmental-rebuilt-pair-independent-manufacturing-2026-12-01/mask/VIEW-0-FRONT.wkb.gz",
+      "sha256": "0e32b33811ad460bf582d0617709532bede8e1b66ec3637996dfbec61e5ab8bb",
+      "bytes": 171317
+    }
+  ],
+  "camera_and_motion": {
+    "finding": "No camera-ray inversion or missing Y-slab defect found.",
+    "actual_camera_for_angle_theta": {
+      "screen_u": "(cos(theta),0,-sin(theta))",
+      "screen_v": "(0,1,0)",
+      "eye": "(sin(theta),0,cos(theta))"
+    },
+    "compositor_ray": "origin=(U*cos(theta),Y,-U*sin(theta)), direction=eye; exactly inverts the rolled orthographic camera. EyeY=0, so explicit local_y interval is the complete Y slab.",
+    "z_contract_mm": {
+      "photo_installed": [
+        -1.199,
+        -0.039
+      ],
+      "common_display_translation": 3.6,
+      "compositor": [
+        2.401,
+        3.561
+      ],
+      "working_room_installed": [
+        -1.2,
+        0
+      ]
+    },
+    "motion": "Negative offset withdraws down/canonical-Y; increasing offset reinserts up/+Y through the actual bottom entrance. Reversing the sign would cross the upper stop."
+  },
+  "actual_back_channel": {
+    "method": "Direct read of retained NPZ vertices/faces; double-sided Moller-Trumbore intersections of +Y rays at X=0,+/-20,+/-26.8 and Z=-1.1,-.6,-.05. Tolerance1e-12 denominator,1e-9 barycentric. No remesh or inferred metadata-only direction.",
+    "back_source_bounds_mm": [
+      [
+        -41.024899837342424,
+        -45.06256107616214,
+        -3.6
+      ],
+      [
+        42.119792954702305,
+        50.3,
+        4.4
+      ]
+    ],
+    "all15_rays": "No negative-Y entrance wall at the tested sheet-channel positions. Positive stop interval41.687439..42.137439 in all15; X0 additionally intersects upper peg41.687439..42.137439 and49.537439..50.3.",
+    "entry": "bottom/-Y",
+    "seated_sheet_y_range_mm": [
+      -44.462561076162146,
+      41.53743892383786
+    ],
+    "positive_stop_y_mm": 41.68743892383786,
+    "nominal_clearance_to_positive_stop_mm": 0.15,
+    "limit": "Finite center/channel samples, not a fresh whole-sheet contact qualification."
+  },
+  "material_ownership": {
+    "status": "REVISE_CONFIRMED_PRESENTATION_REGRESSION",
+    "cause": "scene() partitions every fused front triangle at global Z.36001, assigning WHITE below and GOLD above, including undersides. That yields scattered white basal ornament patches and gold exposed reverse areas around the smaller white back. Actual back part itself is uniformly WHITE.",
+    "baseline": "Original render explicitly assigned WHITE mat mesh, GOLD whole ornament mesh and WHITE back. The old larger back also covered more of the reverse; do not assume front paint or a larger back is freely authorized.",
+    "constraint": "Existing owner correction explicitly says largest coplanar Gray floor is not a nominal mat owner. Global height is a print-filament proxy, not the intended explicit presentation-material ownership.",
+    "fix_direction": "Resolve requested white-versus-gold reverse appearance with user, then use explicit display material ownership on unchanged CAD; do not alter CSG or create geometry to hide color patches."
+  },
+  "paper_orientation": {
+    "status": "ORIGINAL_SEMANTICS_NOT_PRESERVED",
+    "current_sheet_center_xy_mm": [
+      -0.020479757911111562,
+      -1.4625610761621424
+    ],
+    "current_image_center_xy_mm": [
+      -0.020479757911111562,
+      -5.462561076162142
+    ],
+    "current_wide_border": "Above image, enters first from bottom.",
+    "baseline_wide_border": "Below image, trails when inserted from bottom.",
+    "cause": "Current registration is image=sheetcenter-4Y, opposite baseline image=sheetcenter+4Y. Travel direction is not the source of this orientation reversal."
+  },
+  "cheap_counterfactuals": {
+    "normal_image_plus4Y_same_sheet": {
+      "image_center_xy_mm": [
+        -0.020479757911111562,
+        2.5374389238378576
+      ],
+      "image_y_range_mm": [
+        -28.462561076162142,
+        33.53743892383786
+      ],
+      "concrete_white_leak_witness": {
+        "logical_source_xy_mm": [
+          0,
+          -32
+        ],
+        "white_under_candidate": true,
+        "cached_native_front_distance_mm": 3.3040009999999924,
+        "actual_mesh_render_pixel": [
+          450,
+          630
+        ],
+        "pixel_center_xy_mm": [
+          0.08888888888888857,
+          -32.08888888888889
+        ],
+        "pixel_rgb": [
+          116,
+          158,
+          170
+        ],
+        "interpretation": "Bound current actual-mesh render shows visible blue image at this open-window witness. Normal-image+4Y at same sheet datum turns that visible region into white film. Simple texture/offset flip therefore cannot preserve full border masking."
+      },
+      "cached_native_positive_subset_deficit_mm2": 291.58696575328094,
+      "deficit_bounds_mm": [
+        -21.331001,
+        -35.30500604048885,
+        21.289998056152807,
+        -28.462561076162142
+      ],
+      "scope": "Area is sufficient-positive-subset deficit, not an exact full source exposure-area measurement; actual-mesh witness establishes a real visible case."
+    },
+    "sheet_minus8Y_normal_image_plus4Y": {
+      "sheet_center_xy_mm": [
+        -0.020479757911111562,
+        -9.462561076162142
+      ],
+      "image_center_unchanged": true,
+      "sheet_y_range_mm": [
+        -52.462561076162146,
+        33.53743892383786
+      ],
+      "nominal_room_lower_y_mm": -44.612561076162145,
+      "sheet_outside_nominal_room_mm": 7.85,
+      "carrier_lower_y_mm": -45.06256107616214,
+      "sheet_beyond_carrier_lower_edge_mm": 7.4,
+      "positive_edge_before_current_stop_mm": 8.15,
+      "cached_native_positive_subset_deficit_mm2": 243.81851715829578,
+      "deficit_bounds_mm": [
+        -27.02047975791111,
+        -52.462561076162146,
+        26.97952024208889,
+        -47.739854929443034
+      ],
+      "interpretation": "Not seated at the current stop and outside the current nominal room. Cached positive subset cannot certify new lower white region. This is NOT a proven source-mask failure: inspected source-render pixels there are covered by actual carving (zero background pixels in checked proposed lower extent). New back seating/retention and exact optical qualification would be required, not an animation-only adjustment. No redesign performed."
+    }
+  },
+  "next_action": "Await user clarification of desired reverse colors and paper-edge orientation. Keep print geometry and prior evidence immutable. Do not reverse insertion through the closed stop or silently change photo datum/materials to pass a render."
+}

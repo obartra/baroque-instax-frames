@@ -141,7 +141,7 @@ def compose(data,angle,r,texture,offset=0):
     xx=lo[0]+(np.arange(width)+.5)*(hi[0]-lo[0])/width;yy=lo[1]+(np.arange(height)+.5)*(hi[1]-lo[1])/height
     U,Y=np.meshgrid(xx,yy);theta=math.radians(angle);sn=math.sin(theta);cs=math.cos(theta)
     ox=U*cs;oz=-U*sn;ss=math.copysign(max(abs(sn),1e-10),sn);cc=math.copysign(max(abs(cs),1e-10),cs)
-    sc=np.array(r['sheet_center_xy_mm']);wh=np.array(r['sheet_mm'])[:2];ic=np.array(r['image_center_xy_mm']);iw=np.array(r['image_mm']);zlo,zhi=2.401,3.561
+    sc=np.array(r['sheet_center_xy_mm']);wh=np.array(r['sheet_mm'])[:2];ic=np.array(r['image_center_xy_mm']);iw=np.array(r['image_mm']);zlo=r['evaluated_photo_floor_installed_z_mm']+3.6;zhi=r['evaluated_photo_top_installed_z_mm']+3.6
     tx1=(sc[0]-wh[0]/2-ox)/ss;tx2=(sc[0]+wh[0]/2-ox)/ss;tz1=(zlo-oz)/cc;tz2=(zhi-oz)/cc
     near=np.minimum(np.maximum(tx1,tx2),np.maximum(tz1,tz2));far=np.maximum(np.minimum(tx1,tx2),np.minimum(tz1,tz2));local_y=Y-offset
     visible=(far<=near)&(local_y>=sc[1]-wh[1]/2)&(local_y<=sc[1]+wh[1]/2)&(near>=depth-1e-6)
@@ -156,6 +156,18 @@ def compose(data,angle,r,texture,offset=0):
 
 def animation(out,poster_only=False):
     front,rear,r,bindings=scene('segmental-arch');out.mkdir(parents=True,exist_ok=True)
+    assert hand_side('segmental-arch')=='bottom', 'Do not borrow bottom-entry motion for another physical opening'
+    # Presentation finish, independent of the manufacturing height/color split:
+    # gold on the carved front, white on rear-facing surfaces and the carrier.
+    # A coated reverse is a camera-independent face material, not a new plate,
+    # geometry cover, or recoloring tied to the current camera view.
+    coated=[]
+    for m,c in front:
+        reverse=m.face_normals[:,2]<-1e-6
+        for keep,color in [(reverse,WHITE),(~reverse,c)]:
+            if keep.any():coated.append((facets(m.triangles[keep]),color))
+    front=coated
+
     # Same display-only common +3.6mm translation as the approved animation.
     items=[]
     for m,c in front+rear:
@@ -174,7 +186,7 @@ def animation(out,poster_only=False):
             if angle!=last_angle:data=render(items,90-angle,0,[[-140,-190],[140,110]],width=1200,roll=90,shadows=True);last_angle=angle
             frame=E['crop'](compose(data,angle,r,texture,offset),t);a=np.asarray(frame)
             if first is None:first=a.copy();frame.save(out/'photo-insertion-poster.png')
-            if i in {0,90,150,210,235,300,375,479}:shots.append((i,frame.copy()))
+            if i in {0,90,120,150,162,180,195,210,222,235,255,270,285,300,375,479}:shots.append((i,frame.copy()))
             if i==count-1 and not poster_only:assert np.array_equal(first,a),'Animation endpoints differ'
             for job in jobs:job.stdin.write(a.tobytes())
             if i%30==0:print('animation',i,'/',count,flush=True)
@@ -183,10 +195,10 @@ def animation(out,poster_only=False):
         codes=[job.wait()for job in jobs]
     assert not any(codes)
     if shots:
-        contact=Image.new('RGB',(size*4,size*2),tuple((BG*255).astype(int)))
+        contact=Image.new('RGB',(size*4,size*4),tuple((BG*255).astype(int)))
         for n,(i,im)in enumerate(shots):contact.paste(im,((n%4)*size,(n//4)*size))
         contact.save(out/'animation-review.webp',quality=90)
-    (out/'render-record.json').write_text(json.dumps({'bindings':bindings,'registration':r,'original_motion_source_sha256':sha(ROOT/'source/render_insertion_animation.py'),'fps':fps,'seconds':seconds,'size':size,'frame_count':count,'original_pose_easing_crop_unchanged':True,'physical_fit_demonstration':False,'geometry_changes':0,'outputs':[{'path':p.name,'sha256':sha(p),'bytes':p.stat().st_size}for p in out.iterdir()if p.suffix in {'.png','.mp4','.webm','.webp'}]},indent=2)+'\n')
+    (out/'render-record.json').write_text(json.dumps({'bindings':bindings,'registration':r,'original_motion_source_sha256':sha(ROOT/'source/render_insertion_animation.py'),'fps':fps,'seconds':seconds,'size':size,'frame_count':count,'original_pose_easing_crop_unchanged':True,'reverse_finish':'White rear-facing front facets and white carrier, gold front; illustrative finish independent of actual print layer assignments','film_source_z_bounds_mm':[r['evaluated_photo_floor_installed_z_mm'],r['evaluated_photo_top_installed_z_mm']],'entry_side':'bottom','withdrawal_vector_mm':[0,-105,0],'insertion_vector_mm':[0,105,0],'physical_fit_demonstration':False,'geometry_changes':0,'outputs':[{'path':p.name,'sha256':sha(p),'bytes':p.stat().st_size}for p in out.iterdir()if p.suffix in {'.png','.mp4','.webm','.webp'}]},indent=2)+'\n')
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('mode',choices=['gallery','animation','poster']);p.add_argument('--design');p.add_argument('--output',type=Path,required=True);a=p.parse_args()

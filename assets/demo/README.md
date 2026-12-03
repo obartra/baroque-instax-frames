@@ -43,12 +43,16 @@ script is the motion baseline, not the current geometry entry point. Back
 negative volumes and installed poses are preserved. Mesh/depth buffers remain
 in memory; frames stream directly to the encoders without a frame-cache tree.
 The image is 46 × 62 mm within the uncut 54 × 86 × 1.16 mm film.
-[Camera, registration, motion and output hashes](render-record.json).
+[Camera, registration, motion and output hashes](current-render-record.json).
 
 This is an actual-mesh presentation, not a physical insertion test. The
 [paired digital scope](../../deliverables/slide-in-back-repair-2026-12-02/README.md)
 and prototype limitations remain applicable. Gold/white presentation does not
-change the saved gray/black print projects.
+change the saved gray/black print projects. The corrected demo uses a fixed white
+finish on rear-facing frame facets and the carrier, with gold front carving and
+a white mat. This is an illustrative finish; tiny gold side-edge glints remain
+where facets are not rear-facing. The paper follows the exact nominal bottom
+loading route checked in the [current review](../../publishing/v0.4.0-rc.2/video-correction/NEW-CORRECTED-VIDEO-REVIEW.json).
 
 Render assets and documentation: [CC0](../../LICENSES/CC0-1.0.txt), within the
 project's [license scope](../../LICENSING.md). Rendering code: [MIT](../../LICENSES/MIT.txt).
