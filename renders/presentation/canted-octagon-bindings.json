@@ -264,24 +264,24 @@
       "camera_matrix": [
         [
           -1.0,
-          6.123233995736766e-17,
-          3.749399456654644e-33
+          5.549534652183772e-17,
+          2.5877905075098294e-17
         ],
         [
           6.123233995736766e-17,
-          1.0,
-          6.123233995736766e-17
+          0.9063077870366499,
+          0.42261826174069944
         ],
         [
           0.0,
-          6.123233995736766e-17,
-          -1.0
+          0.42261826174069944,
+          -0.9063077870366499
         ]
       ],
-      "elev": -90,
+      "elev": -65,
       "azim": 90,
       "roll": 0,
-      "perspective_distance_mm": null,
+      "perspective_distance_mm": 350,
       "limits_mm": [
         [
           -80,
@@ -294,20 +294,24 @@
       ],
       "projected_all_vertex_bounds_mm": [
         [
-          -40.864391304552555,
-          -41.642256070795426
+          -42.42260967707494,
+          -37.71722175929521
         ],
         [
-          54.11620558318719,
-          45.250345045200255
+          55.065349464045966,
+          43.381032886562544
         ]
       ],
       "pixels_per_world_mm_equal": true,
       "whole_object_inside": true,
+      "scene_role": "back component with installed magnets only",
+      "lighting": "Display-only soft key; ambient .62, diffuse .35; actual facet normals retained",
+      "supersampling": 2,
+      "outline": "Restrained actual visible depth-mask boundary only",
+      "producer_sha256": "39edede221c1a5743df03b0217f9c69ddf439e055c397cbaf28df421b4b04510",
       "view": "back",
-      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/canted-octagon-back.png",
-      "sha256": "21ce3245f431e757e1a75547011ec7064b0a0e246f2aad3303d8b822174872ec",
-      "scene_role": "back component with installed magnets only"
+      "path": "renders/presentation/canted-octagon-back.png",
+      "sha256": "4507de77a790c828156fa85e644797fad7b29b31f74c4ca9b9acc27c41b7dffc"
     },
     {
       "camera_matrix": [
@@ -523,5 +527,11 @@
       "angle": "a821bb28cfaf11dd94ced5f81d78daf9de54ef8debfbd308f00bf6ed48976007",
       "back": "21ce3245f431e757e1a75547011ec7064b0a0e246f2aad3303d8b822174872ec"
     }
+  },
+  "back_display_finish": {
+    "producer": "source/frame_release_back_views.py",
+    "sha256": "39edede221c1a5743df03b0217f9c69ddf439e055c397cbaf28df421b4b04510",
+    "previous_back_sha256": "21ce3245f431e757e1a75547011ec7064b0a0e246f2aad3303d8b822174872ec",
+    "geometry_changes": 0
   }
 }

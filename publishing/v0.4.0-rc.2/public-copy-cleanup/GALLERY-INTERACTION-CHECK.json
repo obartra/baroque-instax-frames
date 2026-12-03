@@ -1,0 +1,32 @@
+{
+  "scope": "Actual CUA interactions against locally built site with current JS/CSS; no geometry or print authorization",
+  "tests": [
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "actions": [
+        "Pointer Front to Back",
+        "Keyboard ArrowRight from Back to Photo fit"
+      ],
+      "scroll_before": 1760.5,
+      "scroll_after": 1760.5,
+      "all_eight_images_loaded": true,
+      "selected_view_and_image_sources_updated": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "actions": [
+        "Pointer Front to Photo fit"
+      ],
+      "scroll_before": 1666,
+      "scroll_after": 1666,
+      "selected_view_updated": true
+    }
+  ],
+  "viewport_override_reset": true
+}

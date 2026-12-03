@@ -194,24 +194,24 @@
       "camera_matrix": [
         [
           -1.0,
-          6.123233995736766e-17,
-          3.749399456654644e-33
+          5.549534652183772e-17,
+          2.5877905075098294e-17
         ],
         [
           6.123233995736766e-17,
-          1.0,
-          6.123233995736766e-17
+          0.9063077870366499,
+          0.42261826174069944
         ],
         [
           0.0,
-          6.123233995736766e-17,
-          -1.0
+          0.42261826174069944,
+          -0.9063077870366499
         ]
       ],
-      "elev": -90,
+      "elev": -65,
       "azim": 90,
       "roll": 0,
-      "perspective_distance_mm": null,
+      "perspective_distance_mm": 350,
       "limits_mm": [
         [
           -80,
@@ -224,20 +224,24 @@
       ],
       "projected_all_vertex_bounds_mm": [
         [
-          -56.590241783108944,
-          -38.85
+          -60.09281092520002,
+          -35.40081601076503
         ],
         [
-          48.561028054111866,
-          41.996674260199136
+          51.03745639690889,
+          40.095144744025134
         ]
       ],
       "pixels_per_world_mm_equal": true,
       "whole_object_inside": true,
+      "scene_role": "back component with installed magnets only",
+      "lighting": "Display-only soft key; ambient .62, diffuse .35; actual facet normals retained",
+      "supersampling": 2,
+      "outline": "Restrained actual visible depth-mask boundary only",
+      "producer_sha256": "39edede221c1a5743df03b0217f9c69ddf439e055c397cbaf28df421b4b04510",
       "view": "back",
-      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/floral-corners-back.png",
-      "sha256": "e45ae57985b4a2fdfbc0b61fb59a4c5871b59f9696942189af0d10484ab11957",
-      "scene_role": "back component with installed magnets only"
+      "path": "renders/presentation/floral-corners-back.png",
+      "sha256": "6081d0fdaad1f1c971f6a19c91004c9a8ae4085d77fbefe3c0759073f8ecd70a"
     },
     {
       "camera_matrix": [
@@ -453,5 +457,11 @@
       "angle": "a78da5e460f1c0be61b48ad6071620fd52e32b7c17fb27113fd8356c838ca3d0",
       "back": "e45ae57985b4a2fdfbc0b61fb59a4c5871b59f9696942189af0d10484ab11957"
     }
+  },
+  "back_display_finish": {
+    "producer": "source/frame_release_back_views.py",
+    "sha256": "39edede221c1a5743df03b0217f9c69ddf439e055c397cbaf28df421b4b04510",
+    "previous_back_sha256": "e45ae57985b4a2fdfbc0b61fb59a4c5871b59f9696942189af0d10484ab11957",
+    "geometry_changes": 0
   }
 }

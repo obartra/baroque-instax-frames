@@ -59,8 +59,7 @@ Click a preview to enlarge; use the view links for other angles.
 | [<img src="renders/presentation/portrait-oval-angle.png" width="200" alt="Portrait Oval angled view">](renders/presentation/portrait-oval-angle.png) | **Portrait Oval**<br>Portrait · 121.1 × 142.0 mm<br>**[Download 3MF pair](https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-portrait-oval.zip)** | [Front](renders/presentation/portrait-oval-front.png) · [Angled](renders/presentation/portrait-oval-angle.png)<br>[Back](renders/presentation/portrait-oval-back.png) · [Photo fit](renders/presentation/portrait-oval-fit.png) |
 | [<img src="renders/presentation/landscape-oval-angle.png" width="200" alt="Landscape Oval angled view">](renders/presentation/landscape-oval-angle.png) | **Landscape Oval**<br>Landscape · 140.8 × 123.3 mm<br>**[Download 3MF pair](https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-landscape-oval.zip)** | [Front](renders/presentation/landscape-oval-front.png) · [Angled](renders/presentation/landscape-oval-angle.png)<br>[Back](renders/presentation/landscape-oval-back.png) · [Photo fit](renders/presentation/landscape-oval-fit.png) |
 
-Keep fronts and backs paired by design. The new backs are matched to these
-finished fronts; earlier backs and withdrawn RC1 packages are not substitutes.
+Keep each front with the matching back supplied in its design download.
 
 <a name="print-and-assemble"></a>
 
@@ -157,9 +156,6 @@ CC0 applies to the rights we can waive. [License scope & third-party materials](
 - [Rebuild the frames](docs/CURRENT-CATALOG.md#rebuild)
 - [Creation and provenance record](PROVENANCE.txt)
 - [Project icon & simulated photo](assets/brand/README.md)
-
-The earlier six-frame release remains in the repository history and original
-model paths. The table above links to the current eight prototypes.
 
 </details>
 

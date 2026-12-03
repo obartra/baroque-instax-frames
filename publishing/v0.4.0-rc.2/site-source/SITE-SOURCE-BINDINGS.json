@@ -1,7 +1,7 @@
 {
   "approved_presentation_baseline": "bd8148c5339f51104ff485f3a4b6d2ace341af5f",
-  "readme_sha256": "cd3fcc8bcf4f6e8e5e3ed342101e1536d4882bc4c1a3c8af5589e92693116c26",
-  "catalog_sha256": "7047497b6392e4d88c68fc9ddc222e97c38e04a961b8a253245c346f6382ec02",
+  "readme_sha256": "c9001fd6545d853fd08c78f5eb1d40f7b035cc58e8dfcef25a036b865b5ab919",
+  "catalog_sha256": "e3f56a95324653668140b02ccb0ef5b415c68383e1194aa0c743a83d2e4ede40",
   "handoff_sha256": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7",
   "scope": "Site source overlay only; current global README/catalog unchanged. No deployment.",
   "prose_changes": [

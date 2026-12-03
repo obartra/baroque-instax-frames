@@ -94,35 +94,29 @@ def validate_sources(m, selected):
 
 
 def design_readme(d):
-    return (f"{d['name']} — {VERSION}\n\n"
+    return (f"{d['name']}\n\n"
             'Open Front-Editable.3mf and its matching Back-Editable.3mf as projects in Bambu Studio. '
-            'The visible front is unchanged; this back restores photo slide-in/out with the back permanently glued on. '
+            'Glue the empty matching pieces together, then slide photographs in and out without removing the back. '
             f"Photo entry: {d['entry_side']}, viewed from the front. "
             f"Back estimate on P2S: {d['back_print_time']}, {d['back_filament_grams']} g PLA.\n\n"
-            'Preserved P2S 0.4 mm setup: PLA; front 0.20 mm first layer / 0.08 mm detail; back 0.20 mm. '
+            'P2S 0.4 mm setup: PLA; front 0.20 mm first layer / 0.08 mm detail; back 0.20 mm. '
             'Supports, prime tower, raft and brim OFF. Front gray from the bed through the completed mat/base, '
-            'then black; back black. Gold/white presentation renders do not change the embedded gray/black setup. '
-            'Remap filament slots to your actual loaded PLA. Keep normal and negative parts and their plate poses intact.\n\n'
-            'Re-slice for your printer and filament. These exact projects target P2S; no other printer Gcode is qualified. '
-            'Some front projects retain embedded P2S toolpaths because their bytes are preserved. '
-            'The repaired backs passed focused digital loading/toolpath checks; physical fit, spring force, glue strength '
-            'and surface finish remain to be prototype-tested.\n\n'
-            'Dry fit before gluing. Keep glue out of the photo channel, spring/snap slots and magnet pockets. '
-            'Insert the photo after glue cures. Do not substitute older RC1 backs. '
+            'then black; back black. Gold/white renders illustrate alternative colors. '
+            'Remap filament slots to your loaded PLA. Keep normal/negative parts and their poses intact.\n\n'
+            'Re-slice for your actual printer and filament. Do not send embedded P2S toolpaths to another machine. '
+            'Dry-fit before gluing. Keep glue out of the photo channel, spring/snap slots and magnet pockets. '
+            'Insert the photo after glue cures. '
             + ('Acanthus uses two locating snaps plus permanent glue. ' if d['id'] == 'acanthus-gallery' else '')
-            + ('For Botanical, slide fully to its existing stop; the measured image registration is 0.10 mm right of the earlier test model. ' if d['id'] == 'botanical-garland' else '')
             + '\n\nModels and documentation: CC0 1.0. Modern period-inspired designs. See LICENSE.txt.\n')
 
 
 def collection_readme(selected):
-    return (f'Floral Instax Frames {VERSION}\n\n'
-            'Eight preserved ornamental fronts with corrected matching slide-in backs. '
-            'Each design folder contains its exact editable front/back pair, assembly and P2S settings guide, '
-            'and SHA256 checksums. The backs are digitally checked; physical prototype fit is pending.\n\n'
+    return ('Floral Instax Frames\n\n'
+            'Eight ornamental frames with matching slide-in backs. Each design folder contains '
+            'its editable front/back pair, assembly and P2S settings guide, and SHA256 checksums.\n\n'
             'Use each matching pair, retain its project settings, remap loaded PLA and re-slice. '
-            'P2S 0.4 mm is the recorded printer. Other machines need their own reslice and validation; '
-            'no fabricated cross-printer presets or Gcode are supplied. '
-            'The visible fronts were not regenerated.\n\n'
+            'The saved printer setup is P2S 0.4 mm. For another machine, select its official machine, '
+            'nozzle and filament profiles before slicing. Do not send P2S toolpaths to another machine.\n\n'
             'Included designs: ' + ', '.join(d['name'] for d in selected) + '.\n'
             'Each community part is independently usable; obtain both parts for all eight.\n')
 

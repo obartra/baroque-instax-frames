@@ -2,9 +2,14 @@
   "scope": "Current actual-mesh sprites within approved original three-sheet SVG layout. Geometry unchanged; exploded detail remains schematic.",
   "original_layout_source": {
     "path": "source/assembly_steps.py",
-    "sha256": "6f0a749285d4a5b1c7dca083fd48bb19f789464ee903303f613912ec001c0a4c"
+    "sha256": "cec37c7fdf8f991e5b18baa56ab4ba26ce44790982c5d643191fa584dfc7d751"
   },
-  "helper_sha256": "b660ec0efd2a0f64945f2899a9ac34dd23e5f03522c828c534f8ccfb16bba1a2",
+  "helper_sha256": "522d65d9c79ec0f3af6b4caf2c813f5a8f46deddc561024c54593d2c66951318",
+  "back_sprite_display": {
+    "producer": "source/frame_release_back_views.py",
+    "sha256": "39edede221c1a5743df03b0217f9c69ddf439e055c397cbaf28df421b4b04510",
+    "finish": "Literal visible silhouette, sharp feature edges and installed magnets; technical diagram palette"
+  },
   "bindings": [
     {
       "path": "/Users/os/repos/baroque-instax-frames/studies/frame-renewal/floral-corners/r44-local-roots-combined-r01/pair/Front.npz",
@@ -36,49 +41,49 @@
   "replaced": [
     {
       "path": "docs/assembly/01-print.svg",
-      "sha256": "7074e10909bcb0f8c636cc0d569dcf847cae779f793ee74203352cc8588a5e3b"
+      "sha256": "9b3b2abd610af64086553026c28baee8cc40c3fe98f3cb25b168d0acbdea7c84"
     },
     {
       "path": "docs/assembly/01-print-and-magnets-v3.png",
-      "sha256": "629df24cef451351f713fa2921dca3084f29a551595fe6ea5867c75bd2e3e530"
+      "sha256": "297c2906a7633786165b7df4add6af5316e05925d9edc8e4bded38632374035e"
     },
     {
       "path": "docs/assembly/02-assemble.svg",
-      "sha256": "d64ba0babfcc4ea1efc3e860694890483bb5aa866ad2f64b184ad0e990971e67"
+      "sha256": "51a5d2eda9ac7ea216edaa436f82b5a084fefdf53e46ca603a90b7e241b2e7ba"
     },
     {
       "path": "docs/assembly/02-snap-and-load-v3.png",
-      "sha256": "1653e0e88f090fb575f90402cd914c03dbca78ca7a7c73b0309f6f2e77b537be"
+      "sha256": "c7fe9030057576b4f103115a61c0c5eea7eaff1de463daefb21d7aa1046d2c7f"
     },
     {
       "path": "docs/assembly/03-load-and-display.svg",
-      "sha256": "f30a158f64afc6e5cd84fa87cab272f622ec0f00c2d192146a26b110c53231b4"
+      "sha256": "f4166fa5bf60c21ab08d0c54f0a4674f436d2293a66c4ad84c6d4d1a3ac7064b"
     },
     {
       "path": "docs/assembly/03-magnetic-display-v3.png",
-      "sha256": "3b0bf5f56d3cdc1ea7fd2da010ae312b3cf1d86b397aca358fda30bff39ca5c1"
+      "sha256": "fd61dfdd9c8f4b34c5e6e57a773df6f0fb92bd57ab850672509f23ccb11ca8e9"
     }
   ],
   "outputs": [
     {
       "path": "docs/assembly/01-print.svg",
-      "sha256": "3d29693fcf4ea0d7d90e5a3fda8f2ccb46a52a041188c47b46fd9e4191ae7f90",
-      "bytes": 427336
+      "sha256": "9b3b2abd610af64086553026c28baee8cc40c3fe98f3cb25b168d0acbdea7c84",
+      "bytes": 463716
     },
     {
       "path": "docs/assembly/01-print-and-magnets-v3.png",
-      "sha256": "8f09bc4e3aa15a32acd4a17543b0988d949b221bf2c9ab24104b246a417498e1",
-      "bytes": 192279
+      "sha256": "297c2906a7633786165b7df4add6af5316e05925d9edc8e4bded38632374035e",
+      "bytes": 200425
     },
     {
       "path": "docs/assembly/02-assemble.svg",
-      "sha256": "51a5d2eda9ac7ea216edaa436f82b5a084fefdf53e46ca603a90b7e241b2e7ba",
-      "bytes": 718895
+      "sha256": "f93711f8136fe6115e4fe1e67929ac490fd743f3c0be4cbb242b5cf89ad3cb80",
+      "bytes": 718913
     },
     {
       "path": "docs/assembly/02-snap-and-load-v3.png",
-      "sha256": "c7fe9030057576b4f103115a61c0c5eea7eaff1de463daefb21d7aa1046d2c7f",
-      "bytes": 266005
+      "sha256": "f863ac95f62521be25bbdc622591a1a9b2d9e8cb06b1ff1ff817c56465dbe516",
+      "bytes": 269633
     },
     {
       "path": "docs/assembly/03-load-and-display.svg",
@@ -97,19 +102,10 @@
     "Align all 4 forks; press near each joint.": "3 forks; Acanthus has 2. Press near each joint.",
     "Glue joints if needed; let cure before loading.": "Glue mating faces; keep the photo channel clear.",
     "4 \u00d7": "3 \u00d7",
-    "LANDSCAPE \u00b7 from the left": "LANDSCAPE \u00b7 left (Canted: right)",
-    "Wide border trails at the left": "Keep the film in its registered orientation.",
+    "LANDSCAPE \u00b7 from the left": "LANDSCAPE \u00b7 from the left",
+    "Wide border trails at the left": "Canted loads from right; check its fit view.",
     "Wide border trails below": "Wide border leads above the image",
     "Narrow border first, gently to the firm stop.": "Gently slide to the firm stop."
   },
-  "physical_validation": false,
-  "caption_registration_correction": "Segmental illustration has the wide caption border above the image, entering first from the bottom; landscape Canted entry exception stated.",
-  "context_reference_mm": [
-    600,
-    1700
-  ],
-  "context_pixels_per_mm": 0.335,
-  "context_frame_width_mm": 148.0,
-  "context_frame_width_px": 49.58,
-  "context_appliance_width_px": 201.0
+  "physical_validation": false
 }

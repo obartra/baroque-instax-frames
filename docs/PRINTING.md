@@ -1,14 +1,14 @@
 # Printing and assembly details
 
-Use the [v0.4.0-rc.2 downloads](https://github.com/obartra/baroque-instax-frames/releases/tag/v0.4.0-rc.2): the eight finished fronts with their repaired matching slide-in backs. Keep each pair together. The backs passed scoped digital loading and toolpath checks; physical fit, retention, glue strength and finish still need prototype testing. RC1 is withdrawn; v0.3.0 remains a separate earlier version.
+[Download the eight-frame collection](https://github.com/obartra/baroque-instax-frames/releases/tag/v0.4.0-rc.2). Each design has a matching front and slide-in back; keep the supplied pair together.
 
-The [five-step illustrated guide](../README.md#print-and-assemble) and the sequence below describe the intended glued assembly. The latest user direction permits back changes to restore loading while keeping the existing visible fronts unchanged; an exact original four-peg back is no longer required for this repair. Acanthus uses two retained positioning forks and permanent glue; the other seven repaired backs have three. Use the exact matching back for each frozen front, and keep film insertion and removal open after permanent assembly. [Dated repair scope](../workflows/frame-factory/EXISTING-FRONTS-BACK-REDESIGN-AUTHORIZATION-2026-12-02.md).
+Follow the [five-step illustrated guide](../README.md#print-and-assemble) and the details below. Glue the matching pieces together while empty, then insert and remove photographs through the loading edge. Acanthus uses two positioning forks; the other seven use three.
 
 The illustrations show different mat and frame colors; a single filament also works.
 
 ## Materials and profile
 
-Keep the supplied settings of each unchanged front project. The repaired back candidates use the exercised P2S 0.4 mm PLA profile: 0.20 mm first and following layers, black filament, 220 °C nozzle / 55 °C textured PEI, 15% gyroid, with supports, prime tower, brim and raft off. These settings apply to RC2, not to earlier v0.3.0 projects.
+Keep the supplied settings of each front project. The matching backs use a P2S 0.4 mm PLA profile: 0.20 mm first and following layers, black filament, 220 °C nozzle / 55 °C textured PEI, 15% gyroid, with supports, prime tower, brim and raft off.
 
 | Item | Supplied project setting or requirement |
 | --- | --- |
@@ -37,7 +37,7 @@ If you change layer heights or use adaptive layers, locate the first ornament to
 
 ## 1. Print the matching pair
 
-Print the front and its matching RC2 back as separate jobs. Open each 3MF as a project, select your actual printer and filament, and slice before sending. Four front files retain embedded P2S slices; the other four are editable projects without embedded Gcode. The back uses 0.20 mm layers, while the detailed front uses 0.08 mm after its 0.20 mm first layer.
+Print the front and its matching back as separate jobs. Open each 3MF as a project, select your actual printer and filament, and slice before sending. Four front files retain embedded P2S slices; the other four are editable projects without embedded Gcode. The back uses 0.20 mm layers, while the detailed front uses 0.08 mm after its 0.20 mm first layer.
 
 Let the plate cool, then flex the plate away from the frame. Avoid lifting the print by pulling on the inner mat.
 
@@ -49,17 +49,17 @@ Let the adhesive cure fully **before assembly or inserting film**. Keep loose ma
 
 ## 3. Locate and glue together while empty
 
-Put the ornamental front face down on a soft cloth, with its socket side facing upward. Dry-fit the matching back with its retained positioning forks toward their matching sockets. Acanthus has **two positioning forks**; all other repair candidates have **three**. Align them before applying gentle pressure near each joint. Support the nearby rail rather than pressing on a flower or leaf. Do not add or drill a fourth socket.
+Put the ornamental front face down on a soft cloth, with its socket side facing upward. Dry-fit the matching back with its retained positioning forks toward their matching sockets. Acanthus has **two positioning forks**; all other designs have **three**. Align them before applying gentle pressure near each joint. Support the nearby rail rather than pressing on a flower or leaf. Do not add or drill a fourth socket.
 
 The photograph goes in **after** the front and back are joined. There are three guide sides and compliant edge fingers to locate the sheet inside the assembled channel.
 
-This is a permanent glued assembly; the forks locate the parts and are not a substitute for the glue bond, especially on Acanthus. During the empty dry-fit, identify the front/back lands that actually touch. Apply suitable adhesive sparingly to those mating lands and the retained fork/socket joints, using the exact installed pose in the current pair packet. Do not bridge the entry mouth or put adhesive into the photo channel, spring fingers, fork slots or magnet pockets. Let it cure fully while empty before loading film. Dry-fit contact and digital clearance checks do not establish adhesive strength, insertion force or physical fit.
+This is a permanent glued assembly; the forks locate the parts and are not a substitute for the glue bond, especially on Acanthus. During the empty dry-fit, identify the front/back lands that actually touch. Apply suitable adhesive sparingly to those mating lands and the retained fork/socket joints, using the exact installed pose in the current pair packet. Do not bridge the entry mouth or put adhesive into the photo channel, spring fingers, fork slots or magnet pockets. Let it cure fully while empty before loading film. Check that the empty pair seats correctly and the loading channel is clear before gluing.
 
 ## 4. Slide in the whole photo
 
 The frame holds a complete **86 × 54 mm Instax Mini sheet**; its nominal image is 62 × 46 mm. Keep the instant film whole and do not force it.
 
-Inspect the exact pair's open channel and registered film orientation. With the frame upright and viewed from the front, the repaired entry directions are:
+Inspect the exact pair's open channel and registered film orientation. With the frame upright and viewed from the front, the entry directions are:
 
 | Design | Photo entry/removal | Retained positioning forks |
 | --- | --- | ---: |
@@ -71,8 +71,6 @@ Inspect the exact pair's open channel and registered film orientation. With the 
 | Cushion Cartouche | Left edge | 3 |
 | Segmental Arch | Bottom edge | 3 |
 | Portrait Oval | Bottom edge | 3 |
-
-The source controls test the continuous film sweep and sampled insertion positions, preserving the intended seated spring contacts and keeping the entry clear beyond them. Current native pair checks must also confirm the printed route; a seated photo-room check or an exported slice alone is insufficient. These digital controls do not establish physical insertion force or glue performance.
 
 For Segmental Arch, orient the wide white film margin at the top: it enters first through the bottom channel. The other designs retain the image orientation shown in their photo-fit view.
 
@@ -88,10 +86,10 @@ Place the magnet side against a magnet-attracting surface, such as a fridge, loc
 
 [Editable diagrams and source records](assembly/README.md) · [Geometry records](../catalog/current.json) · [Build instructions](CURRENT-CATALOG.md#rebuild)
 
-## Upgrading an existing frame
+## Replacing a part
 
-Use the versioned RC2 pair for each design. Older backs and the withdrawn RC1 backs are not interchangeable with these repaired backs. Do not force apart a glued frame. Prior v0.3.0 files and their upgrade guide remain available separately.
+Download the matching front/back pair for the design. Keep those files together when replacing a part, and dry-fit before gluing. Do not force apart an already glued frame.
 
 ## Other Bambu printers
 
-The release includes optional front/back process presets for P1S, P1P, X1 Carbon, A1 and A1 mini. Select the correct 0.4 mm machine profile first, import its process preset, choose PLA and re-slice. The adapters inherit the installed Bambu machine's own startup and tool-change behavior; they contain no P2S machine Gcode. They are starting profiles, not target-printer or physical validation. Verify bed placement, the gray-to-black transition and the photo channel in the preview.
+The collection includes optional front/back process presets for P1S, P1P, X1 Carbon, A1 and A1 mini. Select the correct 0.4 mm machine profile first, import its process preset, choose PLA and re-slice. The adapters inherit the installed Bambu machine's own startup and tool-change behavior; they contain no P2S machine Gcode. These process presets need a fresh slice for the selected printer and material. Verify bed placement, the gray-to-black transition and the photo channel in the preview.

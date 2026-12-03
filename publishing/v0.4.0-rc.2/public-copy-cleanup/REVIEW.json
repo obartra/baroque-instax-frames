@@ -1,0 +1,81 @@
+{
+  "schema": "public-copy-and-catalog-ux-review/v1",
+  "verdict": "PASS",
+  "blockers": [],
+  "scope": "Independent reader-facing copy and catalog view-control review. No geometry, printer or physical acceptance granted; no external edit or deployment performed by this review.",
+  "bindings": {
+    "publishing/v0.4.0-rc.2/PUBLIC-COPY-CLEANUP.json": "fc56dbb8e9edb60bc920635c096a7acbdf1696d86cdba65637a287e1d5eb356a",
+    "website/catalog.js": "6ca1ad251eedd48a13b2fbfc5efbeda5d53bb82bc144b1091bba98976866e063",
+    "website/style.css": "a1b338c645f061cb8c10196c31c3b3a74fc182ee54cd6accb24f44a80009ff46",
+    "catalog/current.json": "e3f56a95324653668140b02ccb0ef5b415c68383e1194aa0c743a83d2e4ede40",
+    "publishing/v0.4.0-rc.2/release-manifest.json": "f9732002b22227c85e433b799c1da1bf9e7d0cb2f03f8b2c3ae9f114c2c09639",
+    "deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json": "7799c4714e7a7c8f6634efc92bf4d70ec580ce89297cff8cd201b3c24a2a0ac7",
+    "publishing/v0.4.0-rc.2/public-copy-cleanup/GITHUB-RELEASE.md": "cab13aedb20810cc34615d373790ae21e64746a0e3999cb8c1ec80850fa7f3d1",
+    "publishing/v0.4.0-rc.2/SELECTED-PUBLICATION-PRECHECK.json": "212b031266b96c06105f6d938d1eeff67bac0a710bc240c75168d917185acf44",
+    "docs/BUILDING.md": "6559c96544ff03956a5874da1fd7378ec6f22d9f94f4adc6ef6d73020821c5b2",
+    "docs/CURRENT-CATALOG.md": "eb6a1cae200aef08dc8a5015ca42b9d68bd1aa087637dfb4ca672e4fa4c25903"
+  },
+  "criteria": [
+    {
+      "criterion": "Current download and pair accuracy",
+      "verdict": "PASS",
+      "observation": "The 28 recorded copy changes exactly match their after hashes. Matching front/back downloads and project-open/re-slice instructions remain. Working URLs retain immutable technical identifiers behind neutral reader labels; no history/tag/archive deletion is claimed."
+    },
+    {
+      "criterion": "Assembly and photo route",
+      "verdict": "PASS",
+      "observation": "Instructions assemble and glue the empty matching pair, let adhesive cure, then slide the uncut film in/out without detaching the back. Magnet dimensions are 6×3 mm; glue stays out of channels/spring/fork slots. Acanthus has two forks; seven other backs have three. Left/right/bottom routes agree with the manifest, including Canted right and Segmental/Portrait bottom, viewed from the front."
+    },
+    {
+      "criterion": "Print and color instructions",
+      "verdict": "PASS",
+      "observation": "P2S 0.4 mm PLA/textured PEI, front 0.20 first/0.08 detail and back 0.20 remain accurate to saved project metadata. Gray through layer 3/Z0.36 then one change before layer 4/Z0.44 is explicit. Supports/tower/raft/brim off; actual loaded filament mapping and re-slicing are required. Other Bambu presets remain process-only starting points, without target-specific physical qualification claims."
+    },
+    {
+      "criterion": "No invented approval or changed immutable geometry",
+      "verdict": "PASS",
+      "observation": "Current consumer copy makes no claim that every supplied assembly has passed a physical print/fit test. Design/provenance text distinguishes modern inspired compositions from antique scans; photographed Botanical construction is not asserted as physical testing of every design. The changed-path inventory contains copy/build-label files only, and exact release-manifest, matching-pair handoff and catalog identities remain bound here (catalog update contains back-media and presentation binding hashes only). No 3MF/STL geometry, slices, immutable tag or archive change is part of this review."
+    },
+    {
+      "criterion": "View-control scrolling and accessibility",
+      "verdict": "PASS",
+      "observation": "Static inspection confirms pointer focus uses preventScroll while keeping the native radio change handler and keyboard behavior; the hidden radio now fills its visible label rather than a one-pixel offscreen focus target. Fixed square previews avoid reflow when selecting views. Shared changes still update all eight src/srcset/background/alt/link values, with polite live announcement; README fallback links remain without JavaScript. Root-reported browser tests independently cover desktop pointer, keyboard and mobile touch with stable scroll and all eight images loaded."
+    }
+  ],
+  "reported_browser_evidence": {
+    "source": "Root manual browser checks supplied with review task; not re-run or independently captured by this reviewer",
+    "desktop_viewport": [
+      1280,
+      720
+    ],
+    "desktop_actions": [
+      "Front → Back pointer",
+      "Keyboard → Photo fit"
+    ],
+    "desktop_scroll_y": 1760.5,
+    "mobile_viewport": [
+      390,
+      844
+    ],
+    "mobile_actions": [
+      "Front → Photo fit"
+    ],
+    "mobile_scroll_y": 1666,
+    "all_eight_images_loaded": true
+  },
+  "adversarial_counterexample": "The strongest practical risk would be a reader mixing old retained community files with the matching current pair or treating illustrative renders as physical certification. The neutral descriptions direct users to both Community Parts/current matching pairs, retain project/filament re-slice and empty dry-fit steps, and explicitly scope Botanical photos. No blocker found in the inspected copy. Immutable technical filenames/history remain intentionally visible where directly inspected.",
+  "limits": [
+    "Does not certify physical fit, spring force, adhesive strength or print finish.",
+    "Does not assert live external description changes, moderation acceptance or successful deployment.",
+    "Does not re-review geometry or the separately pending back-image correction."
+  ],
+  "binding_refresh": "Copy record after 28 changed paths and narrow site-source media-hash synchronization; exact after hashes rechecked.",
+  "two_fix_rebind": {
+    "verdict": "PASS",
+    "observations": [
+      "docs/BUILDING.md now runs the back-view display producer after fit-diagram generation and before the contact overview, so a documented rebuild includes the current corrected back finish. The command uses required --output only and does not silently promote output.",
+      "docs/CURRENT-CATALOG.md now declares explicit id anchors historical-basis and rebuild immediately before the intended headings; these preserve incoming links with valid HTML anchors. No model, settings, copy meaning or appearance change accompanies the anchor repair."
+    ],
+    "copy_record_after_hashes": "PASS all 28 recorded current files match"
+  }
+}

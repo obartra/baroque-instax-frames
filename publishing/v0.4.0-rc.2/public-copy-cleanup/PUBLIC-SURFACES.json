@@ -1,0 +1,141 @@
+{
+  "scope": "Prepared copy only; no platform edit, upload, deployment, geometry, slice, release tag or archive change.",
+  "prepared_descriptions": [
+    {
+      "path": "publishing/v0.4.0-rc.2/public-copy-cleanup/PRINTABLES-DESCRIPTION.html",
+      "bytes": 4561,
+      "sha256": "6b4487463bfdb7fd654ad834efaf7b908fb489fdbb3673939b8cc4d8effa647d",
+      "visible_version_references": 0,
+      "links": [
+        "https://obartra.github.io/baroque-instax-frames/",
+        "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-Editable-3MF.zip",
+        "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-Printer-Presets.zip",
+        "https://github.com/obartra/baroque-instax-frames"
+      ]
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/public-copy-cleanup/MAKERWORLD-DESCRIPTION.html",
+      "bytes": 4555,
+      "sha256": "8b4422d6faab976c4a7749597370147f6cb28b6076835b99d659d82d8b747ad4",
+      "visible_version_references": 0,
+      "links": [
+        "https://obartra.github.io/baroque-instax-frames/",
+        "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-Editable-3MF.zip",
+        "https://github.com/obartra/baroque-instax-frames/releases/download/v0.4.0-rc.2/Floral-Instax-Frames-v0.4.0-rc.2-Printer-Presets.zip",
+        "https://github.com/obartra/baroque-instax-frames"
+      ]
+    }
+  ],
+  "format": "HTML fragments for rich-text descriptions; link labels are neutral. Version identifiers remain only inside unchanged functional archive URLs, not rendered text.",
+  "source_facts": {
+    "manifest": "publishing/v0.4.0-rc.2/release-manifest.json",
+    "manifest_sha256": "f9732002b22227c85e433b799c1da1bf9e7d0cb2f03f8b2c3ae9f114c2c09639",
+    "assembly": "docs/PRINTING.md",
+    "matching_pair_handoff": "deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json",
+    "entry_and_forks": [
+      {
+        "id": "acanthus-gallery",
+        "entry_side": "left",
+        "snap_count": 2
+      },
+      {
+        "id": "landscape-oval",
+        "entry_side": "left",
+        "snap_count": 3
+      },
+      {
+        "id": "floral-corners",
+        "entry_side": "left",
+        "snap_count": 3
+      },
+      {
+        "id": "canted-octagon",
+        "entry_side": "right",
+        "snap_count": 3
+      },
+      {
+        "id": "segmental-arch",
+        "entry_side": "bottom",
+        "snap_count": 3
+      },
+      {
+        "id": "botanical-garland",
+        "entry_side": "left",
+        "snap_count": 3
+      },
+      {
+        "id": "cushion-cartouche",
+        "entry_side": "left",
+        "snap_count": 3
+      },
+      {
+        "id": "portrait-oval",
+        "entry_side": "bottom",
+        "snap_count": 3
+      }
+    ]
+  },
+  "remaining_public_surfaces": [
+    {
+      "surface": "Printables description",
+      "url": "https://www.printables.com/model/1920140-rococo-instax-mini-magnetic-frames-8-designs",
+      "action": "Replace with prepared Printables fragment; verify rendered text and links. Root owns UI."
+    },
+    {
+      "surface": "MakerWorld description",
+      "url": "https://makerworld.com/en/models/3636176-rococo-instax-mini-magnetic-frames-8-designs",
+      "action": "Replace with prepared MakerWorld fragment, then submit and check actual moderation state. Root owns UI."
+    },
+    {
+      "surface": "GitHub release title and body",
+      "url": "https://github.com/obartra/baroque-instax-frames/releases/tag/v0.4.0-rc.2",
+      "observed_title": "v0.4.0-rc.2 — sculpted fronts and repaired slide-in backs",
+      "action": "Use neutral title and useful current printing/assembly copy. Release/preset worker owns copy; root owns publication. Preserve immutable tag and assets."
+    },
+    {
+      "surface": "GitHub release badge/tag, archive filenames and archive contents",
+      "observed": "Published prerelease metadata and 24 asset names visibly contain version identifiers; the same two archive names appear on both community sites. Archives contain historical package naming/readmes.",
+      "action": "Not changed: renaming or replacing these would alter release assets and cached download URLs. Coordinate separately if user requires names hidden too; do not delete history/tags/archives."
+    },
+    {
+      "surface": "Website and repository consumer pages",
+      "paths": [
+        "README.md",
+        "docs/PRINTING.md",
+        "docs/CURRENT-CATALOG.md",
+        "catalog/current.json",
+        "assets/demo/README.md",
+        "publishing/STATUS.md"
+      ],
+      "action": "Parallel release_preset_audit owns consumer-copy cleanup; root owns site/media/JS promotion. Review rendered page text, captions, alt text and download labels after deployment."
+    },
+    {
+      "surface": "Canonical listing source",
+      "paths": [
+        "publishing/listing-description.txt",
+        "publishing/listing-description.html",
+        "publishing/v0.4.0-rc.2/listing-description.txt"
+      ],
+      "observed": "Top-level descriptions still mention the earlier package, and the current package description includes release/status chatter.",
+      "action": "Parallel release_preset_audit notified; avoid making old listing files the next publication source."
+    },
+    {
+      "surface": "Other old files/profiles and real photographs on community listings",
+      "observed": "Printables publication receipt lists 86 files; MakerWorld retains previous files/profiles and three real print photos.",
+      "action": "Do not imply those all represent the current matching pairs. Neutral description directs users to the two Community Parts and preserves honest photograph scope. No file/profile deletion performed."
+    },
+    {
+      "surface": "Changelog, archived source records, tags and previous releases",
+      "action": "Historical material is retained. Do not rewrite evidence or delete old releases as a side effect of cleaning current public copy."
+    }
+  ],
+  "checks": {
+    "visible_description_version_chatter": "PASS",
+    "exact_eight_entry_directions": "PASS_FROM_MANIFEST",
+    "fork_counts": "PASS_FROM_MANIFEST",
+    "glue_then_load": "PRESENT",
+    "single_color_transition": "PRESENT",
+    "physical_acceptance_claim": "NONE",
+    "output_total_bytes": 9116
+  }
+}

@@ -1,4 +1,4 @@
-Floral Instax Frames v0.4.0-rc.2 — process adapters
+Floral Instax Frames — Bambu process presets
 
 Ten small process-only JSON presets: Front 0.08 mm and Back 0.20 mm for P1S, P1P, X1 Carbon, A1 and A1 mini, all 0.4 mm nozzles. These inherit the named official Bambu Studio process profiles. P1S deliberately inherits the X1C process family, as the official P1S machine profile does. Select the actual printer before applying an adapter.
 

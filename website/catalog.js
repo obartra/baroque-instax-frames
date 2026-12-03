@@ -33,6 +33,13 @@ document.querySelectorAll('.frame-catalog').forEach(catalog => {
     text.textContent = link.textContent;
     label.append(input, text);
     choices.append(label);
+    // A pointer click must not scroll to an invisible one-pixel radio target.
+    // Keep native radio activation and keyboard behavior, but focus in place.
+    label.addEventListener('pointerdown', event => {
+      if (event.button !== 0) return;
+      event.preventDefault();
+      input.focus({preventScroll: true});
+    });
     input.addEventListener('change', () => {
       if (!input.checked) return;
       frames.forEach(({image, preview, name, views}) => {

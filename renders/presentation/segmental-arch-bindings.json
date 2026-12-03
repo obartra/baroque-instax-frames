@@ -198,24 +198,24 @@
       "camera_matrix": [
         [
           -1.0,
-          6.123233995736766e-17,
-          3.749399456654644e-33
+          5.549534652183772e-17,
+          2.5877905075098294e-17
         ],
         [
           6.123233995736766e-17,
-          1.0,
-          6.123233995736766e-17
+          0.9063077870366499,
+          0.42261826174069944
         ],
         [
           0.0,
-          6.123233995736766e-17,
-          -1.0
+          0.42261826174069944,
+          -0.9063077870366499
         ]
       ],
-      "elev": -90,
+      "elev": -65,
       "azim": 90,
       "roll": 0,
-      "perspective_distance_mm": null,
+      "perspective_distance_mm": 350,
       "limits_mm": [
         [
           -80,
@@ -228,20 +228,24 @@
       ],
       "projected_all_vertex_bounds_mm": [
         [
-          -42.119792954702305,
-          -45.06256107616214
+          -43.95141252426528,
+          -40.53427895051913
         ],
         [
-          41.024899837342424,
-          50.3
+          41.5279969544532,
+          48.53512468933678
         ]
       ],
       "pixels_per_world_mm_equal": true,
       "whole_object_inside": true,
+      "scene_role": "back component with installed magnets only",
+      "lighting": "Display-only soft key; ambient .62, diffuse .35; actual facet normals retained",
+      "supersampling": 2,
+      "outline": "Restrained actual visible depth-mask boundary only",
+      "producer_sha256": "39edede221c1a5743df03b0217f9c69ddf439e055c397cbaf28df421b4b04510",
       "view": "back",
-      "path": "publishing/v0.4.0-rc.2/gallery-correction/previews/segmental-arch-back.png",
-      "sha256": "fcfbcfcdc1af72bbcbf7f180898d7a03aa2e88f85ef12f08eec27800cd167170",
-      "scene_role": "back component with installed magnets only"
+      "path": "renders/presentation/segmental-arch-back.png",
+      "sha256": "1a1354a452f7389f380d4f4481f3f6b5cad9a61f23ba805e421f597e38910296"
     },
     {
       "camera_matrix": [
@@ -457,5 +461,11 @@
       "angle": "b6498d6a969dc3a156b84f89585fa07e19ff4962e9ad26b696c3c93ce2c943f4",
       "back": "fcfbcfcdc1af72bbcbf7f180898d7a03aa2e88f85ef12f08eec27800cd167170"
     }
+  },
+  "back_display_finish": {
+    "producer": "source/frame_release_back_views.py",
+    "sha256": "39edede221c1a5743df03b0217f9c69ddf439e055c397cbaf28df421b4b04510",
+    "previous_back_sha256": "fcfbcfcdc1af72bbcbf7f180898d7a03aa2e88f85ef12f08eec27800cd167170",
+    "geometry_changes": 0
   }
 }

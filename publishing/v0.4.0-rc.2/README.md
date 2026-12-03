@@ -1,6 +1,6 @@
-# v0.4.0-rc.2 packaging
+# Packaging the frame collection
 
-Eight existing ornamental fronts, unchanged, paired with the current repaired slide-in backs. The source of truth is `deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json`; RC1 back projects are not inputs. The manifest binds all sixteen exact editable 3MFs and their actual settings.
+Eight ornamental fronts with matching slide-in backs. The source of truth is `deliverables/slide-in-back-repair-2026-12-02/BACK-REPAIR-HANDOFF.json`. The manifest binds all sixteen exact editable 3MFs and their actual settings.
 
 ```sh
 python3 publishing/v0.4.0-rc.2/export_release.py --verify-sources
@@ -18,8 +18,6 @@ For the full archive, the root-authorized `RAM-RELEASE-LEASE.json` permits at mo
 The sixteen project files total **287,359,657 bytes**. Reserve 289 MB for the all-eight archive, or 59 MB for the largest individual archive, plus normal workspace headroom. Community parts have 146,076,114 and 141,283,543 project bytes respectively, comfortably below a 256 MB limit. Their members end only in `.3mf` or `.txt`, including guides, checksums, license and manifest. No Markdown, JSON or extensionless members are placed inside community archives.
 
 The preserved printer setup is P2S 0.4 mm PLA: front 0.20 mm first layer / 0.08 mm detail; back 0.20 mm. Supports, tower, raft and brim are off. Fronts retain gray through the base/mat followed by black; backs are black. Gold/white renders are presentation colors only. Users must remap loaded filament slots and re-slice. Other printer models require their own project adaptation and validation; no untested printer-specific Gcode is presented as qualified.
-
-Digital back/loading checks are complete within the recorded scope. Physical fit, insertion force, spring response, glue strength and finish remain prototype checks; this is a digital prerelease. The packaging verification does not create new historical/sculptural or physical approval.
 
 Per-design archive names follow `Floral-Instax-Frames-v0.4.0-rc.2-<design-slug>.zip`; full archive `Floral-Instax-Frames-v0.4.0-rc.2-Editable-3MF.zip`; community `Floral-Instax-Frames-v0.4.0-rc.2-Community-Part-1.zip` and `-Part-2.zip`.
 

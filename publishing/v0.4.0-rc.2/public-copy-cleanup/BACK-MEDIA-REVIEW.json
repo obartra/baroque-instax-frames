@@ -1,0 +1,58 @@
+{
+  "schema": "back-display-and-assembly-media-review/v1",
+  "verdict": "PASS",
+  "scope": "Display-only review of all eight final back component images and three assembly sheets. No historical/motif change or geometry/physical-manufacturing approval.",
+  "bindings": {
+    "publishing/v0.4.0-rc.2/BACK-DISPLAY-REFRESH.json": "2c63e97df0b353db4a9c6ce3bfca8a781b9668116f384ee0f5ace4fa2da1e4e0",
+    "publishing/v0.4.0-rc.2/ASSEMBLY-MEDIA-REFRESH.json": "22416b7c20f30254cf9b0de61be50e69e05bb0084760ef925adc303490dd9ce3",
+    "source/frame_release_back_views.py": "39edede221c1a5743df03b0217f9c69ddf439e055c397cbaf28df421b4b04510",
+    "publishing/v0.4.0-rc.2/refresh_site_media.py": "522d65d9c79ec0f3af6b4caf2c813f5a8f46deddc561024c54593d2c66951318",
+    "publishing/v0.4.0-rc.2/PHOTO-REGISTRATION.json": "ef2cfa85ef2f6fa0e56e84296b9e4cc87842771f5eb4dbbf5d884a600eae3b1f",
+    "renders/presentation/acanthus-gallery-back.png": "c6e32d86bf287577cd5ca1022c1d4a1ce5fab1a1ee998c9d535361b35e7d51a1",
+    "renders/presentation/botanical-garland-back.png": "8938c7af29fd5835adb7a8f49dfb7d553c2ef87143a4eb73b2bded5dc4da1f0f",
+    "renders/presentation/canted-octagon-back.png": "4507de77a790c828156fa85e644797fad7b29b31f74c4ca9b9acc27c41b7dffc",
+    "renders/presentation/cushion-cartouche-back.png": "8eaaf473afc0cd1759c70c30b56bccc0ec7b5bd31a535b5b26072b8214590a85",
+    "renders/presentation/floral-corners-back.png": "6081d0fdaad1f1c971f6a19c91004c9a8ae4085d77fbefe3c0759073f8ecd70a",
+    "renders/presentation/landscape-oval-back.png": "b69551b61bff857e24ae947cee6410ba6e837cde6dc8cdeb196fe7a09c7deced",
+    "renders/presentation/portrait-oval-back.png": "30fda15c6daf0c621f116b13ff1d588ffaa72225f242665a226a6cc95b3ac5c8",
+    "renders/presentation/segmental-arch-back.png": "1a1354a452f7389f380d4f4481f3f6b5cad9a61f23ba805e421f597e38910296",
+    "docs/assembly/01-print-and-magnets-v3.png": "297c2906a7633786165b7df4add6af5316e05925d9edc8e4bded38632374035e",
+    "docs/assembly/02-snap-and-load-v3.png": "f863ac95f62521be25bbdc622591a1a9b2d9e8cb06b1ff1ff817c56465dbe516",
+    "docs/assembly/03-magnetic-display-v3.png": "fd61dfdd9c8f4b34c5e6e57a773df6f0fb92bd57ab850672509f23ccb11ca8e9",
+    "source/assembly_steps.py": "cec37c7fdf8f991e5b18baa56ab4ba26ce44790982c5d643191fa584dfc7d751"
+  },
+  "inspected": {
+    "all_eight_back_full_size": true,
+    "all_eight_contact": "/Volumes/FrameFactoryQualificationRAM/rc2-back-display/ALL-EIGHT-BACKS-REVIEW.jpg",
+    "three_assembly_sheets_full_size": true,
+    "earlier_botanical_view_compared": "publishing/v0.4.0-rc.2/gallery-correction/previews/botanical-garland-back.png"
+  },
+  "passing_observations": [
+    "All eight full-size back images show complete outer shapes and open central apertures with readable thin retaining slots and three distinct magnets. No image boundary crops a functional outer extremity.",
+    "No detached/floating back body is visible. Botanical lower-left tab, Floral upper-left tab, Canted extended top/bottom arms, Portrait right tab and Segmental side magnet lugs visibly join their surrounding carrier at full size; the small contact thumbnail alone made Botanical ambiguous, resolved by inspection of its full-size image.",
+    "Soft lighting and restrained actual depth-mask outlines make the thin source bodies legible without drawing a false ornate assembly around the back. Canted retains visible source slopes/returns rather than hiding them. This is depiction quality, not proof of structural attachment.",
+    "Sheet01 shows matching front and separate back, three magnets and glue/cure; sheet02 preserves an explicitly schematic exploded joint, glue-empty-before-load and Acanthus2/others3 fork count; sheet03 uses a realistic small fridge placement and separately labelled enlarged detail. No floating assembly is presented as a physical photograph.",
+    "The producer reads exact scene meshes/installed poses and changes camera, lighting, supersampling and visible-edge treatment only. Receipt unmodified-subject hashes preserve fronts, non-back views and animation. This is scoped source/media identity evidence, not renewed digital mechanics or print approval."
+  ],
+  "physical_validation": false,
+  "geometry_changes_approved": false,
+  "remaining_after_caption_fix": "None within display/copy scope. No print, geometry, physical mechanics or historical acceptance implied.",
+  "blockers": [],
+  "resolved_findings": [
+    {
+      "id": "portrait-caption-scope",
+      "severity": "resolved",
+      "path": "docs/assembly/02-snap-and-load-v3.png",
+      "observation": "The generic PORTRAIT caption says Wide border leads above the image. The pictured frame is Segmental Arch, for which that is correct. It is not correct for the other portrait design: PHOTO-REGISTRATION gives Portrait Oval sheet center Y=-4 and image center Y=0, placing its wide white margin below, whereas Segmental image center is 4 mm below the sheet center. Both load through the bottom.",
+      "requested_change": "Scope this caption/example explicitly to Segmental Arch rather than all portrait designs. No geometry or route change is requested.",
+      "resolution": "Reopened the corrected full-size sheet02: label now reads SEGMENTAL ARCH · PORTRAIT, correctly limiting its wide-border-above caption to the pictured design. Text stays inside the left caption column without overlap; source registration remains unchanged.",
+      "final_sheet_sha256": "f863ac95f62521be25bbdc622591a1a9b2d9e8cb06b1ff1ff817c56465dbe516"
+    }
+  ],
+  "identity_checks": {
+    "receipt_outputs_hashes": "PASS all current outputs",
+    "protected_subjects": "PASS all39 unmodified subjects",
+    "source_geometry_and_animation": "Preserved under receipt scope; no renewed mechanics approval",
+    "caption_reinspection": "PASS exact f863ac95f62521be25bbdc622591a1a9b2d9e8cb06b1ff1ff817c56465dbe516 sheet"
+  }
+}

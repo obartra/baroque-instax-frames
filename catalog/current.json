@@ -51,7 +51,7 @@
       "view_sha256": {
         "front": "2fb535483937c895be257e65c8575d5c73214216ff62245a72be3c21885fb578",
         "angle": "a821bb28cfaf11dd94ced5f81d78daf9de54ef8debfbd308f00bf6ed48976007",
-        "back": "21ce3245f431e757e1a75547011ec7064b0a0e246f2aad3303d8b822174872ec",
+        "back": "4507de77a790c828156fa85e644797fad7b29b31f74c4ca9b9acc27c41b7dffc",
         "fit": "624b0738302f246edc17a59efd9bfebb732738374cb22491880f77655796ab21"
       },
       "presentation_views": {
@@ -70,7 +70,7 @@
       "back_estimate_scope": "Exact repaired P2S 0.4 mm, PLA 0.20 mm native slice; physical fit and finish pending.",
       "presentation_bindings": {
         "path": "renders/presentation/canted-octagon-bindings.json",
-        "sha256": "f12334491b6fa050d342b13ed52dfd84b10a24c812099119647b7ea4359b537a"
+        "sha256": "6cb86ef3c1b830d4e7746558626da4b53887cdd7b959759d56509b6bd7c1af86"
       }
     },
     {
@@ -115,7 +115,7 @@
       "view_sha256": {
         "front": "792501a903ba3039ad1840ef1e41b42dd6727ef44a029c198620b1a9e09b393d",
         "angle": "b6498d6a969dc3a156b84f89585fa07e19ff4962e9ad26b696c3c93ce2c943f4",
-        "back": "fcfbcfcdc1af72bbcbf7f180898d7a03aa2e88f85ef12f08eec27800cd167170",
+        "back": "1a1354a452f7389f380d4f4481f3f6b5cad9a61f23ba805e421f597e38910296",
         "fit": "6000249445087115e861ac18fe041ab4e4048d649457822431af2ec8e16be311"
       },
       "presentation_views": {
@@ -134,7 +134,7 @@
       "back_estimate_scope": "Exact repaired P2S 0.4 mm, PLA 0.20 mm native slice; physical fit and finish pending.",
       "presentation_bindings": {
         "path": "renders/presentation/segmental-arch-bindings.json",
-        "sha256": "12bafaff49e509cc550fc89c36b686bd503e93399fa16aab4131280985459f23"
+        "sha256": "48e39bdbd22830b3634d5c43ad6643e3da7a7e1573f4c8948339199034cb5e13"
       }
     },
     {
@@ -179,7 +179,7 @@
       "view_sha256": {
         "front": "cda151af091cacad8be56194ef623a66822bbcf748932056f19cd347479c905e",
         "angle": "8ae304dd221139d59503579f54d4ccfcd79480e8f33e5a31cde996d85e105695",
-        "back": "508c7c90484af3fae6d5ddd3f5a281ebccf5eeb43b7f6b0ec32c1c788f363d0d",
+        "back": "8eaaf473afc0cd1759c70c30b56bccc0ec7b5bd31a535b5b26072b8214590a85",
         "fit": "2b2b5cecae035d0b4f9f1c6f16ea79370a2b251f9e9ac88507e2920a128129dd"
       },
       "presentation_views": {
@@ -198,7 +198,7 @@
       "back_estimate_scope": "Exact repaired P2S 0.4 mm, PLA 0.20 mm native slice; physical fit and finish pending.",
       "presentation_bindings": {
         "path": "renders/presentation/cushion-cartouche-bindings.json",
-        "sha256": "f80cbdbd2a71180c52528da01a1fb91af6de84ebc0f1047f12843e8dcd7a176c"
+        "sha256": "ede3274d444967dd282058b3eac40dc04c095cc8213513f62fb30756c32c0465"
       }
     },
     {
@@ -243,7 +243,7 @@
       "view_sha256": {
         "front": "4a03919865c6bd202a7c35eb5f7ac3b431092d97c0b9fa5aca43f599a8d201e5",
         "angle": "a78da5e460f1c0be61b48ad6071620fd52e32b7c17fb27113fd8356c838ca3d0",
-        "back": "e45ae57985b4a2fdfbc0b61fb59a4c5871b59f9696942189af0d10484ab11957",
+        "back": "6081d0fdaad1f1c971f6a19c91004c9a8ae4085d77fbefe3c0759073f8ecd70a",
         "fit": "6091f755dce248cd5b350ab3700c826be858913ac0d0cffe16b04c966044d6f0"
       },
       "presentation_views": {
@@ -262,7 +262,7 @@
       "back_estimate_scope": "Exact repaired P2S 0.4 mm, PLA 0.20 mm native slice; physical fit and finish pending.",
       "presentation_bindings": {
         "path": "renders/presentation/floral-corners-bindings.json",
-        "sha256": "7d009d615e6456a08b24abb24ba47e55c19ceba813d7f894e7371046dca49a74"
+        "sha256": "6d3d99880c6e33d4b33c42ec1ff815fa508a5208641e136c46154bb6a1f58d11"
       }
     },
     {
@@ -307,7 +307,7 @@
       "view_sha256": {
         "front": "38bf83d834e8fbdb556f37027370bc4436433069414d7bbf80ce852df797cc8b",
         "angle": "dc7bed14f13ae2afe217be40a5294725b50c61d02bf947044c25116e2adc7b2f",
-        "back": "809b5eaacbb55072626afdb3d638e36c374e8547d675066052b492e8c7e9caee",
+        "back": "8938c7af29fd5835adb7a8f49dfb7d553c2ef87143a4eb73b2bded5dc4da1f0f",
         "fit": "dce7922b880cc6ad9e3fb6df6c5829f7b101fedf05c8882f7e64877046fb3573"
       },
       "presentation_views": {
@@ -326,7 +326,7 @@
       "back_estimate_scope": "Exact repaired P2S 0.4 mm, PLA 0.20 mm native slice; physical fit and finish pending.",
       "presentation_bindings": {
         "path": "renders/presentation/botanical-garland-bindings.json",
-        "sha256": "c7a5891b08b36f7a4bdfb331ee1624a4c28de8fad3ba51ac0080316dbc630c96"
+        "sha256": "e997f127d58e9ddf0f9e8df9dc1c7b7995a96f909f3a645b45f1d008c4c7172e"
       }
     },
     {
@@ -371,7 +371,7 @@
       "view_sha256": {
         "front": "ae70c67f7e8c7c3f7a8efffa37052ed3f73799ae5234d241707d61a25bddc625",
         "angle": "b1d7ac1538c4a442cd6c91d6945cd793187a53aae73ccf66cde926962262434d",
-        "back": "d16d2e6c78faa10390d22deaadabe3b78d21d220d6489eb991ab874a34bfb011",
+        "back": "c6e32d86bf287577cd5ca1022c1d4a1ce5fab1a1ee998c9d535361b35e7d51a1",
         "fit": "9007c1ca9d4e55fbfb0af01549eda989c539c0a4b29b57d7440253e8898dfc04"
       },
       "presentation_views": {
@@ -390,7 +390,7 @@
       "back_estimate_scope": "Exact repaired P2S 0.4 mm, PLA 0.20 mm native slice; physical fit and finish pending.",
       "presentation_bindings": {
         "path": "renders/presentation/acanthus-gallery-bindings.json",
-        "sha256": "920e89b569b592ac88ed7d0c9f9dacaabd1836c4dd2f50fad5588321207065e2"
+        "sha256": "adff9afd86f0776c7f3e7b31c95da75311c1e7d961690241cbe5f59c0cd2073d"
       }
     },
     {
@@ -435,7 +435,7 @@
       "view_sha256": {
         "front": "e92614ed5aff2c3cd462fbdcb448164468abf2b08bc8565e46e5c4b272e5b658",
         "angle": "6cba9a4444babbaef235e7aca2324b59455621197b3f7f8991f6334ad852465d",
-        "back": "0a7bdabc7d96af1bd7fe0eee098a374131f5024315cf766a8c96e8d70bfe66bf",
+        "back": "30fda15c6daf0c621f116b13ff1d588ffaa72225f242665a226a6cc95b3ac5c8",
         "fit": "8ca05d2e1e4f34e52969f96776744327b528d881fdbd366869b8fa874c556b57"
       },
       "presentation_views": {
@@ -454,7 +454,7 @@
       "back_estimate_scope": "Exact repaired P2S 0.4 mm, PLA 0.20 mm native slice; physical fit and finish pending.",
       "presentation_bindings": {
         "path": "renders/presentation/portrait-oval-bindings.json",
-        "sha256": "aca5830e0951556f481cc2c8b530cd59f360693145d95a24d6eeaf2e7c33f740"
+        "sha256": "76c9fb98bfa0184b46e877f65910ff02fc6a9a841cc742876b258440ccb75381"
       }
     },
     {
@@ -499,7 +499,7 @@
       "view_sha256": {
         "front": "ee2254dc730895bb04aba8538744183e8d5489f0e4dcaf87f27f6be4d4858ac2",
         "angle": "aad8081fba100c6773a3499ca4c3929e38fc0646b842c7e63302a8a5f09df37f",
-        "back": "c529d8d178e9865712ede63d109a6447a0d2f9653f67228a1394c70cf4d04df0",
+        "back": "b69551b61bff857e24ae947cee6410ba6e837cde6dc8cdeb196fe7a09c7deced",
         "fit": "16002a90ecbcd0994a8aa88c05b140c119d31d854df1067b22cbe94f04117c64"
       },
       "presentation_views": {
@@ -518,7 +518,7 @@
       "back_estimate_scope": "Exact repaired P2S 0.4 mm, PLA 0.20 mm native slice; physical fit and finish pending.",
       "presentation_bindings": {
         "path": "renders/presentation/landscape-oval-bindings.json",
-        "sha256": "11367a9dab6e21b3de807734f64574d26ca181fe6143633f6767a2f5154a591e"
+        "sha256": "f77a0a17edadcbf7d598e09f4b23817450f9d5857ea7b61e9ffa97b859fe557a"
       }
     }
   ],

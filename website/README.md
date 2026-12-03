@@ -87,7 +87,7 @@ have their own matching surrounds. No image is recolored to match the theme.
 ## Automatic publishing
 
 The current gallery is rendered from frozen front meshes, Boolean-resolved
-matching backs and the bound RC2 photo registration. Rebuild display candidates
+matching backs and the bound photo registration. Rebuild display candidates
 in the existing CAD environment with `source/frame_release_gallery.py --output
 <candidate-folder>`, then run `source/frame_release_fit_diagrams.py --output
 <candidate-folder>` and the gallery command again with `--contact`. Do not

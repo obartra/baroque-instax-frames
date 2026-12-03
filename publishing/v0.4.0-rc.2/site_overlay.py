@@ -94,8 +94,7 @@ important details near the edges. Every design retains the full, uncut film shee
     for f in catalog['frames']:
         v=f['views'];w,h=f['dimensions_mm'][:2]
         table.append(f'| [<img src="{v["angle"]}" width="200" alt="{f["name"]} angled view">]({v["angle"]}) | **{f["name"]}**<br>{f["orientation"].capitalize()} · {w:.1f} × {h:.1f} mm<br>**[Download 3MF pair]({f["download_url"]})** | [Front]({v["front"]}) · [Angled]({v["angle"]})<br>[Back]({v["back"]}) · [Photo fit]({v["fit"]}) |')
-    readme=readme[:start]+'\n'.join(table)+'''\n\nKeep fronts and backs paired by design. The new backs are matched to these
-finished fronts; earlier backs and withdrawn RC1 packages are not substitutes.
+    readme=readme[:start]+'\n'.join(table)+'''\n\nKeep each front with the matching back supplied in its design download.
 
 '''+readme[end:]
     replace('The reinforced inner mat is **0.68 mm thick**—seven layers at the supplied settings.',
@@ -125,6 +124,7 @@ tower off. Re-slice editable files and check the material preview before printin
             'The outline follows the uncut film beneath the retaining edges; arrows')
     replace('Steps 3–4: snap the empty frame together, glue joints if needed, then slide in the full photo, narrow border first.',
             'Steps 3–4: seat and glue the empty matching pair, let it cure, then slide the whole photo through its registered entry.')
+    readme=readme.replace('The earlier six-frame release remains in the repository history and original\nmodel paths. The table above links to the current eight prototypes.\n\n','')
     # Historical source links remain unchanged; no new provenance or style claims.
     (output/'README.md').write_text(readme)
     (output/'catalog.json').write_text(json.dumps(catalog,indent=2)+'\n')

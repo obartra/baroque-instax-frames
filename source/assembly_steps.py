@@ -65,7 +65,7 @@ def draw(g, project, portrait_project, report, out):
     body+=g.text(116,375,'Wide border trails at the left','tiny',fill=g.MUTED)
     body+=g.front(544,491,1.45,portrait=True)+g.film(505,648,1.45,portrait=True)
     body+=g.arrow(544,636,544,591)
-    body+=g.text(80,535,'PORTRAIT','small')+g.text(80,567,'from the bottom ↑','small')
+    body+=g.text(80,535,'SEGMENTAL ARCH · PORTRAIT','small')+g.text(80,567,'from the bottom ↑','small')
     body+=g.text(80,603,'Wide border trails below','tiny',fill=g.MUTED)
     body+=g.circle(91,694,29,'#fff','#a34e3e',3)
     body+=g.circle(80,698,6,'none',g.INK,2)+g.circle(95,708,6,'none',g.INK,2)

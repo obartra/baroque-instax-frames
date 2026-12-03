@@ -25,6 +25,11 @@ def contact():
 
 
 def assembly():
+    import frame_release_back_views as back_display
+    import re
+    # Keep approved accessibility copy as well as the visible original layout.
+    saved_descriptions={f.name:re.search(r'<desc>.*?</desc>',f.read_text(),re.S).group(0)
+        for f in (ROOT/'docs/assembly').glob('0*.svg')}
     sprites={};bindings=[];bounds={}
     for slug in ['floral-corners','segmental-arch']:
         front,rear,r,refs=p.scene(slug);bindings+=refs
@@ -35,10 +40,13 @@ def assembly():
             choices += [('back-top',plastic),('back-rear',rear)]
         for name,items in choices:
             e=-90 if name=='back-rear' else 90;a=90 if e<0 else -90
-            data=p.render(items,e,a,[[-80,-80],[80,80]],width=640,shadows=e>0)
-            rgb=np.rint(np.clip(data['rgb'][::-1],0,1)*255).astype('uint8')
-            alpha=np.isfinite(data['depth'][::-1]).astype('uint8')*255
-            im=Image.fromarray(np.dstack([rgb,alpha]),'RGBA')
+            if name.startswith('back-'):
+                im=back_display.technical_sprite(items,e,width=640)
+            else:
+                data=p.render(items,e,a,[[-80,-80],[80,80]],width=640,shadows=e>0)
+                rgb=np.rint(np.clip(data['rgb'][::-1],0,1)*255).astype('uint8')
+                alpha=np.isfinite(data['depth'][::-1]).astype('uint8')*255
+                im=Image.fromarray(np.dstack([rgb,alpha]),'RGBA')
             b=io.BytesIO();im.save(b,'PNG');sprites[(slug,name)]=base64.b64encode(b.getvalue()).decode()
         del front,rear,items,data;gc.collect()
     def picture(slug,name,cx,cy,scale):
@@ -95,8 +103,10 @@ def assembly():
             target=ROOT/'docs/assembly'/name
             old.append({'path':str(target.relative_to(ROOT)),'sha256':sha(target) if target.exists() else None})
             source=OUT/(base+'.svg' if name.endswith('.svg') else base+'.png')
+            if name.endswith('.svg') and name in saved_descriptions:
+                source.write_text(re.sub(r'<desc>.*?</desc>',lambda m:saved_descriptions[name],source.read_text(),count=1,flags=re.S))
             shutil.copy2(source,target);new.append({'path':str(target.relative_to(ROOT)),'sha256':sha(target),'bytes':target.stat().st_size})
-    (RELEASE/'ASSEMBLY-MEDIA-REFRESH.json').write_text(json.dumps({'scope':'Current actual-mesh sprites within approved original three-sheet SVG layout. Geometry unchanged; exploded detail remains schematic.', 'original_layout_source':{'path':'source/assembly_steps.py','sha256':sha(ROOT/'source/assembly_steps.py')},'helper_sha256':sha(Path(__file__)),'bindings':bindings,'replaced':old,'outputs':new,'label_changes':words,'physical_validation':False},indent=2)+'\n')
+    (RELEASE/'ASSEMBLY-MEDIA-REFRESH.json').write_text(json.dumps({'scope':'Current actual-mesh sprites within approved original three-sheet SVG layout. Geometry unchanged; exploded detail remains schematic.', 'original_layout_source':{'path':'source/assembly_steps.py','sha256':sha(ROOT/'source/assembly_steps.py')},'helper_sha256':sha(Path(__file__)),'back_sprite_display':{'producer':'source/frame_release_back_views.py','sha256':sha(Path(back_display.__file__)),'finish':'Literal visible silhouette, sharp feature edges and installed magnets; technical diagram palette'},'bindings':bindings,'replaced':old,'outputs':new,'label_changes':words,'physical_validation':False},indent=2)+'\n')
 
 
 def animation():

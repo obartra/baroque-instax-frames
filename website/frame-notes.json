@@ -19,7 +19,7 @@
   },
   "segmental-arch": {
     "intro": "A portrait frame with an arched upper rail and an ornamental crest. Its upright composition gives extra room above the photograph for the carving.",
-    "fit": "The arched top crops the upper image corners. Keep faces and other important details below the arch. The photo loads from the bottom, with its wide caption border trailing.",
+    "fit": "The arched top crops the upper image corners. Keep faces and other important details below the arch. The photo loads from the bottom, with its wide caption border entering first.",
     "related": [
       {
         "slug": "portrait-oval",
@@ -72,7 +72,7 @@
     ]
   },
   "botanical-garland": {
-    "intro": "A rectangular landscape frame with sculpted petals and botanical carving around the opening. This version includes the revised flower centers and the reinforced inner mat.",
+    "intro": "A rectangular landscape frame with sculpted petals, cupped flower centers and botanical carving around the opening.",
     "fit": "The rectangular opening suits landscape photographs with details spread across the image. Load the whole film sheet from the left when viewed from the front, with the wide caption border trailing.",
     "related": [
       {

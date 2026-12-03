@@ -1,0 +1,155 @@
+{
+  "scope": "Narrow site-source media-hash/readme binding synchronization for parent publication precheck. No other catalog fields, media or source geometry changed.",
+  "utc": "2026-12-03T12:34:28.489425+00:00",
+  "source_catalog": {
+    "path": "catalog/current.json",
+    "sha256": "e3f56a95324653668140b02ccb0ef5b415c68383e1194aa0c743a83d2e4ede40"
+  },
+  "changes": [
+    {
+      "path": "publishing/v0.4.0-rc.2/site-source/catalog.json",
+      "before_sha256": "8df23b1720fdc8fad845670fc2e42c973df683af5e5b0c0c9e0a20ec8592df98",
+      "after_sha256": "e3f56a95324653668140b02ccb0ef5b415c68383e1194aa0c743a83d2e4ede40"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/site-source/SITE-SOURCE-BINDINGS.json",
+      "before_sha256": "c6f9434edd4bc2e0858f5aa1d91116c753c48590cdf7694f272dbf441a67541b",
+      "after_sha256": "36ee524f7df6b8b8008729bca16fc5dd064b3a480c0c2d60adafe0d74a00badf"
+    }
+  ],
+  "per_frame_view_hashes": [
+    {
+      "slug": "canted-octagon",
+      "changed": true,
+      "before": {
+        "front": "2fb535483937c895be257e65c8575d5c73214216ff62245a72be3c21885fb578",
+        "angle": "d6ea5a62e842f9fa30e81af80c657f41572deaabf7ab070fec5cbd69de3cf2a6",
+        "back": "4507de77a790c828156fa85e644797fad7b29b31f74c4ca9b9acc27c41b7dffc",
+        "fit": "da4aa71156adec12c105adfaa7a3f1713b1519769b4c2558118575486980f9fc"
+      },
+      "after": {
+        "front": "2fb535483937c895be257e65c8575d5c73214216ff62245a72be3c21885fb578",
+        "angle": "a821bb28cfaf11dd94ced5f81d78daf9de54ef8debfbd308f00bf6ed48976007",
+        "back": "4507de77a790c828156fa85e644797fad7b29b31f74c4ca9b9acc27c41b7dffc",
+        "fit": "624b0738302f246edc17a59efd9bfebb732738374cb22491880f77655796ab21"
+      }
+    },
+    {
+      "slug": "segmental-arch",
+      "changed": true,
+      "before": {
+        "front": "792501a903ba3039ad1840ef1e41b42dd6727ef44a029c198620b1a9e09b393d",
+        "angle": "74c3349230dc9fed02fd2aa4b489c2c5d8b2ddee9823d0fd2acad0272906dfcf",
+        "back": "1a1354a452f7389f380d4f4481f3f6b5cad9a61f23ba805e421f597e38910296",
+        "fit": "f738d06dd281c39fd567bf0e289cf3495d61052c7b954ac99e8e0ffb3620c75e"
+      },
+      "after": {
+        "front": "792501a903ba3039ad1840ef1e41b42dd6727ef44a029c198620b1a9e09b393d",
+        "angle": "b6498d6a969dc3a156b84f89585fa07e19ff4962e9ad26b696c3c93ce2c943f4",
+        "back": "1a1354a452f7389f380d4f4481f3f6b5cad9a61f23ba805e421f597e38910296",
+        "fit": "6000249445087115e861ac18fe041ab4e4048d649457822431af2ec8e16be311"
+      }
+    },
+    {
+      "slug": "cushion-cartouche",
+      "changed": true,
+      "before": {
+        "front": "cda151af091cacad8be56194ef623a66822bbcf748932056f19cd347479c905e",
+        "angle": "dfcbfcd93052110b9ff977512f337153ac27bdbeede2547a9bf33d06145c0983",
+        "back": "8eaaf473afc0cd1759c70c30b56bccc0ec7b5bd31a535b5b26072b8214590a85",
+        "fit": "df9a64b9bbd4745104710ae9250490137d30767253073f687a2e2ec9faa1e6df"
+      },
+      "after": {
+        "front": "cda151af091cacad8be56194ef623a66822bbcf748932056f19cd347479c905e",
+        "angle": "8ae304dd221139d59503579f54d4ccfcd79480e8f33e5a31cde996d85e105695",
+        "back": "8eaaf473afc0cd1759c70c30b56bccc0ec7b5bd31a535b5b26072b8214590a85",
+        "fit": "2b2b5cecae035d0b4f9f1c6f16ea79370a2b251f9e9ac88507e2920a128129dd"
+      }
+    },
+    {
+      "slug": "floral-corners",
+      "changed": true,
+      "before": {
+        "front": "4a03919865c6bd202a7c35eb5f7ac3b431092d97c0b9fa5aca43f599a8d201e5",
+        "angle": "5f8a6e4bd9924e47ac5b13adb3ebac12ba39e6e1c4e7a9d8191ab9412cfbf66a",
+        "back": "6081d0fdaad1f1c971f6a19c91004c9a8ae4085d77fbefe3c0759073f8ecd70a",
+        "fit": "14de768247ff3c33b9af2565742401847bae6b75d1880bb47a00696f20d91b82"
+      },
+      "after": {
+        "front": "4a03919865c6bd202a7c35eb5f7ac3b431092d97c0b9fa5aca43f599a8d201e5",
+        "angle": "a78da5e460f1c0be61b48ad6071620fd52e32b7c17fb27113fd8356c838ca3d0",
+        "back": "6081d0fdaad1f1c971f6a19c91004c9a8ae4085d77fbefe3c0759073f8ecd70a",
+        "fit": "6091f755dce248cd5b350ab3700c826be858913ac0d0cffe16b04c966044d6f0"
+      }
+    },
+    {
+      "slug": "botanical-garland",
+      "changed": true,
+      "before": {
+        "front": "38bf83d834e8fbdb556f37027370bc4436433069414d7bbf80ce852df797cc8b",
+        "angle": "6d6861a54f558a0e256605056a67f09225caa6bb5ad6a66e7e80d885983ee51a",
+        "back": "8938c7af29fd5835adb7a8f49dfb7d553c2ef87143a4eb73b2bded5dc4da1f0f",
+        "fit": "b45344d07c052624ee5b364f6827964e0cc6f83118842319e594ef2e2d100ef4"
+      },
+      "after": {
+        "front": "38bf83d834e8fbdb556f37027370bc4436433069414d7bbf80ce852df797cc8b",
+        "angle": "dc7bed14f13ae2afe217be40a5294725b50c61d02bf947044c25116e2adc7b2f",
+        "back": "8938c7af29fd5835adb7a8f49dfb7d553c2ef87143a4eb73b2bded5dc4da1f0f",
+        "fit": "dce7922b880cc6ad9e3fb6df6c5829f7b101fedf05c8882f7e64877046fb3573"
+      }
+    },
+    {
+      "slug": "acanthus-gallery",
+      "changed": true,
+      "before": {
+        "front": "ae70c67f7e8c7c3f7a8efffa37052ed3f73799ae5234d241707d61a25bddc625",
+        "angle": "bfe76c49d1f8f5e81ec5d8a6606118a0848084292f4389d5c4890de7503333de",
+        "back": "c6e32d86bf287577cd5ca1022c1d4a1ce5fab1a1ee998c9d535361b35e7d51a1",
+        "fit": "cf08625c54a34fa951b886dd8f65ebac856d3b2801c19385cedbe6e6ff0210f1"
+      },
+      "after": {
+        "front": "ae70c67f7e8c7c3f7a8efffa37052ed3f73799ae5234d241707d61a25bddc625",
+        "angle": "b1d7ac1538c4a442cd6c91d6945cd793187a53aae73ccf66cde926962262434d",
+        "back": "c6e32d86bf287577cd5ca1022c1d4a1ce5fab1a1ee998c9d535361b35e7d51a1",
+        "fit": "9007c1ca9d4e55fbfb0af01549eda989c539c0a4b29b57d7440253e8898dfc04"
+      }
+    },
+    {
+      "slug": "portrait-oval",
+      "changed": true,
+      "before": {
+        "front": "e92614ed5aff2c3cd462fbdcb448164468abf2b08bc8565e46e5c4b272e5b658",
+        "angle": "ddcce96b0a08e16b1444d72504dfaf657eb69d4e83c1509b1d5f8ceb525c873d",
+        "back": "30fda15c6daf0c621f116b13ff1d588ffaa72225f242665a226a6cc95b3ac5c8",
+        "fit": "ce935875710cab4fe44dec82496e54fbf57dfbc06122ca822d10c3674cd608c2"
+      },
+      "after": {
+        "front": "e92614ed5aff2c3cd462fbdcb448164468abf2b08bc8565e46e5c4b272e5b658",
+        "angle": "6cba9a4444babbaef235e7aca2324b59455621197b3f7f8991f6334ad852465d",
+        "back": "30fda15c6daf0c621f116b13ff1d588ffaa72225f242665a226a6cc95b3ac5c8",
+        "fit": "8ca05d2e1e4f34e52969f96776744327b528d881fdbd366869b8fa874c556b57"
+      }
+    },
+    {
+      "slug": "landscape-oval",
+      "changed": true,
+      "before": {
+        "front": "ee2254dc730895bb04aba8538744183e8d5489f0e4dcaf87f27f6be4d4858ac2",
+        "angle": "853dab63cefc0132b677b9e291193ed27ec29a3a15b15db3fe71c57312b5c7a1",
+        "back": "b69551b61bff857e24ae947cee6410ba6e837cde6dc8cdeb196fe7a09c7deced",
+        "fit": "7f3b92b265a38e659c5c2962fea920a585a81afb814218d3f64f2a03eb96bcc9"
+      },
+      "after": {
+        "front": "ee2254dc730895bb04aba8538744183e8d5489f0e4dcaf87f27f6be4d4858ac2",
+        "angle": "aad8081fba100c6773a3499ca4c3929e38fc0646b842c7e63302a8a5f09df37f",
+        "back": "b69551b61bff857e24ae947cee6410ba6e837cde6dc8cdeb196fe7a09c7deced",
+        "fit": "16002a90ecbcd0994a8aa88c05b140c119d31d854df1067b22cbe94f04117c64"
+      }
+    }
+  ],
+  "copy_record": {
+    "path": "publishing/v0.4.0-rc.2/PUBLIC-COPY-CLEANUP.json",
+    "sha256": "eede01416f6172af54c6bbc3b305208543ee29a9b48e6ffa24503d30479904ff"
+  },
+  "remote_mutations": 0
+}

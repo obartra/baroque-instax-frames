@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "status": "READY_FOR_PARENT_VISUAL_REVIEW",
+  "created_utc": "2026-12-03T12:32:33.035949+00:00",
+  "scope": "Display-only back gallery and assembly back sprite correction; existing fronts, CAD, animation, non-back gallery media, instructions/layout unchanged. No deploy or print.",
+  "changes": [
+    "Actual rear oblique at -65 degrees / 350 mm perspective, softer directional lighting, 2x supersampling.",
+    "Restrained silhouette outline from literal visible depth mask, not triangle edges.",
+    "Assembly back sprites use true visible sharp mesh edges and actual silhouette/voids in existing technical palette.",
+    "Only back image and presentation binding hashes changed in the two catalogs."
+  ],
+  "unmodified_subjects": {
+    "renders/presentation/acanthus-gallery-overview.png": "3012299958f9d59cbaa2ab9d0279ed3ff278ef4ad38c8d163cf484f662c8f2fa",
+    "renders/presentation/landscape-oval-angle.png": "aad8081fba100c6773a3499ca4c3929e38fc0646b842c7e63302a8a5f09df37f",
+    "renders/presentation/acanthus-gallery-fit.png": "9007c1ca9d4e55fbfb0af01549eda989c539c0a4b29b57d7440253e8898dfc04",
+    "renders/presentation/floral-corners-overview.png": "6e6eb25561c71fe028b182370f997abcd3822dcaf7fb890ea70834a6af866b2c",
+    "renders/presentation/segmental-arch-overview.png": "2ea245f9104a9bbaa911dae37a78208b49976266d7f34a9b71ce03c1b997e47d",
+    "renders/presentation/segmental-arch-angle.png": "b6498d6a969dc3a156b84f89585fa07e19ff4962e9ad26b696c3c93ce2c943f4",
+    "renders/presentation/botanical-garland-fit.png": "dce7922b880cc6ad9e3fb6df6c5829f7b101fedf05c8882f7e64877046fb3573",
+    "renders/presentation/cushion-cartouche-angle.png": "8ae304dd221139d59503579f54d4ccfcd79480e8f33e5a31cde996d85e105695",
+    "renders/presentation/botanical-garland-angle.png": "dc7bed14f13ae2afe217be40a5294725b50c61d02bf947044c25116e2adc7b2f",
+    "renders/presentation/portrait-oval-fit.png": "8ca05d2e1e4f34e52969f96776744327b528d881fdbd366869b8fa874c556b57",
+    "renders/presentation/canted-octagon-front.png": "2fb535483937c895be257e65c8575d5c73214216ff62245a72be3c21885fb578",
+    "renders/presentation/floral-corners-angle.png": "a78da5e460f1c0be61b48ad6071620fd52e32b7c17fb27113fd8356c838ca3d0",
+    "renders/presentation/portrait-oval-front.png": "e92614ed5aff2c3cd462fbdcb448164468abf2b08bc8565e46e5c4b272e5b658",
+    "renders/presentation/acanthus-gallery-front.png": "ae70c67f7e8c7c3f7a8efffa37052ed3f73799ae5234d241707d61a25bddc625",
+    "renders/presentation/botanical-garland-overview.png": "fc3424807cf4f43ecf007821eea1fa60100b6a2ba772865c30345111e965a28d",
+    "renders/presentation/canted-octagon-angle.png": "a821bb28cfaf11dd94ced5f81d78daf9de54ef8debfbd308f00bf6ed48976007",
+    "renders/presentation/floral-corners-fit.png": "6091f755dce248cd5b350ab3700c826be858913ac0d0cffe16b04c966044d6f0",
+    "renders/presentation/landscape-oval-overview.png": "55929f01aa109287c050c18c5b54641f7ac892a584432af356645b83c6c8c0bd",
+    "renders/presentation/canted-octagon-fit.png": "624b0738302f246edc17a59efd9bfebb732738374cb22491880f77655796ab21",
+    "renders/presentation/portrait-oval-overview.png": "12f0452767292024e9835c1a4535a367518d0d8d68372507a17fdc7f8b386e66",
+    "renders/presentation/canted-octagon-overview.png": "49f7cb654b4c91fcb7ab9fd4137e7edba36c19133ba0a61778d50434ff58119b",
+    "renders/presentation/acanthus-gallery-angle.png": "b1d7ac1538c4a442cd6c91d6945cd793187a53aae73ccf66cde926962262434d",
+    "renders/presentation/cushion-cartouche-fit.png": "2b2b5cecae035d0b4f9f1c6f16ea79370a2b251f9e9ac88507e2920a128129dd",
+    "renders/presentation/floral-corners-front.png": "4a03919865c6bd202a7c35eb5f7ac3b431092d97c0b9fa5aca43f599a8d201e5",
+    "renders/presentation/portrait-oval-angle.png": "6cba9a4444babbaef235e7aca2324b59455621197b3f7f8991f6334ad852465d",
+    "renders/presentation/landscape-oval-front.png": "ee2254dc730895bb04aba8538744183e8d5489f0e4dcaf87f27f6be4d4858ac2",
+    "renders/presentation/cushion-cartouche-overview.png": "24354baafc195cfc5cd893fd6c3eda5ad8df946e5e7d6a4d119193a9bd7f4990",
+    "renders/presentation/landscape-oval-fit.png": "16002a90ecbcd0994a8aa88c05b140c119d31d854df1067b22cbe94f04117c64",
+    "renders/presentation/cushion-cartouche-front.png": "cda151af091cacad8be56194ef623a66822bbcf748932056f19cd347479c905e",
+    "renders/presentation/botanical-garland-front.png": "38bf83d834e8fbdb556f37027370bc4436433069414d7bbf80ce852df797cc8b",
+    "renders/presentation/segmental-arch-front.png": "792501a903ba3039ad1840ef1e41b42dd6727ef44a029c198620b1a9e09b393d",
+    "renders/presentation/segmental-arch-fit.png": "6000249445087115e861ac18fe041ab4e4048d649457822431af2ec8e16be311",
+    "assets/demo/photo-insertion.webm": "eac275dc70c4d473a51411c565601ab1ebc24d824f8a271dba4b107e65b02f9a",
+    "assets/demo/photo-insertion.mp4": "53716a7e3b74ff15030bade654e62e17a08f26fde11c206db02ee0678efe1bc6",
+    "assets/demo/README.md": "b593be01160c251c373996e58d80acc622345f38cf0df3fd58b264d460ffcea9",
+    "assets/demo/render-record.json": "c9d0b3b1d407875b9a69ae0549d983288dea96ae3c89a18dbeac735c108fa7e0",
+    "assets/demo/photo-insertion-poster.png": "e2ad1ed0fab829234e7cccfcfb9b3e738fd57880e04e1e36db6acd6d2734a042",
+    "assets/demo/current-render-record.json": "d7119cd146bc17cecba08d5ad505096334968b86e88e663cbbc67278af7989e9",
+    "assets/demo/CURRENT-MODEL-ANIMATION-BLOCKER.json": "c1278a06d7f38bb727c6376568289d862a0bdc52ba118e44dbf869c574db4def"
+  },
+  "verified_unchanged_svg_layout_and_text": [
+    {
+      "path": "docs/assembly/03-load-and-display.svg",
+      "layout_and_text_sha256": "3694a572ed173aa0ea411bf5280dd3b68e10845a97fda0cda9ad9ff3aa980e20",
+      "unchanged_except_embedded_images": true
+    },
+    {
+      "path": "docs/assembly/02-assemble.svg",
+      "layout_and_text_sha256": "a8264858e11c6022edf52be95e8f0d2e9515b5f0dede2beb4f27d9504af4fe16",
+      "unchanged_except_embedded_images": false,
+      "previous_layout_and_text_sha256": "960a46b1d4048be13c4cf9ae3b60e609d304bacd29035e8f9e533f0cd85a771e",
+      "authorized_text_change": {
+        "before": "PORTRAIT",
+        "after": "SEGMENTAL ARCH \u00b7 PORTRAIT",
+        "reason": "Scope the pictured wide-border-leading example to Segmental; Portrait Oval differs."
+      }
+    },
+    {
+      "path": "docs/assembly/01-print.svg",
+      "layout_and_text_sha256": "51d21d1ff24818fadc3732ff6ebe29457394b2166fb6c36c901f99e178f0bfac",
+      "unchanged_except_embedded_images": true
+    }
+  ],
+  "gallery_producer_sha256": "39edede221c1a5743df03b0217f9c69ddf439e055c397cbaf28df421b4b04510",
+  "original_renderer_sha256": "33fe1f0fdd12043cbc1020124c0a107684d2988610c17e4f1964666858f0c64b",
+  "original_scene_producer_sha256": "8bb8a1e04165f1f7f7f599cad3b808c8d1831d5722d9fe1aa370fea646fd0743",
+  "outputs": [
+    {
+      "path": "renders/presentation/acanthus-gallery-back.png",
+      "sha256": "c6e32d86bf287577cd5ca1022c1d4a1ce5fab1a1ee998c9d535361b35e7d51a1",
+      "previous_sha256": "d16d2e6c78faa10390d22deaadabe3b78d21d220d6489eb991ab874a34bfb011"
+    },
+    {
+      "path": "renders/presentation/acanthus-gallery-bindings.json",
+      "sha256": "adff9afd86f0776c7f3e7b31c95da75311c1e7d961690241cbe5f59c0cd2073d"
+    },
+    {
+      "path": "renders/presentation/botanical-garland-back.png",
+      "sha256": "8938c7af29fd5835adb7a8f49dfb7d553c2ef87143a4eb73b2bded5dc4da1f0f",
+      "previous_sha256": "809b5eaacbb55072626afdb3d638e36c374e8547d675066052b492e8c7e9caee"
+    },
+    {
+      "path": "renders/presentation/botanical-garland-bindings.json",
+      "sha256": "e997f127d58e9ddf0f9e8df9dc1c7b7995a96f909f3a645b45f1d008c4c7172e"
+    },
+    {
+      "path": "renders/presentation/canted-octagon-back.png",
+      "sha256": "4507de77a790c828156fa85e644797fad7b29b31f74c4ca9b9acc27c41b7dffc",
+      "previous_sha256": "21ce3245f431e757e1a75547011ec7064b0a0e246f2aad3303d8b822174872ec"
+    },
+    {
+      "path": "renders/presentation/canted-octagon-bindings.json",
+      "sha256": "6cb86ef3c1b830d4e7746558626da4b53887cdd7b959759d56509b6bd7c1af86"
+    },
+    {
+      "path": "renders/presentation/cushion-cartouche-back.png",
+      "sha256": "8eaaf473afc0cd1759c70c30b56bccc0ec7b5bd31a535b5b26072b8214590a85",
+      "previous_sha256": "508c7c90484af3fae6d5ddd3f5a281ebccf5eeb43b7f6b0ec32c1c788f363d0d"
+    },
+    {
+      "path": "renders/presentation/cushion-cartouche-bindings.json",
+      "sha256": "ede3274d444967dd282058b3eac40dc04c095cc8213513f62fb30756c32c0465"
+    },
+    {
+      "path": "renders/presentation/floral-corners-back.png",
+      "sha256": "6081d0fdaad1f1c971f6a19c91004c9a8ae4085d77fbefe3c0759073f8ecd70a",
+      "previous_sha256": "e45ae57985b4a2fdfbc0b61fb59a4c5871b59f9696942189af0d10484ab11957"
+    },
+    {
+      "path": "renders/presentation/floral-corners-bindings.json",
+      "sha256": "6d3d99880c6e33d4b33c42ec1ff815fa508a5208641e136c46154bb6a1f58d11"
+    },
+    {
+      "path": "renders/presentation/landscape-oval-back.png",
+      "sha256": "b69551b61bff857e24ae947cee6410ba6e837cde6dc8cdeb196fe7a09c7deced",
+      "previous_sha256": "c529d8d178e9865712ede63d109a6447a0d2f9653f67228a1394c70cf4d04df0"
+    },
+    {
+      "path": "renders/presentation/landscape-oval-bindings.json",
+      "sha256": "f77a0a17edadcbf7d598e09f4b23817450f9d5857ea7b61e9ffa97b859fe557a"
+    },
+    {
+      "path": "renders/presentation/portrait-oval-back.png",
+      "sha256": "30fda15c6daf0c621f116b13ff1d588ffaa72225f242665a226a6cc95b3ac5c8",
+      "previous_sha256": "0a7bdabc7d96af1bd7fe0eee098a374131f5024315cf766a8c96e8d70bfe66bf"
+    },
+    {
+      "path": "renders/presentation/portrait-oval-bindings.json",
+      "sha256": "76c9fb98bfa0184b46e877f65910ff02fc6a9a841cc742876b258440ccb75381"
+    },
+    {
+      "path": "renders/presentation/segmental-arch-back.png",
+      "sha256": "1a1354a452f7389f380d4f4481f3f6b5cad9a61f23ba805e421f597e38910296",
+      "previous_sha256": "fcfbcfcdc1af72bbcbf7f180898d7a03aa2e88f85ef12f08eec27800cd167170"
+    },
+    {
+      "path": "renders/presentation/segmental-arch-bindings.json",
+      "sha256": "48e39bdbd22830b3634d5c43ad6643e3da7a7e1573f4c8948339199034cb5e13"
+    },
+    {
+      "path": "catalog/current.json",
+      "sha256": "e3f56a95324653668140b02ccb0ef5b415c68383e1194aa0c743a83d2e4ede40",
+      "changed_fields_only": [
+        "frames[].view_sha256.back",
+        "frames[].presentation_bindings.sha256"
+      ]
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/site-source/catalog.json",
+      "sha256": "e3f56a95324653668140b02ccb0ef5b415c68383e1194aa0c743a83d2e4ede40",
+      "changed_fields_only": [
+        "frames[].view_sha256.back",
+        "frames[].presentation_bindings.sha256"
+      ]
+    },
+    {
+      "path": "docs/assembly/01-print.svg",
+      "sha256": "9b3b2abd610af64086553026c28baee8cc40c3fe98f3cb25b168d0acbdea7c84"
+    },
+    {
+      "path": "docs/assembly/02-assemble.svg",
+      "sha256": "f93711f8136fe6115e4fe1e67929ac490fd743f3c0be4cbb242b5cf89ad3cb80"
+    },
+    {
+      "path": "docs/assembly/03-load-and-display.svg",
+      "sha256": "f4166fa5bf60c21ab08d0c54f0a4674f436d2293a66c4ad84c6d4d1a3ac7064b"
+    },
+    {
+      "path": "docs/assembly/01-print-and-magnets-v3.png",
+      "sha256": "297c2906a7633786165b7df4add6af5316e05925d9edc8e4bded38632374035e"
+    },
+    {
+      "path": "docs/assembly/02-snap-and-load-v3.png",
+      "sha256": "f863ac95f62521be25bbdc622591a1a9b2d9e8cb06b1ff1ff817c56465dbe516"
+    },
+    {
+      "path": "docs/assembly/03-magnetic-display-v3.png",
+      "sha256": "fd61dfdd9c8f4b34c5e6e57a773df6f0fb92bd57ab850672509f23ccb11ca8e9"
+    },
+    {
+      "path": "source/frame_release_back_views.py",
+      "sha256": "39edede221c1a5743df03b0217f9c69ddf439e055c397cbaf28df421b4b04510"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/refresh_site_media.py",
+      "sha256": "522d65d9c79ec0f3af6b4caf2c813f5a8f46deddc561024c54593d2c66951318"
+    },
+    {
+      "path": "publishing/v0.4.0-rc.2/ASSEMBLY-MEDIA-REFRESH.json",
+      "sha256": "22416b7c20f30254cf9b0de61be50e69e05bb0084760ef925adc303490dd9ce3"
+    },
+    {
+      "path": "source/assembly_steps.py",
+      "sha256": "cec37c7fdf8f991e5b18baa56ab4ba26ce44790982c5d643191fa584dfc7d751"
+    }
+  ],
+  "review_contact": "/Volumes/FrameFactoryQualificationRAM/rc2-back-display/ALL-EIGHT-BACKS-REVIEW.jpg",
+  "geometry_changes": 0,
+  "physical_validation": false,
+  "note": "Earlier gallery VISUAL-REVIEW.json covers the previous back images; this newer back display needs parent independent review.",
+  "caption_scope_correction": {
+    "source": "source/assembly_steps.py",
+    "source_sha256": "cec37c7fdf8f991e5b18baa56ab4ba26ce44790982c5d643191fa584dfc7d751",
+    "exact_change": "PORTRAIT \u2192 SEGMENTAL ARCH \u00b7 PORTRAIT",
+    "all_other_layout_text_unchanged": true,
+    "gallery_rerendered": false
+  }
+}
